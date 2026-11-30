@@ -61,6 +61,7 @@ Then open:
 - [AI prompts per role](docs/ai-prompts/)
 - [Service data collection guide](data/service-templates/README.md)
 - [Deployment](docs/deployment.md)
+- [Security](SECURITY.md)
 - [Contributing](CONTRIBUTING.md)
 
 ## License

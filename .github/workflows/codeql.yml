@@ -1,0 +1,29 @@
+# SAST: CodeQL scans the TypeScript/JavaScript code for security bugs
+# (injection, unsafe redirects, weak crypto...). Results: repo -> Security -> Code scanning.
+name: CodeQL
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 3 * * 1" # every Monday, catches newly published rules
+
+permissions:
+  contents: read
+  security-events: write
+
+jobs:
+  analyze:
+    name: CodeQL analysis
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: github/codeql-action/init@v3
+        with:
+          languages: javascript-typescript
+          build-mode: none
+          queries: security-extended
+
+      - uses: github/codeql-action/analyze@v3

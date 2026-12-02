@@ -96,6 +96,6 @@ I depend on: Database & Service Engine (schema, engine functions), Integrations 
 Frontend depends on me, so publish the API contract (Swagger) early.
 
 ## MY PROGRESS
-- Sprint 1 (in progress): UsersModule + AuthModule - register, login, refresh (JWT access + refresh tokens, bcrypt), JwtAuthGuard, GET /api/users/me, Swagger docs, tests. Branch: feature/auth
+- Sprint 1 - DONE (PR #9): UsersModule + AuthModule - register, login, refresh (JWT access 15 min + refresh 7 days, bcrypt cost 12), constant-time login, JwtAuthGuard + @CurrentUser(), GET /api/users/me with an allow-list response DTO, rate limit on /auth, Swagger docs, unit + Supertest e2e tests, auth types in @cmt/shared. Hardened by DevSecOps in PR #10: refresh token rotation (single use), reuse detection, POST /api/auth/logout, trust proxy.
 
 Reply first with a 3-line summary of the project and my role, then ask what task I am working on.

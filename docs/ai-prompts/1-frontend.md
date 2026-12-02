@@ -95,6 +95,6 @@ I depend on: Backend API & Auth (endpoints and API contract, Swagger), Database 
 Until an endpoint exists, use mock data that matches the shared types.
 
 ## MY PROGRESS
-- Sprint 1 (in progress): app layout (RTL, mobile-first), routing, login/register pages with validation, vehicles list with mock data typed with @cmt/shared. Branch: feature/web-layout-auth
+- Sprint 1 - DONE (PR #23): app layout (RTL, mobile-first) with navigation, base components (Button, Input, Card), routes `/`, `/login`, `/register`, `/vehicles`, shared AuthForm with validation + loading/error states (mock auth API), vehicles list with mock data typed with @cmt/shared + empty state, `apiPost` + `ApiError`, 5 validation tests.
 
 Reply first with a 3-line summary of the project and my role, then ask what task I am working on.

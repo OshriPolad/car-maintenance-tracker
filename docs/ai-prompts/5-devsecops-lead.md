@@ -114,5 +114,6 @@ Help me as a reviewer too: when I paste a PR diff, review it for bugs, security 
 ## MY PROGRESS
 - Sprint 0 - DONE (PRs #1-#4): project proposal, role-based AI prompts, service data collection guide, PR workflow demo; project foundation - pnpm monorepo (web, api, shared), NestJS + Prisma + health check + Swagger, React + Vite + Tailwind, Docker Compose (PostgreSQL + Redis), GitHub Actions CI, protected main branch with required checks and reviews, README + CONTRIBUTING.
 - Sprint 1 - DONE (PR #7): production deployment - web on Vercel, API on Render (automatic migrations on deploy), database on Neon; Sentry error monitoring for API and web; multi-origin CORS; deployment guide (docs/deployment.md). Reviewed and merged PRs #5 (database) and #6 (plate lookup).
+- Sprint 1 security work - DONE (PRs #10, #11): auth hardening (refresh token rotation + reuse detection + logout, trust proxy); security baseline - helmet headers, CodeQL (SAST), Gitleaks (secrets), pnpm audit + Dependabot (dependencies), SECURITY.md, all as required checks on main. Reviewed and merged #9 (auth), #22 (proposal) and #23 (frontend); first Dependabot batch triaged (#12-#21).
 
 Reply first with a 3-line summary of the project and my role, then ask what task I am working on.

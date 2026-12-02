@@ -13,6 +13,7 @@
 | Sprint | Oshri | Roei | Ilay | Daniel | Lior |
 |---|---|---|---|---|---|
 | **0 - Foundation** | ✅ Proposal, AI prompts, monorepo, CI, Docker, branch protection (#1-#4) | - | - | - | - |
-| **1 - Building blocks** | ✅ Deployment (Vercel + Render + Neon) + Sentry (#7), reviews of #5 and #6 | ⏳ Auth module | ✅ Database schema, migrations, seed, shared types (#5) | ✅ Plate lookup via data.gov.il (#6) | ⏳ Layout + auth pages (mock data) |
+| **1 - Building blocks** | ✅ Deployment (Vercel + Render + Neon) + Sentry (#7), auth hardening (#10), security baseline: helmet, CodeQL, Gitleaks, audit, Dependabot (#11), reviews | ✅ Users + auth modules with JWT (#9) | ✅ Database schema, migrations, seed, shared types (#5) | ✅ Plate lookup via data.gov.il (#6) | ✅ Layout, auth pages, vehicles list with mock data (#23) |
+| **2 - Add a vehicle end to end** | ⏳ Threat model, web security headers, IDOR review, e2e smoke test | ⏳ Vehicles API (CRUD, per-user access) | ⏳ Service template loader + engine tests | ⏳ Lookup: auth, cache, test-expiry date | ⏳ Real auth, protected routes, add-vehicle flow |
 
-Each member's detailed responsibilities and progress are in [`docs/ai-prompts/`](ai-prompts/). Update your row and your prompt file when a PR is merged.
+Each member's detailed responsibilities and progress are in [`docs/ai-prompts/`](ai-prompts/), and the task of every sprint is in `docs/ai-prompts/sprint-N/`. Update your row and your prompt file when a PR is merged.

@@ -1,0 +1,540 @@
+{
+  "make": "Hyundai",
+  "model": "Ioniq (AE) Hybrid",
+  "vehicleType": "CAR",
+  "yearFrom": 2016,
+  "yearTo": 2022,
+  "engine": {
+    "fuelType": "HYBRID",
+    "displacementCc": null,
+    "engineCode": "G4LE",
+    "transmission": "6-speed dual-clutch automatic (DCT), front-wheel drive",
+    "note": "1.6 GDI naturally aspirated petrol (Kappa, code G4LE per s1) plus electric motor, 141 hp combined (s2). Israeli deliveries began early 2017 (launched late 2016); facelift sold in Israel from August 2019 (electric parking brake etc.), same engine and gearbox throughout, no mid-life powertrain change found. Versions in Israel: the hybrid is by far the common one (over 46,000 units in about 5 years per s1; best-selling car in Israel in 2018 per s2). The electric Ioniq (28 kWh, later 38.3 kWh) was sold from 2019 in small numbers (about 150 per s1). The plug-in hybrid was never marketed in Israel (s1, s2). carzone (s6) lists only hybrid trims for the last model year (2023: 18 deliveries, all hybrid). This file covers the hybrid only. Not the Ioniq 5 / Ioniq 6."
+  },
+  "israelInterval": {
+    "firstAtKm": 15000,
+    "km": 15000,
+    "months": 12,
+    "source": "s1",
+    "note": "Plain equal steps of 15,000 km or 1 year, whichever first (15,000 / 30,000 / 45,000 ...). This is the Tucson-style pattern, NOT the i10/i20 pattern (15,000 then every 20,000). Evidence: s1 (auto.co.il used-car guide) states 15,000 km or a year; s3 (wheel.co.il, Nov 2018) states the same and lists importer-garage prices for the 15,000, 30,000 and 45,000 km services; s4 (mkmotors) says 'usually' 15,000 km or a year. No source showed a 35,000 / 55,000 step for the Ioniq."
+  },
+  "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
+  "collectedAt": "2026-12-02",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "press",
+      "title": "auto.co.il - Hyundai Ioniq used-car buying guide (service interval, belt, spark plugs, coolant, clutch fluid, sales totals, engine code)",
+      "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135242/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s2",
+      "type": "press",
+      "title": "auto.co.il - Hyundai Ioniq 2022 versions and price list (hybrid 6-speed dual-clutch, PHEV never sold in Israel)",
+      "url": "https://www.auto.co.il/articles/car-news/industry/134891/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s3",
+      "type": "press",
+      "title": "wheel.co.il - Hyundai Ioniq long-term reliability and garage costs (importer garage service prices)",
+      "url": "https://wheel.co.il/%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%90%D7%99%D7%95%D7%A0%D7%99%D7%A7-%D7%91%D7%9E%D7%91%D7%97%D7%9F-%D7%90%D7%A8%D7%95%D7%9A-%D7%98%D7%95%D7%95%D7%97-%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA-%D7%91/",
+      "access": "opened",
+      "date": "2018-11-22"
+    },
+    {
+      "id": "s4",
+      "type": "garage price list",
+      "title": "mkmotors.co.il - annual service for Hyundai Ioniq (lubrication shop)",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99%D7%90%D7%99%D7%95%D7%A0%D7%99%D7%A7",
+      "access": "opened",
+      "date": "accessed 2026-12-02"
+    },
+    {
+      "id": "s5",
+      "type": "garage price list",
+      "title": "ad-raanana.co.il - Hyundai Ioniq service page (price, extras and their intervals)",
+      "url": "https://ad-raanana.co.il/%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%90%D7%99%D7%95%D7%A0%D7%99%D7%A7/",
+      "access": "opened",
+      "date": "accessed 2026-12-02"
+    },
+    {
+      "id": "s6",
+      "type": "market average",
+      "title": "carzone.co.il - Hyundai Ioniq versions and Israeli deliveries by version",
+      "url": "https://www.carzone.co.il/Hyundai/Ioniq",
+      "access": "opened",
+      "date": "accessed 2026-12-02"
+    },
+    {
+      "id": "s7",
+      "type": "parts shop",
+      "title": "carpartsonline.co.il - parts for Hyundai Ioniq 1600 2018 (generic catalogue, low confidence)",
+      "url": "https://www.carpartsonline.co.il/%D7%97%D7%9C%D7%A7%D7%99%D7%9D/%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99/%D7%90%D7%99%D7%95%D7%A0%D7%99%D7%A7/1600-2018",
+      "access": "opened",
+      "date": "accessed 2026-12-02"
+    },
+    {
+      "id": "s8",
+      "type": "official manual",
+      "title": "Hyundai Ioniq Hybrid quick reference guide (US edition; intervals printed without a unit, US market so presumably miles) - NOT used for intervals",
+      "url": "https://manuals.online/hyundai/automobile/ioniq-hybrid-2019/user-manual/1ssm2",
+      "access": "opened",
+      "date": "2019"
+    },
+    {
+      "id": "s9",
+      "type": "official manual",
+      "title": "Hyundai Ioniq Hybrid 2020 owner's manual p.542, Normal Maintenance Schedule (edition not stated, columns in 12,000 km / 6 month steps; table text scrambled) - NOT used for intervals",
+      "url": "https://www.manualslib.com/manual/2018137/Hyundai-Ioniq-Hybrid-2020.html?page=542",
+      "access": "opened",
+      "date": "2020"
+    },
+    {
+      "id": "s10",
+      "type": "market average",
+      "title": "cararac.com - Hyundai Ioniq engine oil capacity (third-party table, not the manual)",
+      "url": "https://cararac.com/engine_oil/hyundai/ioniq.html",
+      "access": "opened",
+      "date": "accessed 2026-12-02"
+    },
+    {
+      "id": "s11",
+      "type": "official manual (English, hosted by Hyundai Finland, MY2018-2019, covers hybrid and plug-in)",
+      "title": "Hyundai Ioniq owner's manual - maintenance schedule and capacities",
+      "url": "https://www.hyundai.fi/wp-content/uploads/sites/6/ioniq_plug-in_my2018-2019_owners_manual_eng_lt.pdf",
+      "access": "opened by checker",
+      "date": ""
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן (טיפול תקופתי)",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": 15000,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן",
+        "בדיקות תקופתיות"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 3.8,
+          "unit": "ליטר",
+          "spec": "5W-30 ACEA A5/B5; 3.8 L drain and refill (official manual)",
+          "priceMin": 150,
+          "priceMax": 242,
+          "priceSource": "generic",
+          "priceBasis": "generic 5W-30 at Israeli shops: 150 per 4 L pack to 242 per 5 L pack; not model-specific",
+          "totalMin": 150,
+          "totalMax": 242,
+          "totalNote": "one pack covers the 3.8 L fill"
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Listed on the Ioniq 1600 2018 page of a generic catalogue (s7), low confidence: replacement 50, MANN 65, original 78, Knecht 85. No pack size shown.",
+          "priceMin": 50,
+          "priceMax": 85,
+          "priceSource": "s7",
+          "priceBasis": "unit not stated; generic catalogue page headed Ioniq 1600 2018",
+          "totalMin": 50,
+          "totalMax": 85
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 4,
+      "sourceIds": [
+        "s1",
+        "s3",
+        "s4",
+        "s11"
+      ],
+      "notes": "s1 and s3 state 15,000 km or one year for the routine service; s4 says this is the usual interval (its page tags also mention 10,000 km, so it is the weakest of the three). s3 shows steps at 15,000, 30,000 and 45,000 km, so no 20,000 km stepping. The manual's own Europe / general tables could not be opened (see missing).",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 200,
+        "partsMax": 327,
+        "independentMin": 440,
+        "independentMax": 767,
+        "authorizedMin": 560,
+        "authorizedMax": 987
+      },
+      "costMin": 440,
+      "costMax": 987,
+      "costNote": "Full visit: parts + labour."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן (תא נוסעים)",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Generic catalogue page for Ioniq 1600 2018 (s7), low confidence: replacement 60, original 270.",
+          "priceMin": 60,
+          "priceMax": 270,
+          "priceSource": "s7",
+          "priceBasis": "unit not stated; generic catalogue page",
+          "totalMin": 60,
+          "totalMax": 270
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.4,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s5",
+        "s11"
+      ],
+      "notes": "An Israeli garage says every 2 years or 30,000 km; the manual's Europe table appears to agree. The manual's non-Europe table says every 15,000 km / 12 months.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 60,
+        "partsMax": 270,
+        "independentMin": 150,
+        "independentMax": 430,
+        "authorizedMin": 195,
+        "authorizedMax": 510
+      },
+      "costMin": 150,
+      "costMax": 510,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "Quantity and grade for the brake circuit not found. (s1 mentions DOT 3 only for the engine-clutch actuator.)",
+          "priceMin": 35,
+          "priceMax": 45,
+          "priceSource": "generic",
+          "priceBasis": "generic DOT 4, not model-specific: 35 per 1 L bottle (autohitech) to 45 per 500 ml bottle (mkmotors)",
+          "totalMin": 35,
+          "totalMax": 90,
+          "totalNote": "about 1 L assumed; fill quantity not sourced"
+        }
+      ],
+      "labourHours": {
+        "min": 0.6,
+        "max": 0.6,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s5",
+        "s11"
+      ],
+      "notes": "Manual (both tables): replace every 30,000 km / 24 months. An Israeli garage says the same.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 35,
+        "partsMax": 90,
+        "independentMin": 215,
+        "independentMax": 330,
+        "authorizedMin": 305,
+        "authorizedMax": 450
+      },
+      "costMin": 215,
+      "costMax": 450,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר מנוע",
+      "intervalKm": 45000,
+      "intervalMonths": 36,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן אוויר"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Generic catalogue page for Ioniq 1600 2018 (s7), low confidence: replacement 45, Knecht 65, MANN 75, original 290.",
+          "priceMin": 45,
+          "priceMax": 290,
+          "priceSource": "s7",
+          "priceBasis": "unit not stated; generic catalogue page",
+          "totalMin": 45,
+          "totalMax": 290
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s11"
+      ],
+      "notes": "Manual (both tables): inspect at each service, replace every 45,000 km / 36 months. A Middle East row (which does not list Israel) says every service.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 45,
+        "partsMax": 290,
+        "independentMin": 105,
+        "independentMax": 410,
+        "authorizedMin": 135,
+        "authorizedMax": 470
+      },
+      "costMin": 105,
+      "costMax": 470,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 165000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 4,
+          "unit": "יחידות",
+          "spec": "Quantity 4 is from the 4-cylinder engine, not from a manual page. Generic catalogue page for Ioniq 1600 2018 (s7), low confidence, plug type not stated: replacement 74, BOCHE 78, NGK 120, Denso 125, original 160, Champion 225. Page does not say per plug or per set.",
+          "priceMin": 74,
+          "priceMax": 225,
+          "priceSource": "s7",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s11"
+      ],
+      "notes": "s1 gives 165,000 km with no time limit (km only). Single source.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "hsg-belt",
+      "name": "החלפת רצועת מתנע-גנרטור היברידי (HSG)",
+      "intervalKm": 105000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת רצועת HSG",
+        "בדיקת הרצועה בכל טיפול"
+      ],
+      "parts": [
+        {
+          "name": "רצועת HSG",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s11"
+      ],
+      "notes": "Inspect at every service; replace every 105,000 km / 48 months (Israeli press and the manual).",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור (מנוע וממיר/אינוורטר)",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 210000,
+      "actions": [
+        "החלפת נוזל קירור"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "System capacity not found.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s11"
+      ],
+      "notes": "First at 210,000 km / 120 months (2 sources), then every 30,000 km / 24 months (manual). System capacities: engine 6.7 L, inverter 3.2 L.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "engine-clutch-actuator-fluid",
+      "name": "החלפת נוזל מפעיל מצמד המנוע",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל מפעיל המצמד"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים DOT 3",
+          "quantity": 0.1,
+          "unit": "ליטר",
+          "spec": "100 ml of DOT 3 per s1.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s11"
+      ],
+      "notes": "Manual, Europe table: replace every 30,000 km / 24 months (non-Europe table: 40,000 km / 24 months). About 100 ml of DOT 3.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "dct-fluid",
+      "name": "נוזל תיבת הילוכים כפולת מצמדים (DCT)",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקה / החלפה - לא נמצא מרווח"
+      ],
+      "parts": [
+        {
+          "name": "שמן תיבת DCT",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s11"
+      ],
+      "notes": "No scheduled change under normal use: the manual says inspect only (severe use: replace every 120,000 km). 1.6-1.7 L.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול 15,000 ק\"מ (ראשון)",
+      "price": 628,
+      "priceMax": null,
+      "provider": "Authorized Hyundai importer garages, incl. labour, parts and VAT (as reported by wheel.co.il); pre-facelift hybrid",
+      "date": "2018-11",
+      "sourceId": "s3",
+      "note": "Importer-authorized garage, 2018, including labour, parts and VAT; contents of each service not itemised"
+    },
+    {
+      "service": "טיפול 30,000 ק\"מ (גדול)",
+      "price": 1194,
+      "priceMax": null,
+      "provider": "Authorized Hyundai importer garages, incl. VAT (wheel.co.il); contents not itemised",
+      "date": "2018-11",
+      "sourceId": "s3",
+      "note": "Importer-authorized garage, 2018, including labour, parts and VAT; contents of each service not itemised"
+    },
+    {
+      "service": "טיפול 45,000 ק\"מ",
+      "price": 813,
+      "priceMax": null,
+      "provider": "Authorized Hyundai importer garages, incl. VAT (wheel.co.il); contents not itemised",
+      "date": "2018-11",
+      "sourceId": "s3",
+      "note": "Importer-authorized garage, 2018, including labour, parts and VAT; contents of each service not itemised"
+    },
+    {
+      "service": "טיפול תקופתי (שמן + מסנן שמן מקורי + בדיקות)",
+      "price": 600,
+      "priceMax": 650,
+      "provider": "ad-raanana.co.il independent garage, incl. labour and VAT; 650 standard, 600 shown for 2021+ models; air filter, cabin filter, brake fluid, spark plugs are extra",
+      "date": "accessed 2026-12-02",
+      "sourceId": "s5"
+    },
+    {
+      "service": "טיפול שנתי (שמן + מסנן שמן + מסנן אוויר)",
+      "price": 499,
+      "priceMax": null,
+      "provider": "mkmotors.co.il lubrication shop; model years not stated; not for cars under importer warranty",
+      "date": "accessed 2026-12-02",
+      "sourceId": "s4"
+    }
+  ],
+  "missing": [
+    "What the Israeli 30,000 and 45,000 km services include",
+    "Which manual table Israeli garages follow (cabin filter, actuator fluid)",
+    "Model-specific part prices; spark plug price basis",
+    "Prices for the starter-generator belt, coolant and gearbox fluid",
+    "Importer document or Hebrew manual"
+  ],
+  "status": "DRAFT - Israeli interval confirmed by three Israeli sources; item intervals from an official manual (Europe table)",
+  "checkedAgainstSources": "2026-12-02"
+}

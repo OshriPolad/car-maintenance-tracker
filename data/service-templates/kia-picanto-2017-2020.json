@@ -1,0 +1,548 @@
+{
+  "make": "Kia",
+  "model": "Picanto",
+  "vehicleType": "CAR",
+  "yearFrom": 2017,
+  "yearTo": 2020,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": null,
+    "engineCode": "1.2 MPI",
+    "transmission": "4-speed automatic",
+    "note": "Third generation (JA), launched in Israel March 2017. Israeli line-up: 1.25 L / 84 hp with 4-speed automatic only (LX, EX, GT Line trims) and 1.0 L 3-cyl 998 cc / 67 hp with 5-speed manual or 4-speed automatic (base LX only). The 1.2 automatic is taken as the common one because it covers most trims; no registration statistics were found to prove it. Israeli press quotes the engine as 1.25 L / 1,250 cc; 1248 cc and the G4LA code are general knowledge, not read from an opened source. The facelift launched in Israel in September 2024 has a 79 hp 1.2 (Smartstream G1.2: oil 3.4 L instead of 3.5 L). For the 1.0 MPI: oil capacity 2.9-3.0 L, 3 spark plugs, and the manual adds a valve-clearance inspection at 90,000 km / 72 months."
+  },
+  "israelInterval": {
+    "km": 15000,
+    "months": 12,
+    "source": "s5"
+  },
+  "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
+  "collectedAt": "2026-12-02",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "official manual",
+      "title": "Kia Picanto (JA) owner's manual 2024, Normal Maintenance Schedule - Except Europe (general-region edition)",
+      "url": "https://ownersmanual.kia.com/full_webhelp/JA/2024/en_RG/topics/chapter8_4_5.html",
+      "access": "opened",
+      "date": "2024"
+    },
+    {
+      "id": "s2",
+      "type": "official manual",
+      "title": "Kia Picanto (JA) owner's manual 2022, Normal Maintenance Schedule - petrol engine, Except Europe (1.0 MPI / 1.2 MPI)",
+      "url": "https://ownersmanual.kia.com/full_webhelp/JA/2022/en_RG/topics/chapter8_4_4.html",
+      "access": "opened",
+      "date": "2022"
+    },
+    {
+      "id": "s3",
+      "type": "official manual",
+      "title": "Kia Picanto (JA) owner's manual 2023, Normal Maintenance Schedule - petrol engine, For Europe",
+      "url": "https://ownersmanual.kia.com/full_webhelp/JA/2023/en_GB/topics/t00632.html",
+      "access": "opened",
+      "date": "2023"
+    },
+    {
+      "id": "s4",
+      "type": "official manual",
+      "title": "Kia Picanto (JA) owner's manual, Recommended lubricants and capacities (2024 and 2023 editions)",
+      "url": "https://ownersmanual.kia.com/full_webhelp/JA/2024/en_GB/topics/t00704.html",
+      "access": "opened",
+      "date": "2024"
+    },
+    {
+      "id": "s5",
+      "type": "importer",
+      "title": "Kia Motors Modiin (authorized Kia service centre) - Kia Picanto services",
+      "url": "https://kiamodiin.co.il/%D7%A7%D7%99%D7%94-%D7%A4%D7%99%D7%A7%D7%A0%D7%98%D7%95-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%90%D7%99%D7%9A-%D7%94%D7%9B%D7%99-%D7%A0%D7%9B%D7%95%D7%9F-%D7%9C%D7%98%D7%A4%D7%9C-%D7%91%D7%9E%D7%9B%D7%95%D7%A0%D7%99%D7%AA-%D7%A9%D7%9C%D7%A0%D7%95",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s6",
+      "type": "press",
+      "title": "auto.co.il - Kia Picanto service schedule with importer prices and Engie garage averages (previous generation) (2016 article; generation not stated)",
+      "url": "https://www.auto.co.il/articles/car-news/127811/",
+      "access": "opened",
+      "date": "2016-09-16"
+    },
+    {
+      "id": "s7",
+      "type": "garage price list",
+      "title": "Kia Center Tel Aviv - Kia service price list page (Picanto 2017 JA and 2021 JA listed with services at 15,000-120,000 in 15,000 steps; no prices shown)",
+      "url": "https://kia-center-telaviv.co.il/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F-%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A7%D7%99%D7%94-2018/",
+      "access": "opened",
+      "date": "2024-08-01"
+    },
+    {
+      "id": "s8",
+      "type": "parts shop",
+      "title": "carpartsonline.co.il - parts for Kia Picanto 1250 2017",
+      "url": "https://carpartsonline.co.il/%D7%97%D7%9C%D7%A7%D7%99%D7%9D/%D7%A7%D7%99%D7%94/%D7%A4%D7%99%D7%A7%D7%A0%D7%98%D7%95/1250-2017",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s9",
+      "type": "parts shop",
+      "title": "shakedparts.com - cabin filter Kia Picanto from 2016 (replacement for 97133G6000)",
+      "url": "https://www.shakedparts.com/p/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%9E%D7%96%D7%92%D7%9F-%D7%A7%D7%99%D7%94-%D7%A4%D7%99%D7%A7%D7%A0%D7%98%D7%95-%D7%9E16",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s10",
+      "type": "parts shop",
+      "title": "mkmotors.co.il - 5W-30 engine oils",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%9E%D7%A0%D7%99%D7%9D-%D7%95%D7%AA%D7%95%D7%A1%D7%A4%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2/5w30%D7%A9%D7%9E%D7%9F%D7%9E%D7%A0%D7%95%D7%A2",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s11",
+      "type": "parts shop",
+      "title": "autohitech.co.il - engine oils (0W-20, 5W-30)",
+      "url": "https://autohitech.co.il/%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2-%D7%9C%D7%A8%D7%9B%D7%91",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s12",
+      "type": "press",
+      "title": "iCar - new Kia Picanto arrives in Israel (engines and gearboxes)",
+      "url": "https://www.icar.co.il/חדשות_רכב/קיה_פיקנטו_החדשה_הגיעה_לישראל/",
+      "access": "opened",
+      "date": "2017-03-14"
+    },
+    {
+      "id": "s13",
+      "type": "press",
+      "title": "auto.co.il - Kia Picanto 2018 versions in Israel",
+      "url": "https://www.auto.co.il/cars/kia/picanto/2018/",
+      "access": "opened",
+      "date": "2018"
+    },
+    {
+      "id": "s14",
+      "type": "importer",
+      "title": "Kia Israel - Picanto 1.0 spec sheet (998 cc, 3 cylinders, 67 hp)",
+      "url": "https://kia-israel.co.il/catalog/mifrat-picanto-1000.pdf",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s15",
+      "type": "press",
+      "title": "auto.co.il - facelifted Picanto launched in Israel (1.2 drops to 79 hp)",
+      "url": "https://www.auto.co.il/articles/car-news/local-news/137514/",
+      "access": "opened",
+      "date": "2024-09-23"
+    },
+    {
+      "id": "s16",
+      "type": "press",
+      "title": "auto.co.il - Picanto with Smartstream 1.2 and robotic gearbox in Israel (May 2021)",
+      "url": "https://www.auto.co.il/articles/car-news/134483/",
+      "access": "opened by checker",
+      "date": "2021-05"
+    },
+    {
+      "id": "s17",
+      "type": "garage price list",
+      "title": "Abira garage - Picanto service prices (small 585, large 1,150, brake fluid 178, incl. VAT)",
+      "url": "https://abira.co.il/",
+      "access": "opened by checker",
+      "date": "2020",
+      "note": "Site named by the checker; exact page URL not recorded"
+    },
+    {
+      "id": "s18",
+      "type": "garage price list",
+      "title": "Reim Afula garage - Picanto service (brake fluid every two years)",
+      "url": "https://reimafula.co.il/",
+      "access": "opened by checker",
+      "date": "",
+      "note": "Site named by the checker; exact page URL not recorded"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 3.5,
+          "unit": "ליטר",
+          "spec": "Full synthetic. 2024 manual: SAE 0W-20, API latest / ILSAC latest or ACEA C5 (5W-30 ACEA A5/B5 is the Middle-East/North-Africa grade). 2023 manual also allows 0W-30, 5W-20, 5W-30 by temperature. Price is for one 4-5 L pack, not per litre: low = budget 5W-30 4 L (s10), high = Castrol Edge 0W-20 C5 5 L (s11).",
+          "priceMin": 75,
+          "priceMax": 230,
+          "priceSource": "s10, s11",
+          "priceBasis": "min: per 4 L pack of 5W-30 (grade the manual allows only in its Middle East row); max: per 5 L pack of 0W-20",
+          "totalMin": 75,
+          "totalMax": 230,
+          "totalNote": "one pack covers the 3.5 L fill"
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Generic replacement 50, MANN 65, original 78, Knecht 85",
+          "priceMin": 50,
+          "priceMax": 85,
+          "priceSource": "s8",
+          "priceBasis": "per unit; catalogue page, fitment by category only",
+          "totalMin": 50,
+          "totalMax": 85
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "notes": "Same 15,000 km / 12 months in the Europe column and in the general (Except Europe) column, so no conflict. The manual's Middle East sub-row (10,000 km / 12 months) is not what Israeli authorized centres use. Severe-use schedule: 7,500 km / 6 months. s1-s3 are one manufacturer manual and are counted once; the other confirmations are the authorized Modiin centre, the Tel Aviv Kia centre's 15,000-step list for the JA, and 2016 press quoting importer prices for the previous generation. Oil capacity 3.5 L is drain-and-refill for the 1.2 MPI (s4).",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 125,
+        "partsMax": 315,
+        "independentMin": 365,
+        "independentMax": 755,
+        "authorizedMin": 485,
+        "authorizedMax": 975
+      },
+      "costMin": 365,
+      "costMax": 975,
+      "costNote": "Full visit: parts + labour."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן (מסנן תא נוסעים)",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Original part no. 97133G6000 (per s9). Low = replacement on sale at s9 (list price 60); replacement 60 and original 270 at s8.",
+          "priceMin": 30,
+          "priceMax": 270,
+          "priceSource": "s9, s8",
+          "priceBasis": "per unit (30 is a sale price, shown out of stock)",
+          "totalMin": 30,
+          "totalMax": 270
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.4,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "notes": "General column: every service. Europe column: 30,000 km / 24 months. An authorized Kia centre says the ventilation filter is replaced only at some services. Unresolved; every service recorded.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 30,
+        "partsMax": 270,
+        "independentMin": 120,
+        "independentMax": 430,
+        "authorizedMin": 165,
+        "authorizedMax": 510
+      },
+      "costMin": 120,
+      "costMax": 510,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר",
+      "intervalKm": 45000,
+      "intervalMonths": 36,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן אוויר",
+        "בדיקה בכל טיפול"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Generic replacement 45, Knecht 65, MANN 75, original 290",
+          "priceMin": 45,
+          "priceMax": 290,
+          "priceSource": "s8",
+          "priceBasis": "per unit; catalogue page",
+          "totalMin": 45,
+          "totalMax": 290
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s6"
+      ],
+      "notes": "General column: inspect each service, replace every 45,000 km / 36 months. Europe column (s3): replace every 60,000 km / 48 months. The 2016 importer list for the previous generation (s6) replaced it at 45,000 and 90,000 km, which matches the general column.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 45,
+        "partsMax": 290,
+        "independentMin": 105,
+        "independentMax": 410,
+        "authorizedMin": 135,
+        "authorizedMax": 470
+      },
+      "costMin": 105,
+      "costMax": 470,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים",
+        "בדיקה בכל טיפול"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": 0.44,
+          "unit": "ליטר",
+          "spec": "DOT-4 LV (SAE J1704, ISO 4925 Class 6, FMVSS 116 DOT-4); system capacity 0.4-0.44 L",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s3",
+        "s6",
+        "s17",
+        "s18"
+      ],
+      "notes": "WORKING VALUE. The manual's general column says 45,000 km / 36 months; its Europe column says 30,000 km / 24 months. Israeli evidence leans to the shorter one: the importer's 2016 list changed it at 30/60/90 thousand km and two independent garages change it every two years. No authorized Kia document settles it.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 150000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 4,
+          "unit": "יחידה",
+          "spec": "Generic 74, Bosch 78, NGK 120, Denso 125, original 160, Champion 225. The shop page does not say whether the price is per plug or per set.",
+          "priceMin": 74,
+          "priceMax": 225,
+          "priceSource": "s8",
+          "priceBasis": "unknown: page does not say per plug or per set"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "notes": "150,000 km with unleaded fuel in both the Europe and general columns; no time limit given. Quantity 4 assumes the 1.2 is a 4-cylinder (general knowledge; the opened sources only state 3 cylinders for the 1.0).",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 210000,
+      "actions": [
+        "החלפת נוזל קירור"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": 5.5,
+          "unit": "ליטר",
+          "spec": "Phosphate-based ethylene-glycol coolant; 5.5 L is the total system capacity for the 1.2 MPI",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s2",
+        "s3",
+        "s1"
+      ],
+      "notes": "First replacement at 210,000 km or 120 months, then every 30,000 km / 24 months (2022 and 2023 editions, both columns). The 2024 en_GB edition gives 180,000 km / 120 months for the first replacement. No Israeli coolant price found.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "drive-belt",
+      "name": "בדיקת רצועות הינע",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 90000,
+      "actions": [
+        "בדיקת רצועות הינע, מותחן וגלגלות",
+        "החלפה לפי הצורך"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s2",
+        "s3"
+      ],
+      "notes": "Inspection only: first at 90,000 km / 72 months, then every 30,000 km / 24 months (2022 general and 2023 Europe editions). The 2024 edition lists inspection every 30,000 km / 24 months from the start. No scheduled replacement.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול 15,000 ק\"מ (שמן ומסנן שמן)",
+      "price": 636,
+      "priceMax": null,
+      "provider": "Importer / authorized garage price, previous generation",
+      "date": "2016-09-16",
+      "sourceId": "s6"
+    },
+    {
+      "service": "טיפול 30,000 ק\"מ (שמן, מסנן שמן, נוזל בלמים)",
+      "price": 735,
+      "priceMax": null,
+      "provider": "Importer / authorized garage price, previous generation",
+      "date": "2016-09-16",
+      "sourceId": "s6"
+    },
+    {
+      "service": "טיפול 45,000 ק\"מ (שמן, מסנן שמן, מסנן אוויר)",
+      "price": 775,
+      "priceMax": null,
+      "provider": "Importer / authorized garage price, previous generation",
+      "date": "2016-09-16",
+      "sourceId": "s6"
+    },
+    {
+      "service": "טיפול 90,000 ק\"מ (שמן, מסנן שמן, נוזל בלמים, מסנן אוויר)",
+      "price": 935,
+      "priceMax": null,
+      "provider": "Importer / authorized garage price, previous generation",
+      "date": "2016-09-16",
+      "sourceId": "s6"
+    },
+    {
+      "service": "טיפול 15,000 ק\"מ במוסך עצמאי (כולל מסנן מזגן)",
+      "price": 450,
+      "priceMax": null,
+      "provider": "Engie independent-garage average",
+      "date": "2016-09-16",
+      "sourceId": "s6"
+    },
+    {
+      "service": "טיפול 30,000 ק\"מ במוסך עצמאי (כולל מסנן מזגן)",
+      "price": 608,
+      "priceMax": null,
+      "provider": "Engie independent-garage average",
+      "date": "2016-09-16",
+      "sourceId": "s6"
+    },
+    {
+      "service": "טיפול 45,000 ק\"מ במוסך עצמאי",
+      "price": 550,
+      "priceMax": null,
+      "provider": "Engie independent-garage average",
+      "date": "2016-09-16",
+      "sourceId": "s6"
+    },
+    {
+      "service": "טיפול 60,000 ק\"מ במוסך עצמאי (כולל מסנן מזגן, מסנן דלק, מצתים)",
+      "price": 755,
+      "priceMax": null,
+      "provider": "Engie independent-garage average",
+      "date": "2016-09-16",
+      "sourceId": "s6"
+    },
+    {
+      "service": "טיפול קטן, מוסך עצמאי, כולל מע\"מ",
+      "price": 585,
+      "priceMax": null,
+      "provider": "Abira",
+      "date": "2020",
+      "sourceId": "s17"
+    },
+    {
+      "service": "טיפול גדול, מוסך עצמאי, כולל מע\"מ",
+      "price": 1150,
+      "priceMax": null,
+      "provider": "Abira",
+      "date": "2020",
+      "sourceId": "s17"
+    }
+  ],
+  "missing": [
+    "Which manual column Israeli Kia garages follow (brake fluid, cabin filter)",
+    "Spark plug price basis (per plug or per set)",
+    "Brake fluid and coolant prices",
+    "Current authorized-centre prices"
+  ],
+  "status": "DRAFT - manual values confirmed; brake fluid and cabin filter intervals need a service-booklet check",
+  "checkedAgainstSources": "2026-12-02"
+}

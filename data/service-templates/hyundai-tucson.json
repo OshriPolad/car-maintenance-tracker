@@ -1,0 +1,546 @@
+{
+  "make": "Hyundai",
+  "model": "Tucson",
+  "vehicleType": "CAR",
+  "yearFrom": 2016,
+  "yearTo": 2020,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 1999,
+    "engineCode": "",
+    "transmission": "6-speed conventional (torque-converter) automatic, front-wheel drive",
+    "note": "3rd generation (TL). 2.0 MPI naturally aspirated petrol, 155 hp, 4 cylinders in line (Israeli spec pages s2, s9). Engine code left empty: the opened manual pages call it only '2.0 MPI'. Chosen because it is the dominant single powertrain: carzone delivery figures show the 2.0 trims at roughly 72% of 2016 deliveries, 77% of 2017, at least 86% of 2018, 88% of 2019 and 87% of 2020. Other TL versions in Israel: 1.6 naturally aspirated (132 hp) with the same 6-speed automatic, sold as the 'Prime' trim in 2016-2017 (26% and 21% of deliveries), and 1.6 turbo with a 7-speed dual-clutch gearbox ('Elite Turbo', 10-12% in 2019-2020). The 1.6 turbo has different oil capacity (4.5 L), shorter oil and spark-plug intervals and a valve-clearance check, so this file must not be used for it. 4th generation (NX4, 2021 onward) is not covered: in 2022 it sold 7,651 units, mostly 1.6 turbo trims, with a 2.0 'Premium' trim at 18%; hybrid versions came later. Model year 2015 (launch year of the TL) was not checked on carzone, so yearFrom is set to the first year with data."
+  },
+  "israelInterval": {
+    "km": 15000,
+    "months": 12,
+    "source": "s14",
+    "note": "A self-described authorized Hyundai centre and a lube shop both state 15,000 km or one year; the manual's non-Middle-East row agrees. The manual's Middle East row says 10,000 km. No importer document found."
+  },
+  "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
+  "collectedAt": "2026-12-02",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "market average",
+      "title": "carzone.co.il - Hyundai Tucson yearly pages 2016, 2017, 2018, 2019, 2020, 2022 (deliveries by version)",
+      "url": "https://www.carzone.co.il/Hyundai/Tucson/2019/",
+      "access": "opened",
+      "date": "2026-12-02",
+      "note": "Deliveries: 2016 11,855; 2017 9,266; 2018 8,413; 2019 7,205; 2020 4,808; 2022 7,651. Other years: same URL pattern with the year. 2017 page states the 2.0 and 1.6 atmospheric engines use a 6-speed planetary automatic and the 1.6 turbo a 7-speed dual clutch."
+    },
+    {
+      "id": "s2",
+      "type": "press",
+      "title": "auto.co.il - Hyundai Tucson 2019 2.0 automatic Panoramic, spec page",
+      "url": "https://www.auto.co.il/cars/hyundai/tucson/2019/528144/",
+      "access": "opened",
+      "date": "2026-12-02",
+      "note": "1,999 cc, 155 hp, 4 cylinders in line, 6-speed planetary automatic. No service interval on the page."
+    },
+    {
+      "id": "s3",
+      "type": "official manual",
+      "title": "Hyundai Tucson (3rd generation, 2016-2019) owner's manual, chapter 7 'Scheduled maintenance services' - third-party mirror (mycarusermanual.com)",
+      "url": "https://www.mycarusermanual.com/hyundai/tucson/suv/2016-2019/maintenance--scheduled-maintenance-services",
+      "access": "opened",
+      "date": "2026-12-02",
+      "note": "Third-party copy of the general-market manual, units km (miles in brackets). Contains two schedules: 'For Europe, except Russia' and 'Except Europe, for Russia', with Middle East sub-rows. The table grid is scrambled in the page text: rows written as a sentence (oil, spark plugs, coolant, drive belt, ATF) are readable; rows made of I/R marks (air filter, cabin filter, brake fluid) are NOT reliably readable."
+    },
+    {
+      "id": "s4",
+      "type": "official manual",
+      "title": "Hyundai Tucson 2019 owner's manual RHD (UK, Australia), chapter 8 'Recommended lubricants and capacities' - third-party mirror (carmanualsonline.info)",
+      "url": "https://www.carmanualsonline.info/hyundai-tucson-2019-owner-s-manual-rhd-uk-australia/67",
+      "access": "opened",
+      "date": "2026-12-02",
+      "note": "Capacities and fluid specs. The maintenance-schedule pages of this mirror could not be opened."
+    },
+    {
+      "id": "s5",
+      "type": "press",
+      "title": "wheel.co.il - Hyundai Tucson 2016 road test",
+      "url": "https://wheel.co.il/%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%98%D7%95%D7%A1%D7%95%D7%9F-2016-%D7%9E%D7%91%D7%97%D7%9F-%D7%93%D7%A8%D7%9B%D7%99%D7%9D/",
+      "access": "opened",
+      "date": "2016-01-15",
+      "note": "Israeli launch range: 1.6 (132 hp) and 2.0 (155 hp), both with 6-speed automatic. No service interval."
+    },
+    {
+      "id": "s6",
+      "type": "garage price list",
+      "title": "mkmotors.co.il (Holon) - annual service for Hyundai Tucson",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99%D7%98%D7%95%D7%A1%D7%95%D7%9F",
+      "access": "opened",
+      "date": "2026-12-02",
+      "note": "Independent lubrication shop, not the importer. States a service every 15,000 km or one year, whichever comes first, 'per manufacturer recommendation'. Price 499 NIS. Page does not state Tucson years or engine, nor VAT."
+    },
+    {
+      "id": "s7",
+      "type": "market average",
+      "title": "igarage.co.il - Hyundai service price guide (all Hyundai models, not Tucson-specific)",
+      "url": "https://www.igarage.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9C%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9C%D7%A8%D7%9B%D7%91-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99",
+      "access": "opened",
+      "date": "2026-12",
+      "note": "General Hyundai: oil change every 15,000 km or once a year; periodic service about 450-950 NIS; labour 200-400 NIS/hour. Page says prices last checked December 2026."
+    },
+    {
+      "id": "s8",
+      "type": "parts shop",
+      "title": "autohitech.co.il - original Hyundai external oil filter (fitment list names Tucson 2017-2020 2.0)",
+      "url": "https://autohitech.co.il/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-%D7%9B%D7%9C%D7%9C%D7%99-%D7%97%D7%99%D7%A6%D7%95%D7%A0%D7%99",
+      "access": "opened",
+      "date": "2026-12-02",
+      "note": "65 NIS, catalogue number shown on page 26300-35505. VAT not stated."
+    },
+    {
+      "id": "s9",
+      "type": "parts shop",
+      "title": "carpartsonline.co.il - parts for Hyundai Tucson 2000 2018 (generic catalogue, low confidence)",
+      "url": "https://www.carpartsonline.co.il/%D7%97%D7%9C%D7%A7%D7%99%D7%9D/%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99/%D7%98%D7%95%D7%A1%D7%95%D7%9F/2000-2018",
+      "access": "opened",
+      "date": "2026-12-02",
+      "note": "Page is titled for Tucson 2000 cc 2018, but the same price ladder is used across models (the oil-filter product page also lists unrelated makes), so fitment is not really verified. VAT not stated."
+    },
+    {
+      "id": "s10",
+      "type": "parts shop",
+      "title": "otopoint.co.il - Hyundai Xteer 5W30 4L engine oil (listed as original Hyundai)",
+      "url": "https://www.otopoint.co.il/items/7589830-%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-Hyundai-Xteer-5W30-4L-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-original-",
+      "access": "opened",
+      "date": "2026-12-02",
+      "note": "150 NIS per 4 L pack. ACEA/API spec not stated on page."
+    },
+    {
+      "id": "s11",
+      "type": "parts shop",
+      "title": "shakedparts.com - Hyundai/Kia 5W-30 engine oils, 4 L",
+      "url": "https://www.shakedparts.com/p/%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2-%D7%9C%D7%A8%D7%9B%D7%91-SUPER-EXTRA-5W-30-%D7%9C%D7%A8%D7%9B%D7%91%D7%99-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%95%D7%A7%D7%99%D7%94-%D7%9E%D7%91%D7%99%D7%AA-GENUINE-PARTS-%7C-%D7%92%D7%9C%D7%95%D7%9F-4-%D7%9C%D7%99%D7%98%D7%A8",
+      "access": "opened",
+      "date": "2026-12-02",
+      "note": "Super Extra 5W-30 for Hyundai/Kia 4 L 165 NIS; Hyundai XTeer SQ 5W-30 4 L 170 NIS. ACEA/API spec not stated."
+    },
+    {
+      "id": "s12",
+      "type": "parts shop",
+      "title": "autohitech.co.il - service kit Hyundai Tucson 1600 2016-2020 (other engine, context only)",
+      "url": "https://autohitech.co.il/%D7%A7%D7%99%D7%98-%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A7%D7%99%D7%98-%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%98%D7%95%D7%A1%D7%95%D7%9F-%D7%A0%D7%A4%D7%97-1600-2016-2020",
+      "access": "opened",
+      "date": "2026-12-02",
+      "note": "Kit for the 1.6 engine only (4 L 5W30 oil + original oil filter + aftermarket air and cabin filters): 313 NIS sale / 384 NIS list. No 2.0 kit found on the site. Not used for any price in this file."
+    },
+    {
+      "id": "s13",
+      "type": "official manual (general-market edition, hosted by Hyundai Pakistan; does not print the model name)",
+      "title": "Hyundai Tucson owner's manual 2019 - maintenance schedule",
+      "url": "https://hyundai-nishat.com/wp-content/themes/hyundainishat/pdf/Tucson-Owner-Manual.pdf",
+      "access": "opened by checker",
+      "date": ""
+    },
+    {
+      "id": "s14",
+      "type": "authorized service centre (self-described)",
+      "title": "Samarly - what a Hyundai service costs (Tucson)",
+      "url": "https://samarly.co.il/",
+      "access": "opened by checker",
+      "date": "2026-05-27"
+    },
+    {
+      "id": "s15",
+      "type": "garage price list",
+      "title": "AD Raanana - Hyundai Tucson service",
+      "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%98%D7%95%D7%A1%D7%95%D7%9F/",
+      "access": "opened by checker",
+      "date": ""
+    },
+    {
+      "id": "s16",
+      "type": "garage page",
+      "title": "Reim Afula - Hyundai Tucson service",
+      "url": "https://reimafula.co.il/",
+      "access": "opened by checker",
+      "date": ""
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 4.0,
+          "unit": "ליטר",
+          "spec": "API SM / ILSAC GF-4 or above (2019 manual). Viscosity differs by edition.",
+          "priceMin": 150,
+          "priceMax": 170,
+          "priceBasis": "per 4 L pack",
+          "priceSource": "s10, s11",
+          "totalMin": 150,
+          "totalMax": 170,
+          "totalNote": "one 4 L pack covers the 4.0 L fill"
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Low = generic aftermarket on carpartsonline Tucson 2000 2018 page (generic catalogue; other aftermarket brands there 65-85). Original: 65 at autohitech (fitment list names Tucson 2017-2020 2.0) and 78 on carpartsonline.",
+          "priceMin": 50,
+          "priceMax": 78,
+          "priceBasis": "unit not stated on the pages; 65 is the original part on a page naming Tucson 2017-2020 2.0",
+          "priceSource": "s9, s8",
+          "totalMin": 50,
+          "totalMax": 78
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 3,
+      "sourceIds": [
+        "s3",
+        "s6",
+        "s14"
+      ],
+      "notes": "Manual (s3), petrol 2.0 MPI: replace every 15,000 km or 12 months in the Europe schedule and in the 'except Europe' schedule for countries outside Middle East/Morocco/Egypt; the Middle East/Morocco/Egypt row is every 10,000 km or 12 months. s6 (Israeli lube shop, Tucson page without year) states 15,000 km or one year. s7 gives the same figure for Hyundai in general (not counted, not Tucson-specific). No importer (Colmobil) document was found, so it is not proven which manual row Israeli authorized garages apply; the two Israeli sources point to 15,000 km / 12 months.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 200,
+        "partsMax": 248,
+        "independentMin": 440,
+        "independentMax": 688,
+        "authorizedMin": 560,
+        "authorizedMax": 908
+      },
+      "costMin": 440,
+      "costMax": 908,
+      "costNote": "Full visit: parts + labour."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר",
+      "intervalKm": 45000,
+      "intervalMonths": 36,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת מסנן אוויר",
+        "החלפת מסנן אוויר"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "carpartsonline Tucson 2000 2018 page (generic catalogue, low confidence): generic 45, aftermarket brands 62-75, original 290.",
+          "priceMin": 45,
+          "priceMax": 290,
+          "priceBasis": "unit not stated; generic catalogue page",
+          "priceSource": "s9",
+          "totalMin": 45,
+          "totalMax": 290
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s13"
+      ],
+      "notes": "Manual, non-Middle-East line: inspect at each service, replace every 45,000 km / 36 months (Middle East line: every 15,000 km). Same as the Kia Sportage with this engine. One Israeli garage replaces it only when needed.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 45,
+        "partsMax": 290,
+        "independentMin": 105,
+        "independentMax": 410,
+        "authorizedMin": 135,
+        "authorizedMax": 470
+      },
+      "costMin": 105,
+      "costMax": 470,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן (מסנן אבקנים)",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "carpartsonline Tucson 2000 2018 page (generic catalogue, low confidence): generic 60, original 270.",
+          "priceMin": 60,
+          "priceMax": 270,
+          "priceBasis": "unit not stated; generic catalogue page",
+          "priceSource": "s9",
+          "totalMin": 60,
+          "totalMax": 270
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.4,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s15",
+        "s3",
+        "s13"
+      ],
+      "notes": "Israeli practice: every two years or 30,000 km (independent garage; an authorized centre's generic 30,000 km service also includes it). The manual's non-Europe line says every 15,000 km / 12 months.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 60,
+        "partsMax": 270,
+        "independentMin": 150,
+        "independentMax": 430,
+        "authorizedMin": 195,
+        "authorizedMax": 510
+      },
+      "costMin": 150,
+      "costMax": 510,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "Manual (s4): DOT-3 or DOT-4 (FMVSS116), system capacity 0.7-0.8 L. No Israeli price collected.",
+          "priceMin": 35,
+          "priceMax": 45,
+          "priceBasis": "generic DOT 4, not model-specific: 35 per 1 L bottle (autohitech) to 45 per 500 ml bottle (mkmotors)",
+          "priceSource": "generic",
+          "totalMin": 35,
+          "totalMax": 90,
+          "totalNote": "about 1 L assumed; fill quantity not sourced"
+        }
+      ],
+      "labourHours": {
+        "min": 0.6,
+        "max": 0.6,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 3,
+      "sourceIds": [
+        "s13",
+        "s15",
+        "s16"
+      ],
+      "notes": "Manual, Europe line: replace every 30,000 km / 24 months (the non-Europe line says inspect only). Two Israeli garages say every two years; an authorized centre includes it in the 30,000 km service.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 35,
+        "partsMax": 90,
+        "independentMin": 215,
+        "independentMax": 330,
+        "authorizedMin": 305,
+        "authorizedMax": 450
+      },
+      "costMin": 215,
+      "costMax": 450,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 160000,
+      "intervalMonths": 120,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 4,
+          "unit": "יחידה",
+          "spec": "4-cylinder engine (s2). carpartsonline Tucson 2000 2018 page (generic catalogue, low confidence): generic 74, branded aftermarket 78-225, original 160. Page does not say whether the price is per plug or per set. No Israeli listing naming Tucson 2.0 MPI plugs was found on shakedparts or mkmotors.",
+          "priceMin": 74,
+          "priceMax": 160,
+          "priceBasis": "unknown",
+          "priceSource": "s9"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s3"
+      ],
+      "notes": "Manual (s3), engines other than 1.6 T-GDI: replace every 160,000 km or 120 months, same in the Europe and 'except Europe' schedules; a footnote allows earlier replacement together with other work. (1.6 T-GDI: 75,000 km or 60 months.)",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור",
+      "intervalKm": 40000,
+      "intervalMonths": 24,
+      "firstAtKm": 200000,
+      "actions": [
+        "החלפת נוזל קירור"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": 6.9,
+          "unit": "ליטר",
+          "spec": "Manual (s4): 6.9 L for 2.0 MPI automatic; phosphate-based ethylene-glycol coolant for aluminium radiators, mixed with soft/deionized water. No Israeli price collected.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s3",
+        "s4"
+      ],
+      "notes": "'Except Europe' schedule (s3): first replacement at 200,000 km or 120 months, then every 40,000 km or 24 months. Europe schedule differs: first at 210,000 km or 10 years, then every 30,000 km or 24 months. Which one Israeli garages use is not confirmed. Another manual edition gives 6.8 L.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "transmission-fluid",
+      "name": "שמן תיבת הילוכים אוטומטית",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "אין החלפה מתוכננת בתנאי שימוש רגילים"
+      ],
+      "parts": [
+        {
+          "name": "שמן תיבת הילוכים אוטומטית",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "Manual (s4): ATF SP-IV. Capacity table lists 6.7 L for the 2.0 MPI / 2.4 column, but the engine assignment was unclear in the extracted text, so quantity is left empty. No Israeli price collected.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s3",
+        "s4"
+      ],
+      "notes": "'Except Europe' schedule (s3): automatic transaxle fluid is marked as needing no check and no service under normal use. The severe-usage table mentions replacement around 120,000 km, but that table was scrambled and is not recorded as an interval.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "drive-belt",
+      "name": "בדיקת רצועת אביזרים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 90000,
+      "actions": [
+        "בדיקת רצועת אביזרים, מותחן וגלגלות"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s3"
+      ],
+      "notes": "Inspection only, no scheduled replacement. Petrol: first inspection at 90,000 km (Europe schedule: or 72 months; the 'except Europe' text reads 48 months but that line's layout was ambiguous), then every 30,000 km or 24 months. The petrol schedule contains no timing-belt item. Petrol fuel filter is described as maintenance-free with periodic inspection only.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול שנתי ליונדאי טוסון (שמן מנוע, מסנן שמן מקורי, מסנן אוויר, בדיקות) - שירות סיכה בלבד",
+      "price": 499,
+      "priceMax": null,
+      "provider": "מ.ק חלפים ואביזרים לרכב (mkmotors), חולון",
+      "date": "2026-12-02 (page viewed; no date on page)",
+      "sourceId": "s6",
+      "note": "Tucson year/engine not stated; VAT not stated; shop does not service cars under importer warranty."
+    },
+    {
+      "service": "טיפול תקופתי ליונדאי - טווח כללי לכל דגמי יונדאי (לא ספציפי לטוסון)",
+      "price": 450,
+      "priceMax": 950,
+      "provider": "igarage.co.il (price guide)",
+      "date": "2026-12",
+      "sourceId": "s7",
+      "note": "Same page: authorized-garage labour about 200-400 NIS per hour."
+    },
+    {
+      "service": "טיפול בסיסי (כל 15,000 ק\"מ או שנה)",
+      "price": 550,
+      "priceMax": 900,
+      "provider": "Samarly (authorized Hyundai centre, self-described)",
+      "date": "2026-05-27",
+      "sourceId": "s14"
+    },
+    {
+      "service": "טיפול גדול (כל שנתיים או 30,000 ק\"מ)",
+      "price": 1200,
+      "priceMax": 2200,
+      "provider": "Samarly",
+      "date": "2026-05-27",
+      "sourceId": "s14"
+    },
+    {
+      "service": "טיפול שמן, כולל עבודה ומע\"מ",
+      "price": 650,
+      "priceMax": null,
+      "provider": "AD Raanana",
+      "date": "2026-12-02",
+      "sourceId": "s15"
+    }
+  ],
+  "missing": [
+    "Importer (Colmobil) document for the interval",
+    "Which manual line Israeli garages follow for the cabin filter",
+    "Oil viscosity for Israel",
+    "Coolant and gearbox fluid prices",
+    "Spark plug price basis",
+    "Hebrew manual or service booklet"
+  ],
+  "status": "DRAFT - 15,000 km steps supported by Israeli garages; no importer document; secondary items from a general-market manual copy",
+  "checkedAgainstSources": "2026-12-02"
+}

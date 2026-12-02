@@ -1,0 +1,131 @@
+{
+  "purpose": "Shared assumptions for estimating service cost = parts + labour. All totals built from this file are estimates.",
+  "collectedAt": "2026-12-02",
+  "currency": "NIS",
+  "vatRate": 0.18,
+  "vatNote": "18% applied by us to before-VAT figures; not stated by the sources themselves.",
+  "status": "CALIBRATED against 30+ real Israeli service prices collected for 19 car models (see each file's realServicePrices). Two-wheelers are not computed: use their realServicePrices.",
+  "hourlyRate": {
+    "independent": {
+      "min": 300,
+      "max": 400,
+      "inclVat": true,
+      "basis": "Calibrated 2026-12-02 from real Israeli invoices and garage price lists: independent garages charge 449-700 NIS for an oil-and-filter service whose parts cost about 200-350, leaving roughly 250-400 for about an hour's work. Inside the Tax Authority's 250-500 NIS/h (before VAT) range."
+    },
+    "authorized": {
+      "min": 450,
+      "max": 600,
+      "inclVat": true,
+      "basis": "Calibrated 2026-12-02: authorized garages charged 628-950 NIS for a first or basic service (Ioniq 2018, Elantra 2022, CX-5 2026, Tucson 2026), leaving roughly 400-650 for about an hour's work."
+    },
+    "twoWheeler": null,
+    "sources": [
+      {
+        "title": "Israel Tax Authority, garage sector guide 414 (2024 figures)",
+        "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/economic-414-2024/he/IncomeTax_economic-414-2024.pdf"
+      },
+      {
+        "title": "Bizportal, 30.07.2026",
+        "url": "https://www.bizportal.co.il/car/news/article/20037199"
+      },
+      {
+        "title": "Bizportal, 02.01.2026",
+        "url": "https://www.bizportal.co.il/guides/news/article/20025711"
+      }
+    ]
+  },
+  "labourHours": {
+    "note": "Base visit calibrated to Israeli invoices (one press report timed a first service at 1 h 10 min). Add-on times are international flat-rate figures.",
+    "origin": "international",
+    "periodicServiceBase": {
+      "min": 0.8,
+      "max": 1.1
+    },
+    "cabinFilter": {
+      "min": 0.3,
+      "max": 0.4
+    },
+    "airFilter": {
+      "min": 0.2,
+      "max": 0.3
+    },
+    "brakeFluid": {
+      "min": 0.6,
+      "max": 0.6
+    },
+    "sparkPlugs4cyl": {
+      "min": 0.5,
+      "max": 0.8
+    },
+    "coolant": {
+      "min": 0.5,
+      "max": 0.7
+    },
+    "cvtOrAutoFluid": {
+      "min": 0.5,
+      "max": 1.2
+    },
+    "source": "https://manuals.autorepairshq.com (Dodge Caliber 2010, Jeep Compass 2012, Mini Coupe 2013 labour-time pages)"
+  },
+  "engineOilPerLitre": {
+    "5W-30": {
+      "min": 30,
+      "max": 77,
+      "note": "30-45 in 4-5 L packs, 45-77 in 1 L bottles"
+    },
+    "0W-20": {
+      "min": 48,
+      "max": 52,
+      "note": "two confirmed 5 L packs only"
+    },
+    "sources": [
+      "https://www.bestparts.co.il/category/%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2",
+      "https://www.shakedparts.com/c/%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2",
+      "https://www.homecenter.co.il/collections/oil"
+    ]
+  },
+  "calibration": [
+    {
+      "what": "Kia Picanto periodic service",
+      "price": 840,
+      "year": 2025,
+      "vat": "not stated",
+      "source": "https://www.bizportal.co.il/car/news/article/20032482"
+    },
+    {
+      "what": "Nissan Qashqai periodic service",
+      "price": 900,
+      "year": 2025,
+      "vat": "not stated",
+      "source": "https://www.bizportal.co.il/car/news/article/20032482"
+    },
+    {
+      "what": "Basic oil service, family car",
+      "priceMin": 350,
+      "priceMax": 600,
+      "vat": "not stated",
+      "source": "https://www.bizportal.co.il/guides/news/article/20025711"
+    },
+    {
+      "what": "Scooter small service (10,000 km)",
+      "priceMin": 350,
+      "priceMax": 600,
+      "vat": "not stated",
+      "source": "https://www.container.org.il/"
+    },
+    {
+      "what": "Scooter large service (20,000 km)",
+      "priceMin": 700,
+      "priceMax": 1000,
+      "vat": "not stated",
+      "source": "https://www.container.org.il/"
+    }
+  ],
+  "missing": [
+    "Hourly rate for motorcycle/scooter garages",
+    "Israeli labour times for any job",
+    "Any labour times for scooters",
+    "VAT status of most press figures"
+  ],
+  "method": "Full visit (oil change): parts + 0.8-1.1 h. Other items are add-ons to a visit: parts + their own extra time. costMin = independent minimum, costMax = authorized maximum; cost.independent* and cost.authorized* give the two ranges separately."
+}

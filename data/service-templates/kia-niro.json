@@ -1,0 +1,535 @@
+{
+  "make": "Kia",
+  "model": "Niro",
+  "vehicleType": "CAR",
+  "yearFrom": 2017,
+  "yearTo": 2022,
+  "engine": {
+    "fuelType": "HYBRID",
+    "displacementCc": 1580,
+    "engineCode": "G4LE",
+    "transmission": "6-speed dual-clutch automatic (DCT)",
+    "note": "1st generation (DE) hybrid: 1.6 naturally aspirated petrol (105 hp) + electric motor,  Engine code G4LE and outputs as printed by auto.co.il (s2); displacement 1,580 cc from carzone (s1). Gearbox count '6-speed' comes from auto.co.il's model page (s10), which describes the current car; carzone's 2017 page only says dual-clutch. Chosen because it is by far the most delivered version: carzone deliveries 2017: 3,755 (all EX hybrid); 2018: 8,349 (8,332 EX hybrid, 16 plug-in); 2019: 7,857 (4,109 EX hybrid + 3,603 LX hybrid, 143 plug-in, 2 EV); 2020: 5,761 (2,544 LX hybrid + 2,050 EX hybrid, 1,167 plug-in). auto.co.il (s2) says the 1st generation sold over 37,000 units in its first five years. Not covered here: plug-in hybrid (from end of 2018), EV (from mid-2021), 'Niro Plus' (1st-gen body sold later, EV and plug-in; 2024: 1,476 Plus EV + 1,287 Plus plug-in LX), and the 2nd generation SG2 hybrid (in Israel from 2023; 2024 total 6,312, 2026 total 3,336, same 1.6 hybrid + dual-clutch layout, 138 hp). Facelift of the 1st-gen hybrid arrived mid-2019; no engine or gearbox change was reported."
+  },
+  "israelInterval": {
+    "firstAtKm": null,
+    "km": 15000,
+    "months": 12,
+    "source": "s2",
+    "note": "auto.co.il used-car review (04.08.2022) states service every 15,000 km or one year, whichever comes first. Kia Tel Aviv service centre (s7) lists Niro 1.6 Hybrid DE steps at 15,000 / 30,000 / 45,000 / 60,000 / 75,000 / 90,000 / 120,000 km (km only, no months, no prices). This matches the manual's Europe table and the default 'general market' row (15,000 km / 12 months), not the 'Middle East' row (10,000 km / 12 months). No importer (Talcar) document stating the interval was found. kiamodiin.co.il (s8) only says '15,000 or 20,000 km depending on the manufacturer' - too vague to use."
+  },
+  "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
+  "collectedAt": "2026-12-02",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "market average",
+      "title": "carzone.co.il - Kia Niro pages by year (2017 compare, 2018, 2019, 2020, 2024, current): deliveries by version",
+      "url": "https://www.carzone.co.il/Kia/Niro/2019",
+      "access": "opened",
+      "date": "accessed 2026-12-02",
+      "note": "Also opened: /Kia/Niro/2017/compare/, /Kia/Niro/2018, /Kia/Niro/2020, /Kia/Niro/2024/, /Kia/Niro"
+    },
+    {
+      "id": "s2",
+      "type": "press",
+      "title": "auto.co.il - Kia Niro used-car review (Itay Steinberg)",
+      "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135280/",
+      "access": "opened",
+      "date": "2022-08-04"
+    },
+    {
+      "id": "s3",
+      "type": "official manual",
+      "title": "Kia Niro 2017 (DE HEV) service manual - Maintenance schedule, Normal condition, Europe market (third-party mirror kniro.net)",
+      "url": "https://www.kniro.net/normal_condition_europe_market-813.html",
+      "access": "opened",
+      "date": "accessed 2026-12-02",
+      "note": "Third-party mirror of Kia documentation, not Kia's own site. Table arrived partly flattened: some rows (climate filter, DCT fluid, exhaust, parking brake) had marks that could not be tied to columns."
+    },
+    {
+      "id": "s4",
+      "type": "official manual",
+      "title": "Kia Niro 2017 (DE HEV) service manual - Maintenance schedule, Normal condition, General market (excl. Europe) (third-party mirror kniro.net)",
+      "url": "https://www.kniro.net/normal_condition_general_market-812.html",
+      "access": "opened",
+      "date": "accessed 2026-12-02",
+      "note": "Same mirror; column mapping of some rows is a reading of a flattened table."
+    },
+    {
+      "id": "s5",
+      "type": "official manual",
+      "title": "Kia owner's manual, Niro SG2 (2nd generation) HEV/PHEV 2023-2024, general-region English edition - scheduled maintenance and capacities (ownersmanual.kia.com)",
+      "url": "https://ownersmanual.kia.com/full_webhelp/SG2/2023/en_RG/topics/chapter8_4.html",
+      "access": "opened",
+      "date": "2023",
+      "note": "2nd generation only - used for notes, not for the 1st-gen intervals. Also opened: docview c131d6a0... (SG2 2024 en_RG) and SG2/2023/en_RG/topics/chapter9_8.html (capacities)."
+    },
+    {
+      "id": "s6",
+      "type": "garage price list",
+      "title": "ad-raanana.co.il - Kia Niro service page (independent garage, Ra'anana)",
+      "url": "https://ad-raanana.co.il/%D7%A7%D7%99%D7%94-%D7%A0%D7%99%D7%A8%D7%95/",
+      "access": "opened",
+      "date": "accessed 2026-12-02 (page footer 2026)"
+    },
+    {
+      "id": "s7",
+      "type": "garage price list",
+      "title": "Kia Tel Aviv service centre (HaShlosha) - Kia service price list page",
+      "url": "https://kia-center-telaviv.co.il/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F-%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A7%D7%99%D7%94-2018/",
+      "access": "opened",
+      "date": "published 2018-05-14, modified 2024-08-01",
+      "note": "Lists km steps per model only; prices are not shown on the page (phone only)."
+    },
+    {
+      "id": "s8",
+      "type": "garage price list",
+      "title": "kiamodiin.co.il - article on Kia Niro services",
+      "url": "https://www.kiamodiin.co.il/index.php?dir=site&page=articles&op=item&cs=5036",
+      "access": "opened",
+      "date": "undated",
+      "note": "Generic text, no prices, no schedule column; not used for any interval."
+    },
+    {
+      "id": "s9",
+      "type": "garage price list",
+      "title": "mkmotors.co.il (Holon) - annual service for Kia Niro",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A7%D7%99%D7%94%D7%A0%D7%99%D7%A8%D7%95",
+      "access": "opened",
+      "date": "accessed 2026-12-02"
+    },
+    {
+      "id": "s10",
+      "type": "press",
+      "title": "auto.co.il - Kia Niro model page (generations, gearbox, Israel launch dates)",
+      "url": "https://www.auto.co.il/model/Kia-Niro_g1257",
+      "access": "opened",
+      "date": "accessed 2026-12-02"
+    },
+    {
+      "id": "s11",
+      "type": "parts shop",
+      "title": "autohitech.co.il - service kit Kia Niro hybrid 1600 2016-2023",
+      "url": "https://autohitech.co.il/%D7%A7%D7%99%D7%98-%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A7%D7%99%D7%98-%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A7%D7%99%D7%94-%D7%A0%D7%99%D7%A8%D7%95-%D7%94%D7%99%D7%91%D7%A8%D7%99%D7%93%D7%99-%D7%A0%D7%A4%D7%97-1600-2016-2023",
+      "access": "opened",
+      "date": "accessed 2026-12-02"
+    },
+    {
+      "id": "s12",
+      "type": "parts shop",
+      "title": "carpartsonline.co.il - Kia Niro 1600 2017 cabin filters (UNI and 'original')",
+      "url": "https://www.carpartsonline.co.il/%D7%97%D7%9C%D7%A7%D7%99%D7%9D/%D7%A7%D7%99%D7%94/%D7%A0%D7%99%D7%A8%D7%95/1600-2017/2586-uni-%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%9E%D7%96%D7%92%D7%9F",
+      "access": "opened",
+      "date": "accessed 2026-12-02",
+      "note": "Generic catalogue, low confidence. Also opened: .../1600-2017/2899-מקורי-מסנן-מזגן, .../נירו/2584-מקורי-פילטר-שמן, .../נירו/2583-uni-מסנן-אוויר (the last two show only a '0.00-...' range)."
+    },
+    {
+      "id": "s13",
+      "type": "market average",
+      "title": "cararac.com - Kia Niro engine oil capacity (third-party lubricant catalogue, not Israeli)",
+      "url": "https://cararac.com/engine_oil/kia/niro.html",
+      "access": "opened",
+      "date": "accessed 2026-12-02"
+    },
+    {
+      "id": "s14",
+      "type": "official manual",
+      "title": "Kia Niro hybrid / plug-in owner's manual 2020 (DE) - maintenance and specifications",
+      "url": "https://ownersmanual.kia.com/full_pdf/DE/2020/en_GB",
+      "access": "opened by checker",
+      "date": "2020"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן",
+        "בדיקות תקופתיות לפי ספר הרכב"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 3.8,
+          "unit": "ליטר",
+          "spec": "3.8 L drain and refill; latest API or ACEA A5/B5 (Kia manual); viscosity not confirmed from Kia",
+          "priceMin": 129,
+          "priceMax": 242,
+          "priceSource": "generic",
+          "priceBasis": "generic 5W-30 at Israeli shops: 129 per 4 L pack (Hyundai genuine) to 242 per 5 L pack; not model-specific",
+          "totalMin": 129,
+          "totalMax": 242,
+          "totalNote": "one pack covers the 3.8 L fill"
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "carpartsonline lists an 'original' oil filter for Niro 1600 2016 but shows only a range '0.00-225.00' - not usable as a price.",
+          "priceMin": 50,
+          "priceMax": 85,
+          "priceSource": "generic",
+          "priceBasis": "LOW CONFIDENCE: catalogue range seen for the same engine in the Hyundai Ioniq; no Niro-named oil filter price found",
+          "totalMin": 50,
+          "totalMax": 85
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 3,
+      "sourceIds": [
+        "s2",
+        "s3",
+        "s14"
+      ],
+      "notes": "s3 (manual, Europe table): replace at every 15,000 km / 12 months. s2 (Israeli press): 15,000 km or one year. s7 (Kia Tel Aviv): 15,000 km steps, km only. Manual general-market table (s4): 15,000 km / 12 months by default, but Middle East / India / Central & South America 10,000 km / 12 months. Israeli evidence points to the 15,000 km column. A service kit naming the Niro hybrid 2016-2023 (4 L of 5W-30, oil filter, air and cabin filters) is listed at 237 sale / 338 regular; its oil is ACEA C2, not the A5/B5 the manual asks for.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 179,
+        "partsMax": 327,
+        "independentMin": 419,
+        "independentMax": 767,
+        "authorizedMin": 539,
+        "authorizedMax": 987
+      },
+      "costMin": 419,
+      "costMax": 987,
+      "costNote": "Full visit: parts + labour."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן (מסנן אבקנים)",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Low: UNI aftermarket, page names Kia Niro 1600 2017 (55). High: listing labelled 'original' for Kia Niro 1600 2017 (270), but that page's compatibility list shows other makes, so low confidence. VAT not stated on either page.",
+          "priceMin": 55,
+          "priceMax": 55,
+          "priceSource": "s12",
+          "priceBasis": "per unit implied; the 270 'original' listing looks like a catalogue artefact and was dropped",
+          "totalMin": 55,
+          "totalMax": 55
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.4,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s6"
+      ],
+      "notes": "Interval taken from the Israeli garage page s6 (every 2 years or 30,000 km). Manual Europe table (s3) shows four replacements across the eight 15,000 km steps but the marks could not be tied to columns in the fetched text, so it is not counted as a confirmation. Manual general-market table (s4): replace at every step, 15,000 km / 12 months. The 2nd-gen manual (s5) prints 30,000 km / 24 months for Europe. Kia manual: non-Europe table says every 15,000 km / 12 months; the Europe table's columns could not be placed.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 55,
+        "partsMax": 55,
+        "independentMin": 145,
+        "independentMax": 215,
+        "authorizedMin": 190,
+        "authorizedMax": 295
+      },
+      "costMin": 145,
+      "costMax": 295,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר",
+      "intervalKm": 45000,
+      "intervalMonths": 36,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן אוויר מנוע",
+        "בדיקה בכל טיפול"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "carpartsonline shows a UNI air filter for Niro 1600 2016 only as '0.00-155.00'; otopoint's 146 NIS original filter is for the 2022+ (2nd-gen) car. Neither counts.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s3",
+        "s14"
+      ],
+      "notes": "Both tables of the same manual (s3 Europe, s4 general) show inspect at each step and replace at 45,000 km / 36 months and 90,000 km / 72 months; counted as one source. General-market exception: China / India / Middle East replace every 15,000 km / 12 months. No Israeli source states the air-filter interval (s6 lists it as an as-needed extra). The 2nd-gen manual (s5) prints 60,000 km / 48 months for Europe.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "Grade not read for the 1st generation; the 2nd-gen manual (s5) prints DOT-4, quantity 'as required'.",
+          "priceMin": 35,
+          "priceMax": 45,
+          "priceSource": "generic",
+          "priceBasis": "generic DOT 4, not model-specific: 35 per 1 L bottle (autohitech) to 45 per 500 ml bottle (mkmotors)",
+          "totalMin": 35,
+          "totalMax": 90,
+          "totalNote": "about 1 L assumed; fill quantity not sourced"
+        }
+      ],
+      "labourHours": {
+        "min": 0.6,
+        "max": 0.6,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 3,
+      "sourceIds": [
+        "s3",
+        "s6",
+        "s14"
+      ],
+      "notes": "s3 (manual, Europe): inspect / replace alternating, replace at 30,000 km / 24 months. s6 (Israeli garage): every 2 years or 30,000 km. s4 (general table) reads the same 30,000 km / 24 months in the fetched text. Note the 2nd-gen manual (s5) differs: Europe 30,000 km / 24 months, except-Europe 45,000 km / 36 months. Europe table 30,000 km / 24 months (non-Europe: 45,000 km / 36 months).",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 35,
+        "partsMax": 90,
+        "independentMin": 215,
+        "independentMax": 330,
+        "authorizedMin": 305,
+        "authorizedMax": 450
+      },
+      "costMin": 215,
+      "costMax": 450,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "engine-clutch-actuator-fluid",
+      "name": "החלפת נוזל מפעיל מצמד המנוע (מערכת היברידית)",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל מפעיל מצמד המנוע",
+        "בדיקת צנרת המפעיל בכל טיפול"
+      ],
+      "parts": [
+        {
+          "name": "נוזל מפעיל מצמד (נוזל בלמים)",
+          "quantity": 0.1,
+          "unit": "ליטר",
+          "spec": "auto.co.il (s2) states 100 ml of DOT 3. Not confirmed from the manual's capacities page.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 3,
+      "sourceIds": [
+        "s3",
+        "s2",
+        "s14"
+      ],
+      "notes": "s3 (manual, Europe): replace at 30,000 km / 24 months. s2 (Israeli press): replaced every two services (i.e. every second 15,000 km service; months not stated). Manual general-market table (s4): 40,000 km / 24 months. The Israeli description matches the Europe column.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 150000,
+      "intervalMonths": 120,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 4,
+          "unit": "יחידה",
+          "spec": "Number of plugs not printed in any opened source (engine is a 1.6 petrol); no Israeli price naming the Niro was found.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 3,
+      "sourceIds": [
+        "s3",
+        "s2",
+        "s14"
+      ],
+      "notes": "s3 and s4 (manual, both tables): every 150,000 km or 120 months. s2 (Israeli press): 150,000 km or 10 years. Note this is NOT the sister Hyundai Ioniq's 165,000 km.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור (מנוע / ממיר)",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 210000,
+      "actions": [
+        "החלפת נוזל קירור"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "1st-gen capacity not read. For reference only, the 2nd-gen manual (s5) prints system capacities of 6.7 L engine coolant and 1.8 L inverter coolant (HEV).",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s3",
+        "s14"
+      ],
+      "notes": "Both tables of the manual: first replacement at 210,000 km or 120 months, then every 30,000 km or 24 months (one combined engine/inverter coolant row). Counted as one source. The 2nd-gen manual (s5) prints 180,000 km / 120 months for the first change. System capacities: engine 5.98 L, inverter 2.43 L.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "hsg-belt",
+      "name": "החלפת רצועת מתנע-גנרטור היברידי (HSG)",
+      "intervalKm": 105000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת הרצועה בכל טיפול",
+        "החלפת רצועת HSG"
+      ],
+      "parts": [
+        {
+          "name": "רצועת HSG",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s14",
+        "s2"
+      ],
+      "notes": "UNRESOLVED. Kia manual: replace at 105,000 km; the months differ by table (84 months in the Europe table, 48 in the non-Europe one). An Israeli press review says the Niro needs no periodic replacement of this belt. Inspect at every service; ask an authorized garage.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "dct-fluid",
+      "name": "שמן תיבת הילוכים כפולת מצמדים (DCT) - בדיקה בלבד",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקה בלבד - אין החלפה תקופתית בתנאי שימוש רגילים"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s3",
+        "s4"
+      ],
+      "notes": "Manual (both tables) shows inspect marks only (columns not readable) and a remark that the fluid must be changed if it has been submerged in water. No replacement interval under normal use. The 1st-gen severe-use table was not opened. The 2nd-gen manual (s5) says 'no check, no service' in normal use and 120,000 km in severe use.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול תקופתי קיה נירו (שמן מנוע, מסנן שמן מקורי, בדיקות; כולל עבודה ומע\"מ)",
+      "price": 650,
+      "priceMax": null,
+      "provider": "ad-raanana.co.il - independent garage, Ra'anana",
+      "date": "2026 (accessed 2026-12-02)",
+      "sourceId": "s6",
+      "note": "Air filter, cabin filter, brake fluid and spark plugs are charged extra. Generation not stated."
+    },
+    {
+      "service": "טיפול קטן קיה נירו ממודל 2021 ומעלה (כולל מע\"מ)",
+      "price": 600,
+      "priceMax": null,
+      "provider": "ad-raanana.co.il - independent garage, Ra'anana",
+      "date": "2026 (accessed 2026-12-02)",
+      "sourceId": "s6",
+      "note": "As printed on the page for model year 2021 and newer."
+    },
+    {
+      "service": "טיפול שנתי / תקופתי קיה נירו (שמן סינתטי, מסנן שמן מקורי, מסנן אוויר; כולל מע\"מ)",
+      "price": 499,
+      "priceMax": null,
+      "provider": "mkmotors.co.il - M.K., Holon",
+      "date": "accessed 2026-12-02",
+      "sourceId": "s9",
+      "note": "Page does not state year, generation or hybrid/EV; labour not mentioned explicitly."
+    }
+  ],
+  "missing": [
+    "Starter-generator belt: whether and when Israeli garages replace it",
+    "Importer (Talcar) document; price per service step at an authorized garage",
+    "Cabin filter interval from the manual's Europe table",
+    "Part prices naming the Niro (oil filter, air filter, spark plugs)",
+    "Oil viscosity from a Kia source"
+  ],
+  "status": "DRAFT - good: Israeli interval from the press and a Kia service centre; item intervals confirmed in Kia's own manual (Europe table); starter belt unresolved",
+  "checkedAgainstSources": "2026-12-02"
+}

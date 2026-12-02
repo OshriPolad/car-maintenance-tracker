@@ -8,7 +8,7 @@ A user adds a vehicle by license plate (data pulled from the data.gov.il vehicle
 - Register / login
 - Add a vehicle by license plate (data.gov.il, cached in our DB)
 - Update mileage
-- Service templates for 10 models (7 cars, 3 motorcycles)
+- Service templates for 25 models (19 cars, 6 scooters)
 - "Next service" calculation by km + time
 - Email reminders
 - Service history and expenses log
@@ -126,7 +126,7 @@ apps/web (React 19, Vite, Tailwind 4, react-router 8, React Query, Vitest)
 - `lib/api.ts`: `apiGet`, `apiPost`, `ApiError` (no Authorization header yet; `apiPost` always parses JSON). `lib/auth.ts`: `authApi` with `USE_MOCK = true` (still fake). `lib/mockVehicles.ts`: fake vehicles. `lib/validation.ts` + tests.
 - Tokens are not stored anywhere yet and no route is protected.
 
-data/service-templates: `README.md` (guide), `_template.json`, `_example.json`. No real vehicle data has been added yet; teammates are collecting it as TXT files.
+data/service-templates: `README.md` (guide), `_template.json`, `_example.json`. It now holds 26 JSON files for the 25 most common vehicles in Israel (see `INDEX.md`); all are unverified drafts.
 
 Security rules for everyone (see SECURITY.md)
 - Every endpoint that returns or changes user data must filter by the logged-in user's id. Never trust an id from the URL or body alone (this prevents IDOR).

@@ -1,0 +1,552 @@
+{
+  "make": "Mazda",
+  "model": "CX-5",
+  "vehicleType": "CAR",
+  "yearFrom": 2017,
+  "yearTo": 2025,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 1998,
+    "engineCode": "",
+    "transmission": "6-speed automatic, front-wheel drive",
+    "note": "2nd generation (KF), in Israel from July 2017 (s4). Skyactiv-G 2.0, 165 hp, 4 cylinders, FWD. carzone sales by version: 2.0 versions were about 95% of deliveries in 2017, about 96% in 2020 and about 99% of the listed versions in 2024 (s5, s6, s7). Not covered: 2.5 Skyactiv-G 195 hp (mostly AWD; FWD option from Jan 2021; cylinder deactivation from mid-2019) - oil capacity 4.5 L with filter; late KF 2.5 / 2.5 Turbo AWD cars on the importer's 2026 spec sheet; 1st generation KE 2012-2017 (also about 3,000-3,800 deliveries a year, 2.0 about 91-92% in 2014-2015); 3rd generation launched in Israel March 2026 (2.5 AWD only, US-spec). Engine code left empty: no opened source printed it."
+  },
+  "israelInterval": {
+    "firstAtKm": null,
+    "km": 15000,
+    "months": 12,
+    "source": "s1",
+    "note": "Dedicated Israel table in Mazda's owner's manual (2017 and 2019 editions, identical): equal steps of 15,000 km / 12 months. An Israeli press review of this generation (2022) says the same. Severe use: oil every 10,000 km or less. A 2026 importer spec sheet for the 2.5 AWD / 2.5 Turbo AWD versions prints both 15,000 and 12,000 km without clear column labels; nothing ties 12,000 km to the 2.0 FWD covered here."
+  },
+  "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
+  "collectedAt": "2026-12-02",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "official manual",
+      "title": "Mazda CX-5 owner's manual (general-market English edition, 2019) - Scheduled Maintenance, Except Europe, Israel table",
+      "url": "https://owners-manual.mazda.com/gen/en/cx-5/cx-5_8hy2ee19l/contents/07020102.html",
+      "access": "opened",
+      "date": "2019"
+    },
+    {
+      "id": "s2",
+      "type": "official manual",
+      "title": "Mazda CX-5 owner's manual (general-market English edition, 2017) - Scheduled Maintenance, Israel table",
+      "url": "https://owners-manual.mazda.com/gen/en/cx-5/cx-5_8ft1ee17b/contents/07020102.html",
+      "access": "opened",
+      "date": "2017"
+    },
+    {
+      "id": "s3",
+      "type": "official manual",
+      "title": "Mazda CX-5 owner's manual 2019 - Specifications: capacities (approximate quantities) and recommended lubricants",
+      "url": "https://owners-manual.mazda.com/gen/en/cx-5/cx-5_8hy2ee19l/contents/10020104.html",
+      "access": "opened",
+      "date": "2019"
+    },
+    {
+      "id": "s3b",
+      "type": "official manual",
+      "title": "Mazda CX-5 owner's manual 2019 - Specifications: lubricant quality",
+      "url": "https://owners-manual.mazda.com/gen/en/cx-5/cx-5_8hy2ee19l/contents/10020103.html",
+      "access": "opened",
+      "date": "2019"
+    },
+    {
+      "id": "s4",
+      "type": "press",
+      "title": "auto.co.il - Mazda CX-5 used-car review (2nd generation)",
+      "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135095/",
+      "access": "opened",
+      "date": "2022-04-28"
+    },
+    {
+      "id": "s5",
+      "type": "market average",
+      "title": "carzone.co.il - Mazda CX-5 2020 (deliveries by version)",
+      "url": "https://www.carzone.co.il/Mazda/CX-5/2020/",
+      "access": "opened",
+      "date": "2020"
+    },
+    {
+      "id": "s6",
+      "type": "market average",
+      "title": "carzone.co.il - Mazda CX-5 2017 (deliveries by version)",
+      "url": "https://www.carzone.co.il/Mazda/CX-5/2017",
+      "access": "opened",
+      "date": "2017"
+    },
+    {
+      "id": "s7",
+      "type": "market average",
+      "title": "carzone.co.il - Mazda CX-5 2024 version comparison (deliveries by version)",
+      "url": "https://www.carzone.co.il/Mazda/CX-5/2024/compare/",
+      "access": "opened",
+      "date": "2024"
+    },
+    {
+      "id": "s8",
+      "type": "importer",
+      "title": "Mazda CX-5 2026 Israeli spec sheets (PDF hosted by auto.co.il)",
+      "url": "https://static.auto.co.il/media/ia1bageg/mazda-cx-5-2026-merged.pdf",
+      "access": "opened",
+      "date": "2026 (footer codes 01.26 / 03.26)"
+    },
+    {
+      "id": "s9",
+      "type": "garage price list",
+      "title": "Reim Afula (authorized Mazda garage) - Mazda CX-5 service page",
+      "url": "https://reimafula.co.il/%d7%98%d7%99%d7%a4%d7%95%d7%9c-%d7%9c%d7%a8%d7%9b%d7%91/%d7%9e%d7%90%d7%96%d7%93%d7%94/%d7%9e%d7%90%d7%96%d7%93%d7%94-cx-5/",
+      "access": "opened",
+      "date": "page last modified 2022-04-05"
+    },
+    {
+      "id": "s10",
+      "type": "parts shop",
+      "title": "shakedparts.com - home page product listing (engine oils, Mazda FL22 coolant, Mazda service kit)",
+      "url": "https://www.shakedparts.com",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s11",
+      "type": "parts shop",
+      "title": "mkmotors.co.il - Motorcraft 5W-30 engine oil (listed as original Mazda/Ford oil)",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/dpemote",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s12",
+      "type": "parts shop",
+      "title": "carpartsonline.co.il - Mazda CX5 parts list (generic catalogue, no prices shown)",
+      "url": "https://www.carpartsonline.co.il/חלקים/מאזדה/cx5",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s13",
+      "type": "press",
+      "title": "auto.co.il - new Mazda CX-5 (3rd generation) launched in Israel",
+      "url": "https://www.auto.co.il/articles/car-news/local-news/mazda-cx-5-2026-fl/",
+      "access": "opened",
+      "date": "2026-03-12"
+    },
+    {
+      "id": "s14",
+      "type": "market average",
+      "title": "carzone.co.il - Mazda CX-5 2015 and 2014 (1st generation deliveries by version)",
+      "url": "https://www.carzone.co.il/Mazda/CX-5/2015/",
+      "access": "opened",
+      "date": "2015"
+    },
+    {
+      "id": "s15",
+      "type": "authorized Mazda garage price list",
+      "title": "AD Raanana - Mazda CX-5 service",
+      "url": "https://ad-raanana.co.il/%D7%9E%D7%90%D7%96%D7%93%D7%94-cx-5/",
+      "access": "opened by checker",
+      "date": "2026"
+    },
+    {
+      "id": "s16",
+      "type": "garage price list / parts shop",
+      "title": "MK Motors Holon - CX-5 annual service; brake fluid; spark plug",
+      "url": "https://www.mkmotors.co.il/",
+      "access": "opened by checker",
+      "date": ""
+    },
+    {
+      "id": "s17",
+      "type": "parts shop",
+      "title": "Shaked Parts - Mazda oil filter, air filter, cabin filter, spark plug set, oils",
+      "url": "https://www.shakedparts.com/",
+      "access": "opened by checker",
+      "date": ""
+    },
+    {
+      "id": "s18",
+      "type": "parts shop",
+      "title": "Autohitech - service kit for CX-5 2000 cc 2012-2023 (373 sale / 505 regular)",
+      "url": "https://autohitech.co.il/",
+      "access": "opened by checker",
+      "date": ""
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 4.2,
+          "unit": "ליטר",
+          "spec": "0W-20 or 5W-30 (manual, 'except Europe and Taiwan'); API SL / ILSAC GF-III or higher; 4.2 L with filter",
+          "priceMin": 119,
+          "priceMax": 290,
+          "priceSource": "s16, s17",
+          "priceBasis": "per pack: 119 for a 4.73 L pack of 5W-30 (names Mazda and Ford) up to 290 for a 5 L pack of 0W-20; generic listings",
+          "totalMin": 119,
+          "totalMax": 290,
+          "totalNote": "one pack covers the 4.2 L fill"
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "",
+          "priceMin": 52,
+          "priceMax": 52,
+          "priceSource": "s17",
+          "priceBasis": "per unit; listing title names the CX5 without years",
+          "totalMin": 52,
+          "totalMax": 52
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "notes": "Israel table: replace at every 15,000 km / 12 months column (s1, s2 are two editions of the same manual, counted as one source). s4 confirms the 15,000 km / 1 year service interval for the 2nd generation in Israel. Severe conditions: every 10,000 km or less. Oil price range on s10: 5W-30 5 L packs from 140 (Prefix C2/C3) to 275 (Motul 8100 Power); s11 lists Motorcraft 5W-30 API SP / ILSAC GF-6, 4.73 L pack, at 119, described as suited to Mazda and Ford (no model named). No Israeli price found for the oil filter (s12 lists original / UNI / MANN oil filters for 'Mazda CX5' but shows no prices; its fitment years are 2012-2018).",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 171,
+        "partsMax": 342,
+        "independentMin": 411,
+        "independentMax": 782,
+        "authorizedMin": 531,
+        "authorizedMax": 1002
+      },
+      "costMin": 411,
+      "costMax": 1002,
+      "costNote": "Full visit: parts + labour."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן (מסנן אבקנים)",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "",
+          "priceMin": 30,
+          "priceMax": 50,
+          "priceSource": "s17",
+          "priceBasis": "per unit; sale 30 / regular 50 for the same aftermarket item naming the CX5 (no years; shown out of stock)",
+          "totalMin": 30,
+          "totalMax": 50
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.4,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s15"
+      ],
+      "notes": "Israel table: replace at 24, 48, 72... months columns (30,000 km steps); item is marked 'if installed'. No Israeli price found. An authorized Mazda garage also says every 2 years or 30,000 km.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 30,
+        "partsMax": 50,
+        "independentMin": 120,
+        "independentMax": 210,
+        "authorizedMin": 165,
+        "authorizedMax": 290
+      },
+      "costMin": 120,
+      "costMax": 290,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן אוויר (כל 60,000 ק\"מ / 48 חודשים)",
+        "ניקוי מסנן אוויר בכל טיפול ביניים (כל 15,000 ק\"מ / 12 חודשים)"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "",
+          "priceMin": 30,
+          "priceMax": 50,
+          "priceSource": "s17",
+          "priceBasis": "per unit; sale 30 / regular 50 for the same aftermarket item naming the CX5 (no years; shown out of stock)",
+          "totalMin": 30,
+          "totalMax": 50
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "notes": "Israel table: clean (C) at every 15,000 km / 12 months step, replace (R) at 60,000 / 120,000 / 180,000 km (48 / 96 / 144 months). Clean or replace more often in very dusty or sandy areas. Note: the Afula authorized garage's 'large service' (s9) includes an original air filter but gives no km step. No Israeli price found (s12 lists UNI / MANN / Knecht air filters without prices).",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 30,
+        "partsMax": 50,
+        "independentMin": 90,
+        "independentMax": 170,
+        "authorizedMin": 120,
+        "authorizedMax": 230
+      },
+      "costMin": 90,
+      "costMax": 230,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים",
+        "בדיקת נוזל בלמים בטיפולי הביניים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "SAE J1703 or FMVSS116 DOT-3 or DOT-4 (s3b). Quantity not printed in the pages opened.",
+          "priceMin": 45,
+          "priceMax": 45,
+          "priceSource": "s16",
+          "priceBasis": "per 500 ml bottle (generic DOT 3 & 4)",
+          "totalMin": 90,
+          "totalMax": 90,
+          "totalNote": "two bottles assumed; fill quantity not sourced"
+        }
+      ],
+      "labourHours": {
+        "min": 0.6,
+        "max": 0.6,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 3,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s9",
+        "s15"
+      ],
+      "notes": "Israel table: replace at the 24-month columns (which sit on 30,000 km steps), inspect at the other steps; replace every year with heavy brake use or extremely humid climate. s9 (authorized garage) confirms the time part only: brake fluid every two years, billed separately. No Israeli price found.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 90,
+        "partsMax": 90,
+        "independentMin": 270,
+        "independentMax": 330,
+        "authorizedMin": 360,
+        "authorizedMax": 450
+      },
+      "costMin": 270,
+      "costMax": 450,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 120000,
+      "intervalMonths": 72,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 4,
+          "unit": "יחידה",
+          "spec": "NGK ILKAR7L11 iridium set listed for the CX5",
+          "priceMin": 320,
+          "priceMax": 368,
+          "priceSource": "s17",
+          "priceBasis": "per set (sale 320 / regular 368); plug count not shown. An original single plug is listed elsewhere at 149 without saying per plug or per set",
+          "totalMin": 320,
+          "totalMax": 368
+        }
+      ],
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.8,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "notes": "Manual Israel table prints 120,000 km or 6 years (recorded here as 72 months); s4 states the same for the 2nd generation in Israel. No Israeli price found.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 320,
+        "partsMax": 368,
+        "independentMin": 470,
+        "independentMax": 688,
+        "authorizedMin": 545,
+        "authorizedMax": 848
+      },
+      "costMin": 470,
+      "costMax": 848,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "fuel-filter",
+      "name": "החלפת מסנן דלק",
+      "intervalKm": 135000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן דלק"
+      ],
+      "parts": [
+        {
+          "name": "מסנן דלק",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "notes": "Israel table: replace every 135,000 km; no time interval printed. No Israeli price found.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור",
+      "intervalKm": 90000,
+      "intervalMonths": 60,
+      "firstAtKm": 195000,
+      "actions": [
+        "החלפת נוזל קירור (FL-22)",
+        "בדיקת מערכת הקירור כל 24 חודשים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור FL-22",
+          "quantity": 7.4,
+          "unit": "ליטר",
+          "spec": "System capacity 7.4 L for Skyactiv-G 2.0 automatic, left-hand drive (s3; approximate). Price is for an 'original FL22 coolant for Mazda vehicles' listing; pack size not shown and the CX-5 is not named.",
+          "priceMin": 210,
+          "priceMax": 210,
+          "priceSource": "s10",
+          "priceBasis": "unknown: pack size not shown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "notes": "Israel table: first replacement at 195,000 km or 10 years, then every 90,000 km or 5 years (years recorded as 120 / 60 months; first-time limit is 120 months). Cooling system inspection every 24 months.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול קטן - שמן מנוע, מסנן שמן מקורי, אטם לאגן השמן; כולל עבודה ומע\"מ",
+      "price": 600,
+      "priceMax": null,
+      "provider": "Reim Afula (authorized Mazda garage), CX-5 page - generation, engine and km step not stated",
+      "date": "page last modified 2022-04-05",
+      "sourceId": "s9",
+      "note": "Page last modified 2022; its title says 550 while the body says 600 / 975"
+    },
+    {
+      "service": "טיפול גדול - כמו טיפול קטן ובנוסף מסנן אוויר מקורי ותוסף למערכת הדלק; כולל עבודה ומע\"מ",
+      "price": 975,
+      "priceMax": null,
+      "provider": "Reim Afula (authorized Mazda garage), CX-5 page - generation, engine and km step not stated",
+      "date": "page last modified 2022-04-05",
+      "sourceId": "s9",
+      "note": "Page last modified 2022; its title says 550 while the body says 600 / 975"
+    },
+    {
+      "service": "טיפול בסיסי CX-5 2.0/2.5: שמן, מסנן שמן מקורי, תוסף דלק ובדיקות, כולל עבודה ומע\"מ",
+      "price": 780,
+      "priceMax": 930,
+      "provider": "AD Raanana (authorized Mazda)",
+      "date": "2026",
+      "sourceId": "s15",
+      "note": "930 list price, 780 for club members; filters, brake fluid and plugs extra"
+    },
+    {
+      "service": "טיפול שנתי CX5: שמן, מסנן שמן מקורי, מסנן אוויר",
+      "price": 499,
+      "priceMax": null,
+      "provider": "MK Motors",
+      "date": "2026-12-02",
+      "sourceId": "s16",
+      "note": "Labour, VAT, years and engine not stated"
+    }
+  ],
+  "missing": [
+    "Automatic gearbox fluid: the Israel table has no row for it",
+    "Fuel filter price; coolant pack size",
+    "Part listings that state the 2017+ generation (most name 'CX5' without years; one kit states 2012-2023)",
+    "Spark plug count in the priced set",
+    "Manual editions after 2019 (2020-2025 assumed unchanged)",
+    "Importer price list by km step"
+  ],
+  "status": "DRAFT - schedule confirmed against the CX-5 manual's Israel table (2017 and 2019 editions); needs a service-booklet check",
+  "checkedAgainstSources": "2026-12-02"
+}

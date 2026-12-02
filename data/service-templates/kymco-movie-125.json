@@ -1,0 +1,497 @@
+{
+  "make": "Kymco",
+  "model": "Movie S 125i (מובי S 125)",
+  "vehicleType": "MOTORCYCLE",
+  "yearFrom": 2019,
+  "yearTo": 2025,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 125,
+    "engineCode": "",
+    "transmission": "CVT",
+    "note": "Covered generation: Movie S 125i (CBS), launched in Israel spring 2019, sold in Taiwan as the G-Sense 125; Kymco service manual model no. SR25BA. 124.8 cc single, OHC 2-valve, forced-air cooled, fuel injected (s2, s3, s4). Earlier generation: Movie 125 XL (carburettor, rear drum, sold from 2003 until imports stopped in 2018 over Euro 4) - NOT covered, its manual chart is different (carburettor items) and must not be reused. A newer Movie R 125i was announced for Israel in May 2026 (s6) - not covered. yearTo 2025 follows an Israeli shop that labels its kit 'MOVIE-S 19-25' (s9); the exact last model year is not confirmed. The same service manual family also covers a Movie S 150i, not sold in Israel as far as found. Discrepancy: the SR25BA service manual lists rear tyre 130/70-12 and a rear drum brake, while Israeli press lists 110/70-12 front and rear and a rear disc with CBS, so the Israeli version is a different sub-variant of the same model; engine data assumed shared but not proven. One Calcalist summary described the new model as liquid cooled; the manual and fullgaz both say air cooled."
+  },
+  "israelInterval": {
+    "firstAtKm": 1000,
+    "km": 4000,
+    "months": null,
+    "source": "s1",
+    "note": "fullgaz first-ride article (16.04.2019) prints a service price table at 1,000 / 4,000 / 8,000 / 12,000 / 16,000 / 20,000 km. Kilometres only, no months printed. The table does not name its origin (presumably the importer) and does not say what each service includes. Only one source found for the Israeli interval."
+  },
+  "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
+  "collectedAt": "2026-12-02",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "press",
+      "title": "FullGaz - first ride: Kymco Movie S 125i (service price table per km step)",
+      "url": "https://fullgaz.co.il/%D7%A8%D7%9B%D7%99%D7%91%D7%94-%D7%A8%D7%90%D7%A9%D7%95%D7%A0%D7%94-%D7%A7%D7%99%D7%9E%D7%A7%D7%95-%D7%9E%D7%95%D7%91%D7%99-s-125i-%D7%90%D7%95%D7%9C%D7%A8-%D7%A9%D7%95%D7%95%D7%99%D7%99%D7%A6/",
+      "access": "opened",
+      "date": "2019-04-16"
+    },
+    {
+      "id": "s2",
+      "type": "official manual",
+      "title": "Kymco Movie S 125i service manual (SR25BA) - specifications page, ManualsLib p.4",
+      "url": "https://www.manualslib.com/manual/2217661/Kymco-Kymco-Movie-S-125i.html?page=4",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s3",
+      "type": "official manual",
+      "title": "Kymco Movie 125 S AFI workshop manual scans (pieces-kymco.com) - spec page 161 and torque page 170",
+      "url": "https://www.pieces-kymco.com/catalogue/Manuel-atelier/movie-125-s-afi-Manuel-atelier/page161",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s4",
+      "type": "press",
+      "title": "Walla Cars - Kymco Movie S road test",
+      "url": "https://cars.walla.co.il/item/3244926",
+      "access": "opened",
+      "date": "2019-07-01"
+    },
+    {
+      "id": "s5",
+      "type": "press",
+      "title": "Israel Hayom - Kymco Movie 125S test (based on G-Sense)",
+      "url": "https://www.israelhayom.co.il/article/659627",
+      "access": "opened",
+      "date": "2019-05-22"
+    },
+    {
+      "id": "s6",
+      "type": "press",
+      "title": "iCar - new Kymco Movie R 125i announced for Israel",
+      "url": "https://icar.co.il/motorcycle/s1kient0zl",
+      "access": "opened",
+      "date": "2026-05-07"
+    },
+    {
+      "id": "s7",
+      "type": "importer",
+      "title": "Ofer Avnir parts shop - Kymco scooter service kits (Movie 125 kit, Movie 125-S kit)",
+      "url": "https://parts.oferavnir.co.il/%D7%A7%D7%99%D7%9E%D7%A7%D7%95-3",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s8",
+      "type": "importer",
+      "title": "Ofer Avnir parts shop - Movie 125 service kit (contents list; fitment 'Movie 125i')",
+      "url": "https://parts.oferavnir.co.il/%D7%A7%D7%99%D7%98-%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9E%D7%95%D7%91%D7%99-125",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s9",
+      "type": "parts shop",
+      "title": "SO Motors - MOVIE S 125 category (kits, Brenta pads)",
+      "url": "https://www.somotors.co.il/814586-MOVIE-S-125",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s10",
+      "type": "parts shop",
+      "title": "Moto-Depot - original roller set MOVIE S (and related original Movie S parts)",
+      "url": "https://www.moto-depot.co.il/product_info.php?products_id=11266",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s11",
+      "type": "parts shop",
+      "title": "iMoto - aftermarket service kit Kymco Movie S 125",
+      "url": "https://www.imoto.co.il/items/5519827-%D7%A2%D7%A8%D7%9B%D7%AA-%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%97%D7%9C%D7%99%D7%A4%D7%99%D7%AA-%D7%9C%D7%A7%D7%98%D7%A0%D7%95%D7%A2-%D7%A7%D7%99%D7%9E%D7%A7%D7%95-%D7%9E%D7%95%D7%91%D7%99-%D7%97%D7%93%D7%A9-KYMCO-MOVIE-S-125-SERVICE-KIT",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s12",
+      "type": "parts shop",
+      "title": "Otopoint - service kit Kymco Movie S 125i (Mitsuboshi belt, Kaminari rollers and air filter, NGK plug)",
+      "url": "https://www.otopoint.co.il/items/5678671-%D7%A7%D7%99%D7%98-%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A7%D7%99%D7%9E%D7%A7%D7%95-%D7%9E%D7%95%D7%91%D7%99-KYMCO-MOVIE-S-125i",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s13",
+      "type": "parts shop",
+      "title": "Motoline - Motul 5000 10W40 1 L (shown as related item on a Kymco Movie kit page)",
+      "url": "https://www.motoline.co.il/items/3136544-ערכת-טיפול-חליפית-לקטנוע-קימקו-מובי-KYMCO-MOVIE-125-SERVICE-KIT",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s14",
+      "type": "press",
+      "title": "Calcalist - new Kymco Movie launched, importer Ofer Avnir, sold abroad as G-Sense",
+      "url": "https://www.calcalist.co.il/articles/0,7340,L-3757987,00.html",
+      "access": "opened",
+      "date": "2019-03-10"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 0.8,
+          "unit": "ליטר",
+          "spec": "System capacities from the service manual: 0.9 L total, 0.8 L at oil change. Oil grade/viscosity not readable in any opened source. Price is a generic Motul 5000 10W40 4T 1 L bottle, not listed specifically for this model.",
+          "priceMin": 75,
+          "priceMax": 75,
+          "priceBasis": "per 1 L pack",
+          "priceSource": "s13"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s2",
+        "s3"
+      ],
+      "notes": "Interval NOT confirmed. The official maintenance schedule page (service manual section 3, ManualsLib p.36) exists but is an image and could not be read. Israeli visits are at 1,000 km and then every 4,000 km (s1), but no source states that oil is changed at every visit. Capacity confirmed by s2 and s3 (same manual, two mirrors).",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "oil-filter",
+      "name": "ניקוי מסננת שמן",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "ניקוי מסננת שמן (רשת)"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s3"
+      ],
+      "notes": "The manual's torque table lists an 'oil filter screen cap', i.e. the engine uses a cleanable strainer screen, no cartridge filter found. Interval not readable.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "gear-oil",
+      "name": "החלפת שמן גיר (ממסרת סופית)",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן גיר"
+      ],
+      "parts": [
+        {
+          "name": "שמן גיר",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "Capacity and grade not readable (manual p.34/40 are images)",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [],
+      "notes": "The manual has a 'Final reduction gear oil / gear oil change' section, so the item exists; interval, capacity and grade not found. No Israeli price recorded.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן אוויר"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Paper element, wet type (manual). Price: original air filter listed for MOVIE S 125 at Moto-Depot (seen in the related-products block of an opened page). No separate aftermarket single-part price found.",
+          "priceMin": 85,
+          "priceMax": 85,
+          "priceBasis": "per unit",
+          "priceSource": "s10"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s2"
+      ],
+      "notes": "Interval not readable in the manual. Israeli 'large service' kits for this model include an air filter (s11, s12), which suggests replacement at the large service, but no source prints a km figure.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "spark-plug",
+      "name": "החלפת מצת",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצת"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "NGK CR7HSA, gap 0.6-0.7 mm (service manual; importer kit also names CR7HSA)",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s2",
+        "s3",
+        "s8"
+      ],
+      "notes": "Plug type confirmed by 3 sources; interval not found. Included in large-service kits. No Israeli single-plug price found.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "v-belt",
+      "name": "החלפת רצועת וריאטור ורולים",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת רצועת וריאטור",
+        "החלפת סט רולים",
+        "החלפת מחליקים (משולשים)"
+      ],
+      "parts": [
+        {
+          "name": "רצועת וריאטור",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Original variator belt for MOVIE S at Moto-Depot (related-products block). No separate aftermarket belt price found for the S. The importer shop's 101 NIS belt is labelled 'MOVIE 125' and its page could not be opened, so it is not used.",
+          "priceMin": 395,
+          "priceMax": 395,
+          "priceBasis": "per unit",
+          "priceSource": "s10"
+        },
+        {
+          "name": "סט רולים",
+          "quantity": 1,
+          "unit": "סט",
+          "spec": "Original Kymco roller set for MOVIE S, 12.7 g rollers; number of rollers in the set not stated",
+          "priceMin": 74,
+          "priceMax": 74,
+          "priceBasis": "per set",
+          "priceSource": "s10"
+        },
+        {
+          "name": "קיט טיפול גדול (רצועה, רולים, משולשים, מסנן אוויר, מצת)",
+          "quantity": 1,
+          "unit": "קיט",
+          "spec": "Whole large-service kit for Movie S 125, no oil. Low = aftermarket Kaminari kit 'MOVIE-S 19-25' at SO Motors (sale price; contents not listed there). High = importer Ofer Avnir original kit 'מובי 125 - S' (713 sale, list 767). Others seen: iMoto aftermarket 395; Otopoint 513; Moto-Depot original 550; SO Motors Kymco kit 700.",
+          "priceMin": 301,
+          "priceMax": 713,
+          "priceBasis": "per set",
+          "priceSource": "s9, s7"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s7",
+        "s9",
+        "s10",
+        "s11",
+        "s12"
+      ],
+      "notes": "Replacement interval not found in any source. The manual page for the drive belt shows a service limit of 19 mm (belt width, label not fully readable). In Israel the price table has expensive services at 8,000 and 16,000 km (s1), consistent with a large service every 8,000 km, but the article does not say the belt is replaced then - do not treat as confirmed.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "valve-clearance",
+      "name": "בדיקת מרווח שסתומים",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקה וכיוון מרווח שסתומים"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s2",
+        "s3"
+      ],
+      "notes": "Spec: intake 0.12 mm, exhaust 0.12 mm, cold (manual). Interval not readable.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [],
+      "notes": "The manual has a brake fluid section but type and interval were not readable. Israeli version has front and rear discs (s1, s4).",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "brake-pads",
+      "name": "בדיקת רפידות בלם",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת רפידות והחלפה לפי בלאי"
+      ],
+      "parts": [
+        {
+          "name": "רפידות בלם קדמי",
+          "quantity": 1,
+          "unit": "סט",
+          "spec": "Brenta 3207 aftermarket, listed for Kymco Movie S 125 (new model). 65 at Moto-Depot, 75 at SO Motors. Original price not found.",
+          "priceMin": 65,
+          "priceMax": 75,
+          "priceBasis": "unknown",
+          "priceSource": "s10, s9"
+        },
+        {
+          "name": "רפידות בלם אחורי",
+          "quantity": 1,
+          "unit": "סט",
+          "spec": "Brenta 3103 aftermarket, listed for Kymco Movie S 125 (new model). Original price not found.",
+          "priceMin": 75,
+          "priceMax": 75,
+          "priceBasis": "unknown",
+          "priceSource": "s9"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s9",
+        "s10"
+      ],
+      "notes": "Wear item, no fixed interval found.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול 1,000 ק\"מ",
+      "price": 374,
+      "priceMax": null,
+      "provider": "Table in FullGaz article (origin not named, presumably importer Ofer Avnir); incl. parts, labour and VAT",
+      "date": "2019-04-16",
+      "sourceId": "s1"
+    },
+    {
+      "service": "טיפול 4,000 ק\"מ",
+      "price": 456,
+      "priceMax": null,
+      "provider": "same table",
+      "date": "2019-04-16",
+      "sourceId": "s1"
+    },
+    {
+      "service": "טיפול 8,000 ק\"מ",
+      "price": 1433,
+      "priceMax": null,
+      "provider": "same table",
+      "date": "2019-04-16",
+      "sourceId": "s1"
+    },
+    {
+      "service": "טיפול 12,000 ק\"מ",
+      "price": 456,
+      "priceMax": null,
+      "provider": "same table",
+      "date": "2019-04-16",
+      "sourceId": "s1"
+    },
+    {
+      "service": "טיפול 16,000 ק\"מ",
+      "price": 1433,
+      "priceMax": null,
+      "provider": "same table",
+      "date": "2019-04-16",
+      "sourceId": "s1"
+    },
+    {
+      "service": "טיפול 20,000 ק\"מ",
+      "price": 456,
+      "priceMax": null,
+      "provider": "same table (article total to 20,000 km: 4,608)",
+      "date": "2019-04-16",
+      "sourceId": "s1"
+    }
+  ],
+  "missing": [
+    "Official periodic maintenance chart for Movie S 125i: located (service manual section 3; ManualsLib page 36) but it is an image and could not be read - ALL per-item intervals are therefore null",
+    "No owner's manual (Hebrew or English) for the Movie S 125i found online; only the service manual",
+    "What each Israeli service (1,000 / 4,000 / 8,000 km) actually includes",
+    "Time-based interval (months) - no source prints one",
+    "Second independent source for the Israeli 1,000 + every 4,000 km interval",
+    "Engine oil grade/viscosity; gear oil capacity and grade; brake fluid type",
+    "Israeli prices: single spark plug (CR7HSA), gear oil, aftermarket belt and aftermarket air filter as separate parts, original brake pads",
+    "Service prices newer than 2019 for this model (midrag pages failed to open)",
+    "Exact last model year of the Movie S in Israel and whether engine data is identical between the Israeli rear-disc CBS version and the SR25BA manual version",
+    "labourHours - no source states them"
+  ],
+  "status": "RESEARCH ONLY, not independently checked - Israeli steps (1,000 km, then every 4,000 km) and prices from a 2019 press table; every item interval is empty because the official chart is an image",
+  "checkedAgainstSources": "2026-12-02",
+  "bodyType": "SCOOTER"
+}

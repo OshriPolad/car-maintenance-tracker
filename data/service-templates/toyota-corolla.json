@@ -1,0 +1,562 @@
+{
+  "make": "Toyota",
+  "model": "Corolla",
+  "vehicleType": "CAR",
+  "yearFrom": 2019,
+  "yearTo": 2026,
+  "engine": {
+    "fuelType": "HYBRID",
+    "displacementCc": 1798,
+    "engineCode": "2ZR-FXE",
+    "transmission": "e-CVT (hybrid transaxle)",
+    "note": "12th generation (E210) sedan, 1.8 petrol hybrid. Israeli price lists (cartube 2022-2026, yad2 2019) list the Corolla as '1.8 hybrid'. A non-hybrid petrol Corolla is also referred to by an Israeli garage page (s5: 'petrol/hybrid') but its engine was not verified here."
+  },
+  "israelInterval": {
+    "km": 15000,
+    "months": 12,
+    "source": "s1",
+    "note": "The importer's page states 15,000 km / 12 months for Toyota cars in general (10,000 km for a few named models); it does not name the Corolla."
+  },
+  "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
+  "collectedAt": "2026-12-02",
+  "verified": false,
+  "notes": "IMPORTANT: no maintenance schedule specific to the E210 Corolla was found. Per-item intervals come from (a) Toyota NZ's official generic petrol-hybrid schedule, which uses the same 15,000 km / 1 year base as Israel, (b) Toyota Europe's official schedule for the Auris Hybrid, which has the same 2ZR-FXE engine but is the previous model, and (c) an Israeli garage's Corolla hybrid service page. Where these disagree the conflict is described in the item's notes. PRICE BASIS: priceMin/priceMax are for the full quantity listed in the part (not per unit); unit prices are given in the notes. Prices are shop list prices as shown on 2026-12-02; VAT inclusion is stated only where the shop states it.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "importer",
+      "title": "Toyota Israel (Union Motors) - service booking page",
+      "url": "https://www.toyota.co.il/servicebooking",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s2",
+      "type": "official manual",
+      "title": "Toyota Europe maintenance schedule, 15,000 km - Auris / Auris HV (2ZR-FXE), toyota-tech.eu",
+      "url": "https://www.toyota-tech.eu/MS/PDFS/67ad3b19c71643719143f68802b7310a.pdf",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s3",
+      "type": "official manual",
+      "title": "Toyota New Zealand - Petrol Hybrid service requirements (version Sept 2023)",
+      "url": "https://www.toyota.co.nz/globalassets/owners/servicing-your-toyota/toyota-petrol-hybrid-service-requirements.pdf",
+      "access": "opened",
+      "date": "2023-09"
+    },
+    {
+      "id": "s4",
+      "type": "official manual",
+      "title": "Toyota online owner's manual, oil specifications for the 2ZR-FXE engine (page does not name the Corolla)",
+      "url": "https://s3.amazonaws.com/cd-content.cd-1.prod.tweddle.com/3adccde3-36c0-4a00-9d01-f0c53bca4286/html/en_gb/GUID_0C42F2BB_74ED_46A5_8147_38037A428B3B.html",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s5",
+      "type": "garage price list",
+      "title": "AD Raanana - Toyota Corolla petrol/hybrid service offer",
+      "url": "https://ad-raanana.co.il/%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%A7%D7%95%D7%A8%D7%95%D7%9C%D7%94-%D7%91%D7%A0%D7%96%D7%99%D7%9F-%D7%94%D7%99%D7%91%D7%A8%D7%99%D7%93%D7%99/",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s6",
+      "type": "garage price list",
+      "title": "MK Motors - annual service package for Toyota Corolla",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%99%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94%D7%A7%D7%95%D7%A8%D7%95%D7%9C%D7%94",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s7",
+      "type": "technical reference site",
+      "title": "Toyota-Club.Net - fluids and capacities, Corolla 2019- (Europe)",
+      "url": "https://toyota-club.net/files/techdata/ttx/corolla_210e_hts.htm",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s8",
+      "type": "parts shop",
+      "title": "AUTO-PARTS - oil filters for Toyota Corolla",
+      "url": "https://auto-parts.co.il/oil-filter-toyota-corolla/",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s9",
+      "type": "parts shop",
+      "title": "MK Motors - Castrol Magnatec 0W-16 Hybrid 5L",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2-castrol-magnatec-0w-16-5l-hybrid",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s10",
+      "type": "parts shop",
+      "title": "Best Parts - Toyota genuine engine oil 0W-16 1L",
+      "url": "https://www.bestparts.co.il/product/%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-toyota-0w-16-%D7%9C%D7%99%D7%98%D7%A8-1",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s11",
+      "type": "parts shop",
+      "title": "MK Motors - Denso FC16HR-CY9 iridium spark plug (90919-01298), Corolla Hybrid from 2019",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/90919-01298",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s12",
+      "type": "parts shop",
+      "title": "Uri Gal parts - Toyota original filters category",
+      "url": "https://www.urigal.co.il/category/toyota-%D7%9E%D7%A7%D7%95%D7%A8%D7%99",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s13",
+      "type": "parts shop",
+      "title": "eMotors - hybrid battery air filter, Corolla Hybrid 18+",
+      "url": "https://e-motors.co.il/product/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%90%D7%95%D7%95%D7%99%D7%A8-%D7%9C%D7%A1%D7%95%D7%9C%D7%9C%D7%94-%D7%A7%D7%95%D7%A8%D7%95%D7%9C%D7%94/?v=88588bacf0da",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s14",
+      "type": "parts shop",
+      "title": "Shaked Parts - Toyota cabin filters",
+      "url": "https://www.shakedparts.com/c/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%9E%D7%96%D7%92%D7%9F-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s15",
+      "type": "parts shop",
+      "title": "MK Motors - Liqui Moly Special Tec AA 0W-16 5L",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/57492",
+      "access": "opened",
+      "date": "2026-12-02"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן",
+        "בדיקות כלליות לפי תוכנית היצרן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 4.2,
+          "unit": "ליטר",
+          "spec": "SAE 0W-16 (API SN/SP Resource-Conserving or ILSAC GF-6B); 0W-20 allowed as a substitute",
+          "priceMin": 209,
+          "priceMax": 70,
+          "priceSource": "s9, s10",
+          "priceBasis": "min: per 5 L can; max: per 1 L genuine bottle (sale price, shown out of stock)",
+          "totalMin": 209,
+          "totalMax": 350,
+          "totalNote": "max = five 1 L bottles at 70"
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Cartridge element; part number not confirmed for this car",
+          "priceMin": 70.56,
+          "priceMax": 124.25,
+          "priceSource": "s8",
+          "priceBasis": "per unit",
+          "totalMin": 70.56,
+          "totalMax": 124.25
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 4,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s6"
+      ],
+      "notes": "Interval: importer states 15,000 km or one year, whichever first (s1); same in Toyota NZ hybrid schedule (s3), Toyota Europe schedule for the same engine (s2) and an Israeli lube shop (s6). Capacity 4.2 L with filter (3.9 L without) and grades from the Corolla manual (s4), capacity also in s7. Oil price: min = one 5 L can of Castrol Magnatec 0W-16 Hybrid at 209 NIS (s9; Liqui Moly 0W-16 5 L is 229 NIS, out of stock, s15); max = 5 x 1 L Toyota genuine 0W-16 at 70 NIS each (sale price, regular 99, shown as unavailable, s10). Oil filter: s8 lists 70.56 (labelled TOY04152YZZA6) to 124.25 (Mahle OX416D1); the page does not state fitment years, so that 04152-YZZA6 is the correct element for the E210 hybrid is NOT confirmed by an opened source.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 280,
+        "partsMax": 474,
+        "independentMin": 520,
+        "independentMax": 914,
+        "authorizedMin": 640,
+        "authorizedMax": 1134
+      },
+      "costMin": 520,
+      "costMax": 1134,
+      "costNote": "Full visit: parts + labour."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן (מסנן אבקנים)",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "charcoal type, listed for Corolla from 2019",
+          "priceMin": 60,
+          "priceMax": 60,
+          "priceSource": "s14",
+          "priceBasis": "per unit, aftermarket only",
+          "totalMin": 60,
+          "totalMax": 60
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.4,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s5",
+        "s3"
+      ],
+      "notes": "30,000 km / 2 years comes only from the Israeli garage page (s5). Toyota NZ (s3) says inspect at every service and replace when needed, with no fixed interval. No E210-specific official figure found. Price: one aftermarket listing at 60 NIS, brand not shown; no original-part price found.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 60,
+        "partsMax": 60,
+        "independentMin": 150,
+        "independentMax": 220,
+        "authorizedMin": 195,
+        "authorizedMax": 300
+      },
+      "costMin": 150,
+      "costMax": 300,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר מנוע",
+      "intervalKm": 75000,
+      "intervalMonths": 60,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת מסנן אוויר בכל טיפול",
+        "החלפת מסנן אוויר"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "listed as Corolla Hybrid from 2019, in the shop's Toyota-original category",
+          "priceMin": 113,
+          "priceMax": 178,
+          "priceSource": "s12",
+          "priceBasis": "per unit (sale 113 / regular 178, one listing)",
+          "totalMin": 113,
+          "totalMax": 178
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s3"
+      ],
+      "notes": "Toyota's generic petrol-hybrid schedule for New Zealand: replace at 75,000 km / 5 years. Not specific to this generation. The earlier 60,000 km / 48 months figure was not supported by a source and was removed.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 113,
+        "partsMax": 178,
+        "independentMin": 173,
+        "independentMax": 298,
+        "authorizedMin": 203,
+        "authorizedMax": 358
+      },
+      "costMin": 173,
+      "costMax": 358,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "DOT 3 or DOT 4 (SAE J1703/J1704, FMVSS 116)",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 3,
+      "sourceIds": [
+        "s2",
+        "s3",
+        "s5",
+        "s7"
+      ],
+      "notes": "Every 2 years in the Toyota Europe schedule (s2), every 30,000 km / 2 years in Toyota NZ (s3) and at the Israeli garage (s5). Fluid spec from s7. Quantity and Israeli price not found. Months confirmed by 3 sources, km by 2.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 90000,
+      "intervalMonths": 72,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת 4 מצתי אירידיום"
+      ],
+      "parts": [
+        {
+          "name": "מצת אירידיום",
+          "quantity": 4,
+          "unit": "יחידה",
+          "spec": "Denso FC16HR-CY9, Toyota 90919-01298",
+          "priceMin": 149,
+          "priceMax": 149,
+          "priceSource": "s11",
+          "priceBasis": "per plug implied; the page does not say per plug or per set",
+          "totalMin": 596,
+          "totalMax": 596,
+          "totalNote": "4 x 149; plug count inferred from a 4-cylinder engine"
+        }
+      ],
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.8,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s3",
+        "s2"
+      ],
+      "notes": "90,000 km from Toyota NZ hybrid schedule (s3). The Toyota Europe Auris document (s2) appears to show 90,000 km too but the extracted text was unclear, so it is not counted. US-market schedules use a much longer interval and were not used. Price: single listing at 149 NIS per plug (x4 = 596), Denso brand, listed as fitting Corolla Hybrid from 2019; no second price found, so min = max.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 596,
+        "partsMax": 596,
+        "independentMin": 746,
+        "independentMax": 916,
+        "authorizedMin": 821,
+        "authorizedMax": 1076
+      },
+      "costMin": 746,
+      "costMax": 1076,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "engine-coolant",
+      "name": "החלפת נוזל קירור מנוע",
+      "intervalKm": 90000,
+      "intervalMonths": null,
+      "firstAtKm": 150000,
+      "actions": [
+        "החלפת נוזל קירור מנוע"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": 5.4,
+          "unit": "ליטר",
+          "spec": "Toyota Super Long Life Coolant (pink); 5.5 L from model year 2023",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s2",
+        "s3",
+        "s7"
+      ],
+      "notes": "First replacement at 150,000 km (2 sources; one adds 10 years). After that: 90,000 km per Toyota Europe's schedule for the previous model, 75,000 km per Toyota New Zealand. Conflict unresolved; 90,000 recorded.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "inverter-coolant",
+      "name": "החלפת נוזל קירור ממיר (אינוורטר)",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל קירור של מערכת ההיברידית"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": 1.4,
+          "unit": "ליטר",
+          "spec": "Toyota Super Long Life Coolant; 1.5 L from model year 2023",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s3",
+        "s2",
+        "s7"
+      ],
+      "notes": "Left null because sources disagree and the European text was not readable with confidence: Toyota NZ (s3) says first at 150,000 km then every 75,000 km; Toyota Europe Auris documents gave different, unclear first-replacement figures. Capacity from s7.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "transaxle-fluid",
+      "name": "שמן תיבת הילוכים היברידית (e-CVT)",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת נזילות",
+        "החלפה מומלצת בלבד לפי חלק מהמקורות"
+      ],
+      "parts": [
+        {
+          "name": "שמן תיבה",
+          "quantity": 3.6,
+          "unit": "ליטר",
+          "spec": "Toyota ATF WS up to model year 2022; from 2023: 3.0 L Toyota e-Transaxle Fluid TE",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s2",
+        "s3",
+        "s7"
+      ],
+      "notes": "Toyota New Zealand lists replacement at 90,000 km / 6 years. The European document could not be read for this row. Interval left empty until an Israeli source confirms.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "hv-battery-filter",
+      "name": "מסנן אוויר לסוללה ההיברידית",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת המסנן בכל טיפול",
+        "ניקוי המסנן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר לסוללה היברידית",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "reference part number G92DH-12050 (2019-2022); a different filter is listed for 2023+",
+          "priceMin": 55,
+          "priceMax": 66,
+          "priceSource": "s13, s12",
+          "priceBasis": "per unit",
+          "totalMin": 55,
+          "totalMax": 66
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s3",
+        "s2"
+      ],
+      "notes": "This is a clean/inspect item, not a scheduled replacement: Toyota NZ (s3) says inspect every 15,000 km and clean every 30,000 km; Toyota Europe (s2) lists cleaning every 15,000 km for severe use only. The part is only needed if damaged. Prices: 55 NIS incl. VAT (s13, regular 60) and 66 NIS sale / 120 regular (s12); s12 also lists an original filter for 2023+ at 109 NIS.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול תקופתי - החלפת שמן ומסנן שמן מקורי, כולל עבודה ומע\"מ (מסנן אוויר, מסנן מזגן ונוזל בלמים בתשלום נפרד)",
+      "price": 650,
+      "priceMax": null,
+      "provider": "AD Raanana (independent garage)",
+      "date": "2026-12-02",
+      "sourceId": "s5"
+    },
+    {
+      "service": "טיפול שנתי לטויוטה קורולה - שמן, מסנן שמן, מסנן אוויר ובדיקות (hybrid coverage and model years not stated; lube service only, not for cars under importer warranty)",
+      "price": 499,
+      "priceMax": null,
+      "provider": "MK Motors",
+      "date": "2026-12-02",
+      "sourceId": "s6"
+    }
+  ],
+  "missing": [
+    "Official per-item maintenance schedule specific to the E210 Corolla (Hebrew or European). The Union Motors manuals portal (books.union-motors.co.il) and toyota.co.il/owners/maintenance could not be opened.",
+    "Authorized Toyota Israel service prices: the importer publishes none (quotes are given by each agency).",
+    "midrag.co.il average (lead: 818.9 NIS for a 15,000 km Toyota service, updated 11/7/2025): page blocked and the figure did not appear in any search snippet, so it is NOT recorded.",
+    "sharad.co.il lead (Corolla Hybrid service 590 NIS): the page opened showed an under-construction notice for a Ford service centre with no Toyota prices, so it is NOT recorded.",
+    "Inverter coolant replacement interval (sources conflict).",
+    "Transaxle fluid replacement interval (no mandatory interval confirmed).",
+    "Brake fluid: quantity and Israeli price.",
+    "Coolant: Israeli price.",
+    "Cabin filter: original-part price. Air filter: separate aftermarket and original prices.",
+    "Oil filter: confirmation of the exact part number for the E210 hybrid.",
+    "Spark plugs: a second price (only one listing found).",
+    "Drive belt and timing drive: nothing sourced for this engine; not included as services.",
+    "Labour hours: no source states them.",
+    "Confirmation of the non-hybrid petrol engine sold in Israel in this generation.",
+    "A maintenance schedule specific to the 12th-generation Corolla (importer's manuals portal could not be opened)",
+    "Oil filter part number confirmed for this car"
+  ],
+  "status": "DRAFT - interval from the importer; per-item schedule taken from other markets, not this generation",
+  "checkedAgainstSources": "2026-12-02"
+}

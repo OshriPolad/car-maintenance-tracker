@@ -18,7 +18,7 @@
 5. **Oshri** reviews every PR for security, then adds the e2e smoke test of the whole flow.
 
 ## Everyone
-- Send Ilay the service data for your 2 vehicle models (TXT file) this sprint.
+- The service data for the 25 most common vehicles is already in `data/service-templates/` (see `INDEX.md`). If you or your family own one of them, photograph the service-plan page of the service booklet and send it to Oshri: it is how a file becomes `verified`.
 - Open your PR as a Draft on day 1, so progress is visible.
 - Before pushing: `pnpm lint && pnpm format:check && pnpm typecheck && pnpm test`.
 

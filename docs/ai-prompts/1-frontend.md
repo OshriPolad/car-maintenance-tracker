@@ -8,7 +8,7 @@ A user adds a vehicle by license plate (data pulled from the data.gov.il vehicle
 - Register / login
 - Add a vehicle by license plate (data.gov.il, cached in our DB)
 - Update mileage
-- Service templates for 10 models (7 cars, 3 motorcycles)
+- Service templates for 25 models (19 cars, 6 scooters)
 - "Next service" calculation by km + time
 - Email reminders
 - Service history and expenses log

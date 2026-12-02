@@ -1,0 +1,613 @@
+{
+  "make": "Seat",
+  "model": "Ibiza",
+  "vehicleType": "CAR",
+  "yearFrom": 2017,
+  "yearTo": 2026,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 999,
+    "engineCode": "",
+    "transmission": "7-speed dual-clutch DSG (DQ200 per Seat technical data sheet)",
+    "note": "5th generation (KJ), 1.0 TSI 3-cylinder turbo petrol. Seat technical data lists 85 kW / 115 PS with DQ200 7-speed DSG; Israeli listings show 115 hp (2017 onward) and 110 hp (2021 onward, after facelift) automatic versions. Engine code not written: no opened source shows the code for the Israeli Ibiza (Haynes lists DKJA/DKLA/DKRF/DLAA/DLAC for the sister model Arona). Timing drive is a toothed belt (ADAC catalogue). Other versions: 1.5 TSI 150 hp FR (in Israel from the 2021 facelift; 164 units in 2021, 531 in 2026) - not covered. Previous 4th generation (6J/6P, sold in Israel 2009-2017: 1.4/1.6 atmospheric, 1.2 TSI from 2011, 1.0 TSI 110 hp + 1.2 TSI 90 hp from late 2015) - not covered; see notes in sources s2/s3."
+  },
+  "israelInterval": {
+    "firstAtKm": null,
+    "km": 15000,
+    "months": 12,
+    "source": "s2",
+    "note": "15,000 km or 12 months: the Ibiza owner's manual defines this as the fixed service regime, and the importer's 2016 price table and a 2022 Israeli used-car guide run in 15,000 km / yearly steps, both for the previous generation. Nothing Israeli states it for the 2017+ car."
+  },
+  "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
+  "collectedAt": "2026-12-02",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "official manual",
+      "title": "SEAT Ibiza owner's manual, edition 11.18 (MY19, KJ) - service intervals, oil standards",
+      "url": "https://www.seat.com/datamanual-manual/ibiza/my19_w48/en-uk/IBIZA_11_18_EN.pdf",
+      "access": "opened",
+      "date": "2018-11"
+    },
+    {
+      "id": "s2",
+      "type": "press",
+      "title": "auto.co.il + Engie: Seat Ibiza service and maintenance costs (importer price table)",
+      "url": "https://www.auto.co.il/articles/car-news/127813/",
+      "access": "opened",
+      "date": "2016-09-16"
+    },
+    {
+      "id": "s3",
+      "type": "press",
+      "title": "auto.co.il: Seat Ibiza used-car buying guide (4th generation 2009-2017)",
+      "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/135645/",
+      "access": "opened",
+      "date": "2022-12-05"
+    },
+    {
+      "id": "s4",
+      "type": "third-party workshop schedule (Haynes), Seat Arona 1.0 TSI",
+      "title": "Haynes maintenance plan (manufacturer schedule data, km) - Seat Arona 2018-2025, 1.0 TSI (sister model, same platform and engine family; NOT the Ibiza page)",
+      "url": "https://uk.haynes.com/pages/maintenance-plans-car-seat-arona-2018-2025",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s5",
+      "type": "garage price list",
+      "title": "A.D. Raanana garage - Seat Ibiza service offer",
+      "url": "https://ad-raanana.co.il/%D7%A1%D7%99%D7%90%D7%98-%D7%90%D7%99%D7%91%D7%99%D7%96%D7%94/",
+      "access": "opened",
+      "date": "2026"
+    },
+    {
+      "id": "s6",
+      "type": "garage price list",
+      "title": "M.K. Motors (Holon) - Seat Ibiza annual service",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%A1%D7%99%D7%90%D7%98%D7%90%D7%99%D7%91%D7%99%D7%96%D7%94",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s7",
+      "type": "parts shop",
+      "title": "M.K. Motors - original VW oil filter 04E115561T",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/04e115561",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s8",
+      "type": "parts shop",
+      "title": "M.K. Motors - VW oil filter 04E115561AC (made in Germany)",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F-vw-04e115561ac-%D7%9E%D7%99%D7%95%D7%A6%D7%A8-%D7%91%D7%92%D7%A8%D7%9E%D7%A0%D7%99%D7%94",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s9",
+      "type": "parts shop",
+      "title": "M.K. Motors - original VW spark plug 04E905602",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/v04e905602",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s10",
+      "type": "parts shop",
+      "title": "M.K. Motors - Fuchs Titan GT1 Longlife IV 0W-20 (VW 508.00/509.00), 5 L",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/fuchslonglife0w20gt1flex",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s11",
+      "type": "parts shop",
+      "title": "Shaked Parts - timing kit Ibiza 1.0 TSI from 2015 / Arona 1.0 TSI from 2018",
+      "url": "https://www.shakedparts.com/p/%D7%A1%D7%98-%D7%AA%D7%96%D7%9E%D7%95%D7%9F-%D7%90%D7%99%D7%91%D7%99%D7%96%D7%94-1-0TSI-%D7%9E15-1-2TSI-%D7%9E15-17-%D7%99%D7%99%D7%98%D7%99-1-2TSI-%D7%9E15",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s12",
+      "type": "parts shop",
+      "title": "Shaked Parts - Seat cabin filter category (VW group cabin filter 8083E)",
+      "url": "https://www.shakedparts.com/c/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%9E%D7%96%D7%92%D7%9F-%D7%A1%D7%99%D7%90%D7%98",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s13",
+      "type": "parts shop",
+      "title": "M.K. Motors - Seat service kit",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A7%D7%99%D7%98%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A1%D7%99%D7%90%D7%98",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s14",
+      "type": "market average",
+      "title": "carzone.co.il - Seat Ibiza Israeli sales by version (pages for 2010, 2011, 2019, 2021, 2026)",
+      "url": "https://www.carzone.co.il/SEAT/IBIZA/2021",
+      "access": "opened",
+      "date": "2026"
+    },
+    {
+      "id": "s15",
+      "type": "official manual",
+      "title": "SEAT media centre - Technical Data New SEAT Ibiza (KJ)",
+      "url": "https://www.seat-cupra-mediacenter.com/content/dam/seat-media-center/models-all-brands/seat-models/seat-ibiza/technical-data/Technical_Data_New_SEAT_Ibiza.pdf",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s16",
+      "type": "press",
+      "title": "ADAC catalogue - SEAT Ibiza 1.0 TSI Style DSG (09/20-06/21): 999 cc, 3 cyl, 81 kW, 7-speed dual clutch, toothed-belt camshaft drive",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj/315193/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s17",
+      "type": "press",
+      "title": "CompleteCar.ie - when to replace a Seat Arona 1.0 (DKRF) timing belt",
+      "url": "https://www.completecar.ie/askusanything/question/18282/When-to-replace-my-SEAT-Aronas-timing-belt",
+      "access": "opened",
+      "date": "2025-07"
+    },
+    {
+      "id": "s19",
+      "type": "official manual",
+      "title": "TPS (Volkswagen Group UK trade parts) - DSG servicing table: DQ200 has no service interval",
+      "url": "https://tps.trade/blog/dsg-servicing",
+      "access": "opened",
+      "date": "circa 2019 (undated)"
+    },
+    {
+      "id": "s20",
+      "type": "press",
+      "title": "auto.co.il road test - Seat Ibiza 1.0 FR facelift: 110 hp, 7-speed dual clutch, facelift on Israeli roads from end of 2021",
+      "url": "https://www.auto.co.il/articles/test-drives/road-tests/135092/",
+      "access": "opened",
+      "date": "2022-04-27"
+    },
+    {
+      "id": "s18",
+      "type": "parts shop",
+      "title": "otopoint.co.il - Seat Ibiza service kit (1000 cc, 2013-2018)",
+      "url": "https://www.otopoint.co.il/items/1924797-%D7%A7%D7%99%D7%98-%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A1%D7%99%D7%90%D7%98-%D7%90%D7%99%D7%91%D7%99%D7%96%D7%94-",
+      "access": "opened",
+      "date": ""
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 4.3,
+          "unit": "ליטר",
+          "spec": "Oil standard for fixed intervals not confirmed by a Seat source (a third-party site says VW 502 00; 4.0 L with filter). 4.3 L is the factory fill.",
+          "priceMin": 199,
+          "priceMax": 199,
+          "priceBasis": "per 5 L pack of 0W-20 (VW 508.00), shown sold out; may not be the right oil for fixed intervals",
+          "priceSource": "s10",
+          "totalMin": 199,
+          "totalMax": 199
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Original VW filter for EA211 TSI engines; the shop pages name the engine family, and Seat Ibiza 1.0 TSI only in page keywords (no year list). Part numbers as shown on the shop pages: 04E115561T (49) and 04E115561AC (69).",
+          "priceMin": 49,
+          "priceMax": 69,
+          "priceBasis": "unit not stated; pages name the engine family, not the Ibiza",
+          "priceSource": "s7, s8",
+          "totalMin": 49,
+          "totalMax": 69
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "notes": "KJ-specific confirmation: s1 (official Ibiza KJ manual, QI4 = 15,000 km or 1 year; QI1/QI2/QI3 = 5,000/7,500/10,000 km or 1 year; Israeli sources s2 and s3 give 15,000 km (s3 also 'every year') but both describe the 4th generation, so they are not counted in sourcesCount.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 248,
+        "partsMax": 268,
+        "independentMin": 488,
+        "independentMax": 708,
+        "authorizedMin": 608,
+        "authorizedMax": 928
+      },
+      "costMin": 488,
+      "costMax": 928,
+      "costNote": "Full visit: parts + labour."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן (אבק ואבקנים)",
+      "intervalKm": 60000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "VW-group cabin filter (shop code 8083E); the page lists 'Seat Ibiza 1.0 from 2016' among fitments but does not name the 2017+ KJ body explicitly - fitment to the KJ is NOT confirmed. Shown as out of stock.",
+          "priceMin": 50,
+          "priceMax": 50,
+          "priceBasis": "per unit; listed for 'Ibiza 1.0, 2016', not the 2017+ body; shown out of stock",
+          "priceSource": "s12",
+          "totalMin": 50,
+          "totalMax": 50
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.4,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s4",
+        "s2",
+        "s5"
+      ],
+      "notes": "60,000 km / 24 months. FROM THE SISTER MODEL: this figure is from a third-party schedule for the Seat Arona 1.0 TSI, not the Ibiza. Israeli practice is shorter: the importer's 2016 table (previous generation) replaced it every 30,000 km, and a garage says every 2 years or 30,000 km.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 50,
+        "partsMax": 50,
+        "independentMin": 140,
+        "independentMax": 210,
+        "authorizedMin": 185,
+        "authorizedMax": 290
+      },
+      "costMin": 140,
+      "costMax": 290,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר",
+      "intervalKm": 90000,
+      "intervalMonths": 72,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן אוויר",
+        "ניקוי בית המסנן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "No Israeli price found for a filter named for the Ibiza 1.0 TSI 2017+. (Shaked Parts lists a 35 NIS air filter for Ibiza 1.2/1.4 TSI only - different engine, not used.)",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s4",
+        "s2"
+      ],
+      "notes": "90,000 km / 72 months. FROM THE SISTER MODEL: this figure is from a third-party schedule for the Seat Arona 1.0 TSI, not the Ibiza. The importer's 2016 table (previous generation) replaced it every 30,000 km.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 3,
+          "unit": "יחידה",
+          "spec": "Quantity 3 = one per cylinder on the 3-cylinder engine (cylinder count from s15/s16; plug count itself not printed in a source). Original VW plug, part number as shown on the shop page: 04E905602; the page names 1.0 TSI 3-cylinder VAG engines and lists other models, Ibiza only in keywords.",
+          "priceMin": 99,
+          "priceMax": 99,
+          "priceBasis": "unknown",
+          "priceSource": "s9"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s4",
+        "s2",
+        "s3"
+      ],
+      "notes": "60,000 km / 48 months. FROM THE SISTER MODEL: this figure is from a third-party schedule for the Seat Arona 1.0 TSI, not the Ibiza. The importer's 2016 table (previous generation) also replaced plugs at 60,000 km.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": null,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "firstAtMonths": 36,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "Specification and quantity not found; no Israeli price recorded.",
+          "priceMin": 35,
+          "priceMax": 45,
+          "priceBasis": "generic DOT 4, not model-specific: 35 per 1 L bottle (autohitech) to 45 per 500 ml bottle (mkmotors)",
+          "priceSource": "generic",
+          "totalMin": 35,
+          "totalMax": 90,
+          "totalNote": "about 1 L assumed; fill quantity not sourced"
+        }
+      ],
+      "labourHours": {
+        "min": 0.6,
+        "max": 0.6,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s4",
+        "s5"
+      ],
+      "notes": "First after 3 years, then every 2 years. FROM THE SISTER MODEL: this figure is from a third-party schedule for the Seat Arona 1.0 TSI, not the Ibiza. Matches the Volkswagen-group pattern; an Israeli garage says every 2 years or 30,000 km.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 35,
+        "partsMax": 90,
+        "independentMin": 215,
+        "independentMax": 330,
+        "authorizedMin": 305,
+        "authorizedMax": 450
+      },
+      "costMin": 215,
+      "costMax": 450,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "timing-belt",
+      "name": "רצועת תזמון (טיימינג)",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת רצועת תזמון",
+        "החלפת רצועת תזמון, מותחן ומשאבת מים לפי הצורך"
+      ],
+      "parts": [
+        {
+          "name": "סט תזמון",
+          "quantity": 1,
+          "unit": "סט",
+          "spec": "Page title names Ibiza 1.0 TSI from 2015 and Arona 1.0 TSI from 2018. Shop part number as shown: 530059210. Kit contents not listed on the page. 481 = sale price, 644 = regular price; stock status on the page was contradictory.",
+          "priceMin": 481,
+          "priceMax": 644,
+          "priceBasis": "per set",
+          "priceSource": "s11"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s16",
+        "s4",
+        "s17",
+        "s3"
+      ],
+      "notes": "NO OFFICIAL INTERVAL FOUND. The engine has a belt. The sister model's schedule prints no recommended period; Seat Ireland's price sheet says petrol belts every 5 years or 160,000 km (model not named); Israeli garages quoted 5 years or 120,000 km for the previous generation (about 1,600 NIS). The app should show 'ask your garage'.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "dsg-oil",
+      "name": "שמן תיבת הילוכים DSG",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s19"
+      ],
+      "notes": "No scheduled oil change. Gearbox is the 7-speed DQ200 (s15). A Volkswagen Group UK trade-parts article (s19) lists the DQ200 with 'no service interval' (other DSG units there have intervals in miles - not used). The schedule in s4 (Arona 1.0 TSI) lists no transmission-oil change either. sourcesCount = sources confirming that no interval exists; neither is an Ibiza-specific document. Interval left null on purpose.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "coolant",
+      "name": "נוזל קירור",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת מפלס, נזילות וריכוז נוגד קיפאון בכל טיפול"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s4",
+        "s1"
+      ],
+      "notes": "No replacement interval: s4 lists only a check at every service; the owner's manual (s1) covers checking and topping up only.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול 15,000 ק\"מ - שמן מנוע ומסנן שמן (דור 4, מחיר יבואן)",
+      "price": 541,
+      "priceMax": null,
+      "provider": "Champion Motors authorised (importer price, auto.co.il/Engie table); Engie average: not enough data",
+      "date": "2016-09-16",
+      "sourceId": "s2",
+      "note": "Importer price table published 16.09.2016; generation not stated on the page (previous generation by date)"
+    },
+    {
+      "service": "טיפול 30,000 ק\"מ - שמן, מסנן שמן, מסנן אוויר, מסנן מזגן (דור 4, מחיר יבואן)",
+      "price": 917,
+      "priceMax": null,
+      "provider": "Importer price; independent-garage (Engie) average 560 without air filter",
+      "date": "2016-09-16",
+      "sourceId": "s2",
+      "note": "Importer price table published 16.09.2016; generation not stated on the page (previous generation by date)"
+    },
+    {
+      "service": "טיפול 45,000 ק\"מ - שמן מנוע ומסנן שמן (דור 4, מחיר יבואן)",
+      "price": 541,
+      "priceMax": null,
+      "provider": "Importer price; Engie average: not enough data",
+      "date": "2016-09-16",
+      "sourceId": "s2",
+      "note": "Importer price table published 16.09.2016; generation not stated on the page (previous generation by date)"
+    },
+    {
+      "service": "טיפול 60,000 ק\"מ - שמן, מסנן שמן, מסנן אוויר, מסנן מזגן, מצתים (דור 4, מחיר יבואן)",
+      "price": 1732,
+      "priceMax": null,
+      "provider": "Importer price; independent-garage (Engie) average 863",
+      "date": "2016-09-16",
+      "sourceId": "s2",
+      "note": "Importer price table published 16.09.2016; generation not stated on the page (previous generation by date)"
+    },
+    {
+      "service": "טיפול 75,000 ק\"מ - שמן מנוע ומסנן שמן (דור 4, מחיר יבואן)",
+      "price": 541,
+      "priceMax": null,
+      "provider": "Importer price; Engie average: not enough data",
+      "date": "2016-09-16",
+      "sourceId": "s2",
+      "note": "Importer price table published 16.09.2016; generation not stated on the page (previous generation by date)"
+    },
+    {
+      "service": "טיפול 90,000 ק\"מ - שמן, מסנן שמן, מסנן אוויר, מסנן מזגן (דור 4, מחיר יבואן)",
+      "price": 917,
+      "priceMax": null,
+      "provider": "Importer price; independent-garage (Engie) average 560 without air filter",
+      "date": "2016-09-16",
+      "sourceId": "s2",
+      "note": "Importer price table published 16.09.2016; generation not stated on the page (previous generation by date)"
+    },
+    {
+      "service": "טיפול קטן עד טיפול גדול כולל מצתים (דור 4, כולל מע\"מ ועבודה)",
+      "price": 550,
+      "priceMax": 1300,
+      "provider": "Guy Motors (independent garage quoted by auto.co.il)",
+      "date": "2022-12-05",
+      "sourceId": "s3"
+    },
+    {
+      "service": "החלפת רצועת תזמון (דור 4, הערכת מוסך)",
+      "price": 1600,
+      "priceMax": null,
+      "provider": "Guy Motors (independent garage quoted by auto.co.il)",
+      "date": "2022-12-05",
+      "sourceId": "s3"
+    },
+    {
+      "service": "טיפול תקופתי - שמן מנוע ומסנן שמן מקורי, כולל עבודה ומע\"מ (שנתון לא צוין)",
+      "price": 700,
+      "priceMax": null,
+      "provider": "A.D. Raanana garage; air filter, cabin filter, brake fluid and plugs are extra",
+      "date": "2026",
+      "sourceId": "s5"
+    },
+    {
+      "service": "טיפול קטן לדגמי 2021 ומעלה, כולל מע\"מ",
+      "price": 600,
+      "priceMax": null,
+      "provider": "A.D. Raanana garage",
+      "date": "2026",
+      "sourceId": "s5"
+    },
+    {
+      "service": "טיפול שנתי - שמן, מסנן שמן (MANN/BOSCH), מסנן אוויר (שנתון ומנוע לא צוינו)",
+      "price": 499,
+      "priceMax": null,
+      "provider": "M.K. Motors, Holon",
+      "date": "2026-12-02 (page as opened)",
+      "sourceId": "s6"
+    },
+    {
+      "service": "ערכת טיפול סיאט (חלקים בלבד): שמן סינתטי 4 ליטר, מסנן שמן VAG מקורי, מסנן אוויר, מסנן מזגן - כללי לסיאט, לא לפי דגם",
+      "price": 265,
+      "priceMax": null,
+      "provider": "M.K. Motors, Holon (parts kit)",
+      "date": "2026-12-02 (page as opened)",
+      "sourceId": "s13"
+    },
+    {
+      "service": "ערכת טיפול איביזה 1000 סמ\"ק 2013-2018 (חלקים בלבד): שמן Castrol 5W-30 4 ליטר, מסנן שמן MANN, מסנן אוויר",
+      "price": 244,
+      "priceMax": null,
+      "provider": "otopoint.co.il (parts kit; year range in title spans both generations)",
+      "date": "2026-12-02 (page as opened)",
+      "sourceId": "s18"
+    }
+  ],
+  "missing": [
+    "Seat's Maintenance Programme for this Ibiza (every item interval)",
+    "Israeli statement of the interval for the 2017+ car",
+    "Timing belt and auxiliary belt intervals",
+    "Oil refill quantity and oil standard for fixed intervals",
+    "Air filter and brake fluid prices; part listings naming the 2017+ Ibiza",
+    "Importer prices for this generation"
+  ],
+  "status": "DRAFT - weak: oil interval from the Ibiza manual; all other item intervals come from the sister model (Arona) with the same engine; Israeli evidence is for the previous generation",
+  "checkedAgainstSources": "2026-12-02"
+}

@@ -1,0 +1,645 @@
+{
+  "make": "Yamaha",
+  "model": "XMAX 300",
+  "vehicleType": "MOTORCYCLE",
+  "yearFrom": 2017,
+  "yearTo": 2026,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 292,
+    "engineCode": "",
+    "transmission": "CVT",
+    "note": "Single-cylinder liquid-cooled 292 cc, model code CZD300-A in the manuals. Same mechanical base before and after the 2023 facelift (Israeli press, s7). The 2023 European manual (s2) is a shared CZD250-A / CZD300-A book, so the 250 and 300 share one chart. Also sold in Israel: XMAX 125 and XMAX 400 (not covered). XMAX 125: the only 125 manual opened (s10) is the OLD generation YP125RA, 2016 print, and its chart is different: columns at 1,000 / 6,000 / 12,000 / 18,000 / 24,000 km, engine oil every 3,000 km, V-belt every 18,000 km, valve clearance at every 6,000 km step, spark plug replaced at 12,000 and 24,000 km, coolant every 3 years. The chart of the current-generation XMAX 125 (2018 onward) was NOT opened, so do not reuse the 300 figures for the 125."
+  },
+  "israelInterval": {
+    "firstAtKm": 1000,
+    "km": 5000,
+    "months": null,
+    "source": "s5",
+    "note": "Israeli press 2017: oil change every 5,000 km and a larger service every 10,000 km (s5); an Israeli price table from the same year lists services at 1,000 / 5,000 / 10,000 / 15,000 / 20,000 km (s6). This matches the manual: oil on the 5,000 km indicator, chart columns at 1,000 / 10,000 / 20,000 / 30,000 / 40,000 km, repeating from 10,000 km after 50,000 km (s1, s2). The manual gives no month interval, only an 'annual check' column that is skipped if a distance-based service was done that year. No importer (Metro Motor) page stating the interval was found. The Israeli 2017 steps (1,000 / 5,000 / 10,000 / 15,000 / 20,000 km) match the chart layout of the Thai-hosted edition of the manual, not the European one; which chart Israeli garages follow is not confirmed."
+  },
+  "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
+  "collectedAt": "2026-12-02",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "official manual",
+      "title": "Yamaha XMAX 300 CZD300-AN owner's manual, B5X-F8199-21, 1st edition April 2021 (Indonesia-built, hosted by an Australian dealer)",
+      "url": "https://www.yamahacity.com.au/pub/4a02c700/editor-uploaded-file/B5X-F8199-21%20(1).pdf",
+      "access": "opened",
+      "date": "2021-04"
+    },
+    {
+      "id": "s2",
+      "type": "official manual",
+      "title": "Yamaha Europe owner's manual XMAX 250 / XMAX 300 (CZD250-A, CZD300-A), BMK-F8199-F0, French, 1st edition January 2023 (facelift)",
+      "url": "https://cdn2.yamaha-motor.eu/prod/owner-manuals/Scooters/BMK-F8199-F0.pdf",
+      "access": "opened",
+      "date": "2023-01"
+    },
+    {
+      "id": "s3",
+      "type": "official manual",
+      "title": "Yamaha X-MAX 300 owner's manual (2017-generation), page on oil-change and V-belt tripmeters, ManualsLib mirror",
+      "url": "https://manualslib.com/manual/1284367/Yamaha-X-Max-300.html?page=33",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s4",
+      "type": "official manual",
+      "title": "Yamaha CZD300-A owner's manual B74-F8199-EW, 1st edition July 2017 (only table of contents readable; chart not extracted)",
+      "url": "https://manualmachine.com/yamaha/czd300a/19936658-owners-manual",
+      "access": "opened",
+      "date": "2017-07"
+    },
+    {
+      "id": "s5",
+      "type": "press",
+      "title": "Walla Cars: first ride, Yamaha XMAX 300 (price 35,000 NIS; oil every 5,000 km, large service every 10,000 km)",
+      "url": "https://cars.walla.co.il/item/3092168",
+      "access": "opened",
+      "date": "2017-09-03"
+    },
+    {
+      "id": "s6",
+      "type": "press",
+      "title": "Moto Magazine: Yamaha XMAX 300 long-term test, with service price table",
+      "url": "https://motomagazine.co.il/road-tests/%D7%99%D7%9E%D7%90%D7%94%D7%94-%D7%90%D7%99%D7%A7%D7%A1-%D7%9E%D7%A7%D7%A1-300-%D7%91%D7%9E%D7%91%D7%97%D7%9F-%D7%90%D7%A8%D7%95%D7%9A-%D7%98%D7%95%D7%95%D7%97-%D7%93%D7%99%D7%95%D7%95%D7%97/",
+      "access": "opened",
+      "date": "2017-11-17"
+    },
+    {
+      "id": "s7",
+      "type": "press",
+      "title": "Walla Cars: updated XMAX 300 launched in Israel by Metro Motor (40,000 / 42,000 NIS, engine unchanged)",
+      "url": "https://cars.walla.co.il/item/3584500",
+      "access": "opened",
+      "date": "2023-06-07"
+    },
+    {
+      "id": "s8",
+      "type": "parts shop",
+      "title": "Totalos: XMAX 300 parts collection (oil filter, belt, brake pads, service kit, Motul oil)",
+      "url": "https://www.totalos.com/collections/xmax-300",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s9",
+      "type": "parts shop",
+      "title": "4BIKES: replacement variator belt XMAX 300 2021-2026",
+      "url": "https://4bikes.co.il/product/xmax-300-vbelt/",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s10",
+      "type": "official manual",
+      "title": "Yamaha XMAX 125 (YP125RA) owner's manual 2DM-F8199-E3, printed 2016.06, ManualsLib mirror (old generation, used only for the 125 note)",
+      "url": "https://www.manualslib.com/manual/3132166/Yamaha-Xmax.html",
+      "access": "opened",
+      "date": "2016-06"
+    },
+    {
+      "id": "s11",
+      "type": "parts shop",
+      "title": "PartsX: aftermarket large-service kit XMAX / Tricity 300, 2017-2022",
+      "url": "https://partsx.co.il/shop/care-kit/scooter-care-kit/xmax300-2/",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s12",
+      "type": "parts shop",
+      "title": "Totalos: XMAX 300 original large-service kit, 2017-2023",
+      "url": "https://www.totalos.com/products/d7-a7-d7-99-d7-98-d7-98-d7-99-d7-a4-d7-95-d7-9c-d7-92-d7-93-d7-95-d7-9c-d7-9e-d7-a7-d7-95-d7-a8-d7-99-x-max-300",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s13",
+      "type": "parts shop",
+      "title": "Totalos: XMAX 300 variator roller set",
+      "url": "https://www.totalos.com/products/d7-a1-d7-98-d7-9e-d7-a9-d7-a7-d7-95-d7-9c-d7-aa-d7-95-d7-a8-d7-99-d7-90-d7-98-d7-95-d7-a8-x-max-300",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s14",
+      "type": "parts shop",
+      "title": "Zor: XMAX 300 service parts kit",
+      "url": "https://zor.co.il/product/xmax-300-4/",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s15",
+      "type": "press",
+      "title": "Maariv (sponsored content): XMAX 300 best-selling scooter in Israel in 2025, 292 cc, 3-year warranty",
+      "url": "https://www.maariv.co.il/economy/consumerism/article-1284016",
+      "access": "opened",
+      "date": "2026-02-12"
+    },
+    {
+      "id": "s16",
+      "type": "official manual (edition hosted by Yamaha Thailand, July 2017)",
+      "title": "Yamaha XMAX 300 CZD300-A owner's manual B74-F8199-EW",
+      "url": "https://www.yamaha-motor.co.th/docs/owner-manual/commuter/en/xmax-en.pdf",
+      "access": "opened by checker",
+      "date": "2017-07"
+    },
+    {
+      "id": "s17",
+      "type": "official manual (European edition, Oct 2016)",
+      "title": "Yamaha XMAX 300 CZD300-A owner's manual B74-F8199-E0",
+      "url": "https://www.bike-parts-yam.com/thumbs/y/pdf/pb74f8199e0e.pdf",
+      "access": "opened by checker",
+      "date": "2016-10"
+    },
+    {
+      "id": "s18",
+      "type": "official importer parts price list",
+      "title": "Metro Motor (importer) - parts price lookup, prices incl. VAT, updated 30/11/2026",
+      "url": "https://www.metro.co.il/parts",
+      "access": "opened",
+      "date": "2026-11-30"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע",
+      "intervalKm": 5000,
+      "intervalMonths": null,
+      "firstAtKm": 1000,
+      "actions": [
+        "החלפת שמן מנוע",
+        "איפוס מונה החלפת שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע 10W-40",
+          "quantity": 1.5,
+          "unit": "ליטר",
+          "spec": "SAE 10W-40 or 0W-30, API SG or higher, JASO MA or MB. Manual quantity 1.50 L at oil change, 1.60 L with oil filter removal. Price is a generic Motul 10W-40 listing shown in the shop's XMAX 300 collection, not model-specific; the same shop lists a 4 L pack at 280 NIS.",
+          "priceMin": 70,
+          "priceMax": 70,
+          "priceBasis": "per 1 L pack",
+          "priceSource": "s8"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 5,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s5",
+        "s6"
+      ],
+      "notes": "Manual: change at the initial service and whenever the oil-change indicator comes on, every 5,000 km (s1, s2). The instrument text says the indicator first comes on at 1,000 km, then at 4,000 km, then every 5,000 km (s2, s3); read with the tripmeter reset at the first service this lands on 5,000 km odometer, which agrees with the Israeli price table steps 5,000 / 10,000 / 15,000 (s6), but that reading is mine, not printed. s5 confirms 5,000 km (km only). No month interval is printed.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "oil-filter",
+      "name": "החלפת מסנן שמן",
+      "intervalKm": 20000,
+      "intervalMonths": null,
+      "firstAtKm": 1000,
+      "actions": [
+        "החלפת מסנן שמן מנוע"
+      ],
+      "parts": [
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Listed as original, for XMAX 300; years not stated; shown sold out. An aftermarket filter is listed in the same shop without a visible price.",
+          "priceMin": null,
+          "priceMax": 65,
+          "priceBasis": "per unit",
+          "priceSource": "s8"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s17",
+        "s1",
+        "s2"
+      ],
+      "notes": "Read from the manual's chart with column positions (2026-12-02). Replace at 1,000 km, then every 20,000 km (European edition chart).",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "gear-oil",
+      "name": "החלפת שמן גיר (תמסורת סופית)",
+      "intervalKm": 20000,
+      "intervalMonths": null,
+      "firstAtKm": 1000,
+      "actions": [
+        "בדיקת נזילות",
+        "החלפת שמן תמסורת סופית"
+      ],
+      "parts": [
+        {
+          "name": "שמן תמסורת סופית",
+          "quantity": 0.2,
+          "unit": "ליטר",
+          "spec": "0.20 L. s1 (2021): motor oil SAE 10W-30 type SE or higher, or gear oil SAE 85W GL-3. s2 (2023): motor oil SAE 10W-40 type SG or higher.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s17",
+        "s1",
+        "s2"
+      ],
+      "notes": "Read from the manual's chart with column positions (2026-12-02). Change at 1,000 km, then every 20,000 km; check for leaks at every 10,000 km step (European edition chart). The Thai-hosted edition says every 10,000 km.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר",
+      "intervalKm": 20000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן אוויר ראשי",
+        "החלפת מסנן אוויר משני",
+        "ניקוי קדם-מסנן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Oil-coated paper element, must not be blown with compressed air. Original and aftermarket are listed by the shop in s8 without a visible price.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        },
+        {
+          "name": "מסנן אוויר משני",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s17",
+        "s16"
+      ],
+      "notes": "Read from the manual's chart with column positions (2026-12-02). Replace the air filter element and the sub element every 20,000 km; clean the pre-filter every 20,000 km (European edition chart and Thai-hosted edition text).",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "vbelt-case-air-filter",
+      "name": "מסנן אוויר לבית הרצועה (וריאטור)",
+      "intervalKm": 10000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "ניקוי מסנן בית הרצועה",
+        "החלפה לפי הצורך"
+      ],
+      "parts": [
+        {
+          "name": "מסנן בית רצועה",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Replace only if necessary.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s17",
+        "s1",
+        "s2"
+      ],
+      "notes": "Read from the manual's chart with column positions (2026-12-02). V-belt case air filter: clean every 10,000 km and at the annual check, replace if necessary.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "spark-plug",
+      "name": "החלפת מצת",
+      "intervalKm": 20000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקה, ניקוי וכיוון מרווח",
+        "החלפת מצת"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "NGK LMAR8A-9, gap 0.8-0.9 mm (s1, s2). One plug (single cylinder).",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s17",
+        "s1",
+        "s2"
+      ],
+      "notes": "Read from the manual's chart with column positions (2026-12-02). Check, clean and gap at 10,000 and 30,000 km; replace every 20,000 km. NGK LMAR8A-9.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "valve-clearance",
+      "name": "בדיקת וכיוון מרווח שסתומים",
+      "intervalKm": 20000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקה וכיוון מרווח שסתומים (מנוע קר)"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "notes": "Printed as a text interval, every 20,000 km, in both the 2021 and the 2023 manual. Dealer job. Km only, no months.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "v-belt",
+      "name": "החלפת רצועת וריאטור",
+      "intervalKm": 20000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת רצועת הנעה",
+        "איפוס מונה רצועה",
+        "בדיקת משקולות ומצמד"
+      ],
+      "parts": [
+        {
+          "name": "רצועת וריאטור",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Low: replacement belt listed for XMAX 300 2021-2026, sale price (regular 200), s9. High: belt listed as original for XMAX 300, years not stated, shown sold out, s8.",
+          "priceMin": 135,
+          "priceMax": 450,
+          "priceBasis": "per unit",
+          "priceSource": "s9, s8"
+        },
+        {
+          "name": "סט משקולות וריאטור",
+          "quantity": 1,
+          "unit": "סט",
+          "spec": "Listed for XMAX 300; brand, piece count and years not stated; shown sold out. The manual chart does not list rollers as a scheduled replacement; included because Israeli service kits bundle them.",
+          "priceMin": 239,
+          "priceMax": 239,
+          "priceBasis": "per set",
+          "priceSource": "s13"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 3,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "notes": "Manual: replace when the V-belt indicator comes on, every 20,000 km (s1, s2); the 2017-generation instrument page gives the same 20,000 km indicator (s3). Parts kits in Israel: aftermarket large-service kit 891 NIS for 2017-2022 with belt, rollers and sliders, air filter, variator filter, oil filter, spark plug (s11); original large-service kit 1,100 NIS for 2017-2023 with oil, oil filter, air filter, spark plug, brake pads 'and more', belt not confirmed, sold out (s12); kit with belt, rollers, sliders, air filter, oil filter, spark plug 1,039 NIS, years not stated (s14). These are parts-only prices, not service prices.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור",
+      "intervalKm": null,
+      "intervalMonths": 36,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת מפלס ונזילות בכל טיפול",
+        "החלפת נוזל קירור"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": 1.28,
+          "unit": "ליטר",
+          "spec": "System capacities from the manual: radiator including all routes 1.10 L, reservoir to max mark 0.18 L (quantity field is those two printed figures together).",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "notes": "Printed as 'every 3 years' in both manuals; no km interval.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": null,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים DOT 4",
+          "quantity": null,
+          "unit": "",
+          "spec": "DOT 4; quantity not printed.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "notes": "Printed as 'every 2 years' in both manuals; no km interval. Brake hoses: replace every 4 years.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "brake-pads",
+      "name": "בדיקת רפידות בלם",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת פעולת בלמים, מפלס נוזל ונזילות",
+        "החלפת רפידות לפי הצורך"
+      ],
+      "parts": [
+        {
+          "name": "רפידות בלם קדמי",
+          "quantity": 1,
+          "unit": "סט",
+          "spec": "Listed for XMAX 300; brand and years not stated; sold out.",
+          "priceMin": 80,
+          "priceMax": 80,
+          "priceBasis": "unknown",
+          "priceSource": "s8"
+        },
+        {
+          "name": "רפידות בלם אחורי",
+          "quantity": 1,
+          "unit": "סט",
+          "spec": "Two listings for XMAX 300 (80 and 90 NIS; the 90 one appears to be EBC); years not stated; sold out.",
+          "priceMin": 80,
+          "priceMax": 90,
+          "priceBasis": "unknown",
+          "priceSource": "s8"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "notes": "Inspection item in the chart, pads replaced on wear; no fixed replacement interval is printed.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול 1,000 ק\"מ (הרצה): שמן, מסנן שמן, בדיקות",
+      "price": 546,
+      "priceMax": null,
+      "provider": "Price table in Moto Magazine long-term test (2017 model); the 1,000 km service was done at an authorized Yamaha garage in Tel Aviv. Includes VAT, labour and parts.",
+      "date": "2017-11-17",
+      "sourceId": "s6",
+      "note": "Oil, new oil filter, bolt check and tyre pressure, at an authorized Yamaha garage in Tel Aviv"
+    },
+    {
+      "service": "טיפול 5,000 ק\"מ",
+      "price": 285,
+      "priceMax": null,
+      "provider": "Same table; contents of this step not described in the article.",
+      "date": "2017-11-17",
+      "sourceId": "s6"
+    },
+    {
+      "service": "טיפול 10,000 ק\"מ",
+      "price": 643,
+      "priceMax": null,
+      "provider": "Same table; contents not described.",
+      "date": "2017-11-17",
+      "sourceId": "s6"
+    },
+    {
+      "service": "טיפול 15,000 ק\"מ",
+      "price": 285,
+      "priceMax": null,
+      "provider": "Same table; contents not described.",
+      "date": "2017-11-17",
+      "sourceId": "s6"
+    },
+    {
+      "service": "טיפול 20,000 ק\"מ",
+      "price": 2340,
+      "priceMax": null,
+      "provider": "Same table; contents not described (the manual puts the V-belt and valve clearance at 20,000 km).",
+      "date": "2017-11-17",
+      "sourceId": "s6"
+    }
+  ],
+  "missing": [
+    "Importer (Metro Motor) page or price list stating the Israeli service interval and current service prices; the only Israeli service prices found are from 2017.",
+    "Current Israeli small / large service prices specific to the XMAX 300 (midrag.co.il pages did not open).",
+    "Israeli prices for: air filter, sub air filter, V-belt case filter, spark plug (NGK LMAR8A-9), gear oil, coolant, brake fluid.",
+    "Manual for the 2025 update of the XMAX 300 was not opened.",
+    "labourHours: no source states labour time."
+  ],
+  "status": "DRAFT - good: full schedule read from the official manual's chart (European edition); Israeli steps and prices from 2017 press",
+  "checkedAgainstSources": "2026-12-02",
+  "importerPartPrices": [
+    {
+      "part": "רצועת הנעה (מקורית) X-MAX 300 17-23",
+      "partNumber": "B5X-E7641-00",
+      "price": 3395.1,
+      "priceWithoutVat": 2877.2,
+      "original": true,
+      "sourceId": "s18",
+      "note": "As shown by the importer's lookup. Far above shop prices for this belt (135-450 NIS); may be an assembly or a listing error. Confirm before use."
+    },
+    {
+      "part": "מצת NGK LMAR8A-9 (לא מקורי)",
+      "partNumber": "LMAR8A-9",
+      "price": 74.34,
+      "priceWithoutVat": 63.0,
+      "original": false,
+      "sourceId": "s18",
+      "note": "Shown as not in stock"
+    }
+  ],
+  "bodyType": "SCOOTER"
+}

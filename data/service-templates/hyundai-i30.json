@@ -1,0 +1,567 @@
+{
+  "make": "Hyundai",
+  "model": "i30",
+  "vehicleType": "CAR",
+  "yearFrom": 2007,
+  "yearTo": 2012,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 1591,
+    "engineCode": "",
+    "transmission": "automatic",
+    "note": "1st generation (FD), 1.6 petrol with 4-speed automatic, hatchback and i30CW estate. Chosen by Israeli deliveries on carzone.co.il: 2008 6,520; 2009 8,526; 2010 11,915; 2011 8,901; 2012 4,484 (about 40,000, almost all 1.6; 2012 may include some early 2nd-gen cars). 2nd gen (GD) 1.6 135 hp: 2013 8,018; 2014 5,094; 2015 2,152; 2016 2,106 (about 17,400). 3rd gen (PD) 1.4 turbo: 444 in 2018, 410 in 2019. The FD sold roughly twice the GD, but these cars are now 14-19 years old, so which generation is most numerous on the road today was NOT verified (no fleet data found). Power of the 1.6 is printed differently by source (120, 122 or 126 hp). 1,591 cc is from carzone. Timing: chain on the 1.6 (auto.co.il used-car review and carzone); only the 2.0 petrol has a timing belt in the manual. Also sold in Israel in small numbers: 2.0 petrol, 1.6 diesel, 1.4 manual (from 2011)."
+  },
+  "israelInterval": {
+    "firstAtKm": null,
+    "km": 20000,
+    "months": 12,
+    "source": "s2",
+    "note": "Every 20,000 km or once a year: an Israeli press article (28.02.2013) on the used first-generation i30 quotes the importer's prices at 20/40/60/80/100 thousand km (666 / 1,146 / 789 / 1,146 / 919 NIS before VAT). The official Europe-market manual uses the same columns; a non-Europe edition uses 15,000 km steps. No model years are named in the article."
+  },
+  "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
+  "collectedAt": "2026-12-02",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "official manual",
+      "title": "Hyundai i30 (FD) wagon owner's manual 2007-2012, Finnish, hyundai.fi - chapter 7 maintenance schedule, chapter 9 capacities",
+      "url": "https://www.hyundai.fi/wp-content/uploads/i30_wagon_kacc88sikirja_2007-2012.pdf",
+      "access": "opened",
+      "date": "2007-2012"
+    },
+    {
+      "id": "s2",
+      "type": "press",
+      "title": "Walla Cars - used Hyundai i30 (1st gen) review with importer (Colmobil) service prices",
+      "url": "https://cars.walla.co.il/item/2620609",
+      "access": "opened",
+      "date": "2013-02-28"
+    },
+    {
+      "id": "s3",
+      "type": "press",
+      "title": "auto.co.il - used car: Hyundai i30 (2007-2013)",
+      "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/113888/",
+      "access": "opened",
+      "date": "2013-06-18"
+    },
+    {
+      "id": "s4",
+      "type": "market average",
+      "title": "carzone.co.il - Hyundai i30 deliveries by version, pages 2008-2019",
+      "url": "https://www.carzone.co.il/Hyundai/i30/2010/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s5",
+      "type": "garage price list",
+      "title": "eyalm.co.il - Hyundai i30 service (20,000 km / year, price ranges)",
+      "url": "https://eyalm.co.il/%D7%9E%D7%92%D7%96%D7%99%D7%9F-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%9E%D7%95%D7%A1%D7%9A/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9C%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i30/",
+      "access": "opened",
+      "date": "2020-11-16 (modified 2023-05-04)"
+    },
+    {
+      "id": "s6",
+      "type": "garage price list",
+      "title": "mkmotors.co.il - annual service for Hyundai i30",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99i30",
+      "access": "opened",
+      "date": "2026 (undated page)"
+    },
+    {
+      "id": "s7",
+      "type": "garage price list",
+      "title": "ad-raanana.co.il - Hyundai i30 CW service",
+      "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i30-cw/",
+      "access": "opened",
+      "date": "2026 (undated page)"
+    },
+    {
+      "id": "s8",
+      "type": "parts shop",
+      "title": "carpartsonline.co.il - parts for Hyundai i30 1600 2010 (generic catalogue, low confidence)",
+      "url": "https://www.carpartsonline.co.il/%D7%97%D7%9C%D7%A7%D7%99%D7%9D/%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99/i30/1600-2010",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s9",
+      "type": "parts shop",
+      "title": "carpartsonline.co.il - service kit for Hyundai i30 1600 2010",
+      "url": "https://www.carpartsonline.co.il/%D7%97%D7%9C%D7%A7%D7%99%D7%9D/%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99/i30/1600-2010/1893--%D7%A7%D7%99%D7%98-%D7%98%D7%99%D7%A4%D7%95%D7%9C",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s10",
+      "type": "market average",
+      "title": "carzone.co.il - Hyundai i30 2008 (review notes: timing chain, valve adjustment)",
+      "url": "https://www.carzone.co.il/Hyundai/i30/2008",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s11",
+      "type": "official manual",
+      "title": "Hyundai i30 (GD) owner's manual 2012-2015, Finnish, hyundai.fi - used only for the notes on the 2nd generation",
+      "url": "https://www.hyundai.fi/wp-content/uploads/i30_kacc88sikirja_2012-2015.pdf",
+      "access": "opened",
+      "date": "2012-2015"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 20000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 3.3,
+          "unit": "ליטר",
+          "spec": "System capacity with filter for petrol 1.4/1.6 per manual p. 9-4. API SJ/SL or better, ILSAC GF-3 or better; manual recommends 5W-20 or 5W-30. No Israeli oil price page naming this model was found.",
+          "priceMin": 129,
+          "priceMax": 242,
+          "priceSource": "generic",
+          "priceBasis": "generic 5W-30 at Israeli shops: 129 per 4 L pack to 242 per 5 L pack; not model-specific",
+          "totalMin": 129,
+          "totalMax": 242,
+          "totalNote": "one pack covers the 3.3 L fill"
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "carpartsonline catalogue page for i30 1600 2010: 'replacement' 50, MANN 65, original 70 and 78, Knecht 85. Generic catalogue, low confidence. The 38 NIS diesel insert on the same page was excluded.",
+          "priceMin": 50,
+          "priceMax": 85,
+          "priceSource": "s8",
+          "priceBasis": "unit not stated; generic catalogue page for i30 1600 2010",
+          "totalMin": 50,
+          "totalMax": 85
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "notes": "s1 (official FD manual, Europe): replace at every 20,000 km / 12 month column; severe use 7,500 km / 6 months. s2 (Walla quoting importer): service every 20,000 km or once a year (does not list what each service contains). s5 (garage) also says 20,000 km / 1 year but names no model years, so not counted. s6 says 15,000 km / 1 year without model years (conflict, not counted).",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 179,
+        "partsMax": 327,
+        "independentMin": 419,
+        "independentMax": 767,
+        "authorizedMin": 539,
+        "authorizedMax": 987
+      },
+      "costMin": 419,
+      "costMax": 987,
+      "costNote": "Full visit: parts + labour."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן (מסנן אבקנים)",
+      "intervalKm": 20000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "carpartsonline page for i30 1600 2010: AMC 55, 'replacement' 60, unbranded 84, original 270. Generic catalogue, low confidence.",
+          "priceMin": 55,
+          "priceMax": 270,
+          "priceSource": "s8",
+          "priceBasis": "unit not stated; generic catalogue page",
+          "totalMin": 55,
+          "totalMax": 270
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.4,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: replace at every service (20,000 km / 12 months). An Israeli garage says every 2 years or 30,000 km.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 55,
+        "partsMax": 270,
+        "independentMin": 145,
+        "independentMax": 430,
+        "authorizedMin": 190,
+        "authorizedMax": 510
+      },
+      "costMin": 145,
+      "costMax": 510,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר",
+      "intervalKm": 40000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת מסנן אוויר בכל טיפול",
+        "החלפת מסנן אוויר"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "carpartsonline page for i30 1600 2010: UNI 45, 'replacement' 45, Knecht 65, unbranded 68, MANN 75, original 290. Generic catalogue, low confidence.",
+          "priceMin": 45,
+          "priceMax": 290,
+          "priceSource": "s8",
+          "priceBasis": "unit not stated; generic catalogue page",
+          "totalMin": 45,
+          "totalMax": 290
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: inspect at 20,000 km steps, replace every 40,000 km / 24 months.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 45,
+        "partsMax": 290,
+        "independentMin": 105,
+        "independentMax": 410,
+        "authorizedMin": 135,
+        "authorizedMax": 470
+      },
+      "costMin": 105,
+      "costMax": 470,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 40000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 4,
+          "unit": "יחידה",
+          "spec": "4-cylinder engine (4 plugs; the s9 service kit for i30 1600 2010 also lists 4). carpartsonline listings for i30 1600 2010 run from 26 to 225 NIS (original 160) and the page does not say per plug or per set. Generic catalogue, low confidence.",
+          "priceMin": 26,
+          "priceMax": 225,
+          "priceSource": "s8",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: replace every 40,000 km / 24 months.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "נוזל בלמים/מצמד",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת תכולת מים בנוזל הבלמים",
+        "החלפה אם תכולת המים גבוהה"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": 0.8,
+          "unit": "ליטר",
+          "spec": "DOT 3 or DOT 4; system capacity 0.7-0.8 L per manual p. 9-4. No Israeli price found.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: no scheduled replacement; the water content of the brake and clutch fluid is checked every 40,000 km / 24 months and the fluid is replaced if needed. An Israeli garage says every 2 years or 30,000 km.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "coolant",
+      "name": "נוזל קירור",
+      "intervalKm": 40000,
+      "intervalMonths": 24,
+      "firstAtKm": 100000,
+      "actions": [
+        "בדיקת מערכת הקירור בכל טיפול",
+        "החלפת נוזל קירור"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": 6.0,
+          "unit": "ליטר",
+          "spec": "Ethylene-glycol coolant for aluminium radiators; system capacity 6.0 L for the 1.6 petrol as read from manual p. 9-4 (column layout ambiguous). No Israeli price found.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: first at 100,000 km / 60 months, then every 40,000 km / 24 months (an English edition of the manual says the same). 6.0 L system capacity.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "automatic-transmission-fluid",
+      "name": "שמן תיבת הילוכים אוטומטית",
+      "intervalKm": 60000,
+      "intervalMonths": 36,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת מפלס שמן הגיר",
+        "החלפת שמן גיר"
+      ],
+      "parts": [
+        {
+          "name": "שמן גיר אוטומטי",
+          "quantity": 6.8,
+          "unit": "ליטר",
+          "spec": "ATF SP-III (Diamond / SK); system capacity 6.8 L for the 1.6 petrol per manual p. 9-4. No Israeli price found.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: automatic transmission fluid: inspect at each service, replace every 60,000 km / 36 months. Severe use: 40,000 km.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "drive-belt",
+      "name": "בדיקת רצועות עזר",
+      "intervalKm": 20000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת רצועות עזר"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "Inspection only (I in every column); no scheduled replacement in the manual.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "fuel-filter",
+      "name": "החלפת מסנן דלק",
+      "intervalKm": 120000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן דלק"
+      ],
+      "parts": [
+        {
+          "name": "מסנן דלק",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "No Israeli price found.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: replace at 60,000 and 120,000 km; a footnote says every 120,000 km when the filter is inside the tank, which is the case here.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "timing-chain",
+      "name": "שרשרת תזמון",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "אין החלפה תקופתית - שרשרת תזמון"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s3",
+        "s10"
+      ],
+      "notes": "The 1.6 has a timing chain with no fixed replacement interval (s3: replaced only when needed). s10's review text says the chain tends to wear around 150,000 km - an opinion, not a schedule. The manual lists a timing belt only for the 2.0 petrol (not covered here). Valve clearance: the manual says check/adjust if the valve train is noisy; s10 says adjustment is needed roughly every 100,000 km (no hydraulic lifters) - not a manual interval.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול 20,000 ק\"מ (דור 1, מחיר יבואן, ללא מע\"מ)",
+      "price": 666,
+      "priceMax": null,
+      "provider": "Colmobil (importer) as quoted by Walla; gross, EXCLUDING VAT; contents not listed",
+      "date": "2013-02-28",
+      "sourceId": "s2"
+    },
+    {
+      "service": "טיפול 40,000 ק\"מ (דור 1, מחיר יבואן, ללא מע\"מ)",
+      "price": 1146,
+      "priceMax": null,
+      "provider": "Colmobil (importer) as quoted by Walla; EXCLUDING VAT",
+      "date": "2013-02-28",
+      "sourceId": "s2"
+    },
+    {
+      "service": "טיפול 60,000 ק\"מ (דור 1, מחיר יבואן, ללא מע\"מ)",
+      "price": 789,
+      "priceMax": null,
+      "provider": "Colmobil (importer) as quoted by Walla; EXCLUDING VAT",
+      "date": "2013-02-28",
+      "sourceId": "s2"
+    },
+    {
+      "service": "טיפול 80,000 ק\"מ (דור 1, מחיר יבואן, ללא מע\"מ)",
+      "price": 1146,
+      "priceMax": null,
+      "provider": "Colmobil (importer) as quoted by Walla; EXCLUDING VAT",
+      "date": "2013-02-28",
+      "sourceId": "s2"
+    },
+    {
+      "service": "טיפול 100,000 ק\"מ (דור 1, מחיר יבואן, ללא מע\"מ)",
+      "price": 919,
+      "priceMax": null,
+      "provider": "Colmobil (importer) as quoted by Walla; EXCLUDING VAT",
+      "date": "2013-02-28",
+      "sourceId": "s2"
+    },
+    {
+      "service": "טיפול 20,000 ק\"מ או שנה (i30, שנתון לא צוין)",
+      "price": 600,
+      "priceMax": 800,
+      "provider": "eyalm.co.il - stated as an average range",
+      "date": "2020-11-16 (modified 2023-05-04)",
+      "sourceId": "s5"
+    },
+    {
+      "service": "טיפול 40,000 ק\"מ (i30, שנתון לא צוין)",
+      "price": 1400,
+      "priceMax": 1600,
+      "provider": "eyalm.co.il - stated as an average range",
+      "date": "2020-11-16 (modified 2023-05-04)",
+      "sourceId": "s5"
+    },
+    {
+      "service": "טיפול שנתי i30: שמן, מסנן שמן, מסנן אוויר, בדיקות (שנתון לא צוין)",
+      "price": 499,
+      "priceMax": null,
+      "provider": "mkmotors.co.il (lubrication service only)",
+      "date": "2026 (undated page)",
+      "sourceId": "s6"
+    },
+    {
+      "service": "טיפול תקופתי i30 CW: שמן ומסנן שמן מקורי, כולל עבודה ומע\"מ (שנתון לא צוין)",
+      "price": 650,
+      "priceMax": null,
+      "provider": "ad-raanana.co.il; air filter, cabin filter, brake fluid, spark plugs charged extra",
+      "date": "2026 (undated page)",
+      "sourceId": "s7"
+    },
+    {
+      "service": "קיט טיפול i30 1600 2010 (חלקים בלבד): 4 מצתים, מסנן שמן מקורי, מסנן אוויר, שמן מנוע, רפידות ודיסקים קדמיים HI-Q",
+      "price": 550,
+      "priceMax": null,
+      "provider": "carpartsonline.co.il - parts kit, not a service; oil quantity not stated",
+      "date": "2026-12-02",
+      "sourceId": "s9"
+    }
+  ],
+  "missing": [
+    "Model years the 20,000 km interval applies to (a non-Europe edition of the manual uses 15,000 km steps)",
+    "Valve clearance: inspect at 100,000 km / 60 months per the chart (not a service entry)",
+    "The 2013-2016 model: no Israeli interval or prices found",
+    "Contents of each importer service step",
+    "Part prices on model-specific pages"
+  ],
+  "status": "DRAFT - schedule read from the official manual's chart (Europe-market edition); the 20,000 km interval also matches a 2013 Israeli article quoting the importer; the 2013-2016 model is not covered",
+  "checkedAgainstSources": "2026-12-02"
+}

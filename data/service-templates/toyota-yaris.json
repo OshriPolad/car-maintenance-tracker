@@ -1,0 +1,514 @@
+{
+  "make": "Toyota",
+  "model": "Yaris",
+  "vehicleType": "CAR",
+  "yearFrom": 2011,
+  "yearTo": 2017,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 1329,
+    "engineCode": "1NR-FE",
+    "transmission": "CVT automatic (Multidrive); a manual existed on the Sol trim in small numbers",
+    "note": "3rd generation (XP130), 1.3 petrol 99 hp. Chosen because carzone deliveries show the 3rd generation sold in far higher yearly volumes than the 4th (2013: 4,161; 2014: 3,217; 2015: 4,926; 2016: 4,652; 2017: 5,205 versus 2024: 2,221; 2025: 3,772; 2026: 2,821), and the 1.3 petrol trims were about 71-85% of deliveries in 2013-2016. Other versions NOT covered here: 1.5 hybrid (3rd gen, about 14-22% of deliveries 2013-2017; top single trim in 2017), 1.5 petrol 1,496 cc 112 hp that replaced the 1.3 from the 2017 facelift (2019 line-up is 1.5 petrol and 1.5 hybrid only), and the 4th generation (2020 onward) which is 1.5 hybrid only. Exact first/last Israeli sale year of the 1.3 was not confirmed: 1.3 trims appear in carzone data 2013-2017."
+  },
+  "israelInterval": {
+    "firstAtKm": 15000,
+    "km": 15000,
+    "months": 12,
+    "source": "s1",
+    "note": "15,000 km or 12 months is the importer's general rule for Toyota cars. The importer's 2017 Yaris brochure states it too, but that brochure covers the later 1.5 petrol and hybrid, not the 1.3. The European schedule for this engine agrees. No Israeli source names the 1.3."
+  },
+  "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
+  "collectedAt": "2026-12-02",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "importer",
+      "title": "Toyota Israel - service booking page",
+      "url": "https://www.toyota.co.il/servicebooking",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s2",
+      "type": "importer",
+      "title": "Union Motors Yaris brochure (print code 05.2017), hosted by automag",
+      "url": "https://www.automag.co.il/wp-content/uploads/2017/05/Yaris_May_2017_2.pdf",
+      "access": "opened",
+      "date": "2017-05"
+    },
+    {
+      "id": "s3",
+      "type": "official manual",
+      "title": "Toyota Maintenance Schedule Europe, Yaris (KSP130/NSP130/NSP131/NLP130/NHP130), 15,000 km edition, dated 22/08/2017",
+      "url": "https://www.toyota-tech.eu/MS/PDFS/0987cdaa5d81412da314c963e3b45482.pdf",
+      "access": "opened",
+      "date": "2017-08-22"
+    },
+    {
+      "id": "s4",
+      "type": "importer",
+      "title": "Louwman (Dutch Toyota importer/dealer) maintenance sheet, Yaris Hybrid 3rd gen - HYBRID variant, not the 1.3",
+      "url": "https://www.louwman.nl/uploads/onderhoud/onderhoudsprijzen/Onderhoudsprijzen-Toyota/onderhoud%20Yaris%20Hybrid%202017.pdf",
+      "access": "opened",
+      "date": "2018-01"
+    },
+    {
+      "id": "s5",
+      "type": "press",
+      "title": "repareo.de - Toyota Yaris inspection (P13 from 09/2011), says tables are based on manufacturer data",
+      "url": "https://www.repareo.de/inspektion-toyota-yaris/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s6",
+      "type": "official manual",
+      "title": "Toyota Yaris owner's manual (manualslib), specifications page 480",
+      "url": "https://www.manualslib.com/manual/1721100/Toyota-Yaris.html?page=480",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s7",
+      "type": "press",
+      "title": "carzone.co.il - Toyota Yaris deliveries by version (year pages 2013-2017, 2024-2026)",
+      "url": "https://www.carzone.co.il/Toyota/Yaris/2015/compare/",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s8",
+      "type": "parts shop",
+      "title": "autohitech - original oil filter Toyota Yaris 1.3 2010-2020",
+      "url": "https://autohitech.co.il/catalog.asp?page=newshowprod.asp&prodid=2344789",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s9",
+      "type": "parts shop",
+      "title": "autohitech - original inner oil filter Toyota Yaris 1.3 from 2010",
+      "url": "https://autohitech.co.il/Catalog.asp?Page=NewShowProd.asp&PRodID=2343405",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s10",
+      "type": "parts shop",
+      "title": "carpartsonline - parts for Toyota Yaris 1300 2011 (generic catalogue category, low confidence)",
+      "url": "https://carpartsonline.co.il/%D7%97%D7%9C%D7%A7%D7%99%D7%9D/%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94/%D7%99%D7%90%D7%A8%D7%99%D7%A1/1300-2011",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s11",
+      "type": "parts shop",
+      "title": "shakedparts - cabin filter Toyota Corolla from 08 / Yaris from 10 / Hilux Vigo / Land Cruiser",
+      "url": "https://www.shakedparts.com/p/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%9E%D7%96%D7%92%D7%9F-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%A7%D7%95%D7%A8%D7%95%D7%9C%D7%94-%D7%9E08-%D7%99%D7%90%D7%A8%D7%99%D7%A1-%D7%9E10-%D7%94%D7%99%D7%99%D7%9C%D7%A7%D7%A1-%D7%95%D7%99%D7%92%D7%95-%D7%9E06-%D7%9C%D7%A0%D7%93-%D7%A7%D7%A8%D7%95%D7%96%D7%A8-%D7%9E09",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s12",
+      "type": "parts shop",
+      "title": "otopoint - 0W20 engine oils (first page of 3)",
+      "url": "https://www.otopoint.co.il/98245-%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2/236837",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s13",
+      "type": "parts shop",
+      "title": "autohitech - Toyota original 5W30 SN 4 L",
+      "url": "https://autohitech.co.il/%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2-4-%D7%9C%D7%99%D7%98%D7%A8-5w30-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-sn-%D7%A1%D7%99%D7%A0%D7%98%D7%98%D7%99-%D7%9E%D7%9C%D7%90",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s14",
+      "type": "parts shop",
+      "title": "shakedparts - brake fluid category",
+      "url": "https://www.shakedparts.com/c/%D7%A9%D7%9E%D7%9F-%D7%91%D7%9C%D7%9E%D7%99%D7%9D",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s15",
+      "type": "press",
+      "title": "carwiki.de - Toyota Yaris inspection (all generations, not engine-specific; conflicts with official data, not used for intervals)",
+      "url": "https://carwiki.de/toyota-yaris-inspektion/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s16",
+      "type": "press",
+      "title": "auto-abc.eu - Yaris 2014 1.3 petrol service data (no manufacturer source; its 10,000 km oil interval conflicts with official data, not used for intervals)",
+      "url": "https://www.auto-abc.eu/Toyota-Yaris/v9100-2014/service",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s17",
+      "type": "official manual",
+      "title": "Toyota New Zealand generic petrol service requirements (no model named; fallback only)",
+      "url": "https://www.toyota.co.nz/globalassets/owners/servicing-your-toyota/toyota-petrol-service-requirements.pdf",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s18",
+      "type": "press",
+      "title": "auto.co.il - Toyota Yaris 2016 (Israeli engines and gearboxes)",
+      "url": "https://www.auto.co.il/cars/toyota/yaris/2016/",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s19",
+      "type": "garage price list",
+      "title": "MK Motors Holon - annual service for Toyota Yaris (499)",
+      "url": "https://www.mkmotors.co.il/",
+      "access": "opened by checker",
+      "date": ""
+    },
+    {
+      "id": "s20",
+      "type": "garage price list",
+      "title": "AD Raanana - service for Japanese or Korean cars (650 incl. VAT and labour; Toyota named, Yaris not)",
+      "url": "https://ad-raanana.co.il",
+      "access": "opened by checker",
+      "date": "2026-10-14"
+    },
+    {
+      "id": "s21",
+      "type": "official schedule (New Zealand, generic petrol/hybrid, names the Yaris)",
+      "title": "Toyota New Zealand - service requirements, version 03/2019",
+      "url": "https://www.toyota.co.nz/globalassets/servicing/toyota_servicereq_petrolhybrid_2017.pdf",
+      "access": "opened by checker",
+      "date": "2019-03"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": 15000,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן",
+        "איפוס תזכורת טיפול"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 3.4,
+          "unit": "ליטר",
+          "spec": "Grade not confirmed for this engine from the owner's manual (sources give 0W-20, 5W-20 or 5W-30)",
+          "priceMin": 180,
+          "priceMax": 278,
+          "priceBasis": "per pack: 180 for a 4 L pack of Toyota original 5W-30, up to 278 for a 5 L pack of 0W-20; generic listings",
+          "priceSource": "s13, s12",
+          "totalMin": 180,
+          "totalMax": 278,
+          "totalNote": "one pack covers the 3.4 L fill (quantity from third-party sites, not the manual)"
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Cartridge (insert) type. High: original, page names Yaris 1.3 2010-2020 (two listings on autohitech: 81 and 101). Low: 23 from the carpartsonline generic category for Yaris 1300 2011 (per-item fitment not stated, low confidence; other listings there 50-85).",
+          "priceMin": 50,
+          "priceMax": 101,
+          "priceBasis": "per unit implied; 81 and 101 are originals on pages naming the Yaris 1.3 from 2010; 50 is from a generic catalogue (a 23 listing there was ignored as an outlier)",
+          "priceSource": "s10, s8, s9",
+          "totalMin": 50,
+          "totalMax": 101
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s3",
+        "s5",
+        "s1",
+        "s2"
+      ],
+      "notes": "s1 and s2 (importer) give 15,000 km or 1 year. s3 footnote: replace oil and filter after 12 months or 15,000 km even if the maintenance reminder has not appeared; severe use every 6 months. s5 gives 12 months / 15,000 km. The Dutch hybrid sheet (s4) also runs on 15,000 km steps but is the hybrid variant and is not counted.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 230,
+        "partsMax": 379,
+        "independentMin": 470,
+        "independentMax": 819,
+        "authorizedMin": 590,
+        "authorizedMax": 1039
+      },
+      "costMin": 470,
+      "costMax": 1039,
+      "costNote": "Full visit: parts + labour."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "DOT3 / DOT4 (SAE J1703, J1704 or FMVSS 116) per s3. Quantity not found. Price is a generic Brembo DOT4 500 ml bottle, not model-specific.",
+          "priceMin": 30,
+          "priceMax": 30,
+          "priceBasis": "per 500 ml pack",
+          "priceSource": "s14",
+          "totalMin": 60,
+          "totalMax": 60,
+          "totalNote": "two 500 ml bottles assumed; fill quantity not sourced"
+        }
+      ],
+      "labourHours": {
+        "min": 0.6,
+        "max": 0.6,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s3",
+        "s5"
+      ],
+      "notes": "s3 (official) confirms every 24 months only - no km figure legible. s5 confirms 24 months / 30,000 km. The hybrid sheet s4 also shows 30,000 km / 2 years (hybrid variant, not counted). 24 months confirmed by 2 sources (and Toyota New Zealand: 30,000 km / 2 years); 30,000 km by 1.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 60,
+        "partsMax": 60,
+        "independentMin": 240,
+        "independentMax": 300,
+        "authorizedMin": 330,
+        "authorizedMax": 420
+      },
+      "costMin": 240,
+      "costMax": 420,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן (מסנן אבקנים)",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Low: shakedparts aftermarket filter whose title names Yaris from 2010 (regular 40, sale price 30, shown out of stock). High: 'original' listing in the carpartsonline generic Yaris 1300 2011 category (270; low confidence, other listings there 50-60).",
+          "priceMin": 30,
+          "priceMax": 270,
+          "priceBasis": "per unit; 30 sale / 40 regular on a page naming the Yaris from 2010 (shown out of stock); 270 is an 'original' on a generic catalogue",
+          "priceSource": "s11, s10",
+          "totalMin": 30,
+          "totalMax": 270
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.4,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s5"
+      ],
+      "notes": "Only s5 confirms 24 months / 30,000 km for the petrol P13. The official schedule s3 lists the item but the interval cell was not legible. Hybrid sheet s4 shows 30,000 km / 2 years (hybrid variant, not counted). Needs checking against the service booklet. From one third-party site. The European schedule's text may say every 12 months; its table could not be read cleanly.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 30,
+        "partsMax": 270,
+        "independentMin": 120,
+        "independentMax": 430,
+        "authorizedMin": 165,
+        "authorizedMax": 510
+      },
+      "costMin": 120,
+      "costMax": 510,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן אוויר"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Prices from the carpartsonline generic Yaris 1300 2011 category (per-item fitment not stated, low confidence): replacement 45, MANN 75, Knecht 65, 'original' 290.",
+          "priceMin": 45,
+          "priceMax": 290,
+          "priceBasis": "per unit; generic catalogue page",
+          "priceSource": "s10",
+          "totalMin": 45,
+          "totalMax": 290
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [],
+      "notes": "NO CONFIRMED INTERVAL for the 1.3. Other figures seen: 60,000 km / 4 years (Dutch sheet, hybrid), 45,000 km / 3 years, 40,000 km, 75,000 km / 5 years. The European schedule's normal-use cell was not legible.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת אירידיום",
+          "quantity": null,
+          "unit": "יחידה",
+          "spec": "Owner's manual (s6) lists DENSO SC20HR11 for the 1NR-FE, iridium-tipped only, gap 1.1 mm. Number of plugs not printed in an opened source for the 1.3 (the engine is a four-cylinder as far as I know, unconfirmed). Prices from the carpartsonline generic Yaris 1300 2011 category (low confidence): replacement 74, NGK 120, Denso 125, 'original' 160, Champion 225.",
+          "priceMin": 74,
+          "priceMax": 225,
+          "priceBasis": "unknown",
+          "priceSource": "s10"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s3",
+        "s21"
+      ],
+      "notes": "UNCONFIRMED: the European schedule reads 90,000 km (100,000 allowed) and Toyota New Zealand says 90,000 km / 6 years for iridium plugs, but the column for this engine could not be verified. Left empty; 90,000 km is the best-supported candidate.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור",
+      "intervalKm": 90000,
+      "intervalMonths": null,
+      "firstAtKm": 150000,
+      "actions": [
+        "החלפת נוזל קירור מנוע"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור (Toyota Super Long Life Coolant, ורוד)",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "S-LLC pink per s3. Capacity not found. No Israeli price found.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s3"
+      ],
+      "notes": "s3 prints: first replacement at 150,000 km, then every 90,000 km (km only, no months) for S-LLC pink; the line is legible but its alignment to the 1NR-FE column was not confirmed. The hybrid sheet s4 shows the same 150,000 / 90,000 km for engine coolant (hybrid variant, not counted). s15 states 45,000 km, which conflicts and was not used.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "transmission-fluid",
+      "name": "נוזל תיבת הילוכים רציפה (CVT) - בדיקה",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת נוזל תיבת הילוכים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל CVT (Toyota Genuine CVT Fluid FE)",
+          "quantity": 6.4,
+          "unit": "ליטר",
+          "spec": "6.4 L is the system capacity printed in the owner's manual for the Multidrive (s6), not a service fill quantity. No Israeli price found.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s3",
+        "s6"
+      ],
+      "notes": "No confirmed replacement interval. s3 contains inspection lines for transmission fluid (normal use every 48 months; severe use shorter, with a 72-month replacement), but the rows were scrambled and could not be tied to the Yaris CVT. Left null.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול שנתי לטויוטה יאריס",
+      "price": 499,
+      "priceMax": null,
+      "provider": "MK Motors",
+      "date": "2026-12-02",
+      "sourceId": "s19",
+      "note": "Contents and interval not stated"
+    },
+    {
+      "service": "טיפול לרכב יפני או קוריאני, כולל עבודה ומע\"מ",
+      "price": 650,
+      "priceMax": null,
+      "provider": "AD Raanana",
+      "date": "2026-10-14",
+      "sourceId": "s20",
+      "note": "Toyota named, Yaris not"
+    }
+  ],
+  "missing": [
+    "An Israeli source naming the 1.3 for the service interval",
+    "Air filter interval; spark plug interval (90,000 km likely)",
+    "Oil grade and capacity from the owner's manual",
+    "Gearbox (CVT) fluid interval: schedule text says inspect at 48 months",
+    "Coolant and gearbox fluid prices",
+    "Someone to read the European schedule PDF by eye (engine columns were scrambled in extraction)"
+  ],
+  "status": "DRAFT - weak: no Israeli source names the 1.3; air filter and spark plug intervals unconfirmed",
+  "checkedAgainstSources": "2026-12-02"
+}

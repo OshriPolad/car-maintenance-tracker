@@ -1,0 +1,520 @@
+{
+  "make": "Toyota",
+  "model": "RAV4",
+  "vehicleType": "CAR",
+  "yearFrom": 2019,
+  "yearTo": 2025,
+  "engine": {
+    "fuelType": "HYBRID",
+    "displacementCc": 2487,
+    "engineCode": "A25A-FXS",
+    "transmission": "e-CVT (power-split hybrid transaxle), 2WD or 4x4 with rear electric motor",
+    "note": "5th generation (XA50), on sale in Israel from January 2019 (s4). Chosen because the 2.5 hybrid dominates Israeli deliveries: in 2020 the three top versions were all 2.5 hybrid (about 70% of 5,198 deliveries) while the best-selling 2.0 petrol trim had 8% (s3). Engine code A25A-FXS and model codes AXAH52 (FWD) / AXAH54 (4WD) are shown in the Japan-market owner's manual (s7). Opened sources print the displacement only as '2.5 L'; the exact 2487 cc figure was NOT shown by an opened source and should be verified. Other Israeli versions not covered here: 5th-gen 2.0 petrol CVT (175 hp, Experience/Extreme trims), 2.5 plug-in hybrid 4x4 (from April 2021), and the 4th generation XA40 2013-2018 (2.0 petrol CVT, later 2.5 hybrid with engine 2AR-FXE). A new-generation RAV4 is listed for model year 2026 on Israeli sites, so yearTo is set to 2025. 2,487 cc is printed in the importer's brochure."
+  },
+  "israelInterval": {
+    "km": 15000,
+    "months": 12,
+    "source": "s2"
+  },
+  "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
+  "collectedAt": "2026-12-02",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "importer",
+      "title": "Toyota Israel - service booking page (general interval for Toyota models)",
+      "url": "https://www.toyota.co.il/servicebooking",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s2",
+      "type": "importer",
+      "title": "Toyota Israel (Union Motors) RAV4 Hybrid spec sheet / brochure PDF",
+      "url": "https://union-motors.toyota.co.il/public-pdf/rav4mifrat.pdf",
+      "access": "opened",
+      "date": "circa 2019 (footer date garbled)"
+    },
+    {
+      "id": "s3",
+      "type": "press",
+      "title": "carzone.co.il - Toyota RAV4 2020, deliveries by version",
+      "url": "https://www.carzone.co.il/Toyota/RAV4/2020/",
+      "access": "opened",
+      "date": "2020 model year"
+    },
+    {
+      "id": "s4",
+      "type": "press",
+      "title": "auto.co.il - Toyota RAV4 2021 versions and specs",
+      "url": "https://www.auto.co.il/cars/toyota/rav4/2021/",
+      "access": "opened",
+      "date": "2021 model year"
+    },
+    {
+      "id": "s5",
+      "type": "official manual",
+      "title": "Louwman (Toyota Netherlands importer) - RAV4 from MY2019 maintenance contents and price indication (RAV4 Hybrid 2WD / RAV4 2WD), km",
+      "url": "https://www.louwman.nl/uploads/onderhoud/onderhoudsprijzen/Onderhoudsprijzen-Toyota/onderhoud%20RAV4%202019.pdf",
+      "access": "opened",
+      "date": "2019-02"
+    },
+    {
+      "id": "s6",
+      "type": "press",
+      "title": "maintenanceschedule.com - Toyota RAV4 Hybrid 5th gen (2019-2025), Europe/APAC schedule in km (third-party summary of Toyota warranty & maintenance guides)",
+      "url": "https://maintenanceschedule.com/toyota-rav4-hybrid-5th-gen-2019/",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s7",
+      "type": "official manual",
+      "title": "Toyota Japan online owner's manual - RAV4 HEV (AXAH52/AXAH54, A25A-FXS), service data page",
+      "url": "https://manual.toyota.jp/rav4/2210/hev/ja_JP/contents/vhch08se010401.php",
+      "access": "opened",
+      "date": "2022-10 edition"
+    },
+    {
+      "id": "s8",
+      "type": "official manual",
+      "title": "Toyota New Zealand - generic petrol-hybrid service requirements (RAV4 not named), km",
+      "url": "https://www.toyota.co.nz/globalassets/owners/servicing-your-toyota/toyota-petrol-hybrid-service-requirements.pdf",
+      "access": "opened",
+      "date": "2023-09"
+    },
+    {
+      "id": "s9",
+      "type": "official manual",
+      "title": "Toyota USA - 2022 RAV4 Hybrid Warranty & Maintenance Guide (MILES; used only as a cross-check, not for intervals)",
+      "url": "https://www.toyota.com/content/dam/toyota/brochures/pdf/2022/T-MMS-22RAV4HV.pdf",
+      "access": "opened",
+      "date": "2022"
+    },
+    {
+      "id": "s10",
+      "type": "official manual",
+      "title": "Toyota Europe maintenance schedule - RAV4 4th gen (XA40, incl. 2AR-FXE hybrid), 15,000 km / 9,000 miles. Previous generation; context only",
+      "url": "https://www.toyota-tech.eu/MS/PDFS/8e20b669c21e4dfeab90dfca2c2230e5.pdf",
+      "access": "opened",
+      "date": "2017-08-21"
+    },
+    {
+      "id": "s11",
+      "type": "garage price list",
+      "title": "AD Raanana garage - home page promotion: service for a Japanese or Korean car",
+      "url": "https://www.ad-raanana.co.il",
+      "access": "opened",
+      "date": "2026-10-14"
+    },
+    {
+      "id": "s12",
+      "type": "parts shop",
+      "title": "bestparts.co.il - home page (no RAV4-specific parts listed; original Toyota 5W-30 4 L oil shown)",
+      "url": "https://www.bestparts.co.il",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s13",
+      "type": "garage price list",
+      "title": "AD Raanana - Toyota RAV4 petrol/hybrid service",
+      "url": "https://ad-raanana.co.il/%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%A8%D7%90%D7%91-4-%D7%91%D7%A0%D7%96%D7%99%D7%9F-%D7%94%D7%99%D7%91%D7%A8%D7%99%D7%93%D7%99/",
+      "access": "opened by checker",
+      "date": ""
+    },
+    {
+      "id": "s14",
+      "type": "garage price list / parts shop",
+      "title": "MK Motors Holon - RAV4 annual service, oil filters, spark plug, 0W-16 oil",
+      "url": "https://www.mkmotors.co.il/",
+      "access": "opened by checker",
+      "date": ""
+    },
+    {
+      "id": "s15",
+      "type": "parts shop",
+      "title": "Otopoint - Toyota original 0W-16 (946 ml), hybrid battery filter",
+      "url": "https://www.otopoint.co.il/",
+      "access": "opened by checker",
+      "date": ""
+    },
+    {
+      "id": "s16",
+      "type": "parts shop",
+      "title": "Shaked Parts - Toyota oil and cabin filters",
+      "url": "https://www.shakedparts.com/",
+      "access": "opened by checker",
+      "date": ""
+    },
+    {
+      "id": "s17",
+      "type": "parts shop",
+      "title": "Uri Gal - Toyota original filters",
+      "url": "https://www.urigal.co.il/category/toyota-%D7%9E%D7%A7%D7%95%D7%A8%D7%99",
+      "access": "opened by checker",
+      "date": ""
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 4.5,
+          "unit": "ליטר",
+          "spec": "0W-16 recommended; 0W-20 and 5W-30 listed as approved alternatives. Capacity 4.5 L with filter, 4.2 L without (Japan-market manual for AXAH52/54, s7). No Israeli price found for 0W-16. For reference only: bestparts.co.il shows original Toyota 5W-30 4 L at 175 NIS (regular 225) on a generic page that does not name the RAV4 (s12) - not used as a price.",
+          "priceMin": 229,
+          "priceMax": 73,
+          "priceSource": "s14, s15",
+          "priceBasis": "min: per 5 L pack of 0W-16 (shown out of stock); max: per 946 ml bottle of Toyota original 0W-16",
+          "totalMin": 229,
+          "totalMax": 365,
+          "totalNote": "max = five bottles for the 4.5 L fill; no page names the RAV4"
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Type/part number not confirmed by an opened source",
+          "priceMin": 46,
+          "priceMax": 99,
+          "priceSource": "s16, s14",
+          "priceBasis": "per unit implied; LOW CONFIDENCE: no listing names the 2019+ RAV4 hybrid (46 is listed for 'RAV4 from 2016', 99 mentions the RAV4 only in tags)",
+          "totalMin": 46,
+          "totalMax": 99
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 3,
+      "sourceIds": [
+        "s2",
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "notes": "Israeli brochure for the RAV4 Hybrid states a service every 15,000 km or one year, whichever comes first (s2); the importer's general page says the same for standard Toyota models (s1, RAV4 not named in the interval text). The Dutch importer's RAV4 MY2019 sheet (s5) and the Europe/APAC schedule summary (s6) both show oil and filter at every 15,000 km / 1 year service. The NZ generic hybrid schedule (s8) agrees but does not name the RAV4, so it is not counted. US guide (s9) is in miles (10,000 mi / 12 months) and not used.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 275,
+        "partsMax": 464,
+        "independentMin": 515,
+        "independentMax": 904,
+        "authorizedMin": 635,
+        "authorizedMax": 1124
+      },
+      "costMin": 515,
+      "costMax": 1124,
+      "costNote": "Full visit: parts + labour."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן (מסנן תא נוסעים)",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "",
+          "priceMin": 49,
+          "priceMax": 60,
+          "priceSource": "s14, s16",
+          "priceBasis": "per unit; 60 is listed for Corolla and RAV4 from 2019 (shown sold out), 49 is a generic Toyota listing",
+          "totalMin": 49,
+          "totalMax": 60
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.4,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s5",
+        "s6",
+        "s13"
+      ],
+      "notes": "s5 confirms km only (every 30,000 km). s6 gives 30,000 km / 2 years. The NZ generic schedule (s8) only inspects/cleans the cabin filter each service and has no fixed replacement interval. An Israeli garage's RAV4 page also says every 2 years or 30,000 km. Months come from one third-party source and that garage.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 49,
+        "partsMax": 60,
+        "independentMin": 139,
+        "independentMax": 220,
+        "authorizedMin": 184,
+        "authorizedMax": 300
+      },
+      "costMin": 139,
+      "costMax": 300,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן אוויר מנוע"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "",
+          "priceMin": 49,
+          "priceMax": 231,
+          "priceSource": "s14, s17",
+          "priceBasis": "per unit; 231 is Toyota original listed for RAV4 from 2018 (hybrid not stated), 49 is a generic Toyota listing",
+          "totalMin": 49,
+          "totalMax": 231
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s5"
+      ],
+      "notes": "SINGLE SOURCE: 60,000 km / 4 years on the Dutch importer's RAV4 sheet. A third-party summary says 45,000 km / 3 years and Toyota New Zealand's generic hybrid sheet 75,000 km.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 49,
+        "partsMax": 231,
+        "independentMin": 109,
+        "independentMax": 351,
+        "authorizedMin": 139,
+        "authorizedMax": 411
+      },
+      "costMin": 109,
+      "costMax": 411,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "Quantity not stated in opened sources. NZ generic schedule names DOT3 or DOT4 (s8).",
+          "priceMin": 35,
+          "priceMax": 45,
+          "priceSource": "generic",
+          "priceBasis": "generic DOT 4, not model-specific: 35 per 1 L bottle (autohitech) to 45 per 500 ml bottle (mkmotors)",
+          "totalMin": 35,
+          "totalMax": 90,
+          "totalNote": "about 1 L assumed; fill quantity not sourced"
+        }
+      ],
+      "labourHours": {
+        "min": 0.6,
+        "max": 0.6,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 3,
+      "sourceIds": [
+        "s5",
+        "s6",
+        "s13"
+      ],
+      "notes": "s5: after 30,000 km or 2 years (repeat interval not printed). s6: every 30,000 km / 2 years. NZ generic hybrid schedule (s8) also every 30,000 km / 2 years but does not name the RAV4 (not counted). The US guide (s9) has no brake-fluid replacement item.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 35,
+        "partsMax": 90,
+        "independentMin": 215,
+        "independentMax": 330,
+        "authorizedMin": 305,
+        "authorizedMax": 450
+      },
+      "costMin": 215,
+      "costMax": 450,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 90000,
+      "intervalMonths": 72,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 4,
+          "unit": "יחידה",
+          "spec": "4-cylinder engine (s2). Plug type for the hybrid engine not confirmed by an opened source.",
+          "priceMin": 149,
+          "priceMax": 149,
+          "priceSource": "s14",
+          "priceBasis": "unknown: page names RAV4 Hybrid from 2019 but does not say per plug or per set (a Denso set is listed elsewhere at 399)"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s5",
+        "s6",
+        "s8"
+      ],
+      "notes": "s5 confirms km only (every 90,000 km). s6 gives 90,000 km / 6 years. NZ generic hybrid schedule (s8) agrees (90,000 km / 6 years), not counted because RAV4 is not named. US guide (s9) uses 120,000 miles / 144 months - different market, not used. 90,000 km from two sources; 72 months from one.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "engine-coolant",
+      "name": "החלפת נוזל קירור מנוע",
+      "intervalKm": 90000,
+      "intervalMonths": null,
+      "firstAtKm": 150000,
+      "actions": [
+        "החלפת נוזל קירור מנוע"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור (Toyota Super Long Life Coolant)",
+          "quantity": 6.0,
+          "unit": "ליטר",
+          "spec": "Engine cooling circuit capacity 6.0 L, reference value from the Japan-market manual (s7)",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "notes": "First replacement at 150,000 km is confirmed by s5 and s6 (s6 adds 10 years). The repeat interval DISAGREES: s5 prints every 90,000 km afterwards (used here), s6 prints every 75,000 km / 5 years, and the NZ generic schedule (s8) also 75,000 km. No months are given for the repeat interval in s5. First change confirmed by two sources; the 90,000 km repeat by one (another says 75,000 km). Quantity is the circuit capacity, not a stated refill amount.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "inverter-coolant",
+      "name": "החלפת נוזל קירור ממיר (מערכת היברידית)",
+      "intervalKm": 90000,
+      "intervalMonths": null,
+      "firstAtKm": 240000,
+      "actions": [
+        "החלפת נוזל קירור של יחידת הבקרה ההיברידית / הממיר"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור (Toyota Super Long Life Coolant)",
+          "quantity": 1.6,
+          "unit": "ליטר",
+          "spec": "Power control unit circuit capacity 1.6 L, reference value from the Japan-market manual (s7)",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "notes": "First replacement at 240,000 km confirmed by s5 and s6 (s6 adds 16 years). Repeat interval disagrees: 90,000 km in s5 (used), 75,000 km / 5 years in s6. The NZ generic hybrid schedule (s8) uses 150,000 km first, a different rule, not counted. First change confirmed by two sources; the 90,000 km repeat by one (another says 75,000 km). Quantity is the circuit capacity, not a stated refill amount.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "transaxle-fluid-inspection",
+      "name": "בדיקת שמן תיבת ההילוכים ההיברידית",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת שמן תיבה (ללא החלפה מתוכננת)"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s5"
+      ],
+      "notes": "Inspection only. s5 lists a gearbox-oil check every 60,000 km or 4 years and no scheduled replacement; s6 (Europe/APAC) also shows inspection only (at 3 and 6 years). The NZ generic hybrid schedule (s8) recommends replacing e-CVT fluid at 90,000 km / 6 years (and rear differential fluid on AWD), which is a different market's rule. Fluid per Japan manual: Toyota ATF WS, 3.9 L transaxle, 1.7 L rear unit on 4WD (s7). No replacement interval is recorded here.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול תקופתי לראב 4 בנזין/היברידי: שמן, מסנן שמן מקורי ובדיקות, כולל עבודה ומע\"מ",
+      "price": 650,
+      "priceMax": null,
+      "provider": "AD Raanana",
+      "date": "2026-12-02",
+      "sourceId": "s13"
+    },
+    {
+      "service": "טיפול שנתי לראב 4: שמן, מסנן שמן מקורי, מסנן אוויר ובדיקות",
+      "price": 599,
+      "priceMax": null,
+      "provider": "MK Motors",
+      "date": "2026-12-02",
+      "sourceId": "s14",
+      "note": "Hybrid, years and labour not stated"
+    }
+  ],
+  "missing": [
+    "An Israeli item-by-item schedule (Hebrew manual portal blocked)",
+    "An oil filter listing that names the 2019+ RAV4 hybrid",
+    "Spark plug price basis",
+    "Coolant prices",
+    "Hybrid battery filter: a third-party source lists cleaning every 2 years / 30,000 km (original filter 98-110 NIS); not yet a service entry",
+    "Drive belt: the Dutch sheet lists an inspection first at 105,000 km or 6 years"
+  ],
+  "status": "DRAFT - interval from the importer's brochure; per-item schedule from the Dutch Toyota importer's RAV4 sheet",
+  "checkedAgainstSources": "2026-12-02"
+}

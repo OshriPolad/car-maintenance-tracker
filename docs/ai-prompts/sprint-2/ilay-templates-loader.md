@@ -8,7 +8,7 @@ A user adds a vehicle by license plate (data pulled from the data.gov.il vehicle
 - Register / login
 - Add a vehicle by license plate (data.gov.il, cached in our DB)
 - Update mileage
-- Service templates for 10 models (7 cars, 3 motorcycles)
+- Service templates for 25 models (19 cars, 6 scooters)
 - "Next service" calculation by km + time
 - Email reminders
 - Service history and expenses log
@@ -80,7 +80,7 @@ I own: the Prisma schema + migrations + seed (apps/api/prisma), packages/shared 
 
 My responsibilities:
 - Design the Prisma schema for the core data model, with relations, indexes and migrations
-- Seed script with test users, vehicles and the 10 service templates
+- Seed script with test users, vehicles and the service templates (25 models)
 - A single template data format (JSON) for each model in data/service-templates/, including a "source" field (manual name + page)
 - The service engine: a pure TypeScript function that takes a vehicle, its templates and its service records, and returns the next due service(s) (by km and by time, whichever comes first), plus overdue items
 - Unit tests for the engine, with at least 70% coverage and edge cases (new vehicle, no records, overdue, km vs time)
@@ -89,11 +89,11 @@ My responsibilities:
 Deliverables by phase:
 - Setup: initial schema + first migration, shared types
 - Core: seed data, template JSON format, collect and validate data from teammates
-- Service engine: engine logic + tests, all 10 models loaded
+- Service engine: engine logic + tests, all 25 models loaded
 - Polish: verify recommendations against manufacturer manuals
 
 Important: the service data must come from real manufacturer manuals, never from AI guesses.
-I depend on: everyone (each teammate collects 2 models). Backend uses my schema and engine.
+I depend on: Oshri for the collected data files. Backend uses my schema and engine.
 
 ## MY PROGRESS
 - Sprint 1 - DONE (PR #5): Prisma schema with Vehicle, ServiceTemplate, ServiceRecord and Reminder models + enums (VehicleType, FuelType, ReminderType, ReminderStatus), relations with cascade deletes and indexes; migrations `add_core_models` and `make_template_fuel_type_required`; idempotent seed script (test user, 2 vehicles, templates, service records, reminders) + `pnpm db:seed`; shared types synced with the schema (uppercase enums, serviceKey).
@@ -127,7 +127,7 @@ apps/web (React 19, Vite, Tailwind 4, react-router 8, React Query, Vitest)
 - `lib/api.ts`: `apiGet`, `apiPost`, `ApiError` (no Authorization header yet; `apiPost` always parses JSON). `lib/auth.ts`: `authApi` with `USE_MOCK = true` (still fake). `lib/mockVehicles.ts`: fake vehicles. `lib/validation.ts` + tests.
 - Tokens are not stored anywhere yet and no route is protected.
 
-data/service-templates: `README.md` (guide), `_template.json`, `_example.json`. No real vehicle data has been added yet; teammates are collecting it as TXT files.
+data/service-templates: `README.md` (format), `INDEX.md` (state of every file), `_pricing-assumptions.json`, and 26 JSON files for the 25 most common vehicles in Israel. All unverified drafts.
 
 Security rules for everyone (see SECURITY.md)
 - Every endpoint that returns or changes user data must filter by the logged-in user's id. Never trust an id from the URL or body alone (this prevents IDOR).
@@ -140,27 +140,35 @@ A real user registers, logs in, types a license plate, confirms the details foun
 ## MY CURRENT TASK (sprint 2): Real service data into the database + a stronger engine
 Branch: `feature/service-templates-loader`
 
-Step 1 - turn the team's data into JSON files
-- Teammates send their vehicle service data as simple TXT files (2 models each, format in the WhatsApp message / `data/service-templates/README.md`). Convert each one to `data/service-templates/<make>-<model>.json` using `_template.json`.
-- AI may help convert the format, but every value must come from the TXT/manual. Keep the `source` field (manual name + pages). If something is missing or unclear, ask the teammate - do not fill gaps with guesses. Set `"verified": true` only for files whose values were checked against the manual.
-- Chase the missing files: by the end of the sprint we need all 10 models (7 cars, 3 scooters).
+What changed: the service data is already collected. `data/service-templates/` now holds 26 JSON files for the 25 most common vehicles in Israel (19 cars, 6 scooters; the Kia Picanto has two files by year range). Read `data/service-templates/README.md` (format) and `INDEX.md` (state of every file) first. Nobody sends TXT files any more.
 
-Step 2 - validation
-- A script `pnpm data:validate` that checks every JSON file in `data/service-templates/` (except files starting with `_`): required fields, enum values (vehicleType, fuelType uppercase like the database), positive intervals, `yearFrom <= yearTo`, unique service ids inside a file, non-empty `source`.
+Rules for this data
+- Every file is `"verified": false`. Each one has a `status` line, a `missing` list, and per service a `sourcesCount` and `notes`. Do not change intervals or prices by hand or with AI; a value changes only when a teammate brings a service-booklet photo or an invoice.
+- Cost ranges are estimates (`cost.type = "estimated"`), built from parts + labour in `_pricing-assumptions.json`. Real Israeli prices are in `realServicePrices`.
+
+Step 1 - validation
+- A script `pnpm data:validate` that checks every JSON file in `data/service-templates/` (except files starting with `_`): required fields, enum values (`vehicleType` CAR / MOTORCYCLE and `engine.fuelType`, uppercase like the database), `yearFrom <= yearTo`, unique service ids inside a file, non-empty `sources`, every `sourceIds` entry exists in `sources`, intervals are positive numbers or null.
 - Add it to CI by asking Oshri (he owns `.github/`), or call it from an existing script so `pnpm test` runs it.
 
-Step 3 - loader
-- A script `pnpm db:load-templates` (in `apps/api/prisma/`, like `seed.ts`) that upserts every validated file into the `ServiceTemplate` table - one row per service, matched by the existing unique key, so running it twice changes nothing.
-- Remove the placeholder templates from `seed.ts` once real data exists, and make `pnpm db:seed` call the loader.
+Step 2 - schema and loader
+- The files have fields the `ServiceTemplate` table does not have yet. Propose a migration (ask me to paste `schema.prisma` first) for at least: `firstAtKm`, nullable `intervalKm` and `intervalMonths`, `sourcesCount`, `verified`, `notes`, and the cost fields (`costMin`, `costMax`, plus the independent / authorized ranges or a JSON column for `cost`).
+- A script `pnpm db:load-templates` (in `apps/api/prisma/`, like `seed.ts`) that upserts every validated file into `ServiceTemplate` - one row per service, matched by the existing unique key, so running it twice changes nothing. `engine.fuelType` maps to the `FuelType` enum.
+- Remove the placeholder templates from `seed.ts` and make `pnpm db:seed` call the loader.
 
-Step 4 - engine
-- Add `findTemplatesForVehicle(vehicle, templates)` to `packages/shared/src/engine/`: matches by make + model (case-insensitive), year inside `yearFrom..yearTo`, and fuel type; returns `[]` when nothing matches.
-- More tests for `getNextServices`, to reach at least 70% coverage of the engine: new vehicle with no history, `firstAtKm`, km-only and months-only intervals, overdue by time but not by km, unsorted history, a service that is not in the template.
+Step 3 - engine (`packages/shared/src/engine/`)
+- `findTemplatesForVehicle(vehicle, templates)`: matches by make + model (case-insensitive), year inside `yearFrom..yearTo`, and fuel type; returns `[]` when nothing matches. Two files can share a model with different year ranges.
+- `getNextServices` must handle the real data:
+  1. `firstAtKm` different from the repeat interval (Hyundai i10 / i20: first service at 15,000 km, then every 20,000 km; scooters: first at 1,000 km, then every 5,000 km).
+  2. Time-only intervals (brake fluid "every 24 months" with `intervalKm: null`) and km-only intervals.
+  3. Services with no interval at all (`intervalKm` and `intervalMonths` both null, for example a timing belt with no official interval): never compute a due date; return them in a separate list with a flag such as `askGarage: true` and the `notes`.
+  4. `firstAtKm` for late items (coolant first at 195,000 km, then every 90,000 km).
+- Return `costMin` / `costMax` and whether the data is verified, so the UI can show "estimate".
+- Tests to reach at least 70% coverage of the engine: new vehicle with no history, each of the four cases above, overdue by time but not by km, unsorted history, a service that is not in the template.
 
 Also this sprint: Daniel needs a small `PlateLookupCache` model for his task. Agree on it with him and review his migration.
 
-Done when: `pnpm data:validate` passes on all files, `pnpm db:load-templates` fills the table (visible in `pnpm db:studio`), engine coverage is 70%+, all checks pass and the PR is merged.
+Done when: `pnpm data:validate` passes on all 26 files, `pnpm db:load-templates` fills the table (visible in `pnpm db:studio`), engine coverage is 70%+, all checks pass and the PR is merged.
 
-I depend on: everyone's TXT files (Lior, Roei, Daniel, Oshri and me).
+I depend on: Oshri for questions about the data files. Teammates may send service-booklet photos; pass them to Oshri.
 
 Reply first with a 3-line summary of the project, my role and my sprint 2 task. Then give me a step-by-step plan (small steps, each ending in something I can run or see), and ask me to paste any existing files you need before writing code.

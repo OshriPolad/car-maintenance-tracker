@@ -1,0 +1,570 @@
+{
+  "make": "Hyundai",
+  "model": "i10",
+  "vehicleType": "CAR",
+  "yearFrom": 2014,
+  "yearTo": 2019,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 1248,
+    "engineCode": "G4LA",
+    "transmission": "4-speed automatic",
+    "note": "2nd generation (IA). Chosen because it is by far the highest-volume i10 in Israel: 7,723 units in 2015, 6,175 in 2017, 7,784 in 2018 (s5) versus 1,859 in 2024 and 76 in 2025 for the 3rd generation (s5). The 1.25 L (sold as '1.2', 1,248 cc, 87 hp, 4 cylinders) was the single best-selling version in 2015 (45%) and took 77% in 2017 and ~99% in 2018; the 1.0 L 3-cylinder (manual or automatic) was about half of 2015 sales and was dropped by the importer for 2019, when the range became 1.2 + 4-speed automatic only (s6, s7). Engine code G4LA is as listed by Haynes (s10) for the 2014-2019 1.2 MPi. Other versions NOT covered: 1.0 L 2014-2018 (oil capacity 3.0 L per manual); 1st gen PA 2008-2013 (1.1 / 1.2); 3rd gen AC3 2020+ (1.2 L 1,197 cc, robotised gearbox in Israel, 0W-20 oil, 3.4 L, schedule in a separate service booklet per s11)."
+  },
+  "israelInterval": {
+    "firstAtKm": 15000,
+    "km": 20000,
+    "months": 12,
+    "source": "s2",
+    "note": "First service at 15,000 km, then every 20,000 km (35,000 / 55,000 / 75,000 / 95,000), or once a year. Shown by the manual's Europe table and the importer's 2016 price table."
+  },
+  "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
+  "collectedAt": "2026-12-02",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "official manual",
+      "title": "Hyundai i10 Owner's Manual (452 pages, 1.0 / 1.2 Kappa petrol + LPG) on ManualsLib - maintenance chapter and lubricants pages",
+      "url": "https://www.manualslib.com/manual/1277288/Hyundai-I10.html",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s2",
+      "type": "press",
+      "title": "auto.co.il - Hyundai i10 2nd generation service and upkeep costs (importer price vs Engie average)",
+      "url": "https://www.auto.co.il/articles/car-news/127812/",
+      "access": "opened",
+      "date": "2016-09-16"
+    },
+    {
+      "id": "s3",
+      "type": "press",
+      "title": "Walla Cars - long-term test Hyundai i10 1.25 automatic, final report with 15,000 km service invoice",
+      "url": "https://cars.walla.co.il/item/2781467",
+      "access": "opened",
+      "date": "2014-09-08"
+    },
+    {
+      "id": "s4",
+      "type": "garage price list",
+      "title": "AD Raanana garage - Hyundai i10 service price",
+      "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i10/",
+      "access": "opened",
+      "date": "undated, opened 2026-12-02"
+    },
+    {
+      "id": "s5",
+      "type": "market average",
+      "title": "carzone.co.il - Hyundai i10 Israeli sales by version (2015, 2017, 2018, 2024, 2025 pages)",
+      "url": "https://www.carzone.co.il/Hyundai/i10/2015/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s6",
+      "type": "press",
+      "title": "icar.co.il - Hyundai i10: changes in the version line-up (1.0 and manual dropped, 1.2 + 4-speed automatic only)",
+      "url": "https://www.icar.co.il/חדשות_רכב/יונדאי_i10:_שינויים_בהיצע_הגרסאות/",
+      "access": "opened",
+      "date": "2018-12-10"
+    },
+    {
+      "id": "s7",
+      "type": "press",
+      "title": "auto.co.il - importer stops selling the 1.0 i10",
+      "url": "https://www.auto.co.il/articles/car-news/local-news/131370/",
+      "access": "opened",
+      "date": "2018-12-12"
+    },
+    {
+      "id": "s8",
+      "type": "parts shop",
+      "title": "carpartsonline.co.il - parts for Hyundai i10 1250 2016 (generic catalogue, low confidence)",
+      "url": "https://www.carpartsonline.co.il/%D7%97%D7%9C%D7%A7%D7%99%D7%9D/%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99/i10/1250-2016",
+      "access": "opened",
+      "date": "opened 2026-12-02"
+    },
+    {
+      "id": "s9",
+      "type": "parts shop",
+      "title": "otopoint.co.il - Purflux air filter Hyundai i10 1.0/1.2 2014-2018",
+      "url": "https://www.otopoint.co.il/items/8097143-%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%90%D7%95%D7%99%D7%A8-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-I10-%D7%A01-0-1-2-%D7%9E14-%D7%A2%D7%9318-purflux-",
+      "access": "opened",
+      "date": "opened 2026-12-02"
+    },
+    {
+      "id": "s10",
+      "type": "press",
+      "title": "Haynes - Hyundai i10 maintenance plans (engine codes by generation; generic interval ranges only)",
+      "url": "https://uk.haynes.com/pages/maintenance-plans-car-hyundai-i10",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s11",
+      "type": "official manual",
+      "title": "Hyundai i10 (AC3, 3rd gen) Owner's Manual PDF - used only for the 3rd-gen notes",
+      "url": "https://dmassets.hyundai.com/is/content/hyundaiautoever/i10+AC3pdf",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s12",
+      "type": "parts shop",
+      "title": "shakedparts.com - service kit Hyundai i10 1250 2014-2019 (air filter, oil filter, cabin filter, 4 L 5W-30)",
+      "url": "https://www.shakedparts.com/p/%D7%A2%D7%A8%D7%9B%D7%AA-%D7%98%D7%99%D7%A4%D7%95%D7%9C-10000-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-I10-1-250-%D7%9E14-%D7%A2%D7%93-19",
+      "access": "opened",
+      "date": "opened 2026-12-02"
+    },
+    {
+      "id": "s13",
+      "type": "parts shop",
+      "title": "shakedparts.com - air filter i10 from 2014",
+      "url": "https://www.shakedparts.com/p/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%90%D7%95%D7%95%D7%99%D7%A8-I10-%D7%9E14",
+      "access": "opened",
+      "date": "opened 2026-12-02"
+    },
+    {
+      "id": "s14",
+      "type": "parts shop",
+      "title": "shakedparts.com - original spark plug set Hyundai i10 1.0/1.2 from 2014 / i20 1.2 from 2015",
+      "url": "https://www.shakedparts.com/p/%D7%A1%D7%98-%D7%9E%D7%A6%D7%AA%D7%99%D7%9D-%D7%A4%D7%9C%D7%92%D7%99%D7%9D-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-10-%D7%A0%D7%A4%D7%97-1-0-1-2-%D7%9E14-I20-%D7%A0%D7%A4%D7%97-1-2-%D7%9E15",
+      "access": "opened",
+      "date": "opened 2026-12-02"
+    },
+    {
+      "id": "s15",
+      "type": "parts shop",
+      "title": "mkmotors.co.il - original spark plug 18848-10080 Hyundai/Kia (lists i10 from 2014, 1.0 and 1.2)",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/1884810080",
+      "access": "opened",
+      "date": "opened 2026-12-02"
+    },
+    {
+      "id": "s16",
+      "type": "parts shop",
+      "title": "shakedparts.com - original oil filter Hyundai i10 / Kia Picanto",
+      "url": "https://www.shakedparts.com/p/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-I10-%D7%A7%D7%99%D7%94-%D7%A4%D7%99%D7%A7%D7%A0%D7%98%D7%95",
+      "access": "opened",
+      "date": "opened 2026-12-02"
+    },
+    {
+      "id": "s17",
+      "type": "parts shop",
+      "title": "autohitech.co.il - engine oil catalogue (generic, not model-specific)",
+      "url": "https://autohitech.co.il/%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2-%D7%9C%D7%A8%D7%9B%D7%91",
+      "access": "opened",
+      "date": "opened 2026-12-02"
+    },
+    {
+      "id": "s18",
+      "type": "parts shop",
+      "title": "autohitech.co.il - DOT4 brake fluid (generic, not model-specific)",
+      "url": "https://autohitech.co.il/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-dot4",
+      "access": "opened",
+      "date": "opened 2026-12-02"
+    },
+    {
+      "id": "s19",
+      "type": "press",
+      "title": "auto-abc.eu - Hyundai i10 2013-2016 1.2 petrol service data (third-party, partly conflicts with the manual)",
+      "url": "https://www.auto-abc.eu/Hyundai-i10/v16844-2013/service",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s20",
+      "type": "official manual",
+      "title": "Hyundai i10 (IA) owner's manual PDF, 2018 edition - capacities and oil grade",
+      "url": "https://dmassets.hyundai.com/is/content/hyundaiautoever/i10+IApdf",
+      "access": "opened by checker",
+      "date": ""
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 20000,
+      "intervalMonths": 12,
+      "firstAtKm": 15000,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן",
+        "החלפת אטם/פקק ניקוז"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 3.6,
+          "unit": "ליטר",
+          "spec": "5W-30 for Europe (official manual); API SM / ACEA A5",
+          "priceMin": 90,
+          "priceMax": 165,
+          "priceSource": "s17",
+          "priceBasis": "per 4 L pack",
+          "totalMin": 90,
+          "totalMax": 165,
+          "totalNote": "one 4 L pack covers the 3.6 L fill; generic oil listings"
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "carpartsonline i10 1250 2016 page: unbranded aftermarket 50, MANN 65, original 78, Knecht 85 (generic catalogue). shakedparts original filter for i10/Picanto (no years shown): 77 list, 40 sale (s16).",
+          "priceMin": 50,
+          "priceMax": 85,
+          "priceSource": "s8",
+          "priceBasis": "unit not stated; catalogue page names i10 1250 2016",
+          "totalMin": 50,
+          "totalMax": 85
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "notes": "First at 15,000 km, then every 20,000 km, or once a year (manual Europe table + importer table 2016). A press car's first service at a Hyundai centre was at about 15,000 km. New drain plug washer at each change.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 140,
+        "partsMax": 250,
+        "independentMin": 380,
+        "independentMax": 690,
+        "authorizedMin": 500,
+        "authorizedMax": 910
+      },
+      "costMin": 380,
+      "costMax": 910,
+      "costNote": "Full visit: parts + labour."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 40000,
+      "intervalMonths": 24,
+      "firstAtKm": 35000,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים DOT4",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "Manual: DOT-3 or DOT-4, system volume 0.7-0.8 L (s1). Price is generic Brembo DOT4 1 L, not model-specific.",
+          "priceMin": 35,
+          "priceMax": 35,
+          "priceSource": "s18",
+          "priceBasis": "per 1 L pack",
+          "totalMin": 35,
+          "totalMax": 35,
+          "totalNote": "one 1 L bottle; generic DOT 4"
+        }
+      ],
+      "labourHours": {
+        "min": 0.6,
+        "max": 0.6,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s2",
+        "s4"
+      ],
+      "notes": "Importer table (2016): replaced at the 35,000 and 75,000 km services, i.e. every 40,000 km or two years. An independent garage says every two years or 30,000 km.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 35,
+        "partsMax": 35,
+        "independentMin": 215,
+        "independentMax": 275,
+        "authorizedMin": 305,
+        "authorizedMax": 395
+      },
+      "costMin": 215,
+      "costMax": 395,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן (מסנן אבקנים)",
+      "intervalKm": 40000,
+      "intervalMonths": 24,
+      "firstAtKm": 35000,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "carpartsonline i10 1250 2016: aftermarket 60, original 270 (generic catalogue). shakedparts aftermarket for i10/Picanto 'up to 2015': 60 list, 30 sale.",
+          "priceMin": 60,
+          "priceMax": 270,
+          "priceSource": "s8",
+          "priceBasis": "unit not stated",
+          "totalMin": 60,
+          "totalMax": 270
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.4,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s2",
+        "s4"
+      ],
+      "notes": "Importer table (2016): replaced at the 35,000 and 75,000 km services, i.e. every 40,000 km or two years. An independent garage says every two years or 30,000 km.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 60,
+        "partsMax": 270,
+        "independentMin": 150,
+        "independentMax": 430,
+        "authorizedMin": 195,
+        "authorizedMax": 510
+      },
+      "costMin": 150,
+      "costMax": 510,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר",
+      "intervalKm": 40000,
+      "intervalMonths": 24,
+      "firstAtKm": 35000,
+      "actions": [
+        "החלפת מסנן אוויר מנוע"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Purflux for i10 1.0/1.2 2014-2018: 39 (s9). shakedparts aftermarket i10 from 2014: 60 list, 30 sale (s13). carpartsonline i10 1250 2016: aftermarket 45, Knecht 65, MANN 75, original 290 (s8, generic catalogue).",
+          "priceMin": 39,
+          "priceMax": 290,
+          "priceSource": "s9, s8",
+          "priceBasis": "per unit",
+          "totalMin": 39,
+          "totalMax": 290
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s2",
+        "s4"
+      ],
+      "notes": "Importer table (2016): replaced at the 35,000 and 75,000 km services, i.e. every 40,000 km or two years. The manual's mark counts are consistent with this but could not be read cleanly.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 39,
+        "partsMax": 290,
+        "independentMin": 99,
+        "independentMax": 410,
+        "authorizedMin": 129,
+        "authorizedMax": 470
+      },
+      "costMin": 99,
+      "costMax": 470,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 160000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "סט מצתים מקורי",
+          "quantity": 1,
+          "unit": "סט",
+          "spec": "shakedparts original set for i10 1.0/1.2 from 2014: 374 list, 282 sale; number of plugs in the set not stated. carpartsonline i10 1250 2016 lists plugs at 74 (aftermarket) to 160 (original), basis unknown (s8).",
+          "priceMin": 282,
+          "priceMax": 374,
+          "priceSource": "s14",
+          "priceBasis": "per original set (sale 282 / regular 374); plug count not stated; shown out of stock",
+          "totalMin": 282,
+          "totalMax": 374
+        }
+      ],
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.8,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "Manual, Europe table: replace every 160,000 km (100,000 miles); no months figure printed (s1). The 'except Europe' value was not readable. Third-party auto-abc gives 45,000 km (s19) and Haynes a generic 30,000-60,000 km (s10) - both conflict with the manual and were not used. Does not fall inside a normal ownership horizon for most cars; garages may replace earlier. A single original plug is listed at 65 without saying per plug or per set.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 282,
+        "partsMax": 374,
+        "independentMin": 432,
+        "independentMax": 694,
+        "authorizedMin": 507,
+        "authorizedMax": 854
+      },
+      "costMin": 432,
+      "costMax": 854,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור",
+      "intervalKm": 40000,
+      "intervalMonths": 24,
+      "firstAtKm": 210000,
+      "actions": [
+        "החלפת נוזל קירור מנוע"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור (אתילן גליקול לרדיאטור אלומיניום)",
+          "quantity": 5.2,
+          "unit": "ליטר",
+          "spec": "Manual lubricants pages show 5.3 L on one page and 4.8-4.9 L on another (probably different engines/editions) - volume uncertain (s1). No Israeli price found.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "UNVERIFIED: the manual pages with the coolant row could not be opened by the checker. The values (first at 210,000 km / 120 months, then 40,000 km / 24 months) are the first researcher's reading. 5.2 L for the automatic (official manual).",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול 15,000 ק\"מ (שמן מנוע 3 ליטר, מסנן שמן, פקק ניקוז) - i10 1.25 אוטומטית",
+      "price": 541,
+      "priceMax": null,
+      "provider": "Hyundai service centre, Petah Tikva (invoice: labour 242, oil filter 59, oil 147.6, before VAT)",
+      "date": "2014-09",
+      "sourceId": "s3",
+      "note": "Includes labour and VAT per the article"
+    },
+    {
+      "service": "טיפול 15,000 ק\"מ - שמן ומסנן שמן (מחיר יבואן)",
+      "price": 665,
+      "priceMax": null,
+      "provider": "Importer price as published by auto.co.il",
+      "date": "2016-09-16",
+      "sourceId": "s2"
+    },
+    {
+      "service": "טיפול 35,000 / 75,000 ק\"מ - שמן, מסנן שמן, מסנן אוויר, נוזל בלמים, מסנן מזגן (מחיר יבואן)",
+      "price": 1347,
+      "priceMax": null,
+      "provider": "Importer price as published by auto.co.il",
+      "date": "2016-09-16",
+      "sourceId": "s2"
+    },
+    {
+      "service": "טיפול 55,000 ק\"מ - שמן ומסנן שמן (מחיר יבואן)",
+      "price": 733,
+      "priceMax": null,
+      "provider": "Importer price as published by auto.co.il",
+      "date": "2016-09-16",
+      "sourceId": "s2"
+    },
+    {
+      "service": "טיפול 95,000 ק\"מ - שמן ומסנן שמן (מחיר יבואן)",
+      "price": 800,
+      "priceMax": null,
+      "provider": "Importer price as published by auto.co.il",
+      "date": "2016-09-16",
+      "sourceId": "s2"
+    },
+    {
+      "service": "טיפול שמן ומסנן שמן (ממוצע מוסכים)",
+      "price": 433,
+      "priceMax": null,
+      "provider": "Engie average, via auto.co.il",
+      "date": "2016-09-16",
+      "sourceId": "s2"
+    },
+    {
+      "service": "טיפול שמן, מסנן שמן, מסנן אוויר, נוזל בלמים, מסנן מזגן (ממוצע מוסכים)",
+      "price": 682,
+      "priceMax": null,
+      "provider": "Engie average, via auto.co.il",
+      "date": "2016-09-16",
+      "sourceId": "s2"
+    },
+    {
+      "service": "טיפול תקופתי i10 - שמן מנוע, מסנן שמן מקורי, אטם אגן (כולל עבודה ומע\"מ; מסנן אוויר, מסנן מזגן ונוזל בלמים בתוספת תשלום)",
+      "price": 650,
+      "priceMax": null,
+      "provider": "AD Raanana garage (page also shows 600 for 2021+ models)",
+      "date": "undated, opened 2026-12-02",
+      "sourceId": "s4"
+    }
+  ],
+  "missing": [
+    "Coolant interval (manual pages not readable)",
+    "Manual rows for brake fluid and cabin filter (importer table used instead)",
+    "The manual's 'except Europe' table",
+    "Current authorized-centre prices",
+    "Coolant price"
+  ],
+  "status": "DRAFT - service pattern confirmed by the manual's Europe table and the importer's 2016 table; coolant interval unverified",
+  "visitPattern": [
+    {
+      "atKm": [
+        15000,
+        55000,
+        95000
+      ],
+      "includes": [
+        "oil-change"
+      ]
+    },
+    {
+      "atKm": [
+        35000,
+        75000
+      ],
+      "includes": [
+        "oil-change",
+        "air-filter",
+        "cabin-filter",
+        "brake-fluid"
+      ]
+    }
+  ],
+  "checkedAgainstSources": "2026-12-02"
+}

@@ -1,0 +1,618 @@
+{
+  "make": "Hyundai",
+  "model": "i20",
+  "vehicleType": "CAR",
+  "yearFrom": 2015,
+  "yearTo": 2018,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 1368,
+    "engineCode": "",
+    "transmission": "4-speed automatic (torque converter)",
+    "note": "2nd generation (GB), sold in Israel from March 2015 (s9). Covered version: 1.4 MPI naturally aspirated, 100 hp, 4 cylinders, 4-speed automatic - the bulk of Israeli registrations (2015: Inspire+Premium 1.4 = 86% of 3,332; 2017: all listed top versions are 1.4; 2018: 1.4 versions = ~99% of 1,628) (s6, s7, s8). The owner's manual calls the engine family 'Kappa 1.4 MPI' (s2); no engine code is recorded because no opened source prints it for this model. Other versions: 1.2/1.25 MPI 84 hp with 5-speed manual (Insight, ~12% in 2015); from the January 2019 facelift the 1.4 + 4AT was replaced by 1.0 T-GDi 100 hp with 7-speed dual-clutch and the manual was dropped (s10) - that engine has a different schedule (oil every 15,000 km/12 months, spark plugs every 75,000 km per s1) and is NOT covered here. 1st gen PB (2009-2014: 1.4/1.6 with 4AT or 5MT, 1.2 manual after the 2012 facelift) and 3rd gen BC3 (2021+) are also not covered. Timing drive: chain, no scheduled replacement (s4 says all i20 engines use a chain; s6/s7 warn the chain can wear out around 100,000 km) - therefore no timing item is listed."
+  },
+  "israelInterval": {
+    "firstAtKm": 15000,
+    "km": 20000,
+    "months": 12,
+    "source": "s20",
+    "confidence": "moderate",
+    "note": "Likely first at 15,000 km, then every 20,000 km, or once a year: Israeli press (Dec 2015), the importer's 2016 table for the previous generation, the same pattern on the i10, and a German automobile club table for this exact car. Generic Israeli garage pages say 'every 15,000 km or a year'. No importer document for the 2015-2018 car. If in doubt, the yearly limit applies either way."
+  },
+  "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
+  "collectedAt": "2026-12-02",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "official manual",
+      "title": "Hyundai i20 Owner's Manual (GB, covers 1.0 T-GDI) - Normal maintenance schedule, gasoline engine (for Europe), p. 7-13 / PDF page 481 (hosted on ManualsLib)",
+      "url": "https://www.manualslib.com/manual/2005155/Hyundai-I20.html?page=481",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s2",
+      "type": "official manual",
+      "title": "Hyundai i20 (GB) Owner's Manual, English/UK edition, copyright 2019 - specifications chapter (lubricants and capacities). Schedule tables are not in this edition (it refers to the Service Booklet).",
+      "url": "https://dmassets.hyundai.com/is/content/hyundaiautoever/i20+GBpdf",
+      "access": "opened",
+      "date": "2019"
+    },
+    {
+      "id": "s3",
+      "type": "market average",
+      "title": "repareo.de - Hyundai i20 inspection intervals by engine (GB/IB from 11/2014)",
+      "url": "https://www.repareo.de/inspektion-hyundai-i20/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s4",
+      "type": "press",
+      "title": "carwiki.de - Hyundai i20 Inspektion (intervals and service plan)",
+      "url": "https://carwiki.de/hyundai-i20-inspektion",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s5",
+      "type": "press",
+      "title": "ADAC used-car report gw0394 - Hyundai i20 2014-2020 (service cost table with km/month steps per engine)",
+      "url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0394-hyundai-i20-2014-2020-bericht.pdf",
+      "access": "opened",
+      "date": "2025"
+    },
+    {
+      "id": "s6",
+      "type": "press",
+      "title": "carzone.co.il - Hyundai i20 2015 (Israeli registrations by version, reliability notes)",
+      "url": "https://www.carzone.co.il/Hyundai/i20/2015/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s7",
+      "type": "press",
+      "title": "carzone.co.il - Hyundai i20 2017",
+      "url": "https://www.carzone.co.il/Hyundai/i20/2017",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s8",
+      "type": "press",
+      "title": "carzone.co.il - Hyundai i20 2018",
+      "url": "https://www.carzone.co.il/Hyundai/i20/2018/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s9",
+      "type": "press",
+      "title": "icar.co.il - Hyundai i20 used (2015-2020, 2nd generation)",
+      "url": "https://www.icar.co.il/%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99/%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99_i20/%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99_i20_%D7%99%D7%93_%D7%A9%D7%A0%D7%99%D7%94_%D7%9311/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s10",
+      "type": "press",
+      "title": "auto.co.il - facelifted i20 launched in Israel (1.0 turbo + 7DCT replaces 1.4 + 4AT)",
+      "url": "https://www.auto.co.il/articles/car-news/local-news/131613/",
+      "access": "opened",
+      "date": "2019-01-27"
+    },
+    {
+      "id": "s11",
+      "type": "press",
+      "title": "auto.co.il with Engie - Hyundai i20 service and upkeep costs, 1st generation 2008-2014, importer prices vs Engie average",
+      "url": "https://www.auto.co.il/articles/car-news/127810/",
+      "access": "opened",
+      "date": "2016-09-16"
+    },
+    {
+      "id": "s12",
+      "type": "garage price list",
+      "title": "ad-raanana.co.il - Hyundai i20 service page (fixed periodic service price; brake fluid and cabin filter rule)",
+      "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i20/",
+      "access": "opened",
+      "date": "2026"
+    },
+    {
+      "id": "s13",
+      "type": "garage price list",
+      "title": "mkmotors.co.il - annual service for Hyundai i20 (states the usual interval of 15,000 km or one year)",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99i20",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s14",
+      "type": "market average",
+      "title": "galgalim.co.il - service price list, search-result title: 75,000 km (or five years) service for Hyundai i20 year 2017 (page blocked)",
+      "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1440&manufacturers=22&modle=280&year=2017&gear=1",
+      "access": "snippet-only",
+      "date": ""
+    },
+    {
+      "id": "s15",
+      "type": "parts shop",
+      "title": "carpartsonline.co.il - parts for Hyundai i20 1400 2016 (generic catalogue, low confidence)",
+      "url": "https://carpartsonline.co.il/%D7%97%D7%9C%D7%A7%D7%99%D7%9D/%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99/i20/1400-2016",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s16",
+      "type": "parts shop",
+      "title": "mkmotors.co.il - 5W-30 engine oil category",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%9E%D7%A0%D7%99%D7%9D-%D7%95%D7%AA%D7%95%D7%A1%D7%A4%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2/5w30%D7%A9%D7%9E%D7%9F%D7%9E%D7%A0%D7%95%D7%A2",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s17",
+      "type": "parts shop",
+      "title": "autohitech.co.il - DOT4 brake fluid",
+      "url": "https://autohitech.co.il/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-dot4",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s18",
+      "type": "parts shop",
+      "title": "shakedparts.com - cabin filter, i20 from 2010",
+      "url": "https://www.shakedparts.com/p/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%9E%D7%96%D7%92%D7%9F-I20-%D7%9E10",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s19",
+      "type": "press",
+      "title": "Hyundai Turkey official periodic maintenance price list (i20 GB 1.2 & 1.4: steps of 15,000 km; prices only, TL)",
+      "url": "https://www.hyundai.com/content/dam/hyundai/tr/tr/images/connect-to-service/maintenance/29072020-periyodik-bakim-fiyat-listesi.pdf",
+      "access": "opened",
+      "date": "2020-07-29"
+    },
+    {
+      "id": "s20",
+      "type": "press",
+      "title": "TheMarker - i20 service schedule (first at 15,000 km, then every 20,000 km or a year)",
+      "url": "https://www.themarker.com/",
+      "access": "opened by checker",
+      "date": "2015-12-14"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 20000,
+      "intervalMonths": 12,
+      "firstAtKm": 15000,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן",
+        "החלפת שייבת אטימה לפקק האגן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע 5W-30",
+          "quantity": 3.5,
+          "unit": "ליטר",
+          "spec": "Capacity 3.5 L drain and refill (1.4 MPI) per s2. Classification API latest / ILSAC latest / ACEA A5/B5; viscosities allowed 0W-20, 0W-30, 5W-20, 5W-30 - the manual recommends 5W-30 for the Middle East and 5W-20 for Europe (s2). Prices are for generic A5/B5 5W-30 packs, not i20-specific listings: low = Cyclon Magma 5W-30 A5/B5, 5 L pack; high = original Hyundai 5W-30 API SL ACEA A5/B5, 4 L pack.",
+          "priceMin": 79,
+          "priceMax": 129,
+          "priceSource": "s16",
+          "priceBasis": "per pack (min is a 5 L pack, max is a 4 L pack)",
+          "totalMin": 79,
+          "totalMax": 129,
+          "totalNote": "one pack (5 L at 79 or 4 L original at 129) covers the 3.5 L fill; generic 5W-30 listings"
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Catalogue page for 'i20 1400 2016' (generic catalogue, low confidence). Generic replacement 50, MANN 65, original 78, Knecht 85.",
+          "priceMin": 50,
+          "priceMax": 85,
+          "priceSource": "s15",
+          "priceBasis": "unit not stated; catalogue page names i20 1400 2016",
+          "totalMin": 50,
+          "totalMax": 85
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s20",
+        "s5",
+        "s11",
+        "s1"
+      ],
+      "notes": "See israelInterval. Two foreign sites and Hyundai Turkey list plain 15,000 km steps for this car.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 129,
+        "partsMax": 214,
+        "independentMin": 369,
+        "independentMax": 654,
+        "authorizedMin": 489,
+        "authorizedMax": 874
+      },
+      "costMin": 369,
+      "costMax": 874,
+      "costNote": "Full visit: parts + labour."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר",
+      "intervalKm": 40000,
+      "intervalMonths": 24,
+      "firstAtKm": 35000,
+      "actions": [
+        "החלפת מסנן אוויר מנוע"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Catalogue page for 'i20 1400 2016' (generic catalogue, low confidence). Generic replacement 45, Knecht 65, MANN 75, original 290.",
+          "priceMin": 45,
+          "priceMax": 290,
+          "priceSource": "s15",
+          "priceBasis": "unit not stated",
+          "totalMin": 45,
+          "totalMax": 290
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s11",
+        "s4",
+        "s3"
+      ],
+      "notes": "Importer table (2016, previous generation): replaced at the 35,000 and 75,000 km services, i.e. every 40,000 km or two years. Low confidence for this generation.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 45,
+        "partsMax": 290,
+        "independentMin": 105,
+        "independentMax": 410,
+        "authorizedMin": 135,
+        "authorizedMax": 470
+      },
+      "costMin": 105,
+      "costMax": 470,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן (מסנן אבקנים)",
+      "intervalKm": 40000,
+      "intervalMonths": 24,
+      "firstAtKm": 35000,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Catalogue page for 'i20 1400 2016' (generic catalogue, low confidence): generic replacement 60, original 270. Separately s18 lists an aftermarket filter 'i20 from 2010' at 35 (sale; regular 60, out of stock) - fitment to the 2015+ body not stated, so not used for the range.",
+          "priceMin": 60,
+          "priceMax": 270,
+          "priceSource": "s15",
+          "priceBasis": "unit not stated",
+          "totalMin": 60,
+          "totalMax": 270
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.4,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s12",
+        "s4",
+        "s11",
+        "s3"
+      ],
+      "notes": "Importer table (2016, previous generation): replaced at the 35,000 and 75,000 km services, i.e. every 40,000 km or two years. An independent garage says every two years or 30,000 km.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 60,
+        "partsMax": 270,
+        "independentMin": 150,
+        "independentMax": 430,
+        "authorizedMin": 195,
+        "authorizedMax": 510
+      },
+      "costMin": 150,
+      "costMax": 510,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 40000,
+      "intervalMonths": 24,
+      "firstAtKm": 35000,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים DOT 4",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "Spec per manual: FMVSS 116 DOT-3 or DOT-4; system holds 0.7-0.8 L (s2). Price is a generic Brembo DOT4 1 L bottle, not model-specific.",
+          "priceMin": 35,
+          "priceMax": 35,
+          "priceSource": "s17",
+          "priceBasis": "per 1 L pack",
+          "totalMin": 35,
+          "totalMax": 35,
+          "totalNote": "one 1 L bottle; generic DOT 4"
+        }
+      ],
+      "labourHours": {
+        "min": 0.6,
+        "max": 0.6,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s12",
+        "s4",
+        "s11",
+        "s2"
+      ],
+      "notes": "Importer table (2016, previous generation): replaced at the 35,000 and 75,000 km services, i.e. every 40,000 km or two years. An independent garage says every two years or 30,000 km.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 35,
+        "partsMax": 35,
+        "independentMin": 215,
+        "independentMax": 275,
+        "authorizedMin": 305,
+        "authorizedMax": 395
+      },
+      "costMin": 215,
+      "costMax": 395,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת 4 מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 4,
+          "unit": "יחידה",
+          "spec": "4 cylinders (s2); plug type not printed in the opened manual pages. Catalogue page for 'i20 1400 2016' (generic catalogue, low confidence - it also lists glow plugs for this petrol car): generic 74, Bosch-type 78, NGK 120, Denso 125, original 160, Champion 225.",
+          "priceMin": 74,
+          "priceMax": 225,
+          "priceSource": "s15",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s1",
+        "s3",
+        "s4",
+        "s11",
+        "s5"
+      ],
+      "notes": "UNCONFIRMED. One foreign site gives 160,000 km for this generation (example engine differs); the importer changed plugs at 35,000 km on the previous generation. Left empty.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "drive-belt-inspection",
+      "name": "בדיקת רצועות הנעה",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 90000,
+      "actions": [
+        "בדיקת רצועת אביזרים, מותחן וגלגלת",
+        "החלפה לפי הצורך"
+      ],
+      "parts": [
+        {
+          "name": "רצועת אביזרים",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Replaced only if the inspection finds wear; no Israeli price found.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s4"
+      ],
+      "notes": "Inspection item, not a fixed replacement: first at 90,000 km or 72 months, then every 30,000 km or 24 months (s1, Europe table). s4 confirms the first check at 90,000 km or 6 years.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור",
+      "intervalKm": 40000,
+      "intervalMonths": 24,
+      "firstAtKm": 210000,
+      "actions": [
+        "החלפת נוזל קירור מנוע"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור (אתילן גליקול)",
+          "quantity": 4.3,
+          "unit": "ליטר",
+          "spec": "System capacity 4.3 L for the 1.4; ethylene-glycol based coolant for aluminium radiators (s2). No Israeli price found.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s3"
+      ],
+      "notes": "One foreign site, for this generation in general: first at 210,000 km / 10 years, then every 40,000 km / 24 months. The importer's previous-generation table had coolant at 95,000 km.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "automatic-transmission-fluid",
+      "name": "החלפת שמן תיבת הילוכים אוטומטית",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת מפלס שמן תיבה",
+        "החלפת שמן תיבה אוטומטית"
+      ],
+      "parts": [
+        {
+          "name": "שמן תיבה אוטומטית ATF SP-III",
+          "quantity": 6.8,
+          "unit": "ליטר",
+          "spec": "Total capacity 6.8 L, fluid type SP-III (Diamond ATF SP-III / SK ATF SP-III) per s2. No Israeli price found.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s2",
+        "s4",
+        "s11"
+      ],
+      "notes": "No replacement interval found for normal use on the 4-speed automatic. s4 mentions only a level check every 4 years. Israeli importer schedule for the previous generation (same 4-speed automatic layout) replaced gearbox fluid at 95,000 km (s11) - different generation, not applied. the amount drained in a service is not stated.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול תקופתי ליונדאי i20 (שמן מנוע + מסנן שמן מקורי + בדיקות; מסנן אוויר, מסנן מזגן, נוזל בלמים ומצתים בתוספת מחיר) - כולל עבודה ומע\"מ",
+      "price": 650,
+      "priceMax": null,
+      "provider": "ad-raanana.co.il (מוסך עצמאי, רעננה)",
+      "date": "2026",
+      "sourceId": "s12"
+    },
+    {
+      "service": "טיפול מוקטן ליונדאי i20 משנת 2021 ומעלה - כולל מע\"מ (דור אחר, לכיול בלבד)",
+      "price": 600,
+      "priceMax": null,
+      "provider": "ad-raanana.co.il",
+      "date": "2026",
+      "sourceId": "s12"
+    },
+    {
+      "service": "טיפול שנתי ליונדאי i20 (שמן, מסנן שמן מקורי, מסנן אוויר, בדיקות) - שירות סיכה בלבד, שנתון לא מצוין",
+      "price": 449,
+      "priceMax": null,
+      "provider": "mkmotors.co.il",
+      "date": "2026-12-02",
+      "sourceId": "s13"
+    },
+    {
+      "service": "דור קודם (2008-2014), מחיר יבואן: טיפול 15,000 ק\"מ (שמן + מסנן שמן)",
+      "price": 606,
+      "priceMax": null,
+      "provider": "יבואן לפי auto.co.il / Engie",
+      "date": "2016-09-16",
+      "sourceId": "s11",
+      "note": "Previous generation. Where two figures are given, the lower is an independent-garage average and the higher is the importer price (two providers, not one range)."
+    },
+    {
+      "service": "דור קודם (2008-2014): טיפול 35,000 ק\"מ (שמן, מסנן שמן, מסנן אוויר, מצתים, נוזל בלמים, מסנן מזגן) - ממוצע Engie 970, יבואן 1,657",
+      "price": 970,
+      "priceMax": 1657,
+      "provider": "Engie average (low) / importer (high), per auto.co.il",
+      "date": "2016-09-16",
+      "sourceId": "s11",
+      "note": "Previous generation. Where two figures are given, the lower is an independent-garage average and the higher is the importer price (two providers, not one range)."
+    },
+    {
+      "service": "דור קודם (2008-2014): טיפול 55,000 ק\"מ (שמן + מסנן שמן) - ממוצע Engie 433, יבואן 708",
+      "price": 433,
+      "priceMax": 708,
+      "provider": "Engie average (low) / importer (high), per auto.co.il",
+      "date": "2016-09-16",
+      "sourceId": "s11",
+      "note": "Previous generation. Where two figures are given, the lower is an independent-garage average and the higher is the importer price (two providers, not one range)."
+    },
+    {
+      "service": "דור קודם (2008-2014): טיפול 75,000 ק\"מ (שמן, מסנן שמן, מסנן אוויר, נוזל בלמים, מסנן מזגן) - ממוצע Engie 970, יבואן 1,657",
+      "price": 970,
+      "priceMax": 1657,
+      "provider": "Engie average (low) / importer (high), per auto.co.il",
+      "date": "2016-09-16",
+      "sourceId": "s11",
+      "note": "Previous generation. Where two figures are given, the lower is an independent-garage average and the higher is the importer price (two providers, not one range)."
+    },
+    {
+      "service": "דור קודם (2008-2014): טיפול 95,000 ק\"מ (שמן, מסנן שמן, נוזל קירור, שמן תיבת הילוכים) - ממוצע Engie 601 ללא שמן תיבה, יבואן 1,646",
+      "price": 601,
+      "priceMax": 1646,
+      "provider": "Engie average excl. gearbox fluid (low) / importer (high), per auto.co.il",
+      "date": "2016-09-16",
+      "sourceId": "s11",
+      "note": "Previous generation. Where two figures are given, the lower is an independent-garage average and the higher is the importer price (two providers, not one range)."
+    }
+  ],
+  "missing": [
+    "Importer schedule for the 2015-2018 car",
+    "Spark plug interval",
+    "Manufacturer rows for air filter, cabin filter, brake fluid",
+    "Gearbox fluid interval",
+    "Authorized-centre prices for this generation"
+  ],
+  "status": "DRAFT - service pattern likely 15,000 then every 20,000 km (moderate evidence); several intervals unconfirmed",
+  "checkedAgainstSources": "2026-12-02"
+}

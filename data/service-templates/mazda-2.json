@@ -1,0 +1,533 @@
+{
+  "make": "Mazda",
+  "model": "2",
+  "vehicleType": "CAR",
+  "yearFrom": 2015,
+  "yearTo": 2025,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 1496,
+    "engineCode": "",
+    "transmission": "6-speed automatic",
+    "note": "3rd generation (DJ), launched in Israel June 2015 by Delek Motors as 5-door hatchback and 4-door sedan (Demio). Single powertrain in Israel: 1.5 L Skyactiv-G naturally aspirated petrol, inline 4, 6-speed automatic. Power quoted as 111-112 hp on 2015-2017 cars and 116 hp on later/facelift cars (s3, s4, s5, s6); no gearbox change found. carzone sales, all 3rd gen 1.5 petrol: 2016 = 3,503 units (Dynamic 54%), 2017 = 2,084 (Dynamic 64%), 2024 = 4,368 (Dynamic 95%, mostly fleets), 2025 = 1,212. A 'Pure Plus Hybrid 1.5' version sold 28 units in 2024 (different powertrain, NOT covered here). The 2nd generation (2007-2014, 1.5 petrol 1,498 cc, 4-speed automatic per carzone) is NOT covered; no sales-by-year figures for it were obtained, so 'most common generation' rests on the 3rd gen's 11 sales years and the figures above, not on a direct comparison."
+  },
+  "israelInterval": {
+    "firstAtKm": 15000,
+    "km": 15000,
+    "months": 12,
+    "source": "s3",
+    "note": "Importer (Delek Motors) spec sheet: periodic service every 15,000 km or 12 months, whichever comes first. Matches the dedicated Israel table in the Mazda owner's manual (s1): equal steps 15/30/45...180 thousand km and 12/24...144 months. Manual footnote: oil and filter every 10,000 km or less for taxi / police / driving-school use or severe conditions (dust, long idling, short cold trips, extreme heat, mountains)."
+  },
+  "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
+  "collectedAt": "2026-12-02",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "official manual",
+      "title": "Mazda2 owner's manual (2018 edition, general-market English) - Scheduled Maintenance, Except Europe, Israel table",
+      "url": "https://owners-manual.mazda.com/gen/en/mazda2/mazda2_8gl7ee18c/contents/07020102.html",
+      "access": "opened",
+      "date": "2018"
+    },
+    {
+      "id": "s2",
+      "type": "official manual",
+      "title": "Mazda2 owner's manual (2018 edition) - Specifications: capacities and recommended lubricants",
+      "url": "https://owners-manual.mazda.com/gen/en/mazda2/mazda2_8gl7ee18c/contents/10020104.html",
+      "access": "opened",
+      "date": "2018",
+      "note": "Lubricant quality page: https://owners-manual.mazda.com/gen/en/mazda2/mazda2_8gl7ee18c/contents/10020103.html"
+    },
+    {
+      "id": "s3",
+      "type": "importer",
+      "title": "Mazda 2 hatchback spec sheet naming Delek Motors (hosted by auto.co.il); year not printed, 116 hp version",
+      "url": "https://static.auto.co.il/media/b5uculfc/1864.pdf",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s4",
+      "type": "press",
+      "title": "auto.co.il - new Mazda 2 arrives in Israel (launch article)",
+      "url": "https://www.auto.co.il/articles/car-news/111645/",
+      "access": "opened",
+      "date": "2015-06-03"
+    },
+    {
+      "id": "s5",
+      "type": "market average",
+      "title": "carzone.co.il - Mazda 2 sales by version (2016, 2017, 2024, 2025 pages)",
+      "url": "https://www.carzone.co.il/Mazda/2/2016/",
+      "access": "opened",
+      "date": "",
+      "note": "Also opened: /Mazda/2/2017/, /Mazda/2/2024, /Mazda/2/2025/, /Mazda/2/2015/compare/"
+    },
+    {
+      "id": "s6",
+      "type": "press",
+      "title": "icar.co.il - Mazda 2 1.5 Active 2015 version page (1,496 cc, 111 hp, 6-speed automatic)",
+      "url": "https://www.icar.co.il/מאזדה/מאזדה_2/מאזדה_2_יד_שניה_ד11/version14251/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s7",
+      "type": "garage price list",
+      "title": "reimafula.co.il - Mazda 2 service prices (small / large service)",
+      "url": "https://reimafula.co.il/mazda-2/",
+      "access": "opened",
+      "date": "2022-04-05 (page last-modified; no visible date)"
+    },
+    {
+      "id": "s8",
+      "type": "garage price list",
+      "title": "mkmotors.co.il (Holon) - annual / periodic service for Mazda 2",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%9E%D7%96%D7%93%D7%942",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s9",
+      "type": "parts shop",
+      "title": "shakedparts.com - Mazda oil filters category (item naming Mazda 2 from 2015)",
+      "url": "https://www.shakedparts.com/c/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F-%D7%9E%D7%90%D7%96%D7%93%D7%94",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s10",
+      "type": "parts shop",
+      "title": "shakedparts.com - Mazda air filters category (item naming Mazda 3 from 2013 / Mazda 2 from 2015)",
+      "url": "https://www.shakedparts.com/c/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%90%D7%95%D7%99%D7%A8-%D7%9E%D7%90%D7%96%D7%93%D7%94",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s11",
+      "type": "parts shop",
+      "title": "shakedparts.com - cabin filter Mazda 2 from 2015 / CX-3",
+      "url": "https://www.shakedparts.com/p/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%9E%D7%96%D7%92%D7%9F-%D7%9E%D7%90%D7%96%D7%93%D7%94-2-%D7%9E15-%D7%9E%D7%90%D7%96%D7%93%D7%94-CX3",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s12",
+      "type": "parts shop",
+      "title": "shakedparts.com - spark plug set Mazda 3 from 2013 / Mazda 6 from 2013 / Mazda 2 from 2015 / CX-5",
+      "url": "https://www.shakedparts.com/p/%D7%A1%D7%98-%D7%A4%D7%9C%D7%92%D7%99%D7%9D-%D7%9E%D7%90%D7%96%D7%93%D7%94-3-%D7%9E13-%D7%9E%D7%90%D7%96%D7%93%D7%94-6-%D7%9E13-%D7%9E%D7%90%D7%96%D7%93%D7%94-2-%D7%9E15-%D7%9E%D7%90%D7%96%D7%93%D7%94-CX5",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s13",
+      "type": "parts shop",
+      "title": "mkmotors.co.il - Motocraft 5W-30 API SP engine oil 4.73 L (sold as Mazda/Ford oil, no model list)",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/dpemote",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s14",
+      "type": "garage price list",
+      "title": "lev-hagalil.co.il - authorised Mazda garage (Galilee), periodic service price range",
+      "url": "https://www.lev-hagalil.co.il/%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%9E%D7%9B%D7%95%D7%A0%D7%90%D7%95%D7%AA/%D7%9E%D7%9B%D7%95%D7%A0%D7%90%D7%95%D7%AA-%D7%9B%D7%9C%D7%9C%D7%99%D7%AA-%D7%95%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9C%D7%A8%D7%9B%D7%91%D7%99-%D7%9E%D7%90%D7%96%D7%93%D7%94/",
+      "access": "opened",
+      "date": "2022-11-30 (last modified)"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": 15000,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן",
+        "בדיקת רצועות הנעה",
+        "בדיקת מצבר",
+        "בדיקת בלמים, צנרת בלמים ובלם חניה",
+        "בדיקת מתלים ומיסבי גלגלים",
+        "הידוק ברגים ואומים",
+        "בדיקת צמיגים ולחץ אוויר",
+        "ניקוי מסנן אוויר"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 4.2,
+          "unit": "ליטר",
+          "spec": "0W-20 or 5W-30, API SG/SH/SJ/SL/SM/SN or ILSAC GF-II..GF-V (manual, 'Except Europe' column; the page does not name Israel). 4.2 L is the manual's approximate system capacity with oil filter replacement (3.9 L without). Price is a generic 5W-30 API SP pack sold as Mazda/Ford oil; the shop page names no model, so fitment is NOT model-confirmed.",
+          "priceMin": 119,
+          "priceMax": 290,
+          "priceSource": "s13, generic",
+          "priceBasis": "min: per 4.73 L pack of 5W-30 (names Mazda and Ford, no model); max: per 5 L pack of 0W-20 at an Israeli shop (generic)",
+          "totalMin": 119,
+          "totalMax": 290,
+          "totalNote": "one pack covers the 4.2 L fill"
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Shop item named for Mazda 3 from 2013 / Mazda 2 from 2015 / Mazda 6 from 2013 / CX-5. Brand not stated (aftermarket). No original-part price found.",
+          "priceMin": 46,
+          "priceMax": 52,
+          "priceSource": "s9",
+          "priceBasis": "per unit; LOW CONFIDENCE: on the shop's category page the 52 could not be tied cleanly to the Mazda 2 item, and a 46 item also links to the Mazda 2",
+          "totalMin": 46,
+          "totalMax": 52
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s3"
+      ],
+      "notes": "Israel table: replace at every column (15,000 km / 12 months). s3 (importer sheet) confirms the 15,000 km / 12 months service step itself, not the oil item by name. Severe use / taxi / driving school: every 10,000 km or less. A garage (s7) also fits a sump drain-plug sealing washer at each oil change; shakedparts lists a generic Mazda drain plug + washer at 15 NIS (not model-named).",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 165,
+        "partsMax": 342,
+        "independentMin": 405,
+        "independentMax": 782,
+        "authorizedMin": 525,
+        "authorizedMax": 1002
+      },
+      "costMin": 405,
+      "costMax": 1002,
+      "costNote": "Full visit: parts + labour."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן (תא נוסעים)",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 30000,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Shop item named for Mazda 2 from 2015 / CX-3; aftermarket, brand not stated. 30 NIS is the sale price, 50 NIS the regular price of the same item (not aftermarket-vs-original). Shown out of stock on 2026-12-02.",
+          "priceMin": 30,
+          "priceMax": 50,
+          "priceSource": "s11",
+          "priceBasis": "per unit; 30 is the sale price and 50 the regular price of the same aftermarket item (shown out of stock)",
+          "totalMin": 30,
+          "totalMax": 50
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.4,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "Israel table: replace at the 24/48/72/96/120/144-month columns (30/60/90/120/150/180 thousand km). Row is marked 'if installed'.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 30,
+        "partsMax": 50,
+        "independentMin": 120,
+        "independentMax": 210,
+        "authorizedMin": 165,
+        "authorizedMax": 290
+      },
+      "costMin": 120,
+      "costMax": 290,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "firstAtKm": 60000,
+      "actions": [
+        "החלפת מסנן אוויר",
+        "ניקוי מסנן אוויר בכל טיפול אחר"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Shop item named for Mazda 3 from 2013 / Mazda 2 from 2015; aftermarket, brand not stated. Price read from the category listing. No original-part price found.",
+          "priceMin": 30,
+          "priceMax": 30,
+          "priceSource": "s10",
+          "priceBasis": "per unit, aftermarket only",
+          "totalMin": 30,
+          "totalMax": 30
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "Israel table: clean at every other service, replace at the 48/96/144-month columns (60/120/180 thousand km). Footnote: clean or replace more often in dusty/sandy areas. Israeli garages appear to replace it sooner: s7 includes an original air filter in its 'large service' and s8 includes one in its annual service (neither states a km interval).",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 30,
+        "partsMax": 30,
+        "independentMin": 90,
+        "independentMax": 150,
+        "authorizedMin": 120,
+        "authorizedMax": 210
+      },
+      "costMin": 90,
+      "costMax": 210,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים",
+        "בדיקת נוזל בלמים בטיפולים שביניהם"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "SAE J1703 or FMVSS116 DOT-3 or DOT-4 (manual, non-European models). Quantity not given in the manual.",
+          "priceMin": 35,
+          "priceMax": 45,
+          "priceSource": "generic",
+          "priceBasis": "generic DOT 4, not model-specific: 35 per 1 L bottle (autohitech) to 45 per 500 ml bottle (mkmotors)",
+          "totalMin": 35,
+          "totalMax": 90,
+          "totalNote": "about 1 L assumed; fill quantity not sourced"
+        }
+      ],
+      "labourHours": {
+        "min": 0.6,
+        "max": 0.6,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s7"
+      ],
+      "notes": "Israel table: replace at the 24/48/72/96/120/144-month columns, inspect at the others. The 30,000 km figure is only the km header of the same column (table is 'months or km, whichever first'); the Mazda 3 file recorded this row as 24 months only, so the lead may prefer intervalKm = null for consistency. s7 confirms time only: every two years, billed separately. Footnote: replace annually with heavy brake use or very humid climate. No Israeli price found. 24 months confirmed by 2 sources; 30,000 km is the column position in the manual table.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 35,
+        "partsMax": 90,
+        "independentMin": 215,
+        "independentMax": 330,
+        "authorizedMin": 305,
+        "authorizedMax": 450
+      },
+      "costMin": 215,
+      "costMax": 450,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 120000,
+      "intervalMonths": 72,
+      "firstAtKm": 120000,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצתים",
+          "quantity": 4,
+          "unit": "יחידות",
+          "spec": "4-cylinder engine per importer sheet (s3); plug type is not in the manual pages opened. Shop set named for Mazda 3 from 2013 / Mazda 6 from 2013 / Mazda 2 from 2015 / CX-5, described as NGK iridium (Denso iridium offered as an option). 320 NIS is the sale price and 368 NIS the regular price of the same set; number of plugs in the set is not stated on the page.",
+          "priceMin": 320,
+          "priceMax": 368,
+          "priceSource": "s12",
+          "priceBasis": "per set (sale 320 / regular 368 for the same set); plug count and plug type (iridium or platinum) not clear on the page",
+          "totalMin": 320,
+          "totalMax": 368
+        }
+      ],
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.8,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "Israel table prints: every 120,000 km or 6 years (72 months is just 6 years restated).",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 320,
+        "partsMax": 368,
+        "independentMin": 470,
+        "independentMax": 688,
+        "authorizedMin": 545,
+        "authorizedMax": 848
+      },
+      "costMin": 470,
+      "costMax": 848,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "fuel-filter",
+      "name": "החלפת מסנן דלק",
+      "intervalKm": 135000,
+      "intervalMonths": null,
+      "firstAtKm": 135000,
+      "actions": [
+        "החלפת מסנן דלק"
+      ],
+      "parts": [
+        {
+          "name": "מסנן דלק",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "Israel table prints km only (every 135,000 km), no time limit. No Israeli price found.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור",
+      "intervalKm": 90000,
+      "intervalMonths": 60,
+      "firstAtKm": 195000,
+      "actions": [
+        "החלפת נוזל קירור מנוע",
+        "בדיקת מערכת הקירור כל טיפול שני"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": 5.2,
+          "unit": "ליטר",
+          "spec": "FL-22 type only (manual warns other coolants can damage the engine). 5.2 L is the manual's approximate system capacity for Skyactiv-G 1.5 automatic, Israel row.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "notes": "Israel table: first replacement at 195,000 km or 10 years, after that every 90,000 km or 5 years. intervalKm/intervalMonths here are the repeat interval; firstAtKm is the first change (first time limit is 10 years). No Israeli price found.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "drive-belt",
+      "name": "בדיקת רצועות הנעה",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": 15000,
+      "actions": [
+        "בדיקת רצועות הנעה (כולל רצועת מזגן)"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "Inspection only at every service; the Israel table gives no replacement interval. No timing-belt row exists in the table.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול קטן - שמן מנוע, מסנן שמן מקורי, דיסקית אטימה, בדיקות",
+      "price": 600,
+      "priceMax": null,
+      "provider": "ריים עפולה (reimafula.co.il)",
+      "date": "2022-04-05 (page last-modified)",
+      "sourceId": "s7",
+      "note": "Includes labour and VAT. Page title advertises 550 NIS while the body shows 600 NIS. No km step, generation or model years stated."
+    },
+    {
+      "service": "טיפול גדול - שמן מנוע, מסנן שמן מקורי, מסנן אוויר מקורי, תוסף דלק, דיסקית אטימה, בדיקות",
+      "price": 975,
+      "priceMax": null,
+      "provider": "ריים עפולה (reimafula.co.il)",
+      "date": "2022-04-05 (page last-modified)",
+      "sourceId": "s7",
+      "note": "Includes labour and VAT. Brake fluid every two years is billed separately. No km step or generation stated."
+    },
+    {
+      "service": "טיפול שנתי / תקופתי - שמן מנוע לפי תקן יצרן, מסנן שמן מקורי, מסנן אוויר",
+      "price": 500,
+      "priceMax": null,
+      "provider": "מ.ק. חלפים ואביזרים לרכב, חולון (mkmotors.co.il)",
+      "date": "undated, read 2026-12-02",
+      "sourceId": "s8",
+      "note": "Years and VAT not stated"
+    },
+    {
+      "service": "טיפול תקופתי (טווח לכל דגמי מאזדה כולל מאזדה 2)",
+      "price": 599,
+      "priceMax": 970,
+      "provider": "לב הגליל - מוסך מורשה מאזדה",
+      "date": "2022-11-30 (page last-modified)",
+      "sourceId": "s14",
+      "note": "Range including VAT across all listed Mazda models (2, 3, 5, 6, MX-5, CX-5, BT-50), described by the garage as an estimate; not Mazda 2-specific and no contents listed."
+    }
+  ],
+  "missing": [
+    "Automatic gearbox fluid: the Israel table has no row for it, so no interval is recorded",
+    "Importer price list per service step",
+    "Oil filter price on a product page that names the Mazda 2",
+    "Prices for coolant and fuel filter; original-part prices",
+    "Spark plug type and count in the priced set",
+    "Other manual editions (only 2018 was readable, used for 2015-2025)"
+  ],
+  "status": "DRAFT - schedule confirmed against the Mazda 2 manual's Israel table and the importer's spec sheet; needs a service-booklet check",
+  "checkedAgainstSources": "2026-12-02"
+}

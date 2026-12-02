@@ -69,3 +69,25 @@
 - [ ] `verified` שונה ל־`true`
 - [ ] הקובץ הוא JSON תקין (אפשר לבדוק ב־jsonlint.com)
 - [ ] אין ערכים שהמצאתם או שה־AI המציא
+
+## Collected data (December 2026)
+
+The folder now holds 26 files for the 25 most common vehicles in Israel (19 cars, 6 scooters). `INDEX.md` lists every file with its state. The files use a richer format than `_template.json`:
+
+| Field | Meaning |
+|---|---|
+| `status` | One line: how solid the file is and what is open |
+| `verified` | `false` for every file until checked against a real service booklet |
+| `israelInterval` | The service steps in Israel: `km`, `months`, optional `firstAtKm`, source and note |
+| `sources` | Every source with an id; services refer to them in `sourceIds` |
+| `services[].intervalKm` / `intervalMonths` / `firstAtKm` | Any of them can be `null`. Both intervals `null` means "no official interval: ask the garage" |
+| `services[].sourcesCount` | How many sources confirm that item |
+| `services[].parts[]` | Part, quantity, shop prices as shown (`priceMin`, `priceMax`, `priceBasis`) and the total for the service (`totalMin`, `totalMax`) |
+| `services[].cost` | Estimated cost (cars only): parts + labour, separately for independent and authorized garages. See `_pricing-assumptions.json` |
+| `realServicePrices` | Real Israeli prices found (garage price lists, importer tables, press), with date and source |
+| `importerPartPrices` | Official importer part prices where found |
+| `missing` | What is still not known |
+
+Rules: do not edit intervals or prices by hand or with AI. A value changes only with a service-booklet photo, an invoice or an importer document, and the source is added to `sources`.
+
+How the data was collected and checked: see `docs/data-collection-method.md`.

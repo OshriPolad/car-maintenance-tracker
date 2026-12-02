@@ -1,0 +1,472 @@
+{
+  "make": "Hyundai",
+  "model": "Elantra (CN7) Hybrid",
+  "vehicleType": "CAR",
+  "yearFrom": 2021,
+  "yearTo": 2026,
+  "engine": {
+    "fuelType": "HYBRID",
+    "displacementCc": 1580,
+    "engineCode": "",
+    "transmission": "6-speed dual-clutch automatic (DCT)",
+    "note": "7th generation (CN7), 1.6 GDi petrol + electric motor, 139 hp combined, 4 cylinders in line, front-wheel drive (auto.co.il spec sheet, carzone). Hybrid versions first registered in Israel in 2021; from 2022 every Elantra version carzone lists is the 1.6 hybrid. Facelift from 2024. Generation choice by carzone deliveries: CN7 hybrid = 282 (2021) + 5,797 (2022) + 8,055 (2023) + 8,379 (2024) + 6,071 (2025) + 2,067 (2026 to date) = about 30,650. 5th gen MD 'i35 Elantra' 1.6 petrol automatic = 3,258 (2011) + 7,595 (2012) + 7,224 (2013) + 6,127 (2014) + 7,386 (2015) + 1,888 (2016) = 33,478. 6th gen AD 1.6 petrol (127 hp, conventional automatic) = 3,323 (2017) + 2,388 (2018) + 1,840 (2019) + 756 (2021); 2020 not read. The MD sold about 9% more units, but those cars are 10-15 years old, so the CN7 hybrid was chosen as the version most likely to be most common on the road today; this is a judgement, not a measured fleet count. The MD and AD petrol cars are NOT covered by the intervals below (different engines, gearbox and schedule)."
+  },
+  "israelInterval": {
+    "firstAtKm": null,
+    "km": 15000,
+    "months": 12,
+    "source": "s1",
+    "note": "15,000 km / 12 months in the 2025 edition of the official manual; the 2023 edition prints 12,000 km / 12 months. An Israeli press car had its first service at an authorized garage at 14,642 km (2022). The yearly limit is the same in both editions. No importer statement found."
+  },
+  "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
+  "collectedAt": "2026-12-02",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "official manual",
+      "title": "Hyundai Elantra Hybrid (CN7 HEV) Owner's Manual, 2025, general (en_GN) edition - chapter 9 Maintenance and chapter 2 capacities",
+      "url": "https://ownersmanual.hyundai.com/full_pdf/CN7HEV/2025/en_GN",
+      "access": "opened",
+      "date": "2025"
+    },
+    {
+      "id": "s2",
+      "type": "press",
+      "title": "iCar - Live Blog: Hyundai Elantra long-term test (hybrid, Supreme trim)",
+      "url": "https://www.icar.co.il/מבחני_רכב/Live_Blog:_יונדאי_אלנטרה_במבחן_ארוך_טווח/",
+      "access": "opened",
+      "date": "2022-07-25"
+    },
+    {
+      "id": "s3",
+      "type": "market average",
+      "title": "carzone.co.il - Hyundai Elantra / i35 Elantra deliveries in Israel by year and version (pages for 2011-2019, 2021-2026)",
+      "url": "https://www.carzone.co.il/Hyundai/Elantra/",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s4",
+      "type": "press",
+      "title": "auto.co.il - Hyundai Elantra Hybrid 2026 spec sheet",
+      "url": "https://www.auto.co.il/cars/hyundai/elantra-hybrid/2026/580173/",
+      "access": "opened",
+      "date": "2026"
+    },
+    {
+      "id": "s5",
+      "type": "garage price list",
+      "title": "A.D. Raanana garage - Hyundai Elantra service offer",
+      "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i35/",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s6",
+      "type": "garage price list",
+      "title": "M.K. Motors Holon - annual service for Hyundai Elantra",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99%D7%90%D7%9C%D7%A0%D7%98%D7%A8%D7%94",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s7",
+      "type": "parts shop",
+      "title": "Shaked Parts - Hyundai oil filters / air filters / cabin filters / iridium plug set for GDI",
+      "url": "https://www.shakedparts.com/c/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%90%D7%95%D7%99%D7%A8-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s8",
+      "type": "press",
+      "title": "auto.co.il - Hyundai Elantra road test (hybrid, facelift)",
+      "url": "https://www.auto.co.il/articles/test-drives/road-tests/136973/",
+      "access": "opened",
+      "date": "2024-03-25"
+    },
+    {
+      "id": "s9",
+      "type": "market average",
+      "title": "galgalim.co.il - service price list, 30,000 km (or two years) service for Hyundai Elantra 2023",
+      "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1437&manufacturers=22&modle=283&year=2023&gear=1",
+      "access": "snippet-only",
+      "date": ""
+    },
+    {
+      "id": "s10",
+      "type": "official manual, 2023 general edition",
+      "title": "Hyundai Elantra CN7 hybrid owner's manual 2023 - maintenance schedule",
+      "url": "https://ownersmanual.hyundai.com/full_pdf/CN7HEV/2023/en_GN",
+      "access": "opened by checker",
+      "date": "2023"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 3.8,
+          "unit": "ליטר",
+          "spec": "3.8 L; 5W-30, ACEA A5/B5 in the capacities table (footnote: latest API / ILSAC or ACEA C5)",
+          "priceMin": 129,
+          "priceMax": 242,
+          "priceSource": "generic",
+          "priceBasis": "generic 5W-30 at Israeli shops: 129 per 4 L pack (Hyundai genuine) to 242 per 5 L pack; not model-specific",
+          "totalMin": 129,
+          "totalMax": 242,
+          "totalNote": "one pack covers the 3.8 L fill"
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "No Israeli listing naming the Elantra hybrid 2021+ was found.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "notes": "s1: R at every 15,000 km / 12 month column (row 'except Middle East, Central & South America'). The Middle East row is every 10,000 km / 12 months and does not list Israel. Severe use: every 7,500 km / 6 months. s2 confirms km only and the first step only (oil and oil filter changed at 14,642 km at an authorized garage; whole visit took about 1.5 hours, which is a visit duration, not a labour figure). Unpriced candidates, generic and not model-specific: Shaked 'Hyundai/Kia oil filter - GDI engine' 58 NIS per unit; M.K. Motors Castrol Magnatec 5W-30 A5 179 NIS per 5 L pack (API SN / ACEA A5 - may not meet the C5 / latest-API requirement). 2023 edition: 12,000 km / 12 months.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן (מסנן אוויר לתא הנוסעים)",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "No Israeli listing naming the Elantra 2021+ was found (Shaked's 11 Hyundai cabin filters do not include it).",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "s1: R at every column. An independent Israeli garage page for the Elantra (s5) instead quotes every two years or 30,000 km and bills it separately; that page does not state generation, so it is not counted. 2023 edition: every 16,000 miles (no km printed). An Israeli garage says every 2 years or 30,000 km.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר מנוע",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת מסנן אוויר בכל טיפול",
+        "החלפת מסנן אוויר"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Shaked lists an air filter titled for 'Elantra and Kona' at 30 NIS per unit, but with no years, so fit to the CN7 hybrid is not confirmed and the price is not recorded.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s10",
+        "s2",
+        "s1"
+      ],
+      "notes": "CAUTIOUS VALUE: every service. The 2023 edition replaces it at every service, and an Israeli authorized garage replaced it at the first service of a 2022 car. The 2025 edition says 45,000 km / 36 months.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת נוזל בלמים בכל טיפול",
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "DOT 4 (SAE J1704 DOT-4 LV, ISO 4925 Class 6). Manual gives no capacity ('as required').",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "UNRESOLVED: 2025 edition 45,000 km / 36 months; 2023 edition 78,000 km / 48 months; an Israeli garage says every 2 years or 30,000 km. Left empty.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 150000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 4,
+          "unit": "יחידה",
+          "spec": "Quantity 4 follows from the 4-cylinder engine (s4); the manual pages read did not print the plug type. Shaked sells an original iridium plug set for Hyundai/Kia 1600 GDI at 253 NIS (list 400), set size not stated and no model named - not recorded as a price.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "s1 prints km only (every 150,000 km), no months; may be done earlier together with other work. Severe use: more often, no figure. 2023 edition: 165,000 km.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור מנוע ונוזל קירור ממיר (אינוורטר)",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 195000,
+      "actions": [
+        "החלפת נוזל קירור מנוע",
+        "החלפת נוזל קירור ממיר"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור מנוע",
+          "quantity": 5.9,
+          "unit": "ליטר",
+          "spec": "Phosphate-based ethylene-glycol coolant for aluminium radiators, mixed with water. 5.9 L is the system capacity.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        },
+        {
+          "name": "נוזל קירור ממיר",
+          "quantity": 2.8,
+          "unit": "ליטר",
+          "spec": "Same coolant type. 2.8 L is the system capacity.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "s1: first replacement at 195,000 km or 120 months, afterwards every 30,000 km or 24 months. 2023 edition: after the first change, every 50,000 km / 24 months.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "hsg-belt",
+      "name": "החלפת רצועת מתנע-גנרטור היברידי (HSG)",
+      "intervalKm": 105000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת רצועת HSG בכל טיפול",
+        "החלפת רצועת HSG"
+      ],
+      "parts": [
+        {
+          "name": "רצועת HSG",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "s1: inspect every 15,000 km / 12 months; replace every 105,000 km or 48 months. Severe use: replace every 45,000 km / 24 months. This is the only drive belt in the schedule; no timing-belt row exists in the schedule read. 2023 edition: 108,000 km / 48 months.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "engine-clutch-actuator-fluid",
+      "name": "החלפת נוזל מפעיל מצמד המנוע",
+      "intervalKm": 40000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל מפעיל מצמד המנוע"
+      ],
+      "parts": [
+        {
+          "name": "נוזל מפעיל מצמד מנוע",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "DOT-4 LV, quantity as required (manual)",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "s1: replace every 40,000 km or 24 months. Does not fall on a 15,000 km step; in practice it would be done by the 24-month limit or at the nearest visit - which one Israeli garages use is unknown.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "dct-fluid",
+      "name": "שמן תיבת הילוכים כפולת מצמדים (DCT)",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "ללא בדיקה וללא החלפה בתנאי שימוש רגילים"
+      ],
+      "parts": [
+        {
+          "name": "שמן DCT",
+          "quantity": 1.7,
+          "unit": "ליטר",
+          "spec": "SAE 70W, API GL-4 DCT fluid. Manual prints 1.6-1.7 L.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "s1 normal schedule: no check, no service required. Severe-use table: replace every 120,000 km. Interval left empty because the normal schedule has none.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "First service at 14,642 km: engine oil, oil filter and air filter (Elantra hybrid CN7, 2022)",
+      "price": 949.5,
+      "priceMax": null,
+      "provider": "Authorized Hyundai garage 'Atidim', Bnei Brak (as reported by iCar)",
+      "date": "2022-07-25",
+      "sourceId": "s2",
+      "note": "First service at 14,642 km: engine oil, oil filter and air filter replaced"
+    },
+    {
+      "service": "'Small service' for model year 2021 and newer, incl. VAT; cabin filter, air filter, brake fluid and plugs billed extra. Page terms contradict each other on whether hybrids are included.",
+      "price": 600,
+      "priceMax": null,
+      "provider": "A.D. Raanana (independent garage)",
+      "date": "2026-12-02 (date page was read)",
+      "sourceId": "s5"
+    },
+    {
+      "service": "Periodic service for Hyundai Elantra incl. labour and VAT (years/generation not stated)",
+      "price": 650,
+      "priceMax": null,
+      "provider": "A.D. Raanana (independent garage)",
+      "date": "2026-12-02 (date page was read)",
+      "sourceId": "s5"
+    },
+    {
+      "service": "Annual service for Hyundai Elantra: oil, original oil filter, air filter, checks. Years and hybrid not stated; shop says it cannot serve cars under importer warranty.",
+      "price": 499,
+      "priceMax": null,
+      "provider": "M.K. Motors, Holon",
+      "date": "2026-12-02 (date page was read)",
+      "sourceId": "s6"
+    }
+  ],
+  "missing": [
+    "Which manual edition applies to 2021-2023 Israeli cars",
+    "Brake fluid interval",
+    "Any Israeli report of the second service and its contents",
+    "Part prices on pages naming the Elantra hybrid",
+    "Hebrew manual or service booklet",
+    "The 2011-2016 petrol model (about as many were sold) is not covered"
+  ],
+  "status": "DRAFT - weak: the manual's 2023 and 2025 editions print different schedules; one Israeli first-service report is the only local evidence",
+  "checkedAgainstSources": "2026-12-02"
+}

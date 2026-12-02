@@ -1,0 +1,737 @@
+{
+  "make": "Yamaha",
+  "model": "TMAX 560 (XP560)",
+  "vehicleType": "MOTORCYCLE",
+  "yearFrom": 2020,
+  "yearTo": 2024,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 562,
+    "engineCode": "",
+    "transmission": "CVT",
+    "note": "Liquid-cooled parallel twin, DOHC, 4 valves per cylinder, 2 spark plugs; V-belt CVT plus a toothed belt final drive to the rear wheel. Generation choice from fullgaz.co.il yearly tables: TMAX 560 = 673 (2020) + 646 (2021) + 836 (2022) + 459 (2023) + 387 (2024) + about 515 (2025) = about 3,516 units (sum is mine); TMAX 530 = 425 in 2019, 137 in 2020, about 700 in its record year 2017 (other 530 years 2012-2018 not found). The 560 is the newest and largest confirmed block, so it is the one covered. Manuals read for the 560: 2020 model (XP560D/E, French edition) and 2022-on model (XP560D, manual BBW-28199-22) - same chart in both. The 2025 facelift is still a 560 but its manual was not checked, so yearTo is 2024. OTHER GENERATIONS: TMAX 530 (2012-2019, 530 cc twin, 2 plugs, belt final drive): the 2017-2019 European manual (BV1-28199-E0) has the same chart layout (1,000 / 10,000 / 20,000 / 30,000 / 40,000 km columns, oil by indicator every 5,000 km, V-belt 20,000 km, valve clearance 40,000 km, coolant 3 years, brake fluid 2 years) but different spark plug (NGK CR7E vs LMAR7G on the 560) and radiator capacity 1.67 L vs 1.50 L. TMAX 500 (2001-2011, 499 cc twin): chain-in-oil-bath final drive on the early models, not researched here - do not apply this file to it."
+  },
+  "israelInterval": {
+    "firstAtKm": 1000,
+    "km": null,
+    "months": null,
+    "source": "",
+    "note": "No Israeli source states the interval for the TMAX 560. What exists: (a) the official 560 manual (m1) - first service at 1,000 km, engine oil at every oil-indicator alert = every 5,000 km, chart inspection columns every 10,000 km, plus an annual check when the km step is not reached; (b) Israeli press tables for the previous TMAX 530 (p1 2015, p2 2017) that list paid services at 1,000 km and then every 5,000 km, with p1 describing servicing as every 5,000 km. So 5,000 km is the likely Israeli step for the 560 too, but that is an inference from the 530 and from the manual's oil indicator, not a sourced Israeli 560 figure. The lead should decide whether to use 5,000 km. A Thai-market 560 manual (m3) uses a different chart (1,000 km then every 6,000 km / 6 months); not used. The manual: first service at 1,000 km; engine oil at the initial interval, 4,000 km after it, and every 5,000 km thereafter; chart steps every 10,000 km."
+  },
+  "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
+  "collectedAt": "2026-12-02",
+  "verified": false,
+  "sources": [
+    {
+      "id": "m1",
+      "type": "official manual",
+      "title": "Yamaha TMAX Tech MAX XP560D owner's manual BBW-28199-22, 1st edition Oct 2023 (English, hosted by an Australian Yamaha dealer; km columns 1,000/10,000/20,000/30,000/40,000)",
+      "url": "https://www.yamahacity.com.au/pub/4a02c700/editor-uploaded-file/BBW-28199-22 TECHMAX.pdf",
+      "access": "opened",
+      "date": "2023-10"
+    },
+    {
+      "id": "m2",
+      "type": "official manual",
+      "title": "Yamaha TMAX XP560D / XP560E owner's manual, French edition (B3T, 2020 model)",
+      "url": "https://www.pieces-yam.com/thumbs/y/pdf/pb3t28199f0f.pdf",
+      "access": "opened",
+      "date": "2019"
+    },
+    {
+      "id": "m3",
+      "type": "official manual",
+      "title": "Yamaha TMAX / TMAX Tech MAX XP560 owner's manual BBV-2U199-E0, Thailand market (different chart: 1,000 km then every 6,000 km / 6 months)",
+      "url": "https://www.yamaha-motor.co.th/docs/default-document-library/tmax-and-tmaxtech-en-re.pdf",
+      "access": "opened",
+      "date": "2022-01"
+    },
+    {
+      "id": "m4",
+      "type": "official manual",
+      "title": "Yamaha TMAX XP530E-A / XP530-A / XP530D-A owner's manual BV1-28199-E0 (Yamaha Motor Europe CDN) - previous generation, for comparison only",
+      "url": "https://cdn.yamaha-motor.eu/owner-manuals/Scooters/PBV128199E0E.PDF",
+      "access": "opened",
+      "date": "2016-10"
+    },
+    {
+      "id": "p1",
+      "type": "press",
+      "title": "Walla Cars - Yamaha T-MAX 530 update, with service price table per km step (TMAX 530)",
+      "url": "https://cars.walla.co.il/item/2836542",
+      "access": "opened",
+      "date": "2015-03-10"
+    },
+    {
+      "id": "p2",
+      "type": "press",
+      "title": "Moto Magazine - road test Yamaha TMAX DX 2017, with service price table (TMAX 530)",
+      "url": "https://motomagazine.co.il/road-tests/5400/",
+      "access": "opened",
+      "date": "2017-04-22"
+    },
+    {
+      "id": "f1",
+      "type": "press",
+      "title": "FullGaz - best-selling motorcycles and scooters in Israel 2020 (TMAX 560: 673, TMAX 530: 137)",
+      "url": "https://fullgaz.co.il/%D7%94%D7%90%D7%95%D7%A4%D7%A0%D7%95%D7%A2%D7%99%D7%9D-%D7%95%D7%94%D7%A7%D7%98%D7%A0%D7%95%D7%A2%D7%99%D7%9D-%D7%94%D7%A0%D7%9E%D7%9B%D7%A8%D7%99%D7%9D-%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%91-202/",
+      "access": "opened",
+      "date": "2021-01-05"
+    },
+    {
+      "id": "f2",
+      "type": "press",
+      "title": "FullGaz - best sellers 2021 (TMAX 560: 646)",
+      "url": "https://fullgaz.co.il/%d7%94%d7%90%d7%95%d7%a4%d7%a0%d7%95%d7%a2%d7%99%d7%9d-%d7%95%d7%94%d7%a7%d7%98%d7%a0%d7%95%d7%a2%d7%99%d7%9d-%d7%94%d7%a0%d7%9e%d7%9b%d7%a8%d7%99%d7%9d-%d7%91%d7%99%d7%a9%d7%a8%d7%90%d7%9c-%d7%91-2-3/",
+      "access": "opened",
+      "date": "2022-01"
+    },
+    {
+      "id": "f3",
+      "type": "press",
+      "title": "FullGaz - best sellers 2022 (TMAX 560: 836)",
+      "url": "https://fullgaz.co.il/%D7%94%D7%90%D7%95%D7%A4%D7%A0%D7%95%D7%A2%D7%99%D7%9D-%D7%95%D7%94%D7%A7%D7%98%D7%A0%D7%95%D7%A2%D7%99%D7%9D-%D7%94%D7%A0%D7%9E%D7%9B%D7%A8%D7%99%D7%9D-%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%91-2-4/",
+      "access": "opened",
+      "date": "2023-01-03"
+    },
+    {
+      "id": "f4",
+      "type": "press",
+      "title": "FullGaz - best sellers 2019 (TMAX 530: 425; 560 deliveries began Jan 2020)",
+      "url": "https://fullgaz.co.il/%d7%94%d7%90%d7%95%d7%a4%d7%a0%d7%95%d7%a2%d7%99%d7%9d-%d7%95%d7%94%d7%a7%d7%98%d7%a0%d7%95%d7%a2%d7%99%d7%9d-%d7%94%d7%a0%d7%9e%d7%9b%d7%a8%d7%99%d7%9d-%d7%91%d7%99%d7%a9%d7%a8%d7%90%d7%9c-%d7%91-2-2/",
+      "access": "opened",
+      "date": "2020-01-05"
+    },
+    {
+      "id": "f5",
+      "type": "press",
+      "title": "FullGaz - best sellers 2023 (TMAX 560: 459)",
+      "url": "https://fullgaz.co.il/%D7%94%D7%90%D7%95%D7%A4%D7%A0%D7%95%D7%A2%D7%99%D7%9D-%D7%95%D7%94%D7%A7%D7%98%D7%A0%D7%95%D7%A2%D7%99%D7%9D-%D7%94%D7%A0%D7%9E%D7%9B%D7%A8%D7%99%D7%9D-%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%91-2-5/",
+      "access": "opened",
+      "date": "2024-01-04"
+    },
+    {
+      "id": "f6",
+      "type": "press",
+      "title": "FullGaz - best sellers 2024 (TMAX 560: 387)",
+      "url": "https://fullgaz.co.il/%D7%94%D7%90%D7%95%D7%A4%D7%A0%D7%95%D7%A2%D7%99%D7%9D-%D7%95%D7%94%D7%A7%D7%98%D7%A0%D7%95%D7%A2%D7%99%D7%9D-%D7%94%D7%A0%D7%9E%D7%9B%D7%A8%D7%99%D7%9D-%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%91-2-6/",
+      "access": "opened",
+      "date": "2025-01-09"
+    },
+    {
+      "id": "f7",
+      "type": "press",
+      "title": "FullGaz - best sellers 2025 (TMAX 560: about 515)",
+      "url": "https://fullgaz.co.il/%D7%94%D7%90%D7%95%D7%A4%D7%A0%D7%95%D7%A2%D7%99%D7%9D-%D7%95%D7%94%D7%A7%D7%98%D7%A0%D7%95%D7%A2%D7%99%D7%9D-%D7%94%D7%A0%D7%9E%D7%9B%D7%A8%D7%99%D7%9D-%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%91/",
+      "access": "opened",
+      "date": "2026-01-13"
+    },
+    {
+      "id": "f8",
+      "type": "press",
+      "title": "FullGaz - Metro: about 700 TMAX 530 sold in 2017",
+      "url": "https://fullgaz.co.il/%D7%9E%D7%98%D7%A8%D7%95-700-%D7%98%D7%99%D7%9E%D7%A7%D7%A1%D7%99%D7%9D-%D7%91-2017/",
+      "access": "opened",
+      "date": "2017-12-25"
+    },
+    {
+      "id": "f9",
+      "type": "press",
+      "title": "FullGaz - first ride Yamaha TMAX 560 (engine data)",
+      "url": "http://fullgaz.co.il/%D7%A8%D7%9B%D7%99%D7%91%D7%94-%D7%A8%D7%90%D7%A9%D7%95%D7%A0%D7%94-%D7%99%D7%9E%D7%90%D7%94%D7%94-%D7%98%D7%99%D7%9E%D7%A7%D7%A1-560/",
+      "access": "opened",
+      "date": "2019-11-26"
+    },
+    {
+      "id": "s1",
+      "type": "parts shop",
+      "title": "Dor Motor - original Yamaha final drive belt TMAX 530/560 2017-2024",
+      "url": "https://dormotor.co.il/product/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA-%D7%94%D7%99%D7%A0%D7%A2-%D7%9E%D7%A7%D7%95%D7%A8%D7%99%D7%AA-yamaha-tmax-17-24/",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s2",
+      "type": "parts shop",
+      "title": "Dor Motor - Polini reinforced variator belt TMAX 530/560",
+      "url": "https://dormotor.co.il/product/%D7%A8%D7%A6%D7%95%D7%A2%D7%94-%D7%9E%D7%97%D7%95%D7%96%D7%A7%D7%AA-polini-%D7%9C%D7%93%D7%92%D7%9E%D7%99-tmax530-560/",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s3",
+      "type": "parts shop",
+      "title": "Totalos (Tel Aviv) - TMAX 560 variator belt",
+      "url": "https://www.totalos.com/products/d7-a8-d7-a6-d7-95-d7-a2-d7-aa-d7-95-d7-a8-d7-99-d7-90-d7-98-d7-95-d7-a8-d7-9ctmax560",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s4",
+      "type": "parts shop",
+      "title": "4Riders - KHAN oil filter Yamaha TMAX (530 / 560 selector)",
+      "url": "https://4riders.co.il/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F-yamaha-tmax-%D7%98%D7%99%D7%9E%D7%A7%D7%A1/",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s5",
+      "type": "parts shop",
+      "title": "4Riders - original Yamaha oil filter (lists TMAX 530 17-19 and TMAX 560)",
+      "url": "https://4riders.co.il/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-yamaha/",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s6",
+      "type": "parts shop",
+      "title": "Zor - scooter air and oil filters category (lists 'T MAX 560 engine air filter')",
+      "url": "https://zor.co.il/product-category/air-oil-filters/",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s7",
+      "type": "parts shop",
+      "title": "Moto Market - air and oil filters category (lists 'replacement air filter Tmax560')",
+      "url": "https://www.motomarket.co.il/items/5729853-%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-%D7%99%D7%9E%D7%90%D7%94%D7%94-%D7%98%D7%99%D7%9E%D7%A7%D7%A1-530-%D7%9E-17",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s8",
+      "type": "official manual (European edition, English)",
+      "title": "Yamaha TMAX XP560 owner's manual B3T-28199-E0 - periodic maintenance charts",
+      "url": "https://www.bike-parts-yam.com/thumbs/y/pdf/pb3t28199e0e.pdf",
+      "access": "opened by checker",
+      "date": ""
+    }
+  ],
+  "services": [
+    {
+      "id": "periodic-service",
+      "name": "טיפול תקופתי (בדיקות לפי טבלת היצרן)",
+      "intervalKm": 10000,
+      "intervalMonths": null,
+      "firstAtKm": 1000,
+      "actions": [
+        "בדיקת מערכת אבחון",
+        "בדיקת בלמים ורפידות",
+        "בדיקת צמיגים וגלגלים",
+        "בדיקת רצועת הינע סופית ומתיחתה",
+        "בדיקת נוזל קירור ונזילות",
+        "בדיקת צנרת דלק ומערכת פליטה",
+        "סנכרון הזרקת דלק",
+        "שימון חלקים נעים וכבלים",
+        "בדיקת תאורה ומתגים"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "m1",
+        "m2"
+      ],
+      "notes": "Chart columns in both 560 manuals: 1,000 / 10,000 / 20,000 / 30,000 / 40,000 km plus an 'annual check' column (done yearly unless a km-based service was done instead); from 50,000 km the chart repeats from the 10,000 km column. The chart prints no month figures. The PDF text extraction lost the position of the tick marks, so which exact columns each inspection falls in is not recorded here.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע",
+      "intervalKm": 5000,
+      "intervalMonths": null,
+      "firstAtKm": 1000,
+      "actions": [
+        "החלפת שמן מנוע",
+        "איפוס חיווי החלפת שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 2.6,
+          "unit": "ליטר",
+          "spec": "SAE 10W-40, API SG or higher, JASO MA (Yamalube). 2.60 L at oil change, 2.90 L when the oil filter is also removed (manual figures).",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "m1",
+        "m2"
+      ],
+      "notes": "The chart says: change at the initial interval and whenever the oil-change indicator comes on (m1, m2). The km figure comes from the instrument section of m1: indicator first at 1,000 km, then every 5,000 km - so only m1 confirms the 5,000 km number for the 560 (I did not read that section in m2). Consistent with Israeli 530 press tables (p1, p2) that list a paid service every 5,000 km, and with the 530 manual (m4). No month figure printed. No Israeli oil price was collected.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "oil-filter",
+      "name": "החלפת מסנן שמן",
+      "intervalKm": 20000,
+      "intervalMonths": null,
+      "firstAtKm": 1000,
+      "actions": [
+        "החלפת מסנן שמן (קרטרידג')"
+      ],
+      "parts": [
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Low: KHAN aftermarket filter, page has a 530/560 selector but no years (s4). High: original Yamaha filter, page names TMAX 530 17-19 and TMAX 560 (s5).",
+          "priceMin": 69,
+          "priceMax": 129,
+          "priceSource": "s4, s5",
+          "priceBasis": "per unit"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s8",
+        "m1",
+        "m2"
+      ],
+      "notes": "Read from the manual's chart with column positions (2026-12-02). Replace at 1,000 km, then every 20,000 km.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר מנוע",
+      "intervalKm": 20000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת אלמנט מסנן אוויר",
+        "ניקוי צינור הניקוז של בית המסנן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר מנוע",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Both prices are aftermarket parts taken from category listings whose product name says T MAX 560 / Tmax560 (no years shown). Original Yamaha price not found.",
+          "priceMin": 65,
+          "priceMax": 100,
+          "priceSource": "s6, s7",
+          "priceBasis": "per unit"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s8",
+        "m1",
+        "m2"
+      ],
+      "notes": "Read from the manual's chart with column positions (2026-12-02). Replace every 20,000 km.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "v-belt-case-air-filter",
+      "name": "מסנני אוויר של בית הווריאטור",
+      "intervalKm": 20000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "ניקוי מסנני בית הרצועה",
+        "החלפת מסנני בית הרצועה"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר בית וריאטור",
+          "quantity": null,
+          "unit": "יחידה",
+          "spec": "",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s8",
+        "m1",
+        "m2"
+      ],
+      "notes": "Read from the manual's chart with column positions (2026-12-02). V-belt case air filter elements: clean at 10,000 and 30,000 km, replace at 20,000 and 40,000 km.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "v-belt",
+      "name": "החלפת רצועת וריאטור (V-belt)",
+      "intervalKm": 20000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת רצועת הווריאטור",
+        "איפוס חיווי V-BELT"
+      ],
+      "parts": [
+        {
+          "name": "רצועת וריאטור",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Low: belt listed for TMAX 560, brand and original/aftermarket not stated (s3). High: Polini reinforced aftermarket belt for TMAX 530 2012-2019 and 560 2020-2022 (s2). The same shop lists a Malossi belt at 1,100 with an unclear 'T-MAX 560/500' title. Original Yamaha V-belt price not obtained (motostore.co.il lists one for TMAX 560 20-24 but the page would not open).",
+          "priceMin": 790,
+          "priceMax": 1261,
+          "priceSource": "s3, s2",
+          "priceBasis": "per unit"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 3,
+      "sourceIds": [
+        "m1",
+        "m2",
+        "m3"
+      ],
+      "notes": "Replace when the V-belt indicator comes on, printed as every 20,000 km in the Europe-type 560 manuals (m1, m2) and also in the Thai manual (m3). Same 20,000 km in the 530 manual (m4). The manual chart lists no variator roller / clutch item.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "spark-plug",
+      "name": "החלפת מצתים",
+      "intervalKm": 20000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקה, ניקוי וכיוון מרווח",
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 2,
+          "unit": "יחידה",
+          "spec": "NGK LMAR7G, gap 0.7-0.8 mm (manual m1). Twin-cylinder engine = 2 plugs.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s8",
+        "m1",
+        "m2"
+      ],
+      "notes": "Read from the manual's chart with column positions (2026-12-02). Two plugs. Check, clean and gap at 10,000 and 30,000 km; replace every 20,000 km.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "valve-clearance",
+      "name": "בדיקת וכיוון מרווח שסתומים",
+      "intervalKm": 40000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת מרווח שסתומים במנוע קר",
+        "כיוון לפי הצורך"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "m1",
+        "m2"
+      ],
+      "notes": "Read from the manual's chart with column positions (2026-12-02). Every 40,000 km. Printed as every 40,000 km in both Europe-type 560 manuals. Thai manual (m3) prints 42,000 km because its chart runs on 6,000 km steps. 530 manual (m4) also 40,000 km.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור",
+      "intervalKm": null,
+      "intervalMonths": 36,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל קירור",
+        "בדיקת מפלס ונזילות בכל טיפול"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": 1.75,
+          "unit": "ליטר",
+          "spec": "Yamaha/Yamalube coolant or ethylene-glycol antifreeze for aluminium engines mixed 1:1 with distilled water. System capacities from the manual: radiator incl. all routes 1.50 L + reservoir to max mark 0.25 L.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 3,
+      "sourceIds": [
+        "m1",
+        "m2",
+        "m3"
+      ],
+      "notes": "Manuals print 'change every 3 years' (time only, no km). Recorded as 36 months.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": null,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים קדמי ואחורי"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "DOT 4. Quantity not printed in the manual.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 3,
+      "sourceIds": [
+        "m1",
+        "m2",
+        "m3"
+      ],
+      "notes": "Manuals print 'every 2 years' (time only). They also say brake hoses are replaced every 4 years and master-cylinder / caliper seals every 2 years.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "final-drive-belt",
+      "name": "רצועת הינע סופית (לגלגל האחורי) - בדיקה ומתיחה",
+      "intervalKm": 10000,
+      "intervalMonths": null,
+      "firstAtKm": 1000,
+      "actions": [
+        "בדיקת מצב הרצועה",
+        "בדיקת מתיחה וכיוון",
+        "החלפה רק אם ניזוקה"
+      ],
+      "parts": [
+        {
+          "name": "רצועת הינע סופית",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Original Yamaha, listed for TMAX 530 2017-2019 and TMAX 560 2020-2024 (s1). Needed only if damaged - the manual gives no fixed replacement interval.",
+          "priceMin": 1765,
+          "priceMax": 1765,
+          "priceSource": "s1",
+          "priceBasis": "per unit"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "m1",
+        "m2"
+      ],
+      "notes": "Inspection, not replacement: at the initial service and every 10,000 km up to 40,000 km, then every 5,000 km (m1, m2). The same interval note is in the 530 manual (m4). The drive pulley and drive axle are lubricated at 2 of the chart columns (columns lost in extraction).",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "brake-pads",
+      "name": "בדיקת רפידות בלם",
+      "intervalKm": 10000,
+      "intervalMonths": null,
+      "firstAtKm": 1000,
+      "actions": [
+        "בדיקת פעולה, מפלס נוזל ונזילות",
+        "החלפת רפידות לפי הצורך"
+      ],
+      "parts": [
+        {
+          "name": "רפידות בלם",
+          "quantity": null,
+          "unit": "סט",
+          "spec": "",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "m1",
+        "m2"
+      ],
+      "notes": "Front and rear brake rows carry 6 marks = every chart column (1,000 / 10,000 / 20,000 / 30,000 / 40,000 km) plus the annual check; pads replaced on condition. No Israeli pad price for the 560 was collected.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "TMAX 530 (not 560) - service at 1,000 km",
+      "price": 706,
+      "priceMax": null,
+      "provider": "Table in Walla Cars; source of the prices not named in what I read (importer: Metro Motor)",
+      "date": "2015-03-10",
+      "sourceId": "p1"
+    },
+    {
+      "service": "TMAX 530 - service at 5,000 / 15,000 / 25,000 / 35,000 km (each)",
+      "price": 432,
+      "priceMax": null,
+      "provider": "Walla Cars table",
+      "date": "2015-03-10",
+      "sourceId": "p1"
+    },
+    {
+      "service": "TMAX 530 - service at 10,000 km",
+      "price": 764,
+      "priceMax": null,
+      "provider": "Walla Cars table",
+      "date": "2015-03-10",
+      "sourceId": "p1"
+    },
+    {
+      "service": "TMAX 530 - service at 20,000 km",
+      "price": 3900,
+      "priceMax": null,
+      "provider": "Walla Cars table",
+      "date": "2015-03-10",
+      "sourceId": "p1"
+    },
+    {
+      "service": "TMAX 530 - service at 30,000 km",
+      "price": 903,
+      "priceMax": null,
+      "provider": "Walla Cars table",
+      "date": "2015-03-10",
+      "sourceId": "p1"
+    },
+    {
+      "service": "TMAX 530 - service at 40,000 km",
+      "price": 4340,
+      "priceMax": null,
+      "provider": "Walla Cars table",
+      "date": "2015-03-10",
+      "sourceId": "p1"
+    },
+    {
+      "service": "TMAX 530 - total of all services up to 40,000 km as printed",
+      "price": 12341,
+      "priceMax": null,
+      "provider": "Walla Cars table",
+      "date": "2015-03-10",
+      "sourceId": "p1"
+    },
+    {
+      "service": "TMAX 530 - final drive belt replacement including labour",
+      "price": 5096,
+      "priceMax": null,
+      "provider": "Walla Cars table",
+      "date": "2015-03-10",
+      "sourceId": "p1"
+    },
+    {
+      "service": "TMAX 530 DX 2017 - service at 1,000 km (incl. VAT, labour and parts)",
+      "price": 744,
+      "priceMax": null,
+      "provider": "Moto Magazine table; price source not named",
+      "date": "2017-04-22",
+      "sourceId": "p2"
+    },
+    {
+      "service": "TMAX 530 DX 2017 - service at 5,000 km",
+      "price": 430,
+      "priceMax": null,
+      "provider": "Moto Magazine table",
+      "date": "2017-04-22",
+      "sourceId": "p2"
+    },
+    {
+      "service": "TMAX 530 DX 2017 - service at 10,000 km",
+      "price": 773,
+      "priceMax": null,
+      "provider": "Moto Magazine table",
+      "date": "2017-04-22",
+      "sourceId": "p2"
+    },
+    {
+      "service": "TMAX 530 DX 2017 - service at 20,000 km",
+      "price": 3842,
+      "priceMax": null,
+      "provider": "Moto Magazine table",
+      "date": "2017-04-22",
+      "sourceId": "p2"
+    },
+    {
+      "service": "TMAX 530 DX 2017 - service at 30,000 km",
+      "price": 916,
+      "priceMax": null,
+      "provider": "Moto Magazine table",
+      "date": "2017-04-22",
+      "sourceId": "p2"
+    },
+    {
+      "service": "TMAX 530 DX 2017 - service at 40,000 km",
+      "price": 4167,
+      "priceMax": null,
+      "provider": "Moto Magazine table",
+      "date": "2017-04-22",
+      "sourceId": "p2"
+    }
+  ],
+  "missing": [
+    "Israeli service interval for the TMAX 560 from the importer or an Israeli garage (only 530-era press tables at 5,000 km steps were found)",
+    "Real Israeli service prices for the TMAX 560 (the recorded tables are for the 530, 2015 and 2017; neither article explains what each step includes)",
+    "Israeli prices: engine oil 10W-40 JASO MA, spark plug NGK LMAR7G, coolant, brake fluid, brake pads, V-belt case air filter, original Yamaha V-belt, original engine air filter",
+    "Brake fluid quantity (not printed in the manual)",
+    "Labour hours (no source states them)",
+    "Manual of the 2025 facelift TMAX 560 (not checked); 530-generation sales for 2012-2016 and 2018",
+    "A Hebrew / Metro Motor edition of the owner's manual was not found; manual.yamaha-motor.com itself was not reachable through search, so the manuals used are Yamaha PDFs hosted on dealer / regional Yamaha sites"
+  ],
+  "status": "DRAFT - schedule read from the official manual's chart (TMAX 560, European edition), not yet independently checked; no Israeli interval or price for the 560 (older-model prices only)",
+  "checkedAgainstSources": "2026-12-02",
+  "bodyType": "SCOOTER"
+}

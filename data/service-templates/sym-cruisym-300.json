@@ -1,0 +1,538 @@
+{
+  "make": "SYM",
+  "model": "Cruisym 300",
+  "vehicleType": "MOTORCYCLE",
+  "yearFrom": 2017,
+  "yearTo": 2026,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 278,
+    "engineCode": "",
+    "transmission": "CVT",
+    "note": "Single-cylinder, 4-valve, liquid-cooled, fuel-injected; the manual prints 278.3 cc. Model code in the owner's manual: LV30W1-EU (Cruisym 300i). Israeli press (s6, Aug 2017) says the 300 was already on sale in Israel for several months in 2017 and the 250 was then starting; both with ABS. Facelift 'Cruisym alpha 300' (manual code LV30W2-EU, Euro 5, traction control, LED) reached Israel in May 2021 (s7). Cruisym 250 (LV25W1-EU, 249.4 cc) is covered by the SAME owner's manual and the same single maintenance chart as the 300 (s1), so the 250 shares the chart; the 250's fluid capacities could not be read reliably (spec table extraction scrambled). The alpha manual (s3) has a chart with the same four interval columns and the same footnotes. A Cruisym 125 also exists in Europe (shares the chart in the German manual s2) and a Cruisym 400 was announced for Israel for late 2026 (s13); neither is covered here."
+  },
+  "israelInterval": {
+    "firstAtKm": 1000,
+    "km": 5000,
+    "months": null,
+    "source": "s15",
+    "note": "First service at 1,000 km, then every 5,000 km: implied by an Israeli press price table (2017) listing services at 1,000 / 5,000 / 10,000 / 15,000 / 20,000 km, and matching the manual's oil-change steps. No Israeli source states the interval in words. The later 'alpha' manual's chart says the second oil change is at 6,000 km, then every 5,000 km."
+  },
+  "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
+  "collectedAt": "2026-12-02",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "official manual",
+      "title": "SYM CRUiSYM 300i / 250i owner's manual (LV30W1-EU / LV25W1-EU), ManualsLib copy - pages 17, 18, 26, 27, 30, 31 opened",
+      "url": "https://www.manualslib.com/manual/2399667/Sym-Cruisym.html?page=30",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s2",
+      "type": "official manual",
+      "title": "SYM Germany: Bedienungsanleitung Cruisym LV12W1-EU / LV30W1-EU (125 and 300), PDF",
+      "url": "https://sym-motor.de/wp-content/uploads/2019/11/Bedienungsanleitung_Cruisym_LV12_30W1-EU_02.pdf",
+      "access": "opened",
+      "date": "2019-11"
+    },
+    {
+      "id": "s3",
+      "type": "official manual",
+      "title": "SYM CRUiSYM alpha owner's manual (LV30W2-EU alpha 300 / LV12W2-EU alpha 125), ManualsLib copy - pages 25, 35, 36 opened",
+      "url": "https://www.manualslib.com/manual/2330385/Sym-Cruisym-A.html?page=35",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s4",
+      "type": "importer",
+      "title": "SYM Turkey: 2024 periodic maintenance and recommended service fees, 250-300 cc models (PDF). Foreign distributor, not Israel",
+      "url": "https://www.sym-tr.com/wp-content/uploads/2024/03/2.2024-SYM-BAKIM-SURECI-UCRETLENDIRME.250-300-CC.pdf",
+      "access": "opened",
+      "date": "2024-03"
+    },
+    {
+      "id": "s5",
+      "type": "official manual",
+      "title": "Same 300i/250i owner's manual on ManualMachine (partial text only; same document as s1, not independent)",
+      "url": "https://manualmachine.com/sym/cruisym250i/22209027-owners-manual",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s6",
+      "type": "press",
+      "title": "Walla Cars: SYM CRUiSYM in Israel (250 at 28,000 NIS, 300 at 30,000 NIS, importer Metro Motor, ABS standard)",
+      "url": "https://cars.walla.co.il/item/3091704",
+      "access": "opened",
+      "date": "2017-08-28"
+    },
+    {
+      "id": "s7",
+      "type": "press",
+      "title": "Walla Cars: Metro Motor starts selling five new SYM models incl. updated Cruisym 300 (Euro 5, traction control), 30,000 NIS",
+      "url": "https://cars.walla.co.il/item/3434207",
+      "access": "opened",
+      "date": "2021-05-09"
+    },
+    {
+      "id": "s8",
+      "type": "parts shop",
+      "title": "4BIKES: aftermarket variator belt Joymax 300 (fitment list names Cruisym 300, all years)",
+      "url": "https://4bikes.co.il/product/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA-%D7%95%D7%A8%D7%99%D7%90%D7%98%D7%95%D7%A8-joymax-300/",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s9",
+      "type": "parts shop",
+      "title": "4BIKES: aftermarket air filter Joymax (fitment list names Cruisym 300 / 300i / A 300 and Cruisym 250); related product NGK CR8E",
+      "url": "https://4bikes.co.il/product/air-filter-joymax/",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s10",
+      "type": "parts shop",
+      "title": "Dor Motor: aftermarket service kit SYM JM/CRUISYM 300",
+      "url": "https://dormotor.co.il/product/%D7%A7%D7%99%D7%98-%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%97%D7%9C%D7%99%D7%A4%D7%99-sym-jm-cruisym-300/",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s11",
+      "type": "parts shop",
+      "title": "Totalos: aftermarket large-service kit Cruisym 300; related product Motul 5100 10W-40 1 L",
+      "url": "https://www.totalos.com/products/d7-a7-d7-99-d7-98-d7-98-d7-99-d7-a4-d7-95-d7-9c-d7-97-d7-9c-d7-99-d7-a4-d7-99-d7-9c-d7-a7-d7-a8-d7-95-d7-96-d7-99-d7-9d-300",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s12",
+      "type": "press",
+      "title": "Maxi-Muppets forum (UK): owner report on a Cruisym 300 - belt changed at 15,000 / 30,000 / 45,000 km. Owner forum, not press",
+      "url": "https://www.maxi-muppets.co.uk/forum/viewtopic.php?p=308692",
+      "access": "opened",
+      "date": "2022-08-12"
+    },
+    {
+      "id": "s13",
+      "type": "press",
+      "title": "iCar: SYM Cruisym 400 and TTLBT announced (names the importer; says the 400 follows the Cruisym 300)",
+      "url": "https://www.icar.co.il/motorcycle/hyrisfymgg/",
+      "access": "opened",
+      "date": "2026-07-09"
+    },
+    {
+      "id": "s14",
+      "type": "market average",
+      "title": "sanyang-scooter.co.il (independent info site, not the importer): Cruisym alpha 300 listed at 33,485 NIS, undated",
+      "url": "https://sanyang-scooter.co.il/maxi-scooter/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s15",
+      "type": "press",
+      "title": "FullGaz - first ride, SYM Cruisym 300, with maintenance cost table",
+      "url": "http://fullgaz.co.il/",
+      "access": "opened by checker",
+      "date": "2017-09-05"
+    },
+    {
+      "id": "s16",
+      "type": "official manual (LV30/25/12W1-EU series, English section)",
+      "title": "SYM Cruisym 300i/250i/125i owner's manual - coolant",
+      "url": "https://manualslib.fr/manual/63809/Sym-Lv30-25-12W1-Eu-S%C3%A9rie.html?page=25",
+      "access": "opened by checker",
+      "date": ""
+    },
+    {
+      "id": "s17",
+      "type": "official manual (SYM Germany, Cruisym alpha 300, LV30W2-EU)",
+      "title": "SYM Cruisym alpha 300 Bedienungsanleitung LV30W2-EU V02 - Wartungsplan p.43",
+      "url": "https://sym-motor.de/wp-content/uploads/2024/02/Bedienungsanleitung_Cruisym-α-300_LV30W2-EU_V02-min.pdf",
+      "access": "opened by checker",
+      "date": "2024-02"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע",
+      "intervalKm": 5000,
+      "intervalMonths": null,
+      "firstAtKm": 1000,
+      "actions": [
+        "החלפת שמן מנוע",
+        "בדיקת מפלס שמן כל 1,000 ק\"מ",
+        "איפוס מחוון החלפת שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 1.2,
+          "unit": "ליטר",
+          "spec": "SAE 10W-40, API SJ or better (s1); alpha manual: 10W-30 or 10W-40, API SL or higher (s3). 1.2 L at a routine change; 1.4 L total system capacity. Price is a generic Motul 5100 10W-40 1 L listing shown as a related product, not model-specific.",
+          "priceMin": 70,
+          "priceMax": 70,
+          "priceBasis": "per litre",
+          "priceSource": "s11"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 4,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "notes": "Km only; no months printed for this row (the row is prose inside the chart). s1 and s2: first change at 1,000 km, then every 5,000 km. s3 (alpha) chart wording: first at 1,000 km, second at 6,000 km, then every 5,000 km. s4 shows replace in all four columns (1,000 / 5,000 / 10,000 / 15,000 km). Inconsistency inside s2: the oil-indicator section says 6,000 km while the oil-change section and chart say 5,000 km.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "oil-filter",
+      "name": "ניקוי מסנן שמן (רשת)",
+      "intervalKm": 10000,
+      "intervalMonths": null,
+      "firstAtKm": 1000,
+      "actions": [
+        "פירוק וניקוי רשת סינון השמן"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 3,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "notes": "This engine has a cleanable mesh strainer, not a replaceable cartridge, according to the manual; it is cleaned, not replaced. s1 page 17: clean at first 1,000 km then every 10,000 km. s2 and s3: clean every 10,000 km. Note that the Totalos kit (s11) lists an 'oil filter' among its contents, which does not match the manual; treat with caution.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "gear-oil",
+      "name": "החלפת שמן גיר (תמסורת סופית)",
+      "intervalKm": 10000,
+      "intervalMonths": null,
+      "firstAtKm": 1000,
+      "actions": [
+        "החלפת שמן גיר"
+      ],
+      "parts": [
+        {
+          "name": "שמן גיר",
+          "quantity": 0.16,
+          "unit": "ליטר",
+          "spec": "SAE 85W-140 GL-5 (s1 page 18). 160 cc at change; 180 cc total system capacity (300 cc model).",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s2",
+        "s3"
+      ],
+      "notes": "Interval confirmed by s2 and s3: first change at 1,000 km, then every 10,000 km (km only). s1 confirms capacity and grade but the interval text on its chart page came out scrambled. s4 shows three 'replace' marks plus a 10,000 km remark whose columns could not be read. No Israeli price found.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "air-filter",
+      "name": "מסנן אוויר",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקה / ניקוי / החלפה של אלמנט מסנן האוויר (נייר)"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Paper element. Priced item is aftermarket (brand JIABIN); page fitment list names Cruisym 300 / 300i / A 300 for 2018-2021 and Cruisym 250, but the same page's short description gives different years - confirm fitment. 29 is the sale price and 80 the list price of the same item; no original-part price found.",
+          "priceMin": 29,
+          "priceMax": 80,
+          "priceBasis": "per unit",
+          "priceSource": "s9"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s2",
+        "s1",
+        "s3",
+        "s4"
+      ],
+      "notes": "Read from the manual's chart with column positions (2026-12-02). Inspect at 1,000 km, clean every 5,000 km and replace when necessary (every 5,000 km in dusty use). The chart has no fixed replacement step. No compressed air.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "spark-plug",
+      "name": "מצת",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת מצת",
+        "החלפת מצת"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "NGK CR8E, gap 0.7-0.8 mm (s2; s3 confirms CR8E for the alpha 300). Single-cylinder engine = 1 plug. Price is a generic NGK CR8E listing shown as a related product (not model-specific); 32 is the sale price and 80 the list price of the same item.",
+          "priceMin": 32,
+          "priceMax": 80,
+          "priceBasis": "per unit",
+          "priceSource": "s9"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "notes": "Read from the manual's chart with column positions (2026-12-02). Inspect at 1,000 km and every 5,000 km, replace every 15,000 km / 12 months. NGK CR8E.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "v-belt",
+      "name": "רצועת וריאטור, משקולות ווריאטור",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "ניקוי ובדיקת רצועה, משקולות וגלגלת מניעה",
+        "החלפת רצועת וריאטור",
+        "ניקוי מצמד, פעמון מצמד וגלגלת מונעת"
+      ],
+      "parts": [
+        {
+          "name": "רצועת וריאטור",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Aftermarket belt; page fitment list names Cruisym 300 all years (2017-2026) plus Joymax 300 / GTS 300i. 155 is the sale price and 280 the list price of the same item; no original-part price found.",
+          "priceMin": 155,
+          "priceMax": 280,
+          "priceBasis": "per unit",
+          "priceSource": "s8"
+        },
+        {
+          "name": "סט משקולות וריאטור",
+          "quantity": 1,
+          "unit": "סט",
+          "spec": "No standalone Israeli price found for this model; rollers are included in the kits listed under partKits.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s2",
+        "s3",
+        "s4",
+        "s12"
+      ],
+      "notes": "Read from the manual's chart with column positions (2026-12-02). Drive belt, rollers and variator: clean every 10,000 km, replace every 15,000 km / 12 months.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "valve-clearance",
+      "name": "בדיקת מרווח שסתומים",
+      "intervalKm": 10000,
+      "intervalMonths": 6,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקה וכיוון מרווחי שסתומים"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s2",
+        "s4"
+      ],
+      "notes": "Read from the manual's chart with column positions (2026-12-02). Inspect at 1,000 km and then every 10,000 km / 6 months.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "coolant",
+      "name": "נוזל קירור",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת מפלס נוזל קירור",
+        "החלפת נוזל קירור"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": 1.4,
+          "unit": "ליטר",
+          "spec": "50% ethylene-glycol mix (s1, s2). 1.4 L is the system capacity printed in s2 without saying which model (125 or 300); the alpha spec page (s3) was scrambled. Treat the quantity as unconfirmed for the 300.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s16"
+      ],
+      "notes": "Read from the manual's chart with column positions (2026-12-02). Replace every 15,000 km / 12 months; the manual's text also says once a year. Capacity 1.4 L printed without saying which engine size.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת נוזל בלמים בטיפולים",
+        "החלפת נוזל בלמים",
+        "בדיקת רפידות ומנגנון בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "DOT 4 (s2). Quantity not stated.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 4,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "notes": "All four print the same footnote: replace brake fluid every 2 years or 30,000 km. Same footnote: brake hoses every 4 years or 60,000 km; caliper and master-cylinder internals cleaned (replaced if needed) every 10,000 km. Brake pads are an inspect item; no Israeli pad price found for this model.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    }
+  ],
+  "partKits": [
+    {
+      "name": "קיט טיפול חליפי SYM JM/CRUISYM 300",
+      "contents": "variator belt, roller set, slider ('triangle') set, spark plug, air filter",
+      "price": 545,
+      "priceBasis": "per kit",
+      "originalOrAftermarket": "aftermarket",
+      "note": "No years listed; shop asks for the scooter's year to confirm fitment.",
+      "priceSource": "s10"
+    },
+    {
+      "name": "קיט טיפול חליפי קרוזים 300",
+      "contents": "oil filter, air filter, engine oil, variator belt, variator rollers, coolant, spark plug (contents depend on availability)",
+      "price": 790,
+      "priceBasis": "per kit",
+      "originalOrAftermarket": "aftermarket",
+      "note": "Page showed it as sold out. No years listed.",
+      "priceSource": "s11"
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול 1,000 ק\"מ",
+      "price": 432,
+      "priceMax": null,
+      "provider": "FullGaz maintenance cost table (provider not named), parts + labour incl. VAT",
+      "date": "2017-09-05",
+      "sourceId": "s15"
+    },
+    {
+      "service": "טיפול 5,000 ק\"מ",
+      "price": 323,
+      "priceMax": null,
+      "provider": "FullGaz maintenance cost table (provider not named), parts + labour incl. VAT",
+      "date": "2017-09-05",
+      "sourceId": "s15"
+    },
+    {
+      "service": "טיפול 10,000 ק\"מ",
+      "price": 672,
+      "priceMax": null,
+      "provider": "FullGaz maintenance cost table (provider not named), parts + labour incl. VAT",
+      "date": "2017-09-05",
+      "sourceId": "s15"
+    },
+    {
+      "service": "טיפול 15,000 ק\"מ",
+      "price": 1440,
+      "priceMax": null,
+      "provider": "FullGaz maintenance cost table (provider not named), parts + labour incl. VAT",
+      "date": "2017-09-05",
+      "sourceId": "s15"
+    },
+    {
+      "service": "טיפול 20,000 ק\"מ",
+      "price": 790,
+      "priceMax": null,
+      "provider": "FullGaz maintenance cost table (provider not named), parts + labour incl. VAT",
+      "date": "2017-09-05",
+      "sourceId": "s15"
+    }
+  ],
+  "notes": "Importer: Metro Motor (s6, s7); s13 calls it Metro-Prizbi. New price in Israel: 30,000 NIS in 2017 (s6) and in May 2021 for the alpha (s7). The Turkish distributor table (s4) lists recommended labour fees of 500 / 500 / 750 / 1,150 TL + VAT at the four steps with parts extra; this is Turkey, not Israel, and is not recorded as an Israeli service price. A generic 'motoryk' page with intervals for this model was opened and dropped because it lists a chain and sprockets, which this scooter does not have. 2021+ 'alpha' model (chart read 2026-12-02): air filter clean every 5,000 km and replace every 10,000 km; belt-case (CVT) air filter replace every 10,000 km; drive belt clean at 10,000 km and replace every 15,000 km; valve clearance at 1,000 km then every 10,000 km; spark plug inspect at each step and replace when needed (no fixed step, unlike the earlier model's 15,000 km); gear oil at 1,000 km, every 10,000 km and yearly; engine oil also at least yearly.",
+  "missing": [
+    "Israeli service interval from Metro Motor, Israeli press or an Israeli garage (none found; israelInterval holds the manual's oil-change steps only)",
+    "Hebrew owner's manual / Israeli service booklet",
+    "Cruisym 250 fluid capacities (spec table scrambled)",
+    "Labour hours (no source states them)"
+  ],
+  "status": "DRAFT - good: full schedule read from the official manual's chart (edition covering the 125 and 300); Israeli steps implied by a 2017 press price table",
+  "checkedAgainstSources": "2026-12-02",
+  "bodyType": "SCOOTER"
+}

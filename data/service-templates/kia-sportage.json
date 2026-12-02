@@ -1,0 +1,440 @@
+{
+  "make": "Kia",
+  "model": "Sportage",
+  "vehicleType": "CAR",
+  "yearFrom": 2016,
+  "yearTo": 2021,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 1999,
+    "engineCode": "Nu 2.0 MPI",
+    "transmission": "6-speed automatic",
+    "note": "4th generation (QL). 155 hp naturally aspirated 2.0, front-wheel drive. IMPORTANT: this is the SECOND most common QL engine. The best-seller in 2016-2018 was the 1.6 GDI (1,591 cc, 132 hp, 6AT; 55-61% of yearly sales per s4), but no official maintenance schedule for the 1.6 GDI could be opened, so the 2.0 (which has both a manual schedule and an Israeli garage service list) is covered instead. See notes in 'missing'."
+  },
+  "israelInterval": {
+    "km": 15000,
+    "months": 12,
+    "source": "s2",
+    "note": "From the manual's general-market column (not Middle East, which says 10,000 km). A Kia service centre in Tel Aviv lists services in 15,000 steps for this engine without stating units. No importer statement found."
+  },
+  "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
+  "collectedAt": "2026-12-02",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "official manual",
+      "title": "Kia Sportage NQ5 (5th gen) Hebrew owner's manual - scheduled maintenance (used for the notes on the other generation only)",
+      "url": "https://ownersmanual.kia.com/full_webhelp/NQ5S/2024/he_IL/topics/chapter8_4.html",
+      "access": "opened",
+      "date": "2024"
+    },
+    {
+      "id": "s2",
+      "type": "service manual mirror (third party)",
+      "title": "Kia Sportage QL - Normal maintenance schedule, general market (except Europe); third-party mirror of the manufacturer schedule, covers Nu 2.0 MPI",
+      "url": "https://www.ksportagegl.com/normal_condition_general_market-654.html",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s3",
+      "type": "garage price list",
+      "title": "Kia Tel Aviv service centre - Kia service list by model (Sportage 2016 QL 2.0: services at 15,000 / 30,000 / ... / 90,000)",
+      "url": "https://kia-center-telaviv.co.il/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F-%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A7%D7%99%D7%94-2018/",
+      "access": "opened",
+      "date": "2024-08-01"
+    },
+    {
+      "id": "s4",
+      "type": "press",
+      "title": "Carzone - Kia Sportage yearly pages (versions and Israeli sales by version, 2016 / 2017 / 2018 / 2019 / 2024)",
+      "url": "https://www.carzone.co.il/Kia/Sportage/2017/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s5",
+      "type": "press",
+      "title": "Auto.co.il - used family cars under 60,000 NIS (2016 Sportage 1.6 / 2.0, timing chains, known issues)",
+      "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/137256/",
+      "access": "opened",
+      "date": "2024-07-01"
+    },
+    {
+      "id": "s6",
+      "type": "garage price list",
+      "title": "Reim Afula service centre - Kia Sportage small / big service contents",
+      "url": "https://reimafula.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9C%D7%A8%D7%9B%D7%91/kia-2/%D7%A7%D7%99%D7%94-%D7%A1%D7%A4%D7%95%D7%A8%D7%98%D7%90%D7%96/",
+      "access": "opened",
+      "date": "2021-07-23"
+    },
+    {
+      "id": "s7",
+      "type": "market average",
+      "title": "iGarage - Kia Sportage service, approximate average prices by service km",
+      "url": "https://www.igarage.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9C%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9C%D7%A8%D7%9B%D7%91-%D7%A7%D7%99%D7%94/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A7%D7%99%D7%94-%D7%A1%D7%A4%D7%95%D7%A8%D7%98%D7%90%D7%96",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s8",
+      "type": "parts shop",
+      "title": "Shaked Parts - original Hyundai/Kia petrol oil filter 2630035505",
+      "url": "https://www.shakedparts.com/p/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%A7%D7%99%D7%94",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s9",
+      "type": "parts shop",
+      "title": "Shaked Parts - cabin filter Hyundai Tucson / Kia Sportage from 2016 (97133F2100, aftermarket)",
+      "url": "https://www.shakedparts.com/p/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%9E%D7%96%D7%92%D7%9F-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%98%D7%95%D7%A1%D7%95%D7%9F-%D7%9E16-%D7%A7%D7%99%D7%94-%D7%A1%D7%A4%D7%95%D7%A8%D7%98%D7%90%D7%96-%D7%9E16",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s10",
+      "type": "parts shop",
+      "title": "Home Center - Motul 5W30 ACEA C2 API SN/CF engine oil 5 L",
+      "url": "https://www.homecenter.co.il/products/7575008277",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s11",
+      "type": "parts shop",
+      "title": "Shemen-Click - engine oil for Kia Sportage 2016 (page title shows 5W-30)",
+      "url": "https://shemen-click.co.il/car/%D7%A7%D7%99%D7%94-%D7%A1%D7%9C%D7%95%D7%91%D7%A7%D7%99%D7%94-sportage-0-2016",
+      "access": "snippet-only",
+      "date": ""
+    },
+    {
+      "id": "s12",
+      "type": "importer",
+      "title": "Kia Israel spec sheet - Sportage 2.0 petrol Urban automatic (1,999 cc MPI, 156 hp, 6AT; current-generation sheet, no service interval stated)",
+      "url": "https://kia-israel.co.il/catalog/mifrat_sportage_2l.pdf",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s13",
+      "type": "press",
+      "title": "Auto.co.il - Kia Sportage model page (5th gen in Israel since March 2022, engines, 3-year warranty)",
+      "url": "https://www.auto.co.il/model/Kia-Sportage",
+      "access": "opened",
+      "date": "2026"
+    },
+    {
+      "id": "s14",
+      "type": "service manual mirror (third party)",
+      "title": "Kia Sportage QL service manual mirror - Nu 2.0 MPI oil capacity",
+      "url": "https://www.ksportagegl.com/repair_procedures-627.html",
+      "access": "opened",
+      "date": ""
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן",
+        "החלפת שייבה לפקק האגן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 4.0,
+          "unit": "ליטר",
+          "spec": "Grade not confirmed from an opened Kia source for this engine",
+          "priceMin": 30.4,
+          "priceMax": 38.0,
+          "priceSource": "s10",
+          "priceBasis": "per litre (5 L pack at 151.92 sale / 189.90 regular); generic 5W-30, no Kia fitment stated",
+          "totalMin": 152,
+          "totalMax": 190,
+          "totalNote": "one 5 L pack"
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "26300-35505 (מקורי)",
+          "priceMin": 50,
+          "priceMax": 95,
+          "priceSource": "s8",
+          "priceBasis": "per unit (sale 50 / regular 95); page does not name the Sportage",
+          "totalMin": 50,
+          "totalMax": 95
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s2",
+        "s3",
+        "s14"
+      ],
+      "notes": "Manual (general market) gives 15,000 km / 12 months for the Nu 2.0 MPI, with a shorter 10,000 km figure for the Middle East column. The Israeli garage list shows the QL 2.0 serviced in 15,000 km steps, which matches the 15,000 column; the garage list states no month figure for the 2.0, so the 12 months comes from the manual. Oil price is per litre derived from a 5 L Motul pack (151.92 sale / listed 44.90 per litre); that oil is ACEA C2 and was not checked against the Sportage manual spec. Oil filter price is sale / regular price of one original part; the shop page says Hyundai/Kia petrol engines without naming the Sportage, and no aftermarket price was found.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 202,
+        "partsMax": 285,
+        "independentMin": 442,
+        "independentMax": 725,
+        "authorizedMin": 562,
+        "authorizedMax": 945
+      },
+      "costMin": 442,
+      "costMax": 945,
+      "costNote": "Full visit: parts + labour."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן (תא נוסעים)",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן תא נוסעים"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "97133-F2100 (תחליפי)",
+          "priceMin": 30,
+          "priceMax": 50,
+          "priceSource": "s9",
+          "priceBasis": "per unit (sale 30 / regular 50)",
+          "totalMin": 30,
+          "totalMax": 50
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.4,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s2"
+      ],
+      "notes": "Manual general-market schedule replaces it at every 15,000 km / 12 month visit. One Israeli garage (s6) replaces it only when needed. Price is sale / regular for an aftermarket part listed for Sportage 2016+; item was shown out of stock; no original-part price found.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 30,
+        "partsMax": 50,
+        "independentMin": 120,
+        "independentMax": 210,
+        "authorizedMin": 165,
+        "authorizedMax": 290
+      },
+      "costMin": 120,
+      "costMax": 290,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר",
+      "intervalKm": 45000,
+      "intervalMonths": 36,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת מסנן אוויר בכל טיפול",
+        "החלפת מסנן אוויר"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s2"
+      ],
+      "notes": "Read from the same column as the 15,000 km oil interval: inspect each visit, replace at 36 and 72 months (45,000 km steps). The manual's Middle East / India / China column replaces it at every 15,000 km visit instead; which one Israeli dealers apply is not confirmed. No Israeli price found.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s2",
+        "s6"
+      ],
+      "notes": "Manual: inspect on odd years, replace at 24 / 48 / 72 / 96 months. An Israeli garage page for the Sportage also says every two years, billed separately. Fluid spec, quantity and price not found. Months confirmed by 2 sources, km by 1.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 150000,
+      "intervalMonths": 120,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 4,
+          "unit": "יחידה",
+          "spec": "",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s2"
+      ],
+      "notes": "Applies to the 2.0 MPI. For comparison the Israeli garage list marks plugs at 75,000 km for the QL 1.6 turbo. Plug type and Israeli price not found.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 210000,
+      "actions": [
+        "החלפת נוזל קירור"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s2"
+      ],
+      "notes": "First replacement at 210,000 km or 120 months, then every 30,000 km or 24 months. Capacity and price not found.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "drive-belt",
+      "name": "בדיקת רצועת אביזרים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת רצועת אביזרים והחלפה לפי הצורך"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s2"
+      ],
+      "notes": "Inspection only; no fixed replacement interval in the schedule.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול 15,000 ק\"מ",
+      "price": 650,
+      "priceMax": 850,
+      "provider": "iGarage (approximate average, Kia Sportage, generation not specified)",
+      "date": "",
+      "sourceId": "s7",
+      "note": "Approximate averages; generation, VAT and date not stated on the page"
+    },
+    {
+      "service": "טיפול 60,000 ק\"מ",
+      "price": 950,
+      "priceMax": 1250,
+      "provider": "iGarage (approximate average, Kia Sportage, generation not specified)",
+      "date": "",
+      "sourceId": "s7",
+      "note": "Approximate averages; generation, VAT and date not stated on the page"
+    },
+    {
+      "service": "טיפול 90,000 ק\"מ",
+      "price": 1000,
+      "priceMax": 1350,
+      "provider": "iGarage (approximate average, Kia Sportage, generation not specified)",
+      "date": "",
+      "sourceId": "s7",
+      "note": "Approximate averages; generation, VAT and date not stated on the page"
+    }
+  ],
+  "missing": [
+    "No statement from the importer (Talcar / kia-israel.co.il) of the Israeli service interval was found for any Sportage generation; the 15,000 km figure rests on one Israeli Kia garage list (s3) plus the manual.",
+    "Most common QL engine, the 1.6 GDI (132 hp): no official schedule could be opened. The Israeli garage list (s3) shows it with services at 30,000 / 60,000 / 90,000 km and '12 months' on the first line, i.e. apparently 30,000 km or 12 months, but this is single-source and unverified. Its service contents are unknown.",
+    "The QL schedule was read from a third-party mirror of the general-market manual, not from a Hebrew or European QL manual on a Kia site (none found online for the QL).",
+    "Engine oil capacity and exact oil specification for the QL engines (not found in any opened source).",
+    "Spark plug type; brake fluid spec and quantity; coolant capacity.",
+    "Israeli prices for: air filter, spark plugs, brake fluid, coolant. Aftermarket oil filter price and original cabin filter price.",
+    "Automatic transmission fluid: schedule says no check / no service under normal use, so no service entry was created. Timing is by chain (s5) with no scheduled replacement.",
+    "Importer / authorised dealer price list: none found. s3 lists services but no prices; iGarage figures do not say whether VAT is included or which generation; midrag.co.il and carsforum pages could not be opened.",
+    "QL 1.6 turbo (177 hp, 7DCT) and 1.6 diesel (2019+) are also on Israeli roads: s3 lists both in 15,000 km steps, plugs at 75,000 km for the turbo.",
+    "Other generation, NQ5 (Israel since March 2022; 1.6 T-GDi 180 hp later 160 hp with 7DCT, 2.0 MPI 156 hp with 6AT, hybrids): Hebrew manual s1 was re-read and the Europe column matches the lead's reading (oil + filter 15,000 km / 12 mo; brake fluid and cabin filter 30,000 / 24; air filter inspect 30,000, replace 60,000 / 48; plugs 75,000 for 1.6 T-GDi and 150,000 for 2.0; coolant first 210,000 / 120 then 30,000 / 24; transmission fluid no service). Other-regions column: 1.6 T-GDi oil 10,000 km / 12 mo; 2.0 oil 15,000 or 10,000 in the Middle East list; air filter replace 45,000 / 36 (15,000 in Middle East); brake fluid 45,000 / 36; cabin filter 15,000 / 12. Which column Israel follows for the NQ5 is still NOT resolved - no Israeli source found.",
+    "Schedule and oil capacity for the 1.6 petrol (56% of 2017 sales); unofficial sites suggest 3.6 L and plugs at 75,000 km, not usable as confirmed",
+    "Oil grade for the 2.0 from an official Kia source"
+  ],
+  "status": "DRAFT - covers the 2.0 petrol only; the best-selling 1.6 petrol has no schedule yet; Israeli interval weakly sourced",
+  "checkedAgainstSources": "2026-12-02"
+}

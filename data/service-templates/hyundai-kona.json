@@ -1,0 +1,466 @@
+{
+  "make": "Hyundai",
+  "model": "Kona",
+  "vehicleType": "CAR",
+  "yearFrom": 2023,
+  "yearTo": 2026,
+  "engine": {
+    "fuelType": "HYBRID",
+    "displacementCc": 1580,
+    "engineCode": "",
+    "transmission": "6-speed dual-clutch automatic (DCT)",
+    "note": "2nd generation (SX2) Kona Hybrid, 1.6 GDi naturally aspirated petrol + electric motor, front-wheel drive; Israeli spec sheets show 129 hp (Premium) and 139 hp versions. Engine named 'Smartstream G1.6 GDi HEV', inline 4-cylinder, in the official manual (s4). Chosen because carzone delivery figures show the SX2 hybrid far outsells every other Kona: 2024 = 6,378 Konas (top four trims all 1.6 hybrid), 2025 = 11,764 (97% in four hybrid trims). Earlier years: 2018 = 1,652 (all 1.6 T-GDi 177 hp 4x4), 2019 = 2,307 (1.6 T-GDi), 2020 = 3,074 (hybrid Premium 977, rest mostly 1.6 T-GDi), 2022 = 4,375 (EV 837, rest 1.6), 2023 = 4,721 (EV 1,173, rest mostly 1.6 hybrid; mix of 1st-gen run-out and SX2). 2021 delivery count was not obtained. Other versions NOT covered by this file: 1st gen (OS, 2018-2023) 1.6 T-GDi petrol with DCT, 1st gen 1.6 hybrid (2020-2023), Kona Electric (both generations; no engine oil, different schedule). The 1.0 T-GDi and 2.0 petrol did not appear in the carzone Israeli figures that were opened."
+  },
+  "israelInterval": {
+    "firstAtKm": null,
+    "km": 15000,
+    "months": 12,
+    "source": "s3",
+    "note": "15,000 km / 12 months in both the European and Australian editions of the official manual. Israeli garage pages say the same for the older Kona and for Hyundai in general. Nothing Israeli is specific to this generation."
+  },
+  "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
+  "collectedAt": "2026-12-02",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "market average",
+      "title": "carzone.co.il - Hyundai Kona version comparison pages 2018, 2019, 2020, 2022, 2023, 2024, 2025 (deliveries by trim)",
+      "url": "https://www.carzone.co.il/Hyundai/Kona/2025/compare/",
+      "access": "opened",
+      "date": "2026-12"
+    },
+    {
+      "id": "s2",
+      "type": "press",
+      "title": "auto.co.il - Hyundai Kona 2026 spec sheet (1,580 cc hybrid, 6-speed DCT, 129 hp)",
+      "url": "https://www.auto.co.il/cars/hyundai/kona/2026/580495/",
+      "access": "opened",
+      "date": "2026"
+    },
+    {
+      "id": "s3",
+      "type": "official manual",
+      "title": "Hyundai owner's manual web edition, SX2 HEV 2025, Australian edition - Normal Maintenance Schedule and severe-usage table",
+      "url": "https://ownersmanual.hyundai.com/full_webhelp/SX2HEV/2025/en_AU/topic_vzl_y5g_zwb.html",
+      "access": "opened",
+      "date": "2025"
+    },
+    {
+      "id": "s4",
+      "type": "official manual",
+      "title": "Hyundai Kona SX2 HEV owner's manual PDF (UK edition, copyright 2023) - specifications/capacities; schedule itself is referred to the Service Passport",
+      "url": "https://dmassets.hyundai.com/is/content/hyundaiautoever/Kona+SX2+HEVpdf",
+      "access": "opened",
+      "date": "2023"
+    },
+    {
+      "id": "s5",
+      "type": "official manual",
+      "title": "Hyundai Kona OS HEV (1st generation hybrid) owner's manual PDF - Europe and except-Europe schedule tables (reference only, different generation)",
+      "url": "https://dmassets.hyundai.com/is/content/hyundaiautoever/Kona+OS+HEVpdf",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s6",
+      "type": "garage price list",
+      "title": "eyalm.co.il - Hyundai Kona service page (intervals, no prices; 1st-gen turbo and hybrid)",
+      "url": "https://eyalm.co.il/%D7%9E%D7%92%D7%96%D7%99%D7%9F-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%9E%D7%95%D7%A1%D7%9A/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9C%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%A7%D7%95%D7%A0%D7%94-kona/",
+      "access": "opened",
+      "date": "2021-01-21 (modified 2023-05-04)"
+    },
+    {
+      "id": "s7",
+      "type": "garage price list",
+      "title": "goldmobil.co.il - generic guide to Hyundai services (intervals and contents, no prices, not Kona-specific)",
+      "url": "https://www.goldmobil.co.il/%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%94%D7%9E%D7%9C%D7%90-%D7%9E%D7%94-%D7%91%D7%90%D7%9E%D7%AA-%D7%9B%D7%95%D7%9C%D7%9C-%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9C%D7%A8%D7%9B%D7%91-%D7%99%D7%95%D7%A0/",
+      "access": "opened",
+      "date": "2025-12-29"
+    },
+    {
+      "id": "s8",
+      "type": "parts shop",
+      "title": "shakedparts.com - Hyundai oil filter category (item named for Venue and Kona)",
+      "url": "https://www.shakedparts.com/c/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99",
+      "access": "opened",
+      "date": "2026-12"
+    },
+    {
+      "id": "s9",
+      "type": "parts shop",
+      "title": "otopoint.co.il - oil filter 'Hyundai Tucson / Kona from 2021, 1.6, original'",
+      "url": "https://www.otopoint.co.il/items/8050252-%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%98%D7%95%D7%A1%D7%95%D7%9F-%D7%A7%D7%95%D7%A0%D7%94-%D7%9E21-%D7%A0%D7%A4%D7%97-1-6-original-",
+      "access": "opened",
+      "date": "2026-12"
+    },
+    {
+      "id": "s10",
+      "type": "parts shop",
+      "title": "shakedparts.com - Hyundai air filter category (item named for Elantra and Kona)",
+      "url": "https://www.shakedparts.com/c/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%90%D7%95%D7%99%D7%A8-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99",
+      "access": "opened",
+      "date": "2026-12"
+    },
+    {
+      "id": "s11",
+      "type": "market average",
+      "title": "igarage.co.il - generic Hyundai service and repair price ranges (not Kona-specific)",
+      "url": "https://www.igarage.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9C%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9C%D7%A8%D7%9B%D7%91-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99",
+      "access": "opened",
+      "date": "2026-12"
+    },
+    {
+      "id": "s12",
+      "type": "press",
+      "title": "tengas.co.il - Hyundai Kona Hybrid 2026 overview (engine, warranty, yearly maintenance estimate)",
+      "url": "https://tengas.co.il/%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%A7%D7%95%D7%A0%D7%94-%D7%94%D7%99%D7%91%D7%A8%D7%99%D7%93%D7%99%D7%AA/",
+      "access": "opened",
+      "date": "2026-02-09"
+    },
+    {
+      "id": "s13",
+      "type": "official manual (European edition, Greek language, hosted by Hyundai Greece)",
+      "title": "Hyundai Kona SX2 hybrid owner's manual 2023 - maintenance schedule",
+      "url": "https://www.hyundai.gr/wp-content/uploads/2023/08/kona-sx2-hybrid-owners-manual-2023.pdf",
+      "access": "opened by checker",
+      "date": "2023"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 3.8,
+          "unit": "ליטר",
+          "spec": "SAE 5W-30, ACEA A5/B5 (or API SN PLUS and above), full synthetic; 3.8 L is the drain-and-refill system capacity printed in the manual (s4)",
+          "priceMin": 129,
+          "priceMax": 242,
+          "priceSource": "generic",
+          "priceBasis": "generic 5W-30 at Israeli shops: 129 per 4 L pack (Hyundai genuine) to 242 per 5 L pack; not model-specific",
+          "totalMin": 129,
+          "totalMax": 242,
+          "totalNote": "one pack covers the 3.8 L fill"
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Low: shakedparts item named for Hyundai Venue and Kona, no years or engine stated (s8). High: otopoint item titled Tucson/Kona from 2021 1.6 'original', but its fitment line lists other models (Santa Fe, Venue, Sorento Hybrid) and not Kona (s9). Neither page confirms the SX2 hybrid specifically - low confidence.",
+          "priceMin": 70,
+          "priceMax": 75,
+          "priceSource": "s8, s9",
+          "priceBasis": "unit not stated; neither page names the 2023+ hybrid",
+          "totalMin": 70,
+          "totalMax": 75
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s3",
+        "s13"
+      ],
+      "notes": "SX2 HEV manual (Australian edition): replace at every column, 15,000 km / 12 months. Severe usage in the same manual: every 7,500 km or 6 months. Not counted in sourcesCount but consistent: 1st-gen hybrid manual Europe table (s5) also replaces at every 15,000 km / 12 months, while its except-Europe table has a Middle East / Central & South America row of 10,000 km or 12 months (Israel is not listed there); Israeli garage page for the 1st-gen Kona (s6) and a generic Israeli Hyundai guide (s7) say 15,000 km or one year. The Australian table also lists a fuel additive every 15,000 km / 12 months; no Israeli evidence that this is applied.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 199,
+        "partsMax": 317,
+        "independentMin": 439,
+        "independentMax": 757,
+        "authorizedMin": 559,
+        "authorizedMax": 977
+      },
+      "costMin": 439,
+      "costMax": 977,
+      "costNote": "Full visit: parts + labour."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן (מסנן אוויר לתא הנוסעים)",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "No Israeli price found for a filter named for the Kona",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s13",
+        "s3"
+      ],
+      "notes": "European edition: 30,000 km / 24 months. Australian edition: every 15,000 km / 12 months. A generic Israeli Hyundai guide also puts it at 30,000 km / 2 years.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר מנוע",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת מסנן אוויר בכל טיפול",
+        "החלפת מסנן אוויר"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "shakedparts item named for Hyundai Elantra and Kona, no years or engine stated - may be for the 1st-gen petrol Kona, fitment to the SX2 hybrid not confirmed (s10)",
+          "priceMin": 30,
+          "priceMax": 30,
+          "priceSource": "s10",
+          "priceBasis": "unit not stated; item named for Elantra and Kona without years",
+          "totalMin": 30,
+          "totalMax": 30
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s13",
+        "s3"
+      ],
+      "notes": "European edition: 60,000 km / 48 months. Australian edition: 45,000 km / 36 months. A generic Israeli Hyundai guide puts it at 30,000 km / 2 years. UNRESOLVED.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 30,
+        "partsMax": 30,
+        "independentMin": 90,
+        "independentMax": 150,
+        "authorizedMin": 120,
+        "authorizedMax": 210
+      },
+      "costMin": 90,
+      "costMax": 210,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת נוזל בלמים כל 15,000 ק\"מ",
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "DOT-4 (s4); quantity not read from the manual",
+          "priceMin": 35,
+          "priceMax": 45,
+          "priceSource": "generic",
+          "priceBasis": "generic DOT 4, not model-specific: 35 per 1 L bottle (autohitech) to 45 per 500 ml bottle (mkmotors)",
+          "totalMin": 35,
+          "totalMax": 90,
+          "totalNote": "about 1 L assumed; fill quantity not sourced"
+        }
+      ],
+      "labourHours": {
+        "min": 0.6,
+        "max": 0.6,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s13",
+        "s3"
+      ],
+      "notes": "European edition: 30,000 km / 24 months. Australian edition: 30,000 km, no months. A generic Israeli Hyundai guide says 60,000 km / 4 years.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 35,
+        "partsMax": 90,
+        "independentMin": 215,
+        "independentMax": 330,
+        "authorizedMin": 305,
+        "authorizedMax": 450
+      },
+      "costMin": 215,
+      "costMax": 450,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 160000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": null,
+          "unit": "יחידה",
+          "spec": "Plug count and type not printed in the pages read; the engine is an inline 4-cylinder (s4)",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s13",
+        "s3"
+      ],
+      "notes": "European edition: 160,000 km. Australian edition: 75,000 km (which is the turbo engine's figure elsewhere in this generation). UNRESOLVED; the older Kona hybrid printed 165,000 km.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "hsg-belt",
+      "name": "החלפת רצועת HSG (מתנע-גנרטור היברידי)",
+      "intervalKm": 105000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת רצועת HSG כל 15,000 ק\"מ או 12 חודשים",
+        "החלפת רצועת HSG"
+      ],
+      "parts": [
+        {
+          "name": "רצועת HSG",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "No Israeli price found",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s13",
+        "s3"
+      ],
+      "notes": "European edition: replace 105,000 km / 48 months. Australian edition: 90,000 km / 48 months. Inspect at every service.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "engine-clutch-actuator-fluid",
+      "name": "החלפת נוזל מפעיל מצמד המנוע (מערכת היברידית)",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת נוזל מפעיל המצמד",
+        "החלפת נוזל מפעיל המצמד"
+      ],
+      "parts": [
+        {
+          "name": "נוזל מפעיל מצמד",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "Fluid spec and quantity not read; no Israeli price found",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s3"
+      ],
+      "notes": "SX2 HEV manual (Australian edition): replace every 30,000 km or 24 months; the same row prints an inspection every 10,000 km or 12 months (as printed, although the table columns are 15,000 km). 1st-gen hybrid (s5): Europe table replaces at every second column, except-Europe table says 40,000 km or 24 months. From the Australian edition only; no row was found in the European edition pages read.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור מנוע / ממיר (אינוורטר)",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 180000,
+      "actions": [
+        "בדיקת מערכת הקירור",
+        "החלפת נוזל קירור מנוע וממיר"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": 7.2,
+          "unit": "ליטר",
+          "spec": "Ethylene-glycol coolant for aluminium radiators mixed with distilled water; 7.2 L is the engine coolant system capacity printed in the manual (s4); inverter/battery-system coolant capacity not found for this generation",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s13",
+        "s3"
+      ],
+      "notes": "European edition: first at 180,000 km / 10 years, then every 30,000 km / 24 months. Australian edition: first at 195,000 km / 120 months.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    }
+  ],
+  "realServicePrices": [],
+  "missing": [
+    "Any Israeli source for this generation: interval, what each service includes, service prices",
+    "Which manual edition Israeli garages follow (spark plugs 160,000 vs 75,000 km; air filter; cabin filter)",
+    "Part prices on pages naming the 2023+ hybrid (cabin filter, spark plugs, oil)",
+    "Inverter coolant capacity; spark plug type"
+  ],
+  "status": "DRAFT - weak: oil interval solid; other items differ between the manual's European and Australian editions and no Israeli source says which applies",
+  "checkedAgainstSources": "2026-12-02"
+}

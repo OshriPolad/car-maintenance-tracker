@@ -1,0 +1,546 @@
+{
+  "make": "Skoda",
+  "model": "Octavia",
+  "vehicleType": "CAR",
+  "yearFrom": 2013,
+  "yearTo": 2018,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 1395,
+    "engineCode": "",
+    "transmission": "7-speed dual-clutch automatic (DSG), dry clutches",
+    "note": "3rd generation (5E), sold in Israel 2013-2020. Covered version: 1.4 TSI turbo petrol (150 hp in later years; It was the best-selling version in Israel in 2017 (Ambition 1.4: 2,395 of 9,908) and 2018 (Ambition 1.4: 2,118 of 7,733) per carzone. Other common versions: 1.2 TSI (best seller in 2015: Ambiente 1.2, 3,420 of 8,510), 1.0 TSI (from 2017), 1.5 TSI (replaced the 1.4 TSI; auto-data.net lists engine codes CHPB/CZDA for the 150 hp 1.4 TSI; not confirmed for Israeli cars, so engineCode left empty. 4th generation (NX) is sold from 2020 and is not covered here."
+  },
+  "israelInterval": {
+    "km": 15000,
+    "months": 12,
+    "source": "s1",
+    "note": "From an Israeli press long-term test (2014) of the Octavia RS 2.0, serviced at the importer's central garage; the article says the interval is the same for all the brand's cars. Not an importer document."
+  },
+  "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
+  "collectedAt": "2026-12-02",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "press",
+      "title": "Walla Cars long-term test of Skoda Octavia (3rd gen) - first service at importer's central garage (Champion Motors)",
+      "url": "https://cars.walla.co.il/item/2794204",
+      "access": "opened",
+      "date": "2014-10-21"
+    },
+    {
+      "id": "s2",
+      "type": "official manual",
+      "title": "Skoda Octavia owner's manual (3rd gen facelift, lists 1.4 l/110 kW TSI) - Overview of service intervals",
+      "url": "https://www.manualslib.com/manual/1198012/Skoda-Octavia.html?page=245",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s3",
+      "type": "official manual",
+      "title": "Skoda Octavia owner's manual - Engine oil specifications",
+      "url": "https://www.manualslib.com/manual/1198012/Skoda-Octavia.html?page=257",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s4",
+      "type": "official manual",
+      "title": "Skoda Auto - Service and Maintenance packages brochure (generic, all models; lists manufacturer replacement intervals)",
+      "url": "https://www.skoda-auto.com/_doc/eb5dd7a6-8c4c-4376-a719-799ed4f87427",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s5",
+      "type": "press",
+      "title": "CompleteCar.ie - Skoda Octavia Mk3 (2013-2020) used buying guide, servicing section (km)",
+      "url": "https://completecar.ie/used-car-reviews/review/10347/Skoda-Octavia-Mk3-2013-2020-used-car-buying-guide/servicing-timing-belt-interval.html",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s6",
+      "type": "press",
+      "title": "Briskoda forum - cam belt interval Octavia 2015 1.4 TSI (member quotes Skoda ERWIN service data, km)",
+      "url": "https://www.briskoda.net/forums/topic/378215-cam-belt-change-interval-octavia-2015-103tsi-14-chpa/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s7",
+      "type": "press",
+      "title": "Briskoda forum - service schedule, Octavia Mk3 1.4 TSI (ERWIN and Skoda UK figures, in MILES - used for cross-check only)",
+      "url": "https://www.briskoda.net/forums/topic/317272-service-schedule/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s8",
+      "type": "market average",
+      "title": "Carzone - Skoda Octavia 2018 (Israeli deliveries by version)",
+      "url": "https://www.carzone.co.il/Skoda/Octavia/2018/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s9",
+      "type": "market average",
+      "title": "Carzone - Skoda Octavia 2017 (Israeli deliveries by version, gearbox type, belt vs chain)",
+      "url": "https://www.carzone.co.il/Skoda/Octavia/2017/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s10",
+      "type": "market average",
+      "title": "Carzone - Skoda Octavia 2015 (Israeli deliveries by version)",
+      "url": "https://www.carzone.co.il/Skoda/Octavia/2015/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s11",
+      "type": "press",
+      "title": "auto.co.il - Octavia 1.5 turbo replaces 1.4 turbo in Israel",
+      "url": "https://www.auto.co.il/articles/car-news/local-news/130667/",
+      "access": "opened",
+      "date": "2018-07-23"
+    },
+    {
+      "id": "s12",
+      "type": "garage price list",
+      "title": "AD Raanana garage - Skoda Octavia periodic service price",
+      "url": "https://ad-raanana.co.il/%D7%A1%D7%A7%D7%95%D7%93%D7%94-%D7%90%D7%95%D7%A7%D7%98%D7%91%D7%99%D7%94/",
+      "access": "opened",
+      "date": "2026 (page footer; no publication date)"
+    },
+    {
+      "id": "s13",
+      "type": "parts shop",
+      "title": "carpartsonline.co.il - parts for Skoda Octavia 1400 2016 (generic catalogue, low confidence)",
+      "url": "https://www.carpartsonline.co.il/%D7%97%D7%9C%D7%A7%D7%99%D7%9D/%D7%A1%D7%A7%D7%95%D7%93%D7%94/%D7%90%D7%95%D7%A7%D7%98%D7%91%D7%99%D7%94/1400-2016",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s14",
+      "type": "parts shop",
+      "title": "shakedparts.com - Castrol EDGE 5W30 LL 5 L (VW 504.00/507.00)",
+      "url": "https://www.shakedparts.com/p/%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2-5-%D7%9C%D7%99%D7%98%D7%A8-5W30-LL",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s15",
+      "type": "parts shop",
+      "title": "mkmotors.co.il - SIROIL 5W-30 5 L (VW 504.00/507.00)",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/siroil5lc3",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s16",
+      "type": "parts shop",
+      "title": "otopoint.co.il - Motul DOT 4 LV brake fluid 500 ml",
+      "url": "https://www.otopoint.co.il/items/9376654-%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-Classes-3-4-6-500ML-DOT-4-LV-MOTUL",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s17",
+      "type": "press",
+      "title": "auto-data.net - Skoda Octavia III 1.4 TSI 150 hp technical data (displacement, oil capacity)",
+      "url": "https://www.auto-data.net/en/skoda-octavia-iii-combi-1.4-tsi-150hp-25638",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s18",
+      "type": "Volkswagen Group UK trade parts site",
+      "title": "TPS - DSG servicing (DQ200 listed with no service interval)",
+      "url": "https://tps.trade/insider/dsg-servicing/",
+      "access": "opened by checker",
+      "date": ""
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן",
+        "בדיקת בלמים וגלגלים"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 4.0,
+          "unit": "ליטר",
+          "spec": "5W-30. Capacity 4.0 L is from auto-data.net (s17), not from the owner's manual. The manual lists VW 502 00 / VW 504 00 for petrol engines but the fetched page did not clearly tie each spec to fixed vs variable interval. Priced products are generic 5W-30 oils with VW 504.00/507.00 approval, not Octavia-specific listings; both were shown out of stock.",
+          "priceMin": 89,
+          "priceMax": 240,
+          "priceBasis": "per 5 L pack",
+          "priceSource": "s15 (min), s14 (max)",
+          "totalMin": 89,
+          "totalMax": 240,
+          "totalNote": "one 5 L pack; 4.0 L capacity is probable, not strictly confirmed; neither oil page names the Octavia; both shown out of stock"
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Generic catalogue listing for 'Octavia 1400 2016' (low confidence): aftermarket 50, MANN 65, original 78, Knecht 85.",
+          "priceMin": 50,
+          "priceMax": 85,
+          "priceBasis": "unit not stated; generic catalogue page",
+          "priceSource": "s13",
+          "totalMin": 50,
+          "totalMax": 85
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s5"
+      ],
+      "notes": "Israel: Walla (2014) reports the Octavia's interval, like all the brand's cars, is 15,000 km or one year, with a larger service at 60,000 km (s1). The owner's manual defines fixed regimes QI1-QI4 (5,000 / 7,500 / 10,000 / 15,000 km or 1 year) and a variable regime QI6 (per service display, at most 30,000 km or 2 years); the regime is printed on the car's data sticker (s2). 15,000 km / 1 year corresponds to QI4. Note: the task hint had the codes reversed - QI6 is the variable (long-life) regime, not the fixed one. CompleteCar gives 15,000 km / 12 months for the oil service (s5). No importer document stating the regime code for Israel was found.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 139,
+        "partsMax": 325,
+        "independentMin": 379,
+        "independentMax": 765,
+        "authorizedMin": 499,
+        "authorizedMax": 985
+      },
+      "costMin": 379,
+      "costMax": 985,
+      "costNote": "Full visit: parts + labour."
+    },
+    {
+      "id": "inspection",
+      "name": "טיפול ביקורת (אינספקשן)",
+      "intervalKm": 30000,
+      "intervalMonths": 12,
+      "firstAtKm": 30000,
+      "actions": [
+        "בדיקות תקופתיות לפי הוראות היצרן"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 3,
+      "sourceIds": [
+        "s2",
+        "s4",
+        "s5"
+      ],
+      "notes": "Manual: first inspection at 30,000 km or 2 years; afterwards one of three variants (30,000 km / 1 year, 15,000 km / 1 year, or 10,000 km / 1 year) - which variant applies is market-dependent and the manual says to ask a Skoda partner (s2). Skoda brochure: first at 2 years or 30,000 km, then every 30,000 km or 1 year (s4). CompleteCar: 30,000 km / 12 months (s5). Which variant Champion Motors applies in Israel was not found.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": null,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "DOT 4 LV, generic product (not an Octavia-specific listing). Required quantity not found.",
+          "priceMin": 42,
+          "priceMax": 42,
+          "priceBasis": "per 500 ml pack",
+          "priceSource": "s16",
+          "totalMin": 84,
+          "totalMax": 84,
+          "totalNote": "two 500 ml bottles assumed; fill quantity not sourced"
+        }
+      ],
+      "labourHours": {
+        "min": 0.6,
+        "max": 0.6,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 4,
+      "sourceIds": [
+        "s2",
+        "s4",
+        "s5",
+        "s7"
+      ],
+      "notes": "Time-based only: first change after 3 years (36 months), then every 2 years (24 months). All four sources confirm months only; no km value is printed. An Israeli independent garage (s12) quotes brake fluid every 2 years or 30,000 km as its own general policy, not a Skoda figure.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 84,
+        "partsMax": 84,
+        "independentMin": 264,
+        "independentMax": 324,
+        "authorizedMin": 354,
+        "authorizedMax": 444
+      },
+      "costMin": 264,
+      "costMax": 444,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן (אבק ופולן)",
+      "intervalKm": 60000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Generic catalogue listing for 'Octavia 1400 2016' (low confidence): aftermarket 60, original 270.",
+          "priceMin": 60,
+          "priceMax": 270,
+          "priceBasis": "unit not stated; generic catalogue page",
+          "priceSource": "s13",
+          "totalMin": 60,
+          "totalMax": 270
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.4,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s5",
+        "s4"
+      ],
+      "notes": "CompleteCar: 60,000 km / 24 months (s5). Skoda brochure: after 2 years, with 30,000 or 60,000 km depending on car and engine (s4) - so it firmly confirms the months only. ERWIN data quoted on Briskoda (s7, miles) gives 37k miles / 2 years, consistent but not counted. An Israeli garage (s12) quotes every 2 years or 30,000 km as its own policy. 60,000 km from one source; 24 months from two. An Israeli garage says every 2 years or 30,000 km.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 60,
+        "partsMax": 270,
+        "independentMin": 150,
+        "independentMax": 430,
+        "authorizedMin": 195,
+        "authorizedMax": 510
+      },
+      "costMin": 150,
+      "costMax": 510,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 4,
+          "unit": "יחידה",
+          "spec": "4-cylinder engine (s17). Generic catalogue listing for 'Octavia 1400 2016' (low confidence): aftermarket 74, Bosch 78, NGK 120, Denso 125, original 160. Page does not say whether price is per plug or per set.",
+          "priceMin": 74,
+          "priceMax": 225,
+          "priceBasis": "unknown",
+          "priceSource": "s13"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s4",
+        "s5"
+      ],
+      "notes": "Skoda brochure: every 4 years (60,000 km) (s4). CompleteCar: 60,000 km / 48 months (s5). ERWIN data quoted on Briskoda for the Mk3 1.4 TSI is 37k miles / 4 years (s7, miles, consistent, not counted). Matches the 'larger service at 60,000 km' reported by Walla (s1).",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר",
+      "intervalKm": 90000,
+      "intervalMonths": 72,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן אוויר מנוע"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Generic catalogue listing for 'Octavia 1400 2016' (low confidence): aftermarket 45, Knecht 65, MANN 75, original 290.",
+          "priceMin": 45,
+          "priceMax": 290,
+          "priceBasis": "unit not stated; generic catalogue page",
+          "priceSource": "s13",
+          "totalMin": 45,
+          "totalMax": 290
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s5",
+        "s4"
+      ],
+      "notes": "CompleteCar: 90,000 km / 72 months for all Mk3 engines (s5). Skoda brochure gives two options depending on car and engine - 4 years (60,000 km) or 6 years (90,000 km) - without saying which applies to the Octavia 1.4 TSI (s4), so it is only a partial confirmation. ERWIN data quoted on Briskoda for the 1.4 TSI: 56k miles / 6 years (s7, miles, consistent with 90,000 km, not counted); Skoda UK told the same owner 40k miles / 4 years. no Israeli-specific interval found.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 45,
+        "partsMax": 290,
+        "independentMin": 105,
+        "independentMax": 410,
+        "authorizedMin": 135,
+        "authorizedMax": 470
+      },
+      "costMin": 105,
+      "costMax": 470,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "timing-belt",
+      "name": "רצועת תזמון (טיימינג)",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת רצועת תזמון",
+        "החלפה לפי מצב"
+      ],
+      "parts": [
+        {
+          "name": "ערכת רצועת תזמון",
+          "quantity": 1,
+          "unit": "ערכה",
+          "spec": "No Israeli price found for the 1.4 TSI kit.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s6",
+        "s5",
+        "s9"
+      ],
+      "notes": "NO OFFICIAL INTERVAL FOUND. Second-hand reports of Skoda service data say inspect and replace on condition, with figures from 100,000 km to 240,000 km. The app should show this as 'ask your garage', not as a date. Engine having a belt is inferred from an Israeli page saying small engines use a belt.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "dsg-oil",
+      "name": "שמן תיבת הילוכים DSG",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s18",
+        "s4"
+      ],
+      "notes": "No scheduled change: a Volkswagen Group UK parts source lists this 7-speed gearbox (DQ200) with no service interval. A generic Skoda brochure mentions 120,000 km for a '7-speed DSG' without saying which unit. Interval left empty.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "coolant",
+      "name": "נוזל קירור",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת מפלס ונוזל קירור"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s7"
+      ],
+      "notes": "ERWIN data quoted on Briskoda lists coolant as check only, with no change interval (s7). Capacity 10.4 L per auto-data.net (s17). No replacement interval found in any source.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: a part price or the interval is missing."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול ראשון (15,000 ק\"מ): החלפת שמן ומסנן, בדיקת בלמים וגלגלים, שטיפה",
+      "price": 708,
+      "priceMax": null,
+      "provider": "Champion Motors central service garage (importer)",
+      "date": "2014-10-21",
+      "sourceId": "s1",
+      "note": "Test car was the Octavia RS 2.0, not the 1.4"
+    },
+    {
+      "service": "טיפול תקופתי בסיסי: שמן מנוע, מסנן שמן מקורי, כ-17 בדיקות, כולל עבודה ומע\"מ (מסנן אוויר, מסנן מזגן ונוזל בלמים בתוספת מחיר)",
+      "price": 700,
+      "priceMax": null,
+      "provider": "AD Raanana (independent garage)",
+      "date": "2026",
+      "sourceId": "s12"
+    },
+    {
+      "service": "טיפול קטן לדגמי 2021 ואילך (דור 4, לא הדור המכוסה כאן), כולל מע\"מ",
+      "price": 600,
+      "priceMax": null,
+      "provider": "AD Raanana (independent garage)",
+      "date": "2026",
+      "sourceId": "s12"
+    }
+  ],
+  "missing": [
+    "Importer document for the service regime in Israel",
+    "Timing belt replacement interval (official)",
+    "Oil capacity confirmed for the 1.4 (4.0 L probable)",
+    "What the 60,000 km service includes in Israel",
+    "Model-specific part prices; spark plug price basis",
+    "Hebrew manual or service booklet"
+  ],
+  "status": "DRAFT - secondary items confirmed; Israeli interval from a press test of a different variant; timing belt interval unknown",
+  "checkedAgainstSources": "2026-12-02"
+}

@@ -1,0 +1,596 @@
+{
+  "make": "SYM",
+  "model": "Joymax Z 250 / Joymax Z+ 250",
+  "vehicleType": "MOTORCYCLE",
+  "yearFrom": 2019,
+  "yearTo": 2026,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 249,
+    "engineCode": "",
+    "transmission": "CVT",
+    "note": "Generation covered: Joymax Z 250 (in Israel from 2019; manual model code LW25W1-EU) and its facelift Joymax Z+ 250 (Israeli first ride Nov 2021; manual model code LW25W2-EU). Single cylinder, liquid cooled, fuel injected, 249.4 cc. NOT covered: the earlier Joymax 250i / 250 XI (2012-2018) and the 2005-2011 carburettor Joymax/GTS 250 (LM25W), whose service manual uses a different chart (300 / 1,000 / 3,000 / 6,000 / 12,000 km columns, see s8). Joymax Z 300 (278.3 cc): the same owner's manual and the same single periodic maintenance chart cover the 125, 250 and 300 (s1, s2); oil capacity, gear oil capacity and spark plug are printed as common to 250/300, so the 300 shares the chart. The Israeli press maintenance price lists (s3, s4) are printed once for 250 and 300 together without saying which engine they refer to."
+  },
+  "israelInterval": {
+    "firstAtKm": 1000,
+    "km": 5000,
+    "months": 12,
+    "source": "s5",
+    "note": "s5 (Israeli scooter guide, importer named as Metro Motor, page dated Dec 2026) prints 'every 5,000 km / year'. Israeli press price lists (s3 2019, s4 2021) list services at 1,000 / 5,000 / 10,000 / 15,000 / 20,000 km, km only. The owner's manual oil page (s1, s2) prints first oil change within 1,000 km then every 5,000 km. The manual chart (s2) has columns 1,000 km/1 month, 5,000 km/3 months, 10,000 km/6 months, 15,000 km/1 year, with a 'whichever comes first' note; the chart also carries an unassigned bracketed note 'initial at 1,000 km, second at 6,000 km, then every 5,000 km'. No importer (Metro Motor) page could be opened: sanyang.co.il failed to load."
+  },
+  "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
+  "collectedAt": "2026-12-02",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "official manual",
+      "title": "SYM Joymax Z owner's manual, LW12W1-EU / LW25W1-EU / LW30W1-EU (ManualsLib mirror; pages 23, 24, 25, 29, 34, 35 opened; chart page 33 could NOT be opened)",
+      "url": "https://manualslib.com/manual/2168888/Sym-Joymax-Z-Lw12w1-Eu.html?page=23",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s2",
+      "type": "official manual",
+      "title": "SYM Joymax Z+ owner's manual, LW12W2-EU / LW25W2-EU / LW30W2-EU (ManualsLib mirror; pages 24, 25, 26 and chart page 34 opened; chart grid text came out scrambled)",
+      "url": "https://www.manualslib.com/manual/2362328/Sym-Joymax-ZPlus.html?page=34",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s3",
+      "type": "press",
+      "title": "FullGaz first ride: SYM Joymax Z (250/300), with maintenance cost list",
+      "url": "https://fullgaz.co.il/%D7%A8%D7%9B%D7%99%D7%91%D7%94-%D7%A8%D7%90%D7%A9%D7%95%D7%A0%D7%94-%D7%A1%D7%90%D7%9F-%D7%99%D7%90%D7%A0%D7%92-%D7%92%D7%95%D7%99%D7%9E%D7%A7%D7%A1-z-%D7%90%D7%95%D7%AA%D7%94-%D7%92%D7%91%D7%A8/",
+      "access": "opened",
+      "date": "2019-04-10"
+    },
+    {
+      "id": "s4",
+      "type": "press",
+      "title": "FullGaz first ride: SYM Joymax Z Plus (250/300), with maintenance cost list",
+      "url": "https://fullgaz.co.il/%D7%A8%D7%9B%D7%99%D7%91%D7%94-%D7%A8%D7%90%D7%A9%D7%95%D7%A0%D7%94-%D7%A1%D7%90%D7%9F-%D7%99%D7%90%D7%A0%D7%92-%D7%92%D7%95%D7%99%D7%9E%D7%A7%D7%A1-z-%D7%A4%D7%9C%D7%95%D7%A1/",
+      "access": "opened",
+      "date": "2021-11-21"
+    },
+    {
+      "id": "s5",
+      "type": "press",
+      "title": "katnoim.com: SYM JOYMAX Z 250 price, licence and spec page (names Metro Motor as importer; prints service every 5,000 km / year)",
+      "url": "https://katnoim.com/scooters/sym-joymax-z-250",
+      "access": "opened",
+      "date": "2026-12"
+    },
+    {
+      "id": "s6",
+      "type": "parts shop",
+      "title": "totalos.com collection 'Cruisym / Joymax Z 250' (first 20 of 46 products seen; all shown as sold out)",
+      "url": "https://www.totalos.com/collections/d7-a7-d7-a8-d7-95-d7-96-d7-99-d7-9d-d7-92-d7-95-d7-99-d7-9e-d7-a7-d7-a1-z-250",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s7",
+      "type": "parts shop",
+      "title": "totalos.com collection 'Joymax 250 I' (page 1 of 2 seen; all shown as sold out)",
+      "url": "https://www.totalos.com/collections/d7-92-d7-95-d7-99-d7-9e-d7-a7-d7-a1-250-i",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s8",
+      "type": "official manual",
+      "title": "SYM GTS 250 / Joymax 250 service manual, LM25W carburettor generation (older generation, context only)",
+      "url": "https://sd8fb8245db0f2e8b.jimcontent.com/download/version/1646840020/module/16271260922/name/Sym%20GTS%20250_Joymax%20250%20Service%20Manual.pdf",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s9",
+      "type": "parts shop",
+      "title": "4bikes.co.il: Joymax air filter (aftermarket, JIABIN)",
+      "url": "https://4bikes.co.il/product/air-filter-joymax/",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s10",
+      "type": "parts shop",
+      "title": "zor.co.il: spare parts, maintenance kits and air/oil filter category pages",
+      "url": "https://zor.co.il/product-category/maintenance-kit/",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s11",
+      "type": "press",
+      "title": "thedoo.co.il road test Joymax Z Plus 250 (generation history: 2005, 2nd generation 2012, 'Z' facelift 2018, second facelift 2020 with Euro 5)",
+      "url": "https://thedoo.co.il/%D7%A1%D7%90%D7%A0%D7%99%D7%90%D7%A0%D7%92-%D7%92%D7%95%D7%99%D7%9E%D7%A7%D7%A1-z-%D7%A4%D7%9C%D7%95%D7%A1-250-%D7%91%D7%9E%D7%91%D7%97%D7%9F-%D7%93%D7%A8%D7%9B%D7%99%D7%9D/",
+      "access": "opened",
+      "date": "2021-10-01"
+    },
+    {
+      "id": "s12",
+      "type": "press",
+      "title": "ynet road test SYM Joymax Z Plus 250 (generation history)",
+      "url": "https://www.ynet.co.il/wheels/article/bypptkg4y",
+      "access": "opened",
+      "date": "2021-09-30"
+    },
+    {
+      "id": "s13",
+      "type": "official manual (SYM Germany, Joymax Z+ 300, LW30W2-EU)",
+      "title": "SYM Joymax Z 300 Bedienungsanleitung LW30W2-EU V02 - Wartungsplan p.43",
+      "url": "https://sym-motor.de/wp-content/uploads/2024/02/Bedienungsanleitung_Joymax-Z-300_LW30W2-EU_V02-min.pdf",
+      "access": "opened by checker",
+      "date": "2024-02"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע",
+      "intervalKm": 5000,
+      "intervalMonths": 12,
+      "firstAtKm": 1000,
+      "actions": [
+        "החלפת שמן מנוע",
+        "בדיקת מפלס שמן כל 1,000 ק\"מ"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 1.2,
+          "unit": "ליטר",
+          "spec": "SAE 10W-30 or 10W-40; API SG or higher (s1) / API SL or higher (s2). Capacity as printed: 1.4 L total, 1.2 L at periodic change (250 and 300). Price is a generic Motul 10W-40 listing shown as a suggested item on totalos, not a Joymax-specific product.",
+          "priceMin": 70,
+          "priceMax": 70,
+          "priceBasis": "per litre (1 L bottle); the same shop lists a 4 L pack at 280",
+          "priceSource": "s7"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 5,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "notes": "s1 and s2 oil pages: first change within 1,000 km, then every 5,000 km (km only). s3 and s4: Israeli service steps at 1,000 / 5,000 / 10,000 / 15,000 / 20,000 km (km only, contents of each step not printed). s5: every 5,000 km / year; the 12 months comes from s5 only. The manual chart pairs its 5,000 km column with 3 months (s2); not converted. The Z+ chart also requires an oil change at least once a year.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "oil-filter",
+      "name": "ניקוי מסננת שמן (רשת)",
+      "intervalKm": 5000,
+      "intervalMonths": 12,
+      "firstAtKm": 1000,
+      "actions": [
+        "ניקוי מסננת השמן (רשת)"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s13",
+        "s2"
+      ],
+      "notes": "Read from the official manual's chart with column positions (2026-12-02). Oil strainer: clean at 1,000 km, at every 5,000 km service and at least yearly. From the Joymax Z+ 300 manual; the importer's manuals use one chart for the 125 / 250 / 300.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "gear-oil",
+      "name": "החלפת שמן גיר (תמסורת סופית)",
+      "intervalKm": 10000,
+      "intervalMonths": 12,
+      "firstAtKm": 1000,
+      "actions": [
+        "החלפת שמן תמסורת"
+      ],
+      "parts": [
+        {
+          "name": "שמן גיר",
+          "quantity": 0.16,
+          "unit": "ליטר",
+          "spec": "Capacity as printed: 180 cc total, 160 cc at periodic change (250/300). Grade conflict between the two manuals as extracted: s1 gives SAE 10W-30 / 10W-40 API SG for 250/300; s2 gives SAE 85W-140 or 85W-90 for 250/300. Verify on the printed manual.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s13",
+        "s1",
+        "s2"
+      ],
+      "notes": "Read from the official manual's chart with column positions (2026-12-02). Replace at 1,000 km, then every 10,000 km and at least yearly. From the Joymax Z+ 300 manual; the importer's manuals use one chart for the 125 / 250 / 300.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "air-filter",
+      "name": "מסנן אוויר",
+      "intervalKm": 10000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקה / החלפת אלמנט מסנן אוויר"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Low: s9 aftermarket (JIABIN) listed for Joymax 250 2006-2024; its headline and description disagree about Joymax Z fitment, confirm before buying. High: s6 'Joymax air filter' listed inside the Cruisym / Joymax Z 250 collection (original or aftermarket not stated). Also seen: zor.co.il non-original Joymax air filter 53 (s10), totalos aftermarket for Joymax 250 I 55 (s7). No importer (original) price found.",
+          "priceMin": 29,
+          "priceMax": 60,
+          "priceBasis": "per unit",
+          "priceSource": "s9, s6"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s13",
+        "s2"
+      ],
+      "notes": "Read from the official manual's chart with column positions (2026-12-02). Clean every 5,000 km, replace every 10,000 km. From the Joymax Z+ 300 manual; the importer's manuals use one chart for the 125 / 250 / 300.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "v-belt-air-filter",
+      "name": "מסנן אוויר של תא הרצועה (וריאטור)",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקה / החלפת מסנן תא הרצועה"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "No row for a belt-case air filter was seen in the Joymax Z+ 300 chart read on 2026-12-02 (the Cruisym alpha chart has one: replace every 10,000 km). Left empty.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "v-belt",
+      "name": "רצועת הנעה / רולרים / וריאטור",
+      "intervalKm": 15000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת רצועת הנעה, רולרים וגלגלת הנעה",
+        "בדיקת מצמד, פעמון מצמד וגלגלת מונעת"
+      ],
+      "parts": [
+        {
+          "name": "רצועת הנעה",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Aftermarket belt listed by totalos for 'SYM Joymax 250 I/XI/Z'. No original price found. A generic AOLIDA belt listing (90, regular 170) on the same shop does not name a model and is not used.",
+          "priceMin": 305,
+          "priceMax": null,
+          "priceBasis": "per unit",
+          "priceSource": "s6"
+        },
+        {
+          "name": "רולרים (משקולות וריאטור)",
+          "quantity": null,
+          "unit": "סט",
+          "spec": "",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s13",
+        "s2"
+      ],
+      "notes": "Read from the official manual's chart with column positions (2026-12-02). Drive belt, rollers and variator: clean every 10,000 km, replace every 15,000 km. From the Joymax Z+ 300 manual; the importer's manuals use one chart for the 125 / 250 / 300.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "spark-plug",
+      "name": "מצת",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקה / החלפת מצת"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "NGK CR8E, gap 0.6-0.7 mm (s1, 250 and 300). Price is totalos 'original SYM spark plug', a generic listing shown in the Joymax collections without naming the model or plug type.",
+          "priceMin": 60,
+          "priceMax": 60,
+          "priceBasis": "unknown",
+          "priceSource": "s6"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s13",
+        "s1",
+        "s2"
+      ],
+      "notes": "Read from the official manual's chart with column positions (2026-12-02). Inspect at every 5,000 km service and replace when needed; the chart gives no fixed replacement step (NGK CR8E). From the Joymax Z+ 300 manual; the importer's manuals use one chart for the 125 / 250 / 300.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "valve-clearance",
+      "name": "בדיקת מרווח שסתומים",
+      "intervalKm": 10000,
+      "intervalMonths": null,
+      "firstAtKm": 1000,
+      "actions": [
+        "בדיקה וכיוון מרווח שסתומים"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s13",
+        "s2"
+      ],
+      "notes": "Read from the official manual's chart with column positions (2026-12-02). Inspect at 1,000 km, then every 10,000 km. From the Joymax Z+ 300 manual; the importer's manuals use one chart for the 125 / 250 / 300.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "coolant",
+      "name": "נוזל קירור",
+      "intervalKm": null,
+      "intervalMonths": 36,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת מפלס",
+        "החלפת נוזל קירור"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": 1.4,
+          "unit": "ליטר",
+          "spec": "System capacity as printed: 1.4 L. Premixed 50% ethylene glycol long-life coolant (s1).",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s13",
+        "s1",
+        "s2"
+      ],
+      "notes": "Read from the official manual's chart with column positions (2026-12-02). Inspect yearly, replace every 3 years. From the Joymax Z+ 300 manual; the importer's manuals use one chart for the 125 / 250 / 300.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "DOT 3 or DOT 4 (s1 specification page). Quantity not printed.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s2"
+      ],
+      "notes": "Chart footnote (s2): replace brake fluid every 2 years / 30,000 km; brake hose every 4 years / 60,000 km; clean and if necessary replace caliper and master-cylinder internals every 10,000 km. One source only. No Israeli price found.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    },
+    {
+      "id": "brake-pads",
+      "name": "בדיקת רפידות בלם",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת מנגנון הבלמים ורפידות",
+        "החלפת רפידות לפי בלאי"
+      ],
+      "parts": [
+        {
+          "name": "רפידות בלם קדמי",
+          "quantity": 1,
+          "unit": "סט",
+          "spec": "Low: zor.co.il front pad 'Joymax / Grand Dink' (generic fitment, generation not stated). High: totalos front pads 'SYM Joymax I/XI/Z'; totalos also lists front pads 'Joymax XI' at 120. No original price found.",
+          "priceMin": 48,
+          "priceMax": 140,
+          "priceBasis": "unknown",
+          "priceSource": "s10, s7"
+        },
+        {
+          "name": "רפידות בלם אחורי",
+          "quantity": 1,
+          "unit": "סט",
+          "spec": "zor.co.il rear pad 'new Joyride / Joymax / Dialis' (generic fitment, generation not stated).",
+          "priceMin": 48,
+          "priceMax": 48,
+          "priceBasis": "unknown",
+          "priceSource": "s10"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s2"
+      ],
+      "notes": "Inspection row in the chart (s2); column lost in the scrambled grid. Wear item, replaced by condition.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+    }
+  ],
+  "partsKits": [
+    {
+      "name": "קיט טיפול גדול חליפי קרוזים 250",
+      "price": 590,
+      "contents": "not shown on the collection page",
+      "note": "Aftermarket large-service kit named for the Cruisym 250 (sister model), listed in the 'Cruisym / Joymax Z 250' collection. Sister-model name: do not treat as confirmed Joymax Z fitment.",
+      "sourceId": "s6"
+    },
+    {
+      "name": "טיפול ג'ויימקס 250",
+      "price": 496,
+      "contents": "not shown on the category page",
+      "note": "zor.co.il service kit for 'Joymax 250'; generation not stated. The same page lists a 'Joymax 300' kit at 732.",
+      "sourceId": "s10"
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול 1,000 ק\"מ (Joymax Z 250/300)",
+      "price": 611,
+      "priceMax": null,
+      "provider": "FullGaz maintenance cost list; original parts, labour and VAT; source of the figures not named in the article",
+      "date": "2019-04-10",
+      "sourceId": "s3"
+    },
+    {
+      "service": "טיפול 5,000 ק\"מ (Joymax Z 250/300)",
+      "price": 402,
+      "priceMax": null,
+      "provider": "as above",
+      "date": "2019-04-10",
+      "sourceId": "s3"
+    },
+    {
+      "service": "טיפול 10,000 ק\"מ (Joymax Z 250/300)",
+      "price": 873,
+      "priceMax": null,
+      "provider": "as above",
+      "date": "2019-04-10",
+      "sourceId": "s3"
+    },
+    {
+      "service": "טיפול 15,000 ק\"מ (Joymax Z 250/300)",
+      "price": 1519,
+      "priceMax": null,
+      "provider": "as above",
+      "date": "2019-04-10",
+      "sourceId": "s3"
+    },
+    {
+      "service": "טיפול 20,000 ק\"מ (Joymax Z 250/300)",
+      "price": 967,
+      "priceMax": null,
+      "provider": "as above (article total to 20,000 km: 4,372)",
+      "date": "2019-04-10",
+      "sourceId": "s3"
+    },
+    {
+      "service": "טיפול 1,000 ק\"מ (Joymax Z+ 250/300)",
+      "price": 648,
+      "priceMax": null,
+      "provider": "FullGaz maintenance cost list; source of the figures not named in the article",
+      "date": "2021-11-21",
+      "sourceId": "s4"
+    },
+    {
+      "service": "טיפול 5,000 ק\"מ (Joymax Z+ 250/300)",
+      "price": 373,
+      "priceMax": null,
+      "provider": "as above",
+      "date": "2021-11-21",
+      "sourceId": "s4"
+    },
+    {
+      "service": "טיפול 10,000 ק\"מ (Joymax Z+ 250/300)",
+      "price": 648,
+      "priceMax": 768,
+      "provider": "as above; 768 is the main figure, 648 is the figure labelled 'חליפי' (aftermarket parts)",
+      "date": "2021-11-21",
+      "sourceId": "s4"
+    },
+    {
+      "service": "טיפול 15,000 ק\"מ (Joymax Z+ 250/300)",
+      "price": 1897,
+      "priceMax": null,
+      "provider": "as above",
+      "date": "2021-11-21",
+      "sourceId": "s4"
+    },
+    {
+      "service": "טיפול 20,000 ק\"מ (Joymax Z+ 250/300)",
+      "price": 778,
+      "priceMax": 898,
+      "provider": "as above; 898 main figure, 778 'חליפי' (article totals to 20,000 km: 4,584 / 4,344)",
+      "date": "2021-11-21",
+      "sourceId": "s4"
+    }
+  ],
+  "missing": [
+    "A manual edition printed for the 250 specifically (the 300's chart is used)",
+    "What each Israeli service step includes; prices after 2021",
+    "Original part prices",
+    "Gear oil grade (the two manuals disagree as extracted)"
+  ],
+  "status": "DRAFT - schedule read from the official manual's chart (Joymax Z+ 300 edition), not yet independently checked; Israeli steps and prices from 2019 and 2021 press tables",
+  "checkedAgainstSources": "2026-12-02",
+  "bodyType": "SCOOTER"
+}

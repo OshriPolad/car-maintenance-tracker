@@ -6,6 +6,9 @@ Security owner: Oshri Polad (DevSecOps).
 Please do not open a public issue. Use GitHub's **Security -> Report a vulnerability** on this repository,
 or contact the security owner directly. We aim to answer within a few days.
 
+## Threat model
+What we protect, what can go wrong, accepted risks and the security backlog: [docs/security/threat-model.md](docs/security/threat-model.md).
+
 ## What protects this project
 | Layer | Control |
 |---|---|

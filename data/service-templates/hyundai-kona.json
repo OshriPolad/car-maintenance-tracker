@@ -16,7 +16,7 @@
     "km": 15000,
     "months": 12,
     "source": "s3",
-    "note": "15,000 km / 12 months in both the European and Australian editions of the official manual. Israeli garage pages say the same for the older Kona and for Hyundai in general. Nothing Israeli is specific to this generation."
+    "note": "15,000 km / 12 months in both the European and Australian editions of the official manual. Israeli garage pages say the same for the older Kona and for Hyundai in general. Nothing Israeli is specific to this generation. Israeli press (s14) states 15,000 km or one year for the 2025 Kona hybrid."
   },
   "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
   "collectedAt": "2026-12-02",
@@ -125,6 +125,22 @@
       "url": "https://www.hyundai.gr/wp-content/uploads/2023/08/kona-sx2-hybrid-owners-manual-2023.pdf",
       "access": "opened by checker",
       "date": "2023"
+    },
+    {
+      "id": "s14",
+      "type": "press",
+      "title": "Autocom - Hyundai Kona 1.6 hybrid 2025 Premium: services every 15,000 km or one year",
+      "url": "https://www.autocom.co.il/%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%A7%D7%95%D7%A0%D7%94-1-6-%D7%94%D7%99%D7%91%D7%A8%D7%99%D7%93%D7%99-2025-premium/",
+      "access": "search result text",
+      "date": "2025"
+    },
+    {
+      "id": "s15",
+      "type": "price index",
+      "title": "Midrag - average price of a 15,000 km service for Hyundai (all models): 811.56 NIS; lowest 585.2, highest 1,276",
+      "url": "https://www.midrag.co.il/Content/PriceList/9208",
+      "access": "search result text",
+      "date": "2026-12-04"
     }
   ],
   "services": [
@@ -170,12 +186,13 @@
         "max": 1.1,
         "origin": "see _pricing-assumptions.json"
       },
-      "sourcesCount": 2,
+      "sourcesCount": 3,
       "sourceIds": [
         "s3",
-        "s13"
+        "s13",
+        "s14"
       ],
-      "notes": "SX2 HEV manual (Australian edition): replace at every column, 15,000 km / 12 months. Severe usage in the same manual: every 7,500 km or 6 months. Not counted in sourcesCount but consistent: 1st-gen hybrid manual Europe table (s5) also replaces at every 15,000 km / 12 months, while its except-Europe table has a Middle East / Central & South America row of 10,000 km or 12 months (Israel is not listed there); Israeli garage page for the 1st-gen Kona (s6) and a generic Israeli Hyundai guide (s7) say 15,000 km or one year. The Australian table also lists a fuel additive every 15,000 km / 12 months; no Israeli evidence that this is applied.",
+      "notes": "SX2 HEV manual (Australian edition): replace at every column, 15,000 km / 12 months. Severe usage in the same manual: every 7,500 km or 6 months. Not counted in sourcesCount but consistent: 1st-gen hybrid manual Europe table (s5) also replaces at every 15,000 km / 12 months, while its except-Europe table has a Middle East / Central & South America row of 10,000 km or 12 months (Israel is not listed there); Israeli garage page for the 1st-gen Kona (s6) and a generic Israeli Hyundai guide (s7) say 15,000 km or one year. The Australian table also lists a fuel additive every 15,000 km / 12 months; no Israeli evidence that this is applied. Israeli confirmation: s14 states services every 15,000 km or a year for the Kona hybrid.",
       "cost": {
         "type": "estimated",
         "partsMin": 199,
@@ -454,7 +471,17 @@
       "costNote": "Not computed: a part price or the interval is missing."
     }
   ],
-  "realServicePrices": [],
+  "realServicePrices": [
+    {
+      "service": "טיפול 15,000 ליונדאי (כל הדגמים, ממוצע דיווחי לקוחות)",
+      "price": 811.56,
+      "priceMax": 1276,
+      "provider": "Midrag customer-reported prices",
+      "date": "2026-12-04",
+      "sourceId": "s15",
+      "note": "NOT Kona-specific: all Hyundai models. Lowest 585.2; 91% under 1,000."
+    }
+  ],
   "missing": [
     "Any Israeli source for this generation: interval, what each service includes, service prices",
     "Which manual edition Israeli garages follow (spark plugs 160,000 vs 75,000 km; air filter; cabin filter)",

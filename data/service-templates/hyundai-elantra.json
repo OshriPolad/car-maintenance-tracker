@@ -101,6 +101,14 @@
       "url": "https://ownersmanual.hyundai.com/full_pdf/CN7HEV/2023/en_GN",
       "access": "opened by checker",
       "date": "2023"
+    },
+    {
+      "id": "s11",
+      "type": "price index",
+      "title": "Midrag - 15,000 km service price examples: Hyundai Elantra 2022 (hybrid) incl. cabin filter replacement - 900 NIS",
+      "url": "https://www.midrag.co.il/Content/Price/2251",
+      "access": "search result text",
+      "date": "2026-12-04"
     }
   ],
   "services": [
@@ -173,11 +181,12 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
-        "s1"
+        "s1",
+        "s11"
       ],
-      "notes": "s1: R at every column. An independent Israeli garage page for the Elantra (s5) instead quotes every two years or 30,000 km and bills it separately; that page does not state generation, so it is not counted. 2023 edition: every 16,000 miles (no km printed). An Israeli garage says every 2 years or 30,000 km.",
+      "notes": "s1: R at every column. An independent Israeli garage page for the Elantra (s5) instead quotes every two years or 30,000 km and bills it separately; that page does not state generation, so it is not counted. 2023 edition: every 16,000 miles (no km printed). An Israeli garage says every 2 years or 30,000 km. Israeli evidence: a customer-reported 15,000 km service on a 2022 Elantra hybrid included a cabin filter replacement (s11).",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -457,6 +466,15 @@
       "provider": "M.K. Motors, Holon",
       "date": "2026-12-02 (date page was read)",
       "sourceId": "s6"
+    },
+    {
+      "service": "טיפול 15,000 כולל החלפת מסנן מזגן - אלנטרה היברידית 2022",
+      "price": 900,
+      "priceMax": null,
+      "provider": "Midrag customer report (garage not named)",
+      "date": "2026-12-04",
+      "sourceId": "s11",
+      "note": "Date of the service not shown; page read 2026-12-04"
     }
   ],
   "missing": [

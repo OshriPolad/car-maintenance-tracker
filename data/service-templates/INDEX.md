@@ -4,30 +4,30 @@ Collected 2026-12-02. Every file is `"verified": false` until checked against a 
 
 | File | Vehicle | Years | Israeli interval | Items with interval | Basic service: independent / authorized (NIS) | Real prices found: min-max (count) | State |
 |---|---|---|---|---|---|---|---|
-| `hyundai-elantra.json` | Hyundai Elantra (CN7) Hybrid | 2021-2026 | 15,000 km | 7/9 | - | 499-949 (4) | DRAFT |
+| `hyundai-elantra.json` | Hyundai Elantra (CN7) Hybrid | 2021-2026 | 15,000 km | 7/9 | - | 499-949 (5) | DRAFT |
 | `hyundai-i10.json` | Hyundai i10 | 2014-2019 | 15,000 then every 20,000 km | 6/6 | 380-690 | 500-910 | 433-1347 (8) | DRAFT |
 | `hyundai-i20.json` | Hyundai i20 | 2015-2018 | 15,000 then every 20,000 km | 6/8 | 369-654 | 489-874 | 433-970 (8) | DRAFT |
 | `hyundai-i30.json` | Hyundai i30 | 2007-2012 | 20,000 km | 8/10 | 419-767 | 539-987 | 499-1400 (10) | DRAFT |
 | `hyundai-ioniq.json` | Hyundai Ioniq (AE) Hybrid | 2016-2022 | 15,000 km | 8/9 | 440-767 | 560-987 | 499-1194 (5) | DRAFT |
-| `hyundai-kona.json` | Hyundai Kona | 2023-2026 | 15,000 km | 8/8 | 439-757 | 559-977 | - | DRAFT |
+| `hyundai-kona.json` | Hyundai Kona | 2023-2026 | 15,000 km | 8/8 | 439-757 | 559-977 | 812 avg, all Hyundai (1) | DRAFT |
 | `hyundai-tucson.json` | Hyundai Tucson | 2016-2020 | 15,000 km | 7/8 | 440-688 | 560-908 | 450-1200 (5) | DRAFT |
 | `kia-niro.json` | Kia Niro | 2017-2022 | 15,000 km | 8/9 | 419-767 | 539-987 | 499-650 (3) | DRAFT |
 | `kia-picanto-2017-2020.json` | Kia Picanto | 2017-2020 | 15,000 km | 7/7 | 365-755 | 485-975 | 450-1150 (10) | DRAFT |
 | `kia-picanto-2021-2024.json` | Kia Picanto | 2021-2024 | 15,000 km | 7/7 | 520-755 | 640-975 | 450-1150 (10) | DRAFT |
 | `kia-sportage.json` | Kia Sportage | 2016-2021 | 15,000 km | 7/7 | 442-725 | 562-945 | 650-1000 (3) | DRAFT |
-| `kymco-movie-125.json` | Kymco Movie S 125i (מובי S 125) | 2019-2025 | 1,000 then every 4,000 km | 0/9 | - | 374-1433 (6) | RESEARCH ONLY, not independently checked |
+| `kymco-movie-125.json` | Kymco Movie S 125i (מובי S 125) | 2019-2025 | 1,000 then every 4,000 km | 7/9 | - | 374-1433 (6) | USABLE WITH GAPS, not independently checked |
 | `mazda-2.json` | Mazda 2 | 2015-2025 | 15,000 km | 8/8 | 405-782 | 525-1002 | 500-975 (4) | DRAFT |
 | `mazda-3.json` | Mazda 3 | 2013-2018 | 15,000 km | 8/8 | 452-870 | 572-1090 | 400-975 (4) | DRAFT |
 | `mazda-cx-5.json` | Mazda CX-5 | 2017-2025 | 15,000 km | 7/7 | 411-782 | 531-1002 | 499-975 (4) | DRAFT |
 | `mitsubishi-outlander.json` | Mitsubishi Outlander | 2013-2021 | 15,000 km | 7/7 | 419-856 | 539-1076 | 499-926 (5) | DRAFT |
-| `seat-ibiza.json` | Seat Ibiza | 2017-2026 | 15,000 km | 5/8 | 488-708 | 608-928 | 244-1732 (13) | DRAFT |
+| `seat-ibiza.json` | Seat Ibiza | 2017-2026 | 15,000 km | 5/8 | 488-708 | 608-928 | 244-1732 (14) | USABLE WITH GAPS |
 | `skoda-octavia.json` | Skoda Octavia | 2013-2018 | 15,000 km | 6/9 | 379-765 | 499-985 | 600-708 (3) | DRAFT |
 | `sym-cruisym-300.json` | SYM Cruisym 300 | 2017-2026 | 1,000 then every 5,000 km | 8/9 | - | 323-1440 (5) | DRAFT |
 | `sym-joymax-250.json` | SYM Joymax Z 250 / Joymax Z+ 250 | 2019-2026 | 1,000 then every 5,000 km | 8/11 | - | 373-1897 (10) | DRAFT |
 | `sym-joyride-125.json` | SYM Joyride S 125 | 2017-2026 | 1,000 then every 5,000 km | 9/10 | - | 196-4161 (12) | DRAFT |
 | `toyota-corolla.json` | Toyota Corolla | 2019-2026 | 15,000 km | 7/9 | 520-914 | 640-1134 | 499-650 (2) | DRAFT |
 | `toyota-rav4.json` | Toyota RAV4 | 2019-2025 | 15,000 km | 8/8 | 515-904 | 635-1124 | 599-650 (2) | DRAFT |
-| `toyota-yaris.json` | Toyota Yaris | 2011-2017 | 15,000 km | 4/7 | 470-819 | 590-1039 | 499-650 (2) | DRAFT |
+| `toyota-yaris.json` | Toyota Yaris | 2011-2017 | 15,000 km | 4/7 | 470-819 | 590-1039 | 179-938 (5) | DRAFT |
 | `yamaha-tmax.json` | Yamaha TMAX 560 (XP560) | 2020-2024 | not found | 12/12 | - | 430-12341 (14) | DRAFT |
 | `yamaha-xmax-300.json` | Yamaha XMAX 300 | 2017-2026 | 1,000 then every 5,000 km | 10/11 | - | 285-2340 (5) | DRAFT |
 

@@ -189,6 +189,14 @@
       "url": "https://www.toyota.co.nz/globalassets/servicing/toyota_servicereq_petrolhybrid_2017.pdf",
       "access": "opened by checker",
       "date": "2019-03"
+    },
+    {
+      "id": "s22",
+      "type": "garage",
+      "title": "Abira service centre - Toyota Yaris 1.3 (all years): small service 647, large service 938 (adds air filter and spark plugs), brake fluid every 2 years 179 NIS",
+      "url": "https://abira.co.il/deals/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%99%D7%90%D7%A8%D7%99%D7%A1-%D7%A0%D7%A4%D7%97-1-3-%D7%9B%D7%9C-%D7%94%D7%A9%D7%A0%D7%99%D7%9D/",
+      "access": "search result text",
+      "date": "2020"
     }
   ],
   "services": [
@@ -285,12 +293,12 @@
         "max": 0.6,
         "origin": "see _pricing-assumptions.json"
       },
-      "sourcesCount": 2,
+      "sourcesCount": 3,
       "sourceIds": [
         "s3",
         "s5"
       ],
-      "notes": "s3 (official) confirms every 24 months only - no km figure legible. s5 confirms 24 months / 30,000 km. The hybrid sheet s4 also shows 30,000 km / 2 years (hybrid variant, not counted). 24 months confirmed by 2 sources (and Toyota New Zealand: 30,000 km / 2 years); 30,000 km by 1.",
+      "notes": "s3 (official) confirms every 24 months only - no km figure legible. s5 confirms 24 months / 30,000 km. The hybrid sheet s4 also shows 30,000 km / 2 years (hybrid variant, not counted). 24 months confirmed by 2 sources (and Toyota New Zealand: 30,000 km / 2 years); 30,000 km by 1. s22 (Israeli garage, Yaris 1.3): brake fluid every 2 years, 179 NIS.",
       "cost": {
         "type": "estimated",
         "partsMin": 60,
@@ -376,7 +384,7 @@
       "labourHours": null,
       "sourcesCount": 0,
       "sourceIds": [],
-      "notes": "NO CONFIRMED INTERVAL for the 1.3. Other figures seen: 60,000 km / 4 years (Dutch sheet, hybrid), 45,000 km / 3 years, 40,000 km, 75,000 km / 5 years. The European schedule's normal-use cell was not legible.",
+      "notes": "NO CONFIRMED INTERVAL for the 1.3. Other figures seen: 60,000 km / 4 years (Dutch sheet, hybrid), 45,000 km / 3 years, 40,000 km, 75,000 km / 5 years. The European schedule's normal-use cell was not legible. ISRAELI EVIDENCE (s22, garage price list for the Yaris 1.3): the 'large service' replaces the engine air filter and spark plugs ('regular' plugs) in addition to oil and filter; the page gives no km for the large service, so the interval stays empty.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -409,7 +417,7 @@
         "s3",
         "s21"
       ],
-      "notes": "UNCONFIRMED: the European schedule reads 90,000 km (100,000 allowed) and Toyota New Zealand says 90,000 km / 6 years for iridium plugs, but the column for this engine could not be verified. Left empty; 90,000 km is the best-supported candidate.",
+      "notes": "UNCONFIRMED: the European schedule reads 90,000 km (100,000 allowed) and Toyota New Zealand says 90,000 km / 6 years for iridium plugs, but the column for this engine could not be verified. Left empty; 90,000 km is the best-supported candidate. ISRAELI EVIDENCE (s22, garage price list for the Yaris 1.3): the 'large service' replaces the engine air filter and spark plugs ('regular' plugs) in addition to oil and filter; the page gives no km for the large service, so the interval stays empty.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -499,6 +507,33 @@
       "date": "2026-10-14",
       "sourceId": "s20",
       "note": "Toyota named, Yaris not"
+    },
+    {
+      "service": "טיפול קטן יאריס 1.3 (שמן 5W30, מסנן שמן, דיסקית)",
+      "price": 647,
+      "priceMax": null,
+      "provider": "Abira service centre (independent, licensed garage)",
+      "date": "2020",
+      "sourceId": "s22",
+      "note": "Incl. labour and VAT; page about 6 years old"
+    },
+    {
+      "service": "טיפול גדול יאריס 1.3 (שמן, מסנן שמן, מסנן אוויר, מצתים)",
+      "price": 938,
+      "priceMax": null,
+      "provider": "Abira service centre",
+      "date": "2020",
+      "sourceId": "s22",
+      "note": "Incl. labour and VAT"
+    },
+    {
+      "service": "החלפת נוזל בלמים (כל שנתיים)",
+      "price": 179,
+      "priceMax": null,
+      "provider": "Abira service centre",
+      "date": "2020",
+      "sourceId": "s22",
+      "note": "Incl. labour and VAT"
     }
   ],
   "missing": [
@@ -509,6 +544,6 @@
     "Coolant and gearbox fluid prices",
     "Someone to read the European schedule PDF by eye (engine columns were scrambled in extraction)"
   ],
-  "status": "DRAFT - weak: no Israeli source names the 1.3; air filter and spark plug intervals unconfirmed",
+  "status": "DRAFT - weak: an Israeli garage price list now names the 1.3 and shows what the large service replaces, but air filter and spark plug intervals (km) are still unconfirmed",
   "checkedAgainstSources": "2026-12-02"
 }

@@ -2,6 +2,7 @@
   "make": "Kymco",
   "model": "Movie S 125i (מובי S 125)",
   "vehicleType": "MOTORCYCLE",
+  "bodyType": "SCOOTER",
   "yearFrom": 2019,
   "yearTo": 2025,
   "engine": {
@@ -133,15 +134,55 @@
       "url": "https://www.calcalist.co.il/articles/0,7340,L-3757987,00.html",
       "access": "opened",
       "date": "2019-03-10"
+    },
+    {
+      "id": "s15",
+      "type": "official manual",
+      "title": "Kymco Movie S 125i service manual (SR25BA) - maintenance schedule chart, ManualsLib p.36 (image, read by screenshot)",
+      "url": "https://www.manualslib.com/manual/2217661/Kymco-Kymco-Movie-S-125i.html?page=36",
+      "access": "opened",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "s16",
+      "type": "official manual",
+      "title": "Kymco Movie S 125i service manual (SR25BA) - section 3 service information, ManualsLib p.34",
+      "url": "https://www.manualslib.com/manual/2217661/Kymco-Kymco-Movie-S-125i.html?page=34",
+      "access": "opened",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "s17",
+      "type": "importer",
+      "title": "Ofer Avnir parts shop - original large-service kit Movie 125-S (rollers, belt, air filter, plug CPR8EA-9), 713 NIS",
+      "url": "https://parts.oferavnir.co.il/%D7%A7%D7%99%D7%98-%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9E%D7%95%D7%91%D7%99-125-s",
+      "access": "search result text",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "s18",
+      "type": "forum",
+      "title": "Tapuz scooters forum - price of the 8,000 km service for a Kymco Movie (older generation; lists oil, air filter, plug, belt, weights, sliders, gear oil, brake check)",
+      "url": "https://tapuz.co.il/forums/viewmsg/788/118907367/",
+      "access": "search result text",
+      "date": ""
+    },
+    {
+      "id": "s19",
+      "type": "parts shop",
+      "title": "Totalos - Movie 125 S: original large-service kit 690, aftermarket kit 390, original belt 390, aftermarket belt 230 NIS",
+      "url": "https://www.totalos.com/collections/d7-9e-d7-95-d7-91-d7-99-125-s",
+      "access": "search result text",
+      "date": "2026-12-04"
     }
   ],
   "services": [
     {
       "id": "oil-change",
       "name": "החלפת שמן מנוע",
-      "intervalKm": null,
+      "intervalKm": 4000,
       "intervalMonths": null,
-      "firstAtKm": null,
+      "firstAtKm": 1000,
       "actions": [
         "החלפת שמן מנוע"
       ],
@@ -158,12 +199,13 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 0,
+      "sourcesCount": 1,
       "sourceIds": [
-        "s2",
-        "s3"
+        "s1",
+        "s15",
+        "s16"
       ],
-      "notes": "Interval NOT confirmed. The official maintenance schedule page (service manual section 3, ManualsLib p.36) exists but is an image and could not be read. Israeli visits are at 1,000 km and then every 4,000 km (s1), but no source states that oil is changed at every visit. Capacity confirmed by s2 and s3 (same manual, two mirrors).",
+      "notes": "Israeli steps (s1): first service 1,000 km, then every 4,000 km; small service at 4,000/12,000/20,000, large service at 8,000/16,000. Interval follows the Israeli service steps (the table does not print what each service includes, so 'oil at every service' is derived, not printed). Manual chart (s15, not confirmed for Israel): one-time change at 300 km, at 1,000 km, then every 2,000 km. Capacity 0.8 L at change, 0.9 L at disassembly (s16). Open point: whether oil is changed between the 4,000 km visits in Israel.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -172,7 +214,7 @@
     {
       "id": "oil-filter",
       "name": "ניקוי מסננת שמן",
-      "intervalKm": null,
+      "intervalKm": 4000,
       "intervalMonths": null,
       "firstAtKm": null,
       "actions": [
@@ -180,11 +222,11 @@
       ],
       "parts": [],
       "labourHours": null,
-      "sourcesCount": 0,
+      "sourcesCount": 1,
       "sourceIds": [
-        "s3"
+        "s15"
       ],
-      "notes": "The manual's torque table lists an 'oil filter screen cap', i.e. the engine uses a cleanable strainer screen, no cartridge filter found. Interval not readable.",
+      "notes": "Cleanable oil filter screen, not a replaceable filter. Manual chart (s15): clean at 300 km, then every 4,000 km (3,000 / 7,000 / 11,000). Matches the Israeli 4,000 km step; not confirmed by an Israeli document.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -193,7 +235,7 @@
     {
       "id": "gear-oil",
       "name": "החלפת שמן גיר (ממסרת סופית)",
-      "intervalKm": null,
+      "intervalKm": 4000,
       "intervalMonths": null,
       "firstAtKm": null,
       "actions": [
@@ -212,9 +254,12 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 0,
-      "sourceIds": [],
-      "notes": "The manual has a 'Final reduction gear oil / gear oil change' section, so the item exists; interval, capacity and grade not found. No Israeli price recorded.",
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s15",
+        "s16"
+      ],
+      "notes": "Manual chart (s15): replace at 300 km, then every 4,000 km. Capacity 120 cc at change, 140 cc at disassembly (s16). Matches the Israeli 4,000 km step; not confirmed by an Israeli document.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -223,7 +268,7 @@
     {
       "id": "air-filter",
       "name": "החלפת מסנן אוויר",
-      "intervalKm": null,
+      "intervalKm": 8000,
       "intervalMonths": null,
       "firstAtKm": null,
       "actions": [
@@ -242,11 +287,14 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 0,
+      "sourcesCount": 1,
       "sourceIds": [
-        "s2"
+        "s1",
+        "s17",
+        "s18",
+        "s15"
       ],
-      "notes": "Interval not readable in the manual. Israeli 'large service' kits for this model include an air filter (s11, s12), which suggests replacement at the large service, but no source prints a km figure.",
+      "notes": "ISRAELI BASIS: the importer sells an original kit 'for the large service' of the Movie S 125 containing rollers, belt, air filter and spark plug (s17); the Israeli price table has the large service at 8,000 and 16,000 km (s1); an owners' forum lists the same contents for a Movie 8,000 km service (s18, older generation). The 8,000 km figure combines these sources - no single document prints it. Manual chart (s15): replace every 4,000 km, inspect in between.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -255,7 +303,7 @@
     {
       "id": "spark-plug",
       "name": "החלפת מצת",
-      "intervalKm": null,
+      "intervalKm": 8000,
       "intervalMonths": null,
       "firstAtKm": null,
       "actions": [
@@ -266,7 +314,7 @@
           "name": "מצת",
           "quantity": 1,
           "unit": "יחידה",
-          "spec": "NGK CR7HSA, gap 0.6-0.7 mm (service manual; importer kit also names CR7HSA)",
+          "spec": "NGK CPR8EA-9 (importer kit s17; earlier CR7HSA was the old Movie 125), gap 0.6-0.7 mm (service manual; importer kit also names CPR8EA-9 (importer kit s17; earlier CR7HSA was the old Movie 125))",
           "priceMin": null,
           "priceMax": null,
           "priceBasis": "unknown",
@@ -274,13 +322,14 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 0,
+      "sourcesCount": 1,
       "sourceIds": [
-        "s2",
-        "s3",
-        "s8"
+        "s1",
+        "s17",
+        "s18",
+        "s15"
       ],
-      "notes": "Plug type confirmed by 3 sources; interval not found. Included in large-service kits. No Israeli single-plug price found.",
+      "notes": "ISRAELI BASIS: the importer sells an original kit 'for the large service' of the Movie S 125 containing rollers, belt, air filter and spark plug (s17); the Israeli price table has the large service at 8,000 and 16,000 km (s1); an owners' forum lists the same contents for a Movie 8,000 km service (s18, older generation). The 8,000 km figure combines these sources - no single document prints it. Manual chart (s15): every 5,000 km. Plug type for the Israeli Movie S per importer kit: NGK CPR8EA-9 (s17); manual p.34 prints CR8E; CR7HSA belongs to the OLD Movie 125 kit and is wrong for this model.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -289,7 +338,7 @@
     {
       "id": "v-belt",
       "name": "החלפת רצועת וריאטור ורולים",
-      "intervalKm": null,
+      "intervalKm": 8000,
       "intervalMonths": null,
       "firstAtKm": null,
       "actions": [
@@ -330,15 +379,14 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 0,
+      "sourcesCount": 1,
       "sourceIds": [
-        "s7",
-        "s9",
-        "s10",
-        "s11",
-        "s12"
+        "s1",
+        "s17",
+        "s18",
+        "s15"
       ],
-      "notes": "Replacement interval not found in any source. The manual page for the drive belt shows a service limit of 19 mm (belt width, label not fully readable). In Israel the price table has expensive services at 8,000 and 16,000 km (s1), consistent with a large service every 8,000 km, but the article does not say the belt is replaced then - do not treat as confirmed.",
+      "notes": "ISRAELI BASIS: the importer sells an original kit 'for the large service' of the Movie S 125 containing rollers, belt, air filter and spark plug (s17); the Israeli price table has the large service at 8,000 and 16,000 km (s1); an owners' forum lists the same contents for a Movie 8,000 km service (s18, older generation). The 8,000 km figure combines these sources - no single document prints it. Manual chart (s15): inspect at 7,000 km, no replacement interval; clean CVT every 2,000 km. Prices: original belt 390, aftermarket 230 NIS (s19).",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -347,7 +395,7 @@
     {
       "id": "valve-clearance",
       "name": "בדיקת מרווח שסתומים",
-      "intervalKm": null,
+      "intervalKm": 4000,
       "intervalMonths": null,
       "firstAtKm": null,
       "actions": [
@@ -355,12 +403,12 @@
       ],
       "parts": [],
       "labourHours": null,
-      "sourcesCount": 0,
+      "sourcesCount": 1,
       "sourceIds": [
-        "s2",
-        "s3"
+        "s15",
+        "s16"
       ],
-      "notes": "Spec: intake 0.12 mm, exhaust 0.12 mm, cold (manual). Interval not readable.",
+      "notes": "Manual chart (s15): adjust at 300 km, then every 4,000 km. Spec IN 0.12 mm / EX 0.12 mm (s16). Not confirmed for Israel.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -379,7 +427,7 @@
       "labourHours": null,
       "sourcesCount": 0,
       "sourceIds": [],
-      "notes": "The manual has a brake fluid section but type and interval were not readable. Israeli version has front and rear discs (s1, s4).",
+      "notes": "Not a line in the manual's schedule chart (s15); the chart only says 'brake system: inspect' at every service. No replacement interval found.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -477,21 +525,29 @@
       "provider": "same table (article total to 20,000 km: 4,608)",
       "date": "2019-04-16",
       "sourceId": "s1"
+    },
+    {
+      "service": "קיט טיפול גדול מקורי Movie S 125 (חלקים בלבד: רולים, רצועה, מסנן אוויר, פלאג)",
+      "price": 690,
+      "priceMax": 713,
+      "provider": "Totalos 690; Ofer Avnir (importer) 713",
+      "date": "2026-12-04",
+      "sourceId": "s17",
+      "note": "Parts only, no labour or oil. Aftermarket kits 390-513 NIS."
     }
   ],
   "missing": [
-    "Official periodic maintenance chart for Movie S 125i: located (service manual section 3; ManualsLib page 36) but it is an image and could not be read - ALL per-item intervals are therefore null",
     "No owner's manual (Hebrew or English) for the Movie S 125i found online; only the service manual",
-    "What each Israeli service (1,000 / 4,000 / 8,000 km) actually includes",
     "Time-based interval (months) - no source prints one",
     "Second independent source for the Israeli 1,000 + every 4,000 km interval",
-    "Engine oil grade/viscosity; gear oil capacity and grade; brake fluid type",
     "Israeli prices: single spark plug (CR7HSA), gear oil, aftermarket belt and aftermarket air filter as separate parts, original brake pads",
     "Service prices newer than 2019 for this model (midrag pages failed to open)",
     "Exact last model year of the Movie S in Israel and whether engine data is identical between the Israeli rear-disc CBS version and the SR25BA manual version",
-    "labourHours - no source states them"
+    "labourHours - no source states them",
+    "Whether oil is changed between the 4,000 km visits in Israel (manual says every 2,000 km)",
+    "Engine oil grade/viscosity; gear oil grade; brake fluid type and interval",
+    "A single Israeli document (booklet or invoice) printing the 8,000 km large-service contents; today it is combined from the importer kit, the 2019 price table and a forum post"
   ],
-  "status": "RESEARCH ONLY, not independently checked - Israeli steps (1,000 km, then every 4,000 km) and prices from a 2019 press table; every item interval is empty because the official chart is an image",
-  "checkedAgainstSources": "2026-12-02",
-  "bodyType": "SCOOTER"
+  "status": "USABLE WITH GAPS, not independently checked - Israeli steps (1,000 km, then every 4,000 km; large service every 8,000 km) from a 2019 price table plus the importer's large-service kit; small-service items from the Kymco manual chart",
+  "checkedAgainstSources": "2026-12-04"
 }

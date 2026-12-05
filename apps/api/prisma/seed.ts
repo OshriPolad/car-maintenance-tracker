@@ -7,6 +7,7 @@ import {
   VehicleType,
 } from "@prisma/client";
 import * as bcrypt from "bcrypt";
+import { loadTemplates } from "./load-templates";
 
 const prisma = new PrismaClient();
 
@@ -24,73 +25,10 @@ async function main() {
     },
   });
 
-  // 2. Sample service templates (placeholder dev seed until manual JSON files are loaded)
-  await prisma.serviceTemplate.upsert({
-    where: {
-      make_model_yearFrom_yearTo_fuelType_serviceKey: {
-        make: "Toyota",
-        model: "Corolla Hybrid",
-        yearFrom: 2019,
-        yearTo: 2024,
-        fuelType: FuelType.HYBRID,
-        serviceKey: "oil-change",
-      },
-    },
-    update: {},
-    create: {
-      make: "Toyota",
-      model: "Corolla Hybrid",
-      yearFrom: 2019,
-      yearTo: 2024,
-      fuelType: FuelType.HYBRID,
-      serviceKey: "oil-change",
-      name: "החלפת שמן מנוע ומסנן שמן",
-      intervalKm: 15000,
-      intervalMonths: 12,
-      firstAtKm: null,
-      actions: ["ריקון שמן מנוע", "החלפת מסנן שמן", "מילוי שמן חדש", "בדיקת דליפות"],
-      parts: [
-        { name: "שמן מנוע", partNumber: "", quantity: 4.2, spec: "0W-20" },
-        { name: "מסנן שמן", partNumber: "", quantity: 1, spec: "" },
-      ],
-      costMin: 450,
-      costMax: 700,
-      source: "DEV SEED PLACEHOLDER - replace with verified manual data",
-    },
-  });
+  // 2. Load all validated service templates from data/service-templates/
+  const { filesCount, servicesCount } = await loadTemplates(prisma);
 
-  await prisma.serviceTemplate.upsert({
-    where: {
-      make_model_yearFrom_yearTo_fuelType_serviceKey: {
-        make: "Yamaha",
-        model: "NMAX 125",
-        yearFrom: 2020,
-        yearTo: 2024,
-        fuelType: FuelType.PETROL,
-        serviceKey: "oil-change",
-      },
-    },
-    update: {},
-    create: {
-      make: "Yamaha",
-      model: "NMAX 125",
-      yearFrom: 2020,
-      yearTo: 2024,
-      fuelType: FuelType.PETROL,
-      serviceKey: "oil-change",
-      name: "החלפת שמן מנוע",
-      intervalKm: 6000,
-      intervalMonths: 12,
-      firstAtKm: 1000,
-      actions: ["ריקון שמן מנוע", "ניקוי מסנן רשת", "מילוי שמן 10W-40"],
-      parts: [{ name: "שמן מנוע קטנוע", partNumber: "", quantity: 0.9, spec: "10W-40 JASO MB" }],
-      costMin: 200,
-      costMax: 350,
-      source: "DEV SEED PLACEHOLDER - replace with verified manual data",
-    },
-  });
-
-  // 3. Two test vehicles
+  // 3. Two test vehicles (matching real loaded templates: Toyota Corolla 2021 & Yamaha XMAX 300 2022)
   const corolla = await prisma.vehicle.upsert({
     where: {
       userId_plate: {
@@ -103,7 +41,7 @@ async function main() {
       userId: user.id,
       plate: "12345678",
       make: "Toyota",
-      model: "Corolla Hybrid",
+      model: "Corolla",
       year: 2021,
       vehicleType: VehicleType.CAR,
       fuelType: FuelType.HYBRID,
@@ -112,7 +50,7 @@ async function main() {
     },
   });
 
-  const nmax = await prisma.vehicle.upsert({
+  const xmax = await prisma.vehicle.upsert({
     where: {
       userId_plate: {
         userId: user.id,
@@ -124,7 +62,7 @@ async function main() {
       userId: user.id,
       plate: "9876543",
       make: "Yamaha",
-      model: "NMAX 125",
+      model: "XMAX 300",
       year: 2022,
       vehicleType: VehicleType.MOTORCYCLE,
       fuelType: FuelType.PETROL,
@@ -161,18 +99,18 @@ async function main() {
     });
   }
 
-  const existingNmaxRecords = await prisma.serviceRecord.count({
-    where: { vehicleId: nmax.id },
+  const existingXmaxRecords = await prisma.serviceRecord.count({
+    where: { vehicleId: xmax.id },
   });
 
-  if (existingNmaxRecords === 0) {
+  if (existingXmaxRecords === 0) {
     await prisma.serviceRecord.create({
       data: {
-        vehicleId: nmax.id,
+        vehicleId: xmax.id,
         serviceKey: "oil-change",
         date: new Date("2026-06-01T09:00:00.000Z"),
         km: 6000,
-        cost: 260,
+        cost: 285,
         notes: "טיפול 6,000 ק״מ",
       },
     });
@@ -194,17 +132,21 @@ async function main() {
           status: ReminderStatus.PENDING,
         },
         {
-          vehicleId: nmax.id,
+          vehicleId: xmax.id,
           type: ReminderType.SERVICE,
           dueDate: new Date("2027-06-01T09:00:00.000Z"),
-          dueKm: 12000,
+          dueKm: 11000,
           status: ReminderStatus.PENDING,
         },
       ],
     });
   }
 
-  console.log("Seed completed:", { user: user.email, vehicles: [corolla.plate, nmax.plate] });
+  console.log("Seed completed:", {
+    user: user.email,
+    templates: { filesCount, servicesCount },
+    vehicles: [corolla.plate, xmax.plate],
+  });
 }
 
 main()

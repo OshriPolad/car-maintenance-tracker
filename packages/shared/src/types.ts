@@ -29,11 +29,31 @@ export interface Vehicle {
   updatedAt: string; // ISO timestamp
 }
 
+export interface VehicleLookupResult {
+  plate: string;
+  make: string;
+  model: string;
+  year: number;
+  vehicleType: VehicleType;
+  fuelType: FuelType;
+}
+
 export interface ServicePart {
   name: string;
   partNumber?: string;
-  quantity: number;
+  quantity: number | null;
+  unit?: string;
   spec?: string;
+}
+
+export interface ServiceCostBreakdown {
+  type?: string;
+  partsMin?: number | null;
+  partsMax?: number | null;
+  independentMin?: number | null;
+  independentMax?: number | null;
+  authorizedMin?: number | null;
+  authorizedMax?: number | null;
 }
 
 /** One recurring service item, e.g. "oil change every 15,000 km or 12 months". */
@@ -45,9 +65,12 @@ export interface ServiceTemplateItem {
   firstAtKm?: number | null;
   actions: string[];
   parts: ServicePart[];
-  costMin?: number;
-  costMax?: number;
-  notes?: string;
+  costMin?: number | null;
+  costMax?: number | null;
+  cost?: ServiceCostBreakdown | null;
+  sourcesCount?: number;
+  verified?: boolean;
+  notes?: string | null;
 }
 
 /** Database representation of a vehicle service template row. */
@@ -55,6 +78,7 @@ export interface ServiceTemplate {
   id: string;
   make: string;
   model: string;
+  vehicleType?: VehicleType;
   yearFrom: number;
   yearTo: number;
   fuelType: FuelType;
@@ -67,6 +91,10 @@ export interface ServiceTemplate {
   parts: ServicePart[];
   costMin: number | null;
   costMax: number | null;
+  cost?: ServiceCostBreakdown | null;
+  sourcesCount?: number;
+  verified?: boolean;
+  notes?: string | null;
   source: string;
 }
 
@@ -103,19 +131,27 @@ export interface NextService {
   dueAtKm: number | null;
   dueAtDate: string | null; // ISO date
   status: DueStatus;
+  costMin: number | null;
+  costMax: number | null;
+  verified: boolean;
+}
+
+export interface AskGarageService {
+  item: ServiceTemplateItem;
+  askGarage: true;
+  notes: string | null;
+  costMin: number | null;
+  costMax: number | null;
+  verified: boolean;
+}
+
+export interface NextServicesResult {
+  scheduled: NextService[];
+  askGarage: AskGarageService[];
 }
 
 export interface HealthResponse {
   status: "ok";
   db: "up" | "down";
   timestamp: string;
-}
-
-export interface VehicleLookupResult {
-  plate: string;
-  make: string;
-  model: string;
-  year: number;
-  vehicleType: VehicleType;
-  fuelType: FuelType;
 }

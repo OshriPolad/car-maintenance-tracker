@@ -85,9 +85,10 @@ model Vehicle {
 }
 
 model ServiceTemplate {
-  id             String   @id @default(uuid())
+  id             String      @id @default(uuid())
   make           String
   model          String
+  vehicleType    VehicleType @default(CAR)
   yearFrom       Int
   yearTo         Int
   fuelType       FuelType
@@ -100,9 +101,13 @@ model ServiceTemplate {
   parts          Json // ServicePart[] JSON array
   costMin        Int?
   costMax        Int?
-  source         String // Manufacturer manual name + edition/page reference
-  createdAt      DateTime @default(now())
-  updatedAt      DateTime @updatedAt
+  cost           Json? // Structured cost breakdown (independentMin/Max, authorizedMin/Max, partsMin/Max)
+  sourcesCount   Int         @default(0)
+  verified       Boolean     @default(false)
+  notes          String?
+  source         String // Manufacturer manual / source summary
+  createdAt      DateTime    @default(now())
+  updatedAt      DateTime    @updatedAt
 
   @@unique([make, model, yearFrom, yearTo, fuelType, serviceKey])
   @@index([make, model])

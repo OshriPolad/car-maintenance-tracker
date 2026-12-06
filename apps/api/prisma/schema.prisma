@@ -160,3 +160,14 @@ model RefreshToken {
   @@index([userId])
   @@index([familyId])
 }
+
+model PlateLookupCache {
+  plate         String   @id
+  payload       Json?
+  schemaVersion Int      @default(1) @map("schema_version")
+  fetchedAt     DateTime @default(now()) @map("fetched_at")
+  expiresAt     DateTime @map("expires_at")
+
+  @@index([expiresAt])
+  @@map("plate_lookup_cache")
+}

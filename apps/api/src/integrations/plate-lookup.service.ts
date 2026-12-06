@@ -2,15 +2,20 @@ import {
   BadGatewayException,
   BadRequestException,
   Injectable,
+  Logger,
   NotFoundException,
 } from "@nestjs/common";
 import type { VehicleLookupResult } from "@cmt/shared";
+import { Prisma } from "@prisma/client";
+import { PrismaService } from "../prisma/prisma.service";
 import { type DataGovVehicleRecord, mapDataGovRecord, normalizePlate } from "./data-gov-mapper";
 
 const DATA_GOV_ENDPOINT = "https://data.gov.il/api/3/action/datastore_search";
 const CARS_RESOURCE_ID = "053cea08-09bc-40ec-8f7a-156f0677aff3";
 const MOTORCYCLES_RESOURCE_ID = "bf9df4e2-d90d-4c0a-a400-19e15af8e95f";
 const REQUEST_TIMEOUT_MS = 6000;
+const CACHE_TTL_MS = 30 * 24 * 60 * 60 * 1000;
+const CACHE_SCHEMA_VERSION = 1;
 
 interface DataGovSearchResponse {
   success?: boolean;
@@ -21,6 +26,10 @@ interface DataGovSearchResponse {
 
 @Injectable()
 export class PlateLookupService {
+  private readonly logger = new Logger(PlateLookupService.name);
+
+  constructor(private readonly prisma: PrismaService) {}
+
   async lookup(rawPlate: string): Promise<VehicleLookupResult> {
     const plate = normalizePlate(rawPlate);
 
@@ -28,17 +37,75 @@ export class PlateLookupService {
       throw new BadRequestException("Invalid license plate number");
     }
 
-    const carRecord = await this.queryDataset(CARS_RESOURCE_ID, plate);
-    if (carRecord) {
-      return mapDataGovRecord(carRecord, "CAR", plate);
+    const now = new Date();
+    const cachedRow = await this.prisma.plateLookupCache.findUnique({
+      where: { plate },
+    });
+
+    const cachedResult = this.extractCachedResult(cachedRow?.payload);
+    if (cachedRow && cachedResult && cachedRow.expiresAt > now) {
+      this.logger.log(`Cache hit for plate ${plate}`);
+      return cachedResult;
     }
 
-    const motorcycleRecord = await this.queryDataset(MOTORCYCLES_RESOURCE_ID, plate);
-    if (motorcycleRecord) {
-      return mapDataGovRecord(motorcycleRecord, "MOTORCYCLE", plate);
-    }
+    this.logger.log(`Cache miss for plate ${plate}; querying data.gov.il`);
 
-    throw new NotFoundException(`Vehicle with plate ${plate} was not found`);
+    try {
+      const carRecord = await this.queryDataset(CARS_RESOURCE_ID, plate);
+      if (carRecord) {
+        const mapped = mapDataGovRecord(carRecord, "CAR", plate);
+        await this.saveToCache(plate, mapped, now);
+        return mapped;
+      }
+
+      const motorcycleRecord = await this.queryDataset(MOTORCYCLES_RESOURCE_ID, plate);
+      if (motorcycleRecord) {
+        const mapped = mapDataGovRecord(motorcycleRecord, "MOTORCYCLE", plate);
+        await this.saveToCache(plate, mapped, now);
+        return mapped;
+      }
+
+      throw new NotFoundException(`Vehicle with plate ${plate} was not found`);
+    } catch (error) {
+      if (error instanceof BadGatewayException && cachedResult) {
+        this.logger.warn(
+          `data.gov.il failed for plate ${plate}; returning stale cached result from ${cachedRow?.fetchedAt.toISOString() ?? "unknown date"}`,
+        );
+        return cachedResult;
+      }
+      throw error;
+    }
+  }
+
+  private extractCachedResult(payload: Prisma.JsonValue | undefined): VehicleLookupResult | null {
+    if (!payload || typeof payload !== "object" || Array.isArray(payload)) {
+      return null;
+    }
+    const candidate = payload as unknown as VehicleLookupResult;
+    if (!candidate.plate || !candidate.make || !candidate.model) {
+      return null;
+    }
+    return candidate;
+  }
+
+  private async saveToCache(plate: string, result: VehicleLookupResult, now: Date): Promise<void> {
+    const expiresAt = new Date(now.getTime() + CACHE_TTL_MS);
+    await this.prisma.plateLookupCache.upsert({
+      where: { plate },
+      create: {
+        plate,
+        payload: result as unknown as Prisma.InputJsonValue,
+        schemaVersion: CACHE_SCHEMA_VERSION,
+        fetchedAt: now,
+        expiresAt,
+      },
+      update: {
+        payload: result as unknown as Prisma.InputJsonValue,
+        schemaVersion: CACHE_SCHEMA_VERSION,
+        fetchedAt: now,
+        expiresAt,
+      },
+    });
   }
 
   private async queryDataset(

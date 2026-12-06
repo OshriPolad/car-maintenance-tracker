@@ -1,6 +1,11 @@
 import carFixture from "./__fixtures__/car-response.json";
 import motorcycleFixture from "./__fixtures__/motorcycle-response.json";
-import { mapDataGovRecord, mapFuelType, normalizePlate } from "./data-gov-mapper";
+import {
+  mapDataGovRecord,
+  mapFuelType,
+  normalizePlate,
+  parseTestValidUntil,
+} from "./data-gov-mapper";
 
 describe("data-gov-mapper", () => {
   it("normalizes plate numbers by removing dashes, spaces, and non-digits", () => {
@@ -8,7 +13,7 @@ describe("data-gov-mapper", () => {
     expect(normalizePlate(" 572 081 04 ")).toBe("57208104");
   });
 
-  it("maps a real private car record using kinuy_mishari when present", () => {
+  it("maps a real private car record including testValidUntil", () => {
     const record = carFixture.result.records[0];
     const mapped = mapDataGovRecord(record, "CAR", "22012602");
 
@@ -19,10 +24,11 @@ describe("data-gov-mapper", () => {
       year: 2020,
       vehicleType: "CAR",
       fuelType: "PETROL",
+      testValidUntil: "2027-06-27T00:00:00.000Z",
     });
   });
 
-  it("maps a real motorcycle record using degem_nm when kinuy_mishari is absent", () => {
+  it("maps a real motorcycle record with testValidUntil as null when absent", () => {
     const record = motorcycleFixture.result.records[0];
     const mapped = mapDataGovRecord(record, "MOTORCYCLE", "57208104");
 
@@ -33,7 +39,15 @@ describe("data-gov-mapper", () => {
       year: 2026,
       vehicleType: "MOTORCYCLE",
       fuelType: "PETROL",
+      testValidUntil: null,
     });
+  });
+
+  it("returns null for missing or invalid tokef_dt values", () => {
+    expect(parseTestValidUntil(undefined)).toBeNull();
+    expect(parseTestValidUntil(null)).toBeNull();
+    expect(parseTestValidUntil("")).toBeNull();
+    expect(parseTestValidUntil("not-a-date")).toBeNull();
   });
 
   it("maps known Hebrew/English fuel types accurately", () => {

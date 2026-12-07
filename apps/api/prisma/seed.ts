@@ -8,10 +8,14 @@ import {
 } from "@prisma/client";
 import * as bcrypt from "bcrypt";
 import { loadTemplates } from "./load-templates";
+import { assertSeedAllowed } from "./seed-guard";
 
 const prisma = new PrismaClient();
 
 async function main() {
+  // Local development only: see seed-guard.ts.
+  assertSeedAllowed(process.env);
+
   const passwordHash = await bcrypt.hash("Password123!", 10);
 
   // 1. Test user

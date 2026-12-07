@@ -10,6 +10,8 @@
 Every merge to `main` deploys automatically (Render + Vercel are connected to GitHub).
 Database migrations run automatically when the API starts (`prisma migrate deploy`). Right after that the service templates in `data/service-templates/` are loaded into the `ServiceTemplate` table (`pnpm db:load-templates`, an idempotent upsert). If the load fails the API still starts and the log shows `WARNING: service template load failed`.
 
+The seed script (`pnpm db:seed`) is never part of a deploy. It creates a test user with a password that is written in this public repository, so it refuses to run when `NODE_ENV` is `production` or when the database is not on the local machine (`apps/api/prisma/seed-guard.ts`).
+
 ## 1. Neon (database)
 1. Sign up at neon.tech -> **New project** -> name `car-maintenance-tracker`, region **Europe (Frankfurt)**, PostgreSQL 17.
 2. **Connect** -> copy the connection string (the *direct*, non-pooled one) - it looks like

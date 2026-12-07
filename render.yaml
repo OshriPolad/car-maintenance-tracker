@@ -13,7 +13,13 @@ services:
       pnpm install --frozen-lockfile --filter @cmt/api... &&
       pnpm --filter @cmt/shared build &&
       pnpm --filter @cmt/api build
-    startCommand: pnpm --filter @cmt/api exec prisma migrate deploy && node apps/api/dist/main.js
+    # On every start: apply migrations, load the service templates from data/service-templates/
+    # (idempotent upsert), then start the API. A failed template load is logged but does not
+    # keep the API down; the data files are already validated in CI.
+    startCommand: >-
+      pnpm --filter @cmt/api exec prisma migrate deploy &&
+      (pnpm --filter @cmt/api db:load-templates || echo "WARNING: service template load failed") &&
+      node apps/api/dist/main.js
     healthCheckPath: /api/health
     envVars:
       - key: NODE_VERSION

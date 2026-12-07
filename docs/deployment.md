@@ -8,7 +8,7 @@
 | Errors | **Sentry** (2 projects: `cmt-api`, `cmt-web`) | `apps/api/src/instrument.ts`, `apps/web/src/sentry.ts` |
 
 Every merge to `main` deploys automatically (Render + Vercel are connected to GitHub).
-Database migrations run automatically when the API starts (`prisma migrate deploy`).
+Database migrations run automatically when the API starts (`prisma migrate deploy`). Right after that the service templates in `data/service-templates/` are loaded into the `ServiceTemplate` table (`pnpm db:load-templates`, an idempotent upsert). If the load fails the API still starts and the log shows `WARNING: service template load failed`.
 
 ## 1. Neon (database)
 1. Sign up at neon.tech -> **New project** -> name `car-maintenance-tracker`, region **Europe (Frankfurt)**, PostgreSQL 17.

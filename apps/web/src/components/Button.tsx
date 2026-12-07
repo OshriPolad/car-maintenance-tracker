@@ -1,15 +1,22 @@
 import type { ButtonHTMLAttributes } from "react";
 
+export type ButtonVariant = "primary" | "secondary";
+
 interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
-  variant?: "primary" | "secondary";
+  variant?: ButtonVariant;
   /** Shows a spinner and disables the button (use while a request is running). */
   loading?: boolean;
 }
 
-const VARIANT_CLASSES = {
+const VARIANT_CLASSES: Record<ButtonVariant, string> = {
   primary: "bg-slate-900 text-white hover:bg-slate-700",
   secondary: "border border-slate-300 bg-white text-slate-900 hover:bg-slate-100",
-} as const;
+};
+
+/** The look of a button. LinkButton uses it too, so links and buttons match. */
+export function buttonClasses(variant: ButtonVariant = "primary", extra = ""): string {
+  return `inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-4 py-2 text-base font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-60 ${VARIANT_CLASSES[variant]} ${extra}`;
+}
 
 export default function Button({
   variant = "primary",
@@ -24,7 +31,7 @@ export default function Button({
     <button
       type={type}
       disabled={disabled || loading}
-      className={`inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-4 py-2 text-base font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-60 ${VARIANT_CLASSES[variant]} ${className}`}
+      className={buttonClasses(variant, className)}
       {...props}
     >
       {loading && (

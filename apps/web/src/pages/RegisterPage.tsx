@@ -1,6 +1,7 @@
 import { Link } from "react-router";
+import { PASSWORD_MIN_LENGTH } from "@cmt/shared";
 import AuthForm from "../components/AuthForm";
-import { authApi } from "../lib/auth";
+import { REGISTER_ERROR_MESSAGES, authApi } from "../lib/auth";
 
 export default function RegisterPage() {
   return (
@@ -8,7 +9,9 @@ export default function RegisterPage() {
       title="הרשמה"
       submitLabel="יצירת חשבון"
       passwordAutoComplete="new-password"
+      passwordHint={`לפחות ${PASSWORD_MIN_LENGTH} תווים`}
       submit={authApi.register}
+      errorMessages={REGISTER_ERROR_MESSAGES}
       footer={
         <>
           כבר יש לכם חשבון?{" "}

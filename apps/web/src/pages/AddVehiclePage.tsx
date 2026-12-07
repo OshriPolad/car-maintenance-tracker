@@ -1,0 +1,230 @@
+import { useState, type FormEvent } from "react";
+import { useMutation, useQueryClient } from "@tanstack/react-query";
+import { Link, useNavigate } from "react-router";
+import Button from "../components/Button";
+import Card from "../components/Card";
+import Input from "../components/Input";
+import SlowHint from "../components/SlowHint";
+import { ApiError } from "../lib/api";
+import { toUserMessage } from "../lib/errors";
+import { formatDate, formatPlate, formatYear } from "../lib/format";
+import { FUEL_TYPE_LABELS, VEHICLE_TYPE_LABELS } from "../lib/labels";
+import { normalizePlate, parseKm, validateKm, validatePlate } from "../lib/validation";
+import {
+  CREATE_ERROR_MESSAGES,
+  LOOKUP_ERROR_MESSAGES,
+  createVehicle,
+  lookupPlate,
+  type PlateLookup,
+} from "../lib/vehicles";
+
+// The flow: 1. type a plate -> 2. confirm what data.gov.il found -> 3. enter the mileage -> save.
+type Step =
+  | { name: "plate" }
+  | { name: "confirm"; found: PlateLookup }
+  | { name: "mileage"; found: PlateLookup };
+
+export default function AddVehiclePage() {
+  const [step, setStep] = useState<Step>({ name: "plate" });
+  // Kept here so "no, search again" brings the user back to what they typed.
+  const [plateInput, setPlateInput] = useState("");
+
+  return (
+    <section className="mx-auto max-w-md space-y-4">
+      <h1 className="text-2xl font-bold">הוספת רכב</h1>
+
+      {step.name === "plate" && (
+        <PlateStep
+          plate={plateInput}
+          onPlateChange={setPlateInput}
+          onFound={(found) => setStep({ name: "confirm", found })}
+        />
+      )}
+      {step.name === "confirm" && (
+        <ConfirmStep
+          found={step.found}
+          onConfirm={() => setStep({ name: "mileage", found: step.found })}
+          onReject={() => setStep({ name: "plate" })}
+        />
+      )}
+      {step.name === "mileage" && (
+        <MileageStep found={step.found} onBack={() => setStep({ name: "plate" })} />
+      )}
+    </section>
+  );
+}
+
+function PlateStep({
+  plate,
+  onPlateChange,
+  onFound,
+}: {
+  plate: string;
+  onPlateChange: (value: string) => void;
+  onFound: (found: PlateLookup) => void;
+}) {
+  const [error, setError] = useState<string>();
+  const lookup = useMutation({ mutationFn: lookupPlate, onSuccess: onFound });
+
+  function handleSubmit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    const problem = validatePlate(plate);
+    setError(problem);
+    if (problem) return;
+    lookup.mutate(normalizePlate(plate));
+  }
+
+  return (
+    <Card>
+      <form onSubmit={handleSubmit} noValidate className="space-y-4">
+        <Input
+          label="מספר רישוי"
+          dir="ltr"
+          inputMode="numeric"
+          autoComplete="off"
+          placeholder="12-345-67"
+          value={plate}
+          onChange={(event) => {
+            onPlateChange(event.target.value);
+            setError(undefined);
+            lookup.reset();
+          }}
+          error={error}
+          hint="אפשר עם או בלי מקפים"
+        />
+
+        {lookup.isError && (
+          <p role="alert" className="rounded-lg bg-red-50 p-3 text-sm text-red-700">
+            {toUserMessage(lookup.error, LOOKUP_ERROR_MESSAGES)}
+          </p>
+        )}
+
+        <Button type="submit" loading={lookup.isPending} className="w-full">
+          חיפוש רכב
+        </Button>
+        {lookup.isPending && <SlowHint />}
+      </form>
+    </Card>
+  );
+}
+
+function ConfirmStep({
+  found,
+  onConfirm,
+  onReject,
+}: {
+  found: PlateLookup;
+  onConfirm: () => void;
+  onReject: () => void;
+}) {
+  return (
+    <Card className="space-y-4">
+      <h2 className="text-lg font-semibold">זה הרכב שלך?</h2>
+      <VehicleDetails found={found} />
+      <div className="flex flex-col gap-2 sm:flex-row">
+        <Button onClick={onConfirm} className="flex-1">
+          כן, זה הרכב שלי
+        </Button>
+        <Button variant="secondary" onClick={onReject} className="flex-1">
+          לא, חיפוש אחר
+        </Button>
+      </div>
+    </Card>
+  );
+}
+
+function MileageStep({ found, onBack }: { found: PlateLookup; onBack: () => void }) {
+  const queryClient = useQueryClient();
+  const navigate = useNavigate();
+  const [km, setKm] = useState("");
+  const [error, setError] = useState<string>();
+
+  const create = useMutation({
+    mutationFn: createVehicle,
+    onSuccess: async () => {
+      // Refresh the list first, so the new vehicle is already there when /vehicles opens.
+      await queryClient.invalidateQueries({ queryKey: ["vehicles"] });
+      void navigate("/vehicles");
+    },
+  });
+
+  function handleSubmit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    const problem = validateKm(km);
+    setError(problem);
+    const currentKm = parseKm(km);
+    if (problem || currentKm === null) return;
+    create.mutate({ plate: found.plate, currentKm });
+  }
+
+  const alreadyAdded = create.error instanceof ApiError && create.error.status === 409;
+
+  return (
+    <Card className="space-y-4">
+      <VehicleDetails found={found} />
+      <form onSubmit={handleSubmit} noValidate className="space-y-4">
+        <Input
+          label="קילומטראז׳ נוכחי"
+          dir="ltr"
+          inputMode="numeric"
+          autoComplete="off"
+          placeholder="85000"
+          value={km}
+          onChange={(event) => {
+            setKm(event.target.value);
+            setError(undefined);
+            create.reset();
+          }}
+          error={error}
+        />
+
+        {create.isError && (
+          <div role="alert" className="space-y-1 rounded-lg bg-red-50 p-3 text-sm text-red-700">
+            <p>{toUserMessage(create.error, CREATE_ERROR_MESSAGES)}</p>
+            {alreadyAdded && (
+              <Link to="/vehicles" className="font-medium underline">
+                לרכבים שלי
+              </Link>
+            )}
+          </div>
+        )}
+
+        <div className="flex flex-col gap-2 sm:flex-row">
+          <Button type="submit" loading={create.isPending} className="flex-1">
+            הוספת הרכב
+          </Button>
+          <Button variant="secondary" onClick={onBack} disabled={create.isPending}>
+            חזרה
+          </Button>
+        </div>
+        {create.isPending && <SlowHint />}
+      </form>
+    </Card>
+  );
+}
+
+function VehicleDetails({ found }: { found: PlateLookup }) {
+  const testDate = found.testValidUntil ? formatDate(found.testValidUntil) : null;
+  const rows: { label: string; value: string; ltr?: boolean }[] = [
+    { label: "מספר רישוי", value: formatPlate(found.plate), ltr: true },
+    { label: "יצרן", value: found.make },
+    { label: "דגם", value: found.model },
+    { label: "שנת ייצור", value: formatYear(found.year) },
+    { label: "סוג", value: VEHICLE_TYPE_LABELS[found.vehicleType] },
+    { label: "דלק", value: FUEL_TYPE_LABELS[found.fuelType] },
+  ];
+  if (testDate) rows.push({ label: "תוקף טסט", value: testDate });
+
+  return (
+    <dl className="divide-y divide-slate-100">
+      {rows.map((row) => (
+        <div key={row.label} className="flex justify-between gap-4 py-2">
+          <dt className="text-slate-600">{row.label}</dt>
+          <dd dir={row.ltr ? "ltr" : "auto"} className="font-medium">
+            {row.value}
+          </dd>
+        </div>
+      ))}
+    </dl>
+  );
+}

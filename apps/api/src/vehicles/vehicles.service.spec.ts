@@ -16,6 +16,7 @@ const lookupResult: VehicleLookupResult = {
   year: 2022,
   vehicleType: "CAR",
   fuelType: "HYBRID",
+  testValidUntil: null,
 };
 
 const vehicle: Vehicle = {

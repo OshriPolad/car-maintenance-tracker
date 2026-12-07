@@ -9,6 +9,7 @@ export interface DataGovVehicleRecord {
   degem_nm?: string;
   shnat_yitzur?: number | string;
   sug_delek_nm?: string;
+  tokef_dt?: string | null;
 }
 
 export function normalizePlate(rawPlate: string): string {
@@ -41,6 +42,24 @@ export function mapFuelType(rawFuel?: string): FuelType {
   return "PETROL";
 }
 
+export function parseTestValidUntil(rawTokef?: string | null): string | null {
+  if (!rawTokef || typeof rawTokef !== "string") {
+    return null;
+  }
+
+  const trimmed = rawTokef.trim();
+  if (!trimmed) {
+    return null;
+  }
+
+  const parsed = new Date(trimmed);
+  if (Number.isNaN(parsed.getTime())) {
+    return null;
+  }
+
+  return parsed.toISOString();
+}
+
 export function mapDataGovRecord(
   record: DataGovVehicleRecord,
   vehicleType: VehicleType,
@@ -60,6 +79,7 @@ export function mapDataGovRecord(
   const year = Number.isFinite(parsedYear) && parsedYear > 0 ? parsedYear : 0;
 
   const fuelType = mapFuelType(record.sug_delek_nm);
+  const testValidUntil = parseTestValidUntil(record.tokef_dt);
 
   return {
     plate,
@@ -68,5 +88,6 @@ export function mapDataGovRecord(
     year,
     vehicleType,
     fuelType,
+    testValidUntil,
   };
 }

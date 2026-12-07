@@ -29,15 +29,6 @@ export interface Vehicle {
   updatedAt: string; // ISO timestamp
 }
 
-export interface VehicleLookupResult {
-  plate: string;
-  make: string;
-  model: string;
-  year: number;
-  vehicleType: VehicleType;
-  fuelType: FuelType;
-}
-
 export interface ServicePart {
   name: string;
   partNumber?: string;
@@ -154,4 +145,14 @@ export interface HealthResponse {
   status: "ok";
   db: "up" | "down";
   timestamp: string;
+}
+
+export interface VehicleLookupResult {
+  plate: string;
+  make: string;
+  model: string;
+  year: number;
+  vehicleType: VehicleType;
+  fuelType: FuelType;
+  testValidUntil: string | null;
 }

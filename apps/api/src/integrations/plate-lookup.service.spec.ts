@@ -147,6 +147,32 @@ describe("PlateLookupService", () => {
     expect(global.fetch).toHaveBeenCalledTimes(1);
   });
 
+  it("ignores a cached entry written with a different schema version", async () => {
+    cacheStore.set("22012602", {
+      plate: "22012602",
+      payload: {
+        plate: "22012602",
+        make: "Old Make",
+        model: "Old Model",
+        year: 2019,
+        vehicleType: "CAR",
+        fuelType: "PETROL",
+      },
+      schemaVersion: 0,
+      fetchedAt: new Date(),
+      expiresAt: new Date(Date.now() + 24 * 60 * 60 * 1000),
+    });
+
+    global.fetch = jest.fn().mockResolvedValue({
+      ok: true,
+      json: jest.fn().mockResolvedValue(carFixture),
+    } as unknown as Response);
+
+    const result = await service.lookup("22012602");
+    expect(result.make).toBe("טויוטה צרפת");
+    expect(global.fetch).toHaveBeenCalledTimes(1);
+  });
+
   it("returns stale cached result when data.gov.il fails and an old entry exists", async () => {
     const stalePayload = {
       plate: "22012602",

@@ -42,13 +42,18 @@ export class PlateLookupService {
       where: { plate },
     });
 
-    const cachedResult = this.extractCachedResult(cachedRow?.payload);
+    // A row written by an older payload shape is treated as absent.
+    const cachedResult =
+      cachedRow && cachedRow.schemaVersion === CACHE_SCHEMA_VERSION
+        ? this.extractCachedResult(cachedRow.payload)
+        : null;
     if (cachedRow && cachedResult && cachedRow.expiresAt > now) {
-      this.logger.log(`Cache hit for plate ${plate}`);
+      // Plates are personal data: keep them out of the logs.
+      this.logger.debug("Plate lookup cache hit");
       return cachedResult;
     }
 
-    this.logger.log(`Cache miss for plate ${plate}; querying data.gov.il`);
+    this.logger.debug("Plate lookup cache miss; querying data.gov.il");
 
     try {
       const carRecord = await this.queryDataset(CARS_RESOURCE_ID, plate);
@@ -69,7 +74,7 @@ export class PlateLookupService {
     } catch (error) {
       if (error instanceof BadGatewayException && cachedResult) {
         this.logger.warn(
-          `data.gov.il failed for plate ${plate}; returning stale cached result from ${cachedRow?.fetchedAt.toISOString() ?? "unknown date"}`,
+          `data.gov.il failed; returning stale cached result from ${cachedRow?.fetchedAt.toISOString() ?? "unknown date"}`,
         );
         return cachedResult;
       }

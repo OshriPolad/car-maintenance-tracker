@@ -57,6 +57,7 @@ Then open:
 
 ## Docs
 - [Project proposal (Hebrew)](docs/01-proposal.md)
+- [Requirements, user stories, use case & sprint tasks](docs/03-requirements.md)
 - [Team, roles and progress](docs/team.md)
 - [AI prompts per role](docs/ai-prompts/)
 - [Service data collection guide](data/service-templates/README.md)

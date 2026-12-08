@@ -1,33 +1,43 @@
-// Small fetch wrapper for the NestJS API. All requests go to /api (proxied in dev).
-const API_BASE = import.meta.env.VITE_API_URL ?? "/api";
+import { ApiError, sendRequest, type HttpMethod } from "./http";
+import { getAccessToken, refreshTokens } from "./session";
 
-/** Thrown when the API answers with a non-2xx status. */
-export class ApiError extends Error {
-  readonly status: number;
+// What the rest of the app uses to talk to the NestJS API. All requests go to /api (proxied in
+// development, VITE_API_URL in production). Logged-in requests send the access token; when the
+// API answers 401 the token is refreshed once and the request is repeated.
+export { ApiError, NetworkError } from "./http";
 
-  constructor(message: string, status: number) {
-    super(message);
-    this.name = "ApiError";
-    this.status = status;
-  }
+interface ApiOptions {
+  /** Use false for endpoints that need no login (login, register, logout). Default: true. */
+  auth?: boolean;
 }
 
-export async function apiGet<T>(path: string): Promise<T> {
-  const res = await fetch(`${API_BASE}${path}`);
-  if (!res.ok) {
-    throw new ApiError(`GET ${path} failed: ${res.status}`, res.status);
+async function request<T>(
+  method: HttpMethod,
+  path: string,
+  body: unknown,
+  auth: boolean,
+): Promise<T> {
+  if (!auth) return sendRequest<T>(method, path, { body });
+
+  const tokenUsed = getAccessToken();
+  try {
+    return await sendRequest<T>(method, path, { body, accessToken: tokenUsed });
+  } catch (error) {
+    if (!(error instanceof ApiError && error.status === 401)) throw error;
   }
-  return res.json() as Promise<T>;
+
+  // 401: the access token is missing or expired. If another request has already refreshed it
+  // while this one was waiting, use that token. Otherwise refresh (shared with parallel requests).
+  const current = getAccessToken();
+  const freshToken =
+    current !== null && current !== tokenUsed ? current : (await refreshTokens()).accessToken;
+  return sendRequest<T>(method, path, { body, accessToken: freshToken });
 }
 
-export async function apiPost<T>(path: string, body: unknown): Promise<T> {
-  const res = await fetch(`${API_BASE}${path}`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(body),
-  });
-  if (!res.ok) {
-    throw new ApiError(`POST ${path} failed: ${res.status}`, res.status);
-  }
-  return res.json() as Promise<T>;
+export function apiGet<T>(path: string, options: ApiOptions = {}): Promise<T> {
+  return request<T>("GET", path, undefined, options.auth ?? true);
+}
+
+export function apiPost<T>(path: string, body: unknown, options: ApiOptions = {}): Promise<T> {
+  return request<T>("POST", path, body, options.auth ?? true);
 }

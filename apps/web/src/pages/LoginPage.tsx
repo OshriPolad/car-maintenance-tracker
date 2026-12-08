@@ -1,6 +1,6 @@
 import { Link } from "react-router";
 import AuthForm from "../components/AuthForm";
-import { authApi } from "../lib/auth";
+import { LOGIN_ERROR_MESSAGES, authApi } from "../lib/auth";
 
 export default function LoginPage() {
   return (
@@ -9,6 +9,7 @@ export default function LoginPage() {
       submitLabel="התחברות"
       passwordAutoComplete="current-password"
       submit={authApi.login}
+      errorMessages={LOGIN_ERROR_MESSAGES}
       footer={
         <>
           אין לכם חשבון?{" "}

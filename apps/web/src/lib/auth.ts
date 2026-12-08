@@ -1,85 +1,39 @@
-import { ApiError, apiPost } from "./api";
+import type {
+  AuthTokens,
+  LoginRequest,
+  LogoutRequest,
+  MeResponse,
+  RegisterRequest,
+} from "@cmt/shared";
+import { apiGet, apiPost } from "./api";
+import type { StatusMessages } from "./errors";
 
-export interface Credentials {
-  email: string;
-  password: string;
-}
-
-export interface AuthTokens {
-  accessToken: string;
-  refreshToken: string;
-}
-
-interface AuthApi {
-  login: (credentials: Credentials) => Promise<AuthTokens>;
-  register: (credentials: Credentials) => Promise<AuthTokens>;
-}
-
-/** An error whose message is already in Hebrew and safe to show to the user. */
-export class AuthError extends Error {
-  constructor(message: string) {
-    super(message);
-    this.name = "AuthError";
-  }
-}
-
-// ---- THE ONE-LINE SWITCH ---------------------------------------------------
-// Set to false when the backend auth endpoints (Roei) are ready.
-const USE_MOCK = true;
-// ----------------------------------------------------------------------------
-
-const wait = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms));
-
-/** Turns anything that went wrong into an error with a Hebrew message. */
-function toAuthError(error: unknown): AuthError {
-  if (error instanceof AuthError) return error;
-  if (error instanceof ApiError) {
-    if (error.status === 401) return new AuthError("אימייל או סיסמה שגויים");
-    if (error.status === 409) return new AuthError("כתובת האימייל כבר רשומה");
-    return new AuthError("משהו השתבש, נסו שוב בעוד רגע");
-  }
-  return new AuthError("אין חיבור לשרת, בדקו את החיבור ונסו שוב");
-}
-
-/** Real backend. Paths are relative to /api (see API_BASE in api.ts). */
-const realAuthApi: AuthApi = {
-  // POST /api/auth/login -> { accessToken, refreshToken }
-  async login(credentials) {
-    try {
-      return await apiPost<AuthTokens>("/auth/login", credentials);
-    } catch (error) {
-      throw toAuthError(error);
-    }
-  },
-  // POST /api/auth/register: the response shape is not agreed yet. We assume it
-  // returns tokens like login does. Confirm with Roei (Backend & Auth).
-  async register(credentials) {
-    try {
-      return await apiPost<AuthTokens>("/auth/register", credentials);
-    } catch (error) {
-      throw toAuthError(error);
-    }
-  },
+/** Wording for the error statuses of POST /auth/login (429 and the rest use the defaults). */
+export const LOGIN_ERROR_MESSAGES: StatusMessages = {
+  400: "האימייל או הסיסמה אינם תקינים",
+  // The API never says whether the email or the password was wrong, on purpose. Do the same.
+  401: "אימייל או סיסמה שגויים",
 };
 
-/** Fake backend for development. Answers after a short delay, like a real request. */
-const mockAuthApi: AuthApi = {
-  async login({ email }) {
-    await wait(800);
-    // Try fail@example.com to see the error state.
-    if (email.toLowerCase() === "fail@example.com") {
-      throw new AuthError("אימייל או סיסמה שגויים");
-    }
-    return { accessToken: "mock-access-token", refreshToken: "mock-refresh-token" };
-  },
-  async register({ email }) {
-    await wait(800);
-    // Try taken@example.com to see the error state.
-    if (email.toLowerCase() === "taken@example.com") {
-      throw new AuthError("כתובת האימייל כבר רשומה");
-    }
-    return { accessToken: "mock-access-token", refreshToken: "mock-refresh-token" };
-  },
+/** Wording for the error statuses of POST /auth/register. */
+export const REGISTER_ERROR_MESSAGES: StatusMessages = {
+  400: "האימייל או הסיסמה אינם תקינים",
+  409: "כתובת האימייל כבר רשומה",
 };
 
-export const authApi: AuthApi = USE_MOCK ? mockAuthApi : realAuthApi;
+// Endpoints of apps/api/src/auth and apps/api/src/users. Login, register and logout need no access
+// token ({ auth: false }), so a 401 from them is never answered with a token refresh.
+export const authApi = {
+  login: (credentials: LoginRequest) =>
+    apiPost<AuthTokens>("/auth/login", credentials, { auth: false }),
+
+  register: (credentials: RegisterRequest) =>
+    apiPost<AuthTokens>("/auth/register", credentials, { auth: false }),
+
+  /** Revokes the whole session of this refresh token. The API always answers 204. */
+  logout: (refreshToken: string) =>
+    apiPost<void>("/auth/logout", { refreshToken } satisfies LogoutRequest, { auth: false }),
+
+  /** The logged-in user. Needs the access token. */
+  me: () => apiGet<MeResponse>("/users/me"),
+};

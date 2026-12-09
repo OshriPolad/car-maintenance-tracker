@@ -5,7 +5,9 @@
     "makes": [
       "ימאהה"
     ],
-    "models": []
+    "models": [
+      "SJ18"
+    ]
   },
   "vehicleType": "MOTORCYCLE",
   "yearFrom": 2020,

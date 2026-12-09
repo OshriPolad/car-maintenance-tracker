@@ -5,7 +5,9 @@
     "makes": [
       "קיה"
     ],
-    "models": []
+    "models": [
+      "SPORTAGE"
+    ]
   },
   "vehicleType": "CAR",
   "yearFrom": 2016,

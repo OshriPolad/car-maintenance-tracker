@@ -5,7 +5,10 @@
     "makes": [
       "ימאהה"
     ],
-    "models": []
+    "models": [
+      "X-MAX 300",
+      "X-MAX 300 ABS"
+    ]
   },
   "vehicleType": "MOTORCYCLE",
   "yearFrom": 2017,

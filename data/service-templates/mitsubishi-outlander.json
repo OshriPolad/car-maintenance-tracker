@@ -2,8 +2,12 @@
   "make": "Mitsubishi",
   "model": "Outlander",
   "registry": {
-    "makes": [],
-    "models": []
+    "makes": [
+      "מיצובישי"
+    ],
+    "models": [
+      "OUTLANDER"
+    ]
   },
   "vehicleType": "CAR",
   "yearFrom": 2013,

@@ -3,9 +3,14 @@
   "model": "Joyride S 125",
   "registry": {
     "makes": [
-      "סאן יאנג"
+      "סאן יאנג",
+      "אס וי אמ"
     ],
-    "models": []
+    "models": [
+      "LF12W  JR125",
+      "LFA3",
+      "LFB3"
+    ]
   },
   "vehicleType": "MOTORCYCLE",
   "yearFrom": 2017,

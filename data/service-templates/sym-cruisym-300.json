@@ -3,9 +3,13 @@
   "model": "Cruisym 300",
   "registry": {
     "makes": [
-      "סאן יאנג"
+      "סאן יאנג",
+      "אס וי אמ"
     ],
-    "models": []
+    "models": [
+      "CRUISYM 300",
+      "CRUISYM 300 ABS"
+    ]
   },
   "vehicleType": "MOTORCYCLE",
   "yearFrom": 2017,

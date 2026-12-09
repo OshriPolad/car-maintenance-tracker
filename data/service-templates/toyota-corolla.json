@@ -8,7 +8,9 @@
     "models": [
       "COROLLA HSD SDN",
       "COROLLA SDN HSD",
-      "COROLLA TS HSD"
+      "COROLLA TS HSD",
+      "COROLLA SDN HV",
+      "COROLLA HSD HB"
     ]
   },
   "vehicleType": "CAR",

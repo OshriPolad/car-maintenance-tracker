@@ -1,0 +1,306 @@
+{
+  "_comment": "Real combinations from the data.gov.il vehicle registry (collected 2026-12-09 with distinct queries). 'make' and 'model' are exactly what the plate lookup returns. 'registryFuel' is the registry's own fuel text. Use these in the matching tests. IMPORTANT: the registry reports non-plug-in hybrids as 'בנזין', so the lookup returns fuelType PETROL for a hybrid.",
+  "samples": [
+    {
+      "make": "יונדאי טורקיה",
+      "model": "I20",
+      "year": 2017,
+      "registryFuel": "בנזין",
+      "expectedFile": "hyundai-i20.json"
+    },
+    {
+      "make": "יונדאי טורקיה",
+      "model": "I20",
+      "year": 2019,
+      "registryFuel": "בנזין",
+      "expectedFile": null,
+      "why": "our i20 file covers 2015-2018"
+    },
+    {
+      "make": "יונדאי הודו",
+      "model": "I10",
+      "year": 2016,
+      "registryFuel": "בנזין",
+      "expectedFile": "hyundai-i10.json"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "IONIQ HYBRID",
+      "year": 2019,
+      "registryFuel": "בנזין",
+      "expectedFile": "hyundai-ioniq.json",
+      "why": "hybrid arrives as PETROL"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "KONA",
+      "year": 2023,
+      "registryFuel": "בנזין",
+      "expectedFile": null,
+      "why": "plain KONA is not the hybrid; only KONA HYBRID matches"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "KONA HYBRID",
+      "year": 2024,
+      "registryFuel": "בנזין",
+      "expectedFile": "hyundai-kona.json"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "ELANTRA",
+      "year": 2019,
+      "registryFuel": "בנזין",
+      "expectedFile": null,
+      "why": "petrol generation, not the CN7 hybrid"
+    },
+    {
+      "make": "יונדאי צ'כיה",
+      "model": "TUCSON",
+      "year": 2018,
+      "registryFuel": "דיזל",
+      "expectedFile": null,
+      "why": "our Tucson file is petrol"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "PICANTO",
+      "year": 2019,
+      "registryFuel": "בנזין",
+      "expectedFile": "kia-picanto-2017-2020.json"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "PICANTO",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "expectedFile": "kia-picanto-2021-2024.json"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "PICANT0",
+      "year": 2012,
+      "registryFuel": "בנזין",
+      "expectedFile": null,
+      "why": "registry typo (zero instead of O), and outside our years"
+    },
+    {
+      "make": "קיה סלובקיה",
+      "model": "SPORTAGE",
+      "year": 2018,
+      "registryFuel": "בנזין",
+      "expectedFile": "kia-sportage.json"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "NIRO",
+      "year": 2019,
+      "registryFuel": "בנזין",
+      "expectedFile": "kia-niro.json",
+      "why": "hybrid arrives as PETROL"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "NIRO EV",
+      "year": 2021,
+      "registryFuel": "חשמל",
+      "expectedFile": null
+    },
+    {
+      "make": "מזדה יפן",
+      "model": "MAZDA 3",
+      "year": 2016,
+      "registryFuel": "בנזין",
+      "expectedFile": "mazda-3.json"
+    },
+    {
+      "make": "מזדה יפן",
+      "model": "MAZDA3",
+      "year": 2015,
+      "registryFuel": "בנזין",
+      "expectedFile": "mazda-3.json"
+    },
+    {
+      "make": "מזדה יפן",
+      "model": "MAZDA CX-5",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "expectedFile": "mazda-cx-5.json"
+    },
+    {
+      "make": "מזדה ארהב\"",
+      "model": "CX-50",
+      "year": 2023,
+      "registryFuel": "בנזין",
+      "expectedFile": null,
+      "why": "CX-50 must not match CX-5"
+    },
+    {
+      "make": "מיצובישי יפן",
+      "model": "OUTLANDER",
+      "year": 2017,
+      "registryFuel": "בנזין",
+      "expectedFile": "mitsubishi-outlander.json"
+    },
+    {
+      "make": "מיצובישי יפן",
+      "model": "OUTLANDER PHEV",
+      "year": 2019,
+      "registryFuel": "חשמל",
+      "expectedFile": null
+    },
+    {
+      "make": "סקודה צ'כיה",
+      "model": "NEW OCTAVIA",
+      "year": 2017,
+      "registryFuel": "בנזין",
+      "expectedFile": "skoda-octavia.json"
+    },
+    {
+      "make": "סקודה צ'כיה",
+      "model": "OCTAVIA RS",
+      "year": 2020,
+      "registryFuel": "בנזין",
+      "expectedFile": null
+    },
+    {
+      "make": "טויוטה טורקיה",
+      "model": "COROLLA SDN HSD",
+      "year": 2021,
+      "registryFuel": "בנזין",
+      "expectedFile": "toyota-corolla.json",
+      "why": "hybrid arrives as PETROL"
+    },
+    {
+      "make": "טויוטה טורקיה",
+      "model": "COROLLA",
+      "year": 2021,
+      "registryFuel": "בנזין",
+      "expectedFile": null,
+      "why": "plain COROLLA is the petrol car"
+    },
+    {
+      "make": "טויוטה יפן",
+      "model": "COROLLA CROSS",
+      "year": 2023,
+      "registryFuel": "בנזין",
+      "expectedFile": null
+    },
+    {
+      "make": "טויוטה יפן",
+      "model": "RAV 4 HYBRID",
+      "year": 2020,
+      "registryFuel": "בנזין",
+      "expectedFile": "toyota-rav4.json"
+    },
+    {
+      "make": "טויוטה יפן",
+      "model": "RAV 4",
+      "year": 2020,
+      "registryFuel": "בנזין",
+      "expectedFile": null,
+      "why": "plain RAV 4 is the petrol car"
+    },
+    {
+      "make": "טויוטה צרפת",
+      "model": "YARIS",
+      "year": 2015,
+      "registryFuel": "בנזין",
+      "expectedFile": "toyota-yaris.json"
+    },
+    {
+      "make": "טויוטה צרפת",
+      "model": "YARIS HYBRID",
+      "year": 2015,
+      "registryFuel": "בנזין",
+      "expectedFile": null
+    },
+    {
+      "make": "טויוטה צרפת",
+      "model": "YARIS CROSS",
+      "year": 2024,
+      "registryFuel": "בנזין",
+      "expectedFile": null
+    },
+    {
+      "make": "קואנג יאנג טאי",
+      "model": "E40000 MOVIE S125I",
+      "year": 2020,
+      "registryFuel": "בנזין",
+      "expectedFile": "kymco-movie-125.json"
+    },
+    {
+      "make": "קימקו טאיוואן",
+      "model": "E41000 MOVIE S125",
+      "year": 2024,
+      "registryFuel": "בנזין",
+      "expectedFile": "kymco-movie-125.json"
+    },
+    {
+      "make": "קואנג יאנג טאי",
+      "model": "MOVIE125XL(S50012)",
+      "year": 2017,
+      "registryFuel": "בנזין",
+      "expectedFile": null,
+      "why": "the older Movie 125, a different scooter"
+    },
+    {
+      "make": "סאן יאנג טאיוו",
+      "model": "LFB3",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "expectedFile": "sym-joyride-125.json"
+    },
+    {
+      "make": "סאן יאנג טאיוו",
+      "model": "LFA5",
+      "year": 2020,
+      "registryFuel": "בנזין",
+      "expectedFile": null,
+      "why": "175 cc Joyride, not the 125"
+    },
+    {
+      "make": "סאן יאנג טאיוו",
+      "model": "LWB6",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "expectedFile": "sym-joymax-250.json"
+    },
+    {
+      "make": "סאן יאנג טאיוו",
+      "model": "CRUISYM 300 ABS",
+      "year": 2018,
+      "registryFuel": "בנזין",
+      "expectedFile": "sym-cruisym-300.json"
+    },
+    {
+      "make": "סאן יאנג טאיוו",
+      "model": "TL",
+      "year": 2023,
+      "registryFuel": "בנזין",
+      "expectedFile": null,
+      "why": "SYM TL: we have no file for it"
+    },
+    {
+      "make": "ימאהה יפן",
+      "model": "SJ18",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "expectedFile": "yamaha-tmax.json"
+    },
+    {
+      "make": "ימאהה צרפת",
+      "model": "X-MAX 300 ABS",
+      "year": 2018,
+      "registryFuel": "בנזין",
+      "expectedFile": "yamaha-xmax-300.json"
+    },
+    {
+      "make": "ימאהה צרפת",
+      "model": "XMAX 400 ABS",
+      "year": 2017,
+      "registryFuel": "בנזין",
+      "expectedFile": null
+    }
+  ]
+}

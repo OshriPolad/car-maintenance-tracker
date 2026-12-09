@@ -52,7 +52,7 @@ To guarantee the user never receives duplicate emails for the same upcoming mile
 * **Redis + BullMQ:**
   * Redis instance configured in Docker Compose (local) and managed Redis on Render (production).
   * Separate worker entrypoint in `apps/api` (`worker.ts`) running alongside the web service so heavy batch processing never blocks HTTP requests.
-  * Repeatable daily cron job (`America/New_York` / `Asia/Jerusalem` TZ-aware) + a `send-reminder-email` queue.
+  * Repeatable daily cron job (`Asia/Jerusalem`, time-zone aware) + a `send-reminder-email` queue.
 * **Resend Integration & Retries:**
   * Environment variables: `RESEND_API_KEY` and verified sender `REMINDER_FROM_EMAIL` (never committed to Git).
   * BullMQ retry policy: `attempts: 3` with exponential backoff (`backoff: { type: 'exponential', delay: 60_000 }`) for transient `429`/`5xx` Resend errors.

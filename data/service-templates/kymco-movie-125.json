@@ -3,9 +3,14 @@
   "model": "Movie S 125i (מובי S 125)",
   "registry": {
     "makes": [
-      "קואנג יאנג"
+      "קואנג יאנג",
+      "קימקו"
     ],
-    "models": []
+    "models": [
+      "E40000 MOVIE S125I",
+      "E41000 MOVIE S125",
+      "MOVIE S 125I CBS"
+    ]
   },
   "vehicleType": "MOTORCYCLE",
   "bodyType": "SCOOTER",

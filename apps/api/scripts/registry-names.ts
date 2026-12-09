@@ -1,3 +1,18 @@
+/**
+ * Lists the names the Israeli vehicle registry (data.gov.il) uses for the makers in our
+ * service template files, so the "registry" block of each file can be filled from real data.
+ *
+ * Run by hand only:  pnpm --filter @cmt/api exec tsx scripts/registry-names.ts [file-name-part]
+ * It is not part of the build, the tests, CI or the deploy.
+ *
+ * How it works: for each maker (the Hebrew text in the file's registry.makes) it asks the
+ * registry for the DISTINCT combinations of maker, model name, year and fuel, and prints one
+ * line per model name with its year range. Distinct queries return every combination; a plain
+ * full-text search for a model name (q=SPORTAGE) misses some models and only samples rows.
+ *
+ * Cars carry the commercial name in `kinuy_mishari`. The two-wheelers dataset has no such
+ * field: the model is the type code in `degem_nm` (for example "LFB3", "SJ18").
+ */
 import * as fs from "node:fs";
 import * as path from "node:path";
 
@@ -5,86 +20,78 @@ const DATA_GOV_ENDPOINT = "https://data.gov.il/api/3/action/datastore_search";
 const CARS_RESOURCE_ID = "053cea08-09bc-40ec-8f7a-156f0677aff3";
 const MOTORCYCLES_RESOURCE_ID = "bf9df4e2-d90d-4c0a-a400-19e15af8e95f";
 const REQUEST_TIMEOUT_MS = 6000;
-const PAUSE_MS = 350;
-const ROW_LIMIT = 500;
+const PAUSE_MS = 500;
+const PAGE_SIZE = 1000;
+const MAX_PAGES = 8;
 
 interface TemplateSummary {
   fileName: string;
-  make: string;
-  model: string;
   vehicleType: string;
   yearFrom: number;
   yearTo: number;
+  registryMakes: string[];
 }
 
-interface DataGovRow {
-  tozeret_nm?: unknown;
-  kinuy_mishari?: unknown;
-  degem_nm?: unknown;
-  shnat_yitzur?: unknown;
-}
+type Row = Record<string, unknown>;
 
 interface DataGovResponse {
   success?: boolean;
-  result?: {
-    records?: DataGovRow[];
-  };
+  result?: { records?: Row[] };
+}
+
+interface ModelSummary {
+  model: string;
+  makers: Set<string>;
+  fuels: Set<string>;
+  engineCc: Set<string>;
+  minYear: number;
+  maxYear: number;
 }
 
 function sleep(ms: number): Promise<void> {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
-function buildSearchTerms(model: string): string[] {
-  // Remove parenthetical notes like "(CN7)" or "(XP560)" and trim powertrain suffixes
-  const withoutParens = model
-    .replace(/\([^)]*\)/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
-  const withoutSuffix = withoutParens
-    .replace(/\b(hybrid|phev|electric|ev|plus|\+)\b/gi, " ")
-    .replace(/\s+/g, " ")
-    .trim();
-  const firstToken = withoutSuffix.split(" ")[0] ?? "";
-
-  const candidates = [withoutSuffix, firstToken].filter((s) => s.length >= 2);
-  return Array.from(new Set(candidates.map((s) => s.toUpperCase())));
-}
-
 function loadTemplates(dirPath: string): TemplateSummary[] {
-  const files = fs
+  return fs
     .readdirSync(dirPath)
     .filter((f) => f.endsWith(".json") && !f.startsWith("_"))
-    .sort();
-
-  return files.map((fileName) => {
-    const raw = JSON.parse(fs.readFileSync(path.join(dirPath, fileName), "utf8")) as Record<
-      string,
-      unknown
-    >;
-    return {
-      fileName,
-      make: String(raw.make ?? ""),
-      model: String(raw.model ?? ""),
-      vehicleType: String(raw.vehicleType ?? "CAR"),
-      yearFrom: Number(raw.yearFrom ?? 0),
-      yearTo: Number(raw.yearTo ?? 0),
-    };
-  });
+    .sort()
+    .map((fileName) => {
+      const raw = JSON.parse(fs.readFileSync(path.join(dirPath, fileName), "utf8")) as {
+        vehicleType?: string;
+        yearFrom?: number;
+        yearTo?: number;
+        registry?: { makes?: string[] };
+      };
+      return {
+        fileName,
+        vehicleType: raw.vehicleType ?? "CAR",
+        yearFrom: raw.yearFrom ?? 0,
+        yearTo: raw.yearTo ?? 0,
+        registryMakes: raw.registry?.makes ?? [],
+      };
+    });
 }
 
-async function queryByQuery(resourceId: string, q: string): Promise<DataGovRow[]> {
+async function fetchDistinctPage(
+  resourceId: string,
+  maker: string,
+  fields: string[],
+  offset: number,
+): Promise<Row[]> {
   const url = new URL(DATA_GOV_ENDPOINT);
   url.searchParams.set("resource_id", resourceId);
-  url.searchParams.set("q", q);
-  url.searchParams.set("limit", String(ROW_LIMIT));
+  url.searchParams.set("q", maker);
+  url.searchParams.set("fields", fields.join(","));
+  url.searchParams.set("distinct", "true");
+  url.searchParams.set("limit", String(PAGE_SIZE));
+  url.searchParams.set("offset", String(offset));
 
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
-
   try {
     const res = await fetch(url.toString(), {
-      method: "GET",
       signal: controller.signal,
       headers: { Accept: "application/json" },
     });
@@ -101,101 +108,91 @@ async function queryByQuery(resourceId: string, q: string): Promise<DataGovRow[]
   }
 }
 
-function summarizeRows(rows: DataGovRow[]) {
-  const map = new Map<
-    string,
-    {
-      tozeret_nm: string;
-      kinuy_mishari: string;
-      degem_nm: string;
-      count: number;
-      minYear: number | null;
-      maxYear: number | null;
+async function fetchDistinct(resourceId: string, maker: string, fields: string[]): Promise<Row[]> {
+  const rows: Row[] = [];
+  for (let pageIndex = 0; pageIndex < MAX_PAGES; pageIndex++) {
+    const page = await fetchDistinctPage(resourceId, maker, fields, pageIndex * PAGE_SIZE);
+    rows.push(...page);
+    if (page.length < PAGE_SIZE) {
+      break;
     }
-  >();
-
-  for (const r of rows) {
-    const maker = String(r.tozeret_nm ?? "").trim();
-    const commercial = String(r.kinuy_mishari ?? "").trim();
-    const code = String(r.degem_nm ?? "").trim();
-    const yr = typeof r.shnat_yitzur === "number" ? r.shnat_yitzur : Number(r.shnat_yitzur);
-    const validYear = Number.isInteger(yr) && yr >= 1980 && yr <= 2030 ? yr : null;
-
-    const key = `${maker}|||${commercial}|||${code}`;
-    const existing = map.get(key);
-    if (!existing) {
-      map.set(key, {
-        tozeret_nm: maker,
-        kinuy_mishari: commercial,
-        degem_nm: code,
-        count: 1,
-        minYear: validYear,
-        maxYear: validYear,
-      });
-    } else {
-      existing.count += 1;
-      if (validYear !== null) {
-        existing.minYear =
-          existing.minYear === null ? validYear : Math.min(existing.minYear, validYear);
-        existing.maxYear =
-          existing.maxYear === null ? validYear : Math.max(existing.maxYear, validYear);
-      }
-    }
+    await sleep(PAUSE_MS);
   }
-
-  return Array.from(map.values()).sort((a, b) => b.count - a.count);
+  return rows;
 }
 
-async function main() {
-  const args = process.argv.slice(2);
-  const filterArg = args.find((a) => !a.startsWith("--"));
+function text(value: unknown): string {
+  return typeof value === "string" || typeof value === "number" ? String(value).trim() : "";
+}
+
+function summarize(rows: Row[], modelField: string): ModelSummary[] {
+  const byModel = new Map<string, ModelSummary>();
+  for (const row of rows) {
+    const model = text(row[modelField]);
+    const year = Number(row.shnat_yitzur);
+    if (!model || !Number.isInteger(year) || year < 1980 || year > 2035) {
+      continue;
+    }
+    const entry = byModel.get(model) ?? {
+      model,
+      makers: new Set<string>(),
+      fuels: new Set<string>(),
+      engineCc: new Set<string>(),
+      minYear: year,
+      maxYear: year,
+    };
+    entry.makers.add(text(row.tozeret_nm));
+    entry.fuels.add(text(row.sug_delek_nm));
+    if (text(row.nefach_manoa)) {
+      entry.engineCc.add(text(row.nefach_manoa));
+    }
+    entry.minYear = Math.min(entry.minYear, year);
+    entry.maxYear = Math.max(entry.maxYear, year);
+    byModel.set(model, entry);
+  }
+  return Array.from(byModel.values()).sort((a, b) => a.model.localeCompare(b.model));
+}
+
+async function main(): Promise<void> {
+  const filter = process.argv.slice(2).find((arg) => !arg.startsWith("--"));
   const templatesDir = path.resolve(__dirname, "../../../data/service-templates");
   const templates = loadTemplates(templatesDir).filter((t) =>
-    filterArg ? t.fileName.toLowerCase().includes(filterArg.toLowerCase()) : true,
+    filter ? t.fileName.toLowerCase().includes(filter.toLowerCase()) : true,
   );
 
-  for (const tpl of templates) {
-    const datasetOrder =
-      tpl.vehicleType === "MOTORCYCLE"
-        ? [
-            { label: "MOTORCYCLES", id: MOTORCYCLES_RESOURCE_ID },
-            { label: "CARS", id: CARS_RESOURCE_ID },
-          ]
-        : [
-            { label: "CARS", id: CARS_RESOURCE_ID },
-            { label: "MOTORCYCLES", id: MOTORCYCLES_RESOURCE_ID },
-          ];
+  // One query per maker and dataset, even when several files share a maker.
+  const done = new Set<string>();
+  for (const template of templates) {
+    const isTwoWheeler = template.vehicleType === "MOTORCYCLE";
+    const resourceId = isTwoWheeler ? MOTORCYCLES_RESOURCE_ID : CARS_RESOURCE_ID;
+    const modelField = isTwoWheeler ? "degem_nm" : "kinuy_mishari";
+    const fields = isTwoWheeler
+      ? ["tozeret_nm", "degem_nm", "shnat_yitzur", "sug_delek_nm", "nefach_manoa"]
+      : ["tozeret_nm", "kinuy_mishari", "shnat_yitzur", "sug_delek_nm"];
 
-    const searchTerms = buildSearchTerms(tpl.model);
-    console.log(
-      `\n=== ${tpl.fileName} (${tpl.make} ${tpl.model}, ${tpl.yearFrom}-${tpl.yearTo}, ${tpl.vehicleType}) | queries=${JSON.stringify(searchTerms)} ===`,
-    );
+    if (template.registryMakes.length === 0) {
+      console.log(`\n=== ${template.fileName}: no registry.makes yet, add the Hebrew maker first`);
+      continue;
+    }
 
-    for (const ds of datasetOrder) {
-      let rows: DataGovRow[] = [];
-      let usedTerm = "";
+    for (const maker of template.registryMakes) {
+      const key = `${resourceId}|${maker}`;
+      if (done.has(key)) {
+        continue;
+      }
+      done.add(key);
+
+      console.log(`\n=== ${maker} (${isTwoWheeler ? "two-wheelers" : "cars"}, ${modelField}) ===`);
       try {
-        for (const term of searchTerms) {
-          rows = await queryByQuery(ds.id, term);
-          usedTerm = term;
-          if (rows.length > 0) break;
-          await sleep(PAUSE_MS);
-        }
-        const summary = summarizeRows(rows).slice(0, 15);
-        console.log(
-          `[${ds.label}] (q="${usedTerm}") rows=${rows.length}, top distinct combinations:`,
-        );
-        for (const item of summary) {
-          const years =
-            item.minYear !== null && item.maxYear !== null
-              ? `${item.minYear}-${item.maxYear}`
-              : "n/a";
+        const rows = await fetchDistinct(resourceId, maker, fields);
+        for (const item of summarize(rows, modelField)) {
+          const cc = item.engineCc.size > 0 ? ` | ${Array.from(item.engineCc).join("/")} cc` : "";
           console.log(
-            `  - count=${item.count} | years=${years} | tozeret_nm="${item.tozeret_nm}" | kinuy_mishari="${item.kinuy_mishari}" | degem_nm="${item.degem_nm}"`,
+            `  ${item.model} | ${item.minYear}-${item.maxYear} | ${Array.from(item.fuels).join("/")}${cc} | ${Array.from(item.makers).join(", ")}`,
           );
         }
-      } catch (err) {
-        console.log(`[${ds.label}] query error: ${(err as Error).message}`);
+      } catch (error) {
+        console.log(`  query error: ${(error as Error).message}`);
       }
       await sleep(PAUSE_MS);
     }

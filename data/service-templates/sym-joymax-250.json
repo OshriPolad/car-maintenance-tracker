@@ -3,9 +3,13 @@
   "model": "Joymax Z 250 / Joymax Z+ 250",
   "registry": {
     "makes": [
-      "סאן יאנג"
+      "סאן יאנג",
+      "אס וי אמ"
     ],
-    "models": []
+    "models": [
+      "LWA6",
+      "LWB6"
+    ]
   },
   "vehicleType": "MOTORCYCLE",
   "yearFrom": 2019,

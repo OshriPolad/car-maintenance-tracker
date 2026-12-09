@@ -1,6 +1,15 @@
 {
   "make": "Mazda",
   "model": "2",
+  "registry": {
+    "makes": [
+      "מזדה"
+    ],
+    "models": [
+      "MAZDA 2",
+      "MAZDA2"
+    ]
+  },
   "vehicleType": "CAR",
   "yearFrom": 2015,
   "yearTo": 2025,

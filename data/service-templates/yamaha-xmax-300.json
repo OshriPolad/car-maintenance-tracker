@@ -1,6 +1,15 @@
 {
   "make": "Yamaha",
   "model": "XMAX 300",
+  "registry": {
+    "makes": [
+      "ימאהה"
+    ],
+    "models": [
+      "X-MAX 300",
+      "X-MAX 300 ABS"
+    ]
+  },
   "vehicleType": "MOTORCYCLE",
   "yearFrom": 2017,
   "yearTo": 2026,

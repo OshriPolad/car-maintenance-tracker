@@ -1,6 +1,16 @@
 {
   "make": "SYM",
   "model": "Joymax Z 250 / Joymax Z+ 250",
+  "registry": {
+    "makes": [
+      "סאן יאנג",
+      "אס וי אמ"
+    ],
+    "models": [
+      "LWA6",
+      "LWB6"
+    ]
+  },
   "vehicleType": "MOTORCYCLE",
   "yearFrom": 2019,
   "yearTo": 2026,

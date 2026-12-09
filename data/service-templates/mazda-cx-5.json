@@ -1,6 +1,16 @@
 {
   "make": "Mazda",
   "model": "CX-5",
+  "registry": {
+    "makes": [
+      "מזדה"
+    ],
+    "models": [
+      "CX-5",
+      "MAZDA CX-5",
+      "CX5"
+    ]
+  },
   "vehicleType": "CAR",
   "yearFrom": 2017,
   "yearTo": 2025,

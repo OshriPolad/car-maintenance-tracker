@@ -1,6 +1,15 @@
 {
   "make": "Hyundai",
   "model": "Elantra (CN7) Hybrid",
+  "registry": {
+    "makes": [
+      "יונדאי"
+    ],
+    "models": [
+      "ELANTRA HEV",
+      "ELANTRA HYBRID"
+    ]
+  },
   "vehicleType": "CAR",
   "yearFrom": 2021,
   "yearTo": 2026,

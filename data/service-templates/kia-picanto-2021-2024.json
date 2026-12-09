@@ -1,6 +1,14 @@
 {
   "make": "Kia",
   "model": "Picanto",
+  "registry": {
+    "makes": [
+      "קיה"
+    ],
+    "models": [
+      "PICANTO"
+    ]
+  },
   "vehicleType": "CAR",
   "yearFrom": 2021,
   "yearTo": 2024,

@@ -1,6 +1,14 @@
 {
   "make": "Kia",
   "model": "Sportage",
+  "registry": {
+    "makes": [
+      "קיה"
+    ],
+    "models": [
+      "SPORTAGE"
+    ]
+  },
   "vehicleType": "CAR",
   "yearFrom": 2016,
   "yearTo": 2021,

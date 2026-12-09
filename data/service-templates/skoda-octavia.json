@@ -1,6 +1,15 @@
 {
   "make": "Skoda",
   "model": "Octavia",
+  "registry": {
+    "makes": [
+      "סקודה"
+    ],
+    "models": [
+      "OCTAVIA",
+      "NEW OCTAVIA"
+    ]
+  },
   "vehicleType": "CAR",
   "yearFrom": 2013,
   "yearTo": 2018,

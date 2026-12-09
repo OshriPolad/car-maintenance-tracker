@@ -1,6 +1,15 @@
 {
   "make": "Mazda",
   "model": "3",
+  "registry": {
+    "makes": [
+      "מזדה"
+    ],
+    "models": [
+      "MAZDA 3",
+      "MAZDA3"
+    ]
+  },
   "vehicleType": "CAR",
   "yearFrom": 2013,
   "yearTo": 2018,

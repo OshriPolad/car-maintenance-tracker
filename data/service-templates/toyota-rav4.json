@@ -1,6 +1,16 @@
 {
   "make": "Toyota",
   "model": "RAV4",
+  "registry": {
+    "makes": [
+      "טויוטה"
+    ],
+    "models": [
+      "RAV 4 HYBRID",
+      "RAV4 HYBRID",
+      "RAV4 HSD"
+    ]
+  },
   "vehicleType": "CAR",
   "yearFrom": 2019,
   "yearTo": 2025,

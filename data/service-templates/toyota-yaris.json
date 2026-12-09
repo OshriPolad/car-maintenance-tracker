@@ -1,6 +1,14 @@
 {
   "make": "Toyota",
   "model": "Yaris",
+  "registry": {
+    "makes": [
+      "טויוטה"
+    ],
+    "models": [
+      "YARIS"
+    ]
+  },
   "vehicleType": "CAR",
   "yearFrom": 2011,
   "yearTo": 2017,

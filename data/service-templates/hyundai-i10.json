@@ -1,6 +1,14 @@
 {
   "make": "Hyundai",
   "model": "i10",
+  "registry": {
+    "makes": [
+      "יונדאי"
+    ],
+    "models": [
+      "I10"
+    ]
+  },
   "vehicleType": "CAR",
   "yearFrom": 2014,
   "yearTo": 2019,

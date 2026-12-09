@@ -13,6 +13,7 @@ import { PrismaService } from "../prisma/prisma.service";
 import { VehiclesController } from "./vehicles.controller";
 import { VehicleResponseDto } from "./dto/vehicle-response.dto";
 import { VehiclesService } from "./vehicles.service";
+import { ThrottlerModule } from "@nestjs/throttler";
 
 const ACCESS_SECRET = "test-access-secret";
 const USER_A = "00000000-0000-0000-0000-000000000001";
@@ -149,7 +150,12 @@ describe("Vehicles API (e2e, fake database)", () => {
 
   beforeAll(async () => {
     const moduleRef = await Test.createTestingModule({
-      imports: [PassportModule],
+      imports: [
+        PassportModule,
+        ThrottlerModule.forRoot({
+          throttlers: [{ ttl: 60_000, limit: 10 }],
+        }),
+      ],
       controllers: [VehiclesController],
       providers: [
         VehiclesService,

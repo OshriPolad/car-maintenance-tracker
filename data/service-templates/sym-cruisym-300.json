@@ -1,6 +1,12 @@
 {
   "make": "SYM",
   "model": "Cruisym 300",
+  "registry": {
+    "makes": [
+      "סאן יאנג"
+    ],
+    "models": []
+  },
   "vehicleType": "MOTORCYCLE",
   "yearFrom": 2017,
   "yearTo": 2026,

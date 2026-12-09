@@ -1,6 +1,14 @@
 {
   "make": "Hyundai",
   "model": "Tucson",
+  "registry": {
+    "makes": [
+      "יונדאי"
+    ],
+    "models": [
+      "TUCSON"
+    ]
+  },
   "vehicleType": "CAR",
   "yearFrom": 2016,
   "yearTo": 2020,

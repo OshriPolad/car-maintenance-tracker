@@ -1,6 +1,14 @@
 {
   "make": "Hyundai",
   "model": "Ioniq (AE) Hybrid",
+  "registry": {
+    "makes": [
+      "יונדאי"
+    ],
+    "models": [
+      "IONIQ HYBRID"
+    ]
+  },
   "vehicleType": "CAR",
   "yearFrom": 2016,
   "yearTo": 2022,

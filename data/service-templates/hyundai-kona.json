@@ -1,6 +1,15 @@
 {
   "make": "Hyundai",
   "model": "Kona",
+  "registry": {
+    "makes": [
+      "יונדאי"
+    ],
+    "models": [
+      "KONA HYBRID",
+      "KONA"
+    ]
+  },
   "vehicleType": "CAR",
   "yearFrom": 2023,
   "yearTo": 2026,

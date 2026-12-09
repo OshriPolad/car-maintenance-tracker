@@ -1,6 +1,15 @@
 {
   "make": "Kia",
   "model": "Niro",
+  "registry": {
+    "makes": [
+      "קיה"
+    ],
+    "models": [
+      "NIRO",
+      "NIRO PHEV"
+    ]
+  },
   "vehicleType": "CAR",
   "yearFrom": 2017,
   "yearTo": 2022,

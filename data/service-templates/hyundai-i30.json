@@ -1,6 +1,14 @@
 {
   "make": "Hyundai",
   "model": "i30",
+  "registry": {
+    "makes": [
+      "יונדאי"
+    ],
+    "models": [
+      "I30"
+    ]
+  },
   "vehicleType": "CAR",
   "yearFrom": 2007,
   "yearTo": 2012,

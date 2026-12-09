@@ -1,6 +1,14 @@
 {
   "make": "Seat",
   "model": "Ibiza",
+  "registry": {
+    "makes": [
+      "סיאט"
+    ],
+    "models": [
+      "IBIZA"
+    ]
+  },
   "vehicleType": "CAR",
   "yearFrom": 2017,
   "yearTo": 2026,

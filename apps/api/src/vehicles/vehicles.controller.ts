@@ -22,8 +22,10 @@ import {
   ApiNotFoundResponse,
   ApiOkResponse,
   ApiTags,
+  ApiTooManyRequestsResponse,
   ApiUnauthorizedResponse,
 } from "@nestjs/swagger";
+import { Throttle, ThrottlerGuard } from "@nestjs/throttler";
 import type { AuthUser } from "../auth/auth-user";
 import { CurrentUser } from "../auth/current-user.decorator";
 import { JwtAuthGuard } from "../auth/jwt-auth.guard";
@@ -41,11 +43,14 @@ export class VehiclesController {
   constructor(private readonly vehicles: VehiclesService) {}
 
   @Post()
+  @UseGuards(ThrottlerGuard)
+  @Throttle({ default: { ttl: 60_000, limit: 10 } })
   @ApiCreatedResponse({ type: VehicleResponseDto })
   @ApiBadRequestResponse({ description: "Invalid license plate or mileage" })
   @ApiBadGatewayResponse({ description: "External data.gov.il API error or timeout" })
   @ApiNotFoundResponse({ description: "Vehicle plate not found in datasets" })
   @ApiConflictResponse({ description: "This user already has a vehicle with this plate" })
+  @ApiTooManyRequestsResponse({ description: "Too many vehicle creation requests" })
   create(
     @CurrentUser() user: AuthUser,
     @Body() dto: CreateVehicleDto,

@@ -1,6 +1,16 @@
 {
   "make": "Toyota",
   "model": "Corolla",
+  "registry": {
+    "makes": [
+      "טויוטה"
+    ],
+    "models": [
+      "COROLLA HSD SDN",
+      "COROLLA SDN HSD",
+      "COROLLA TS HSD"
+    ]
+  },
   "vehicleType": "CAR",
   "yearFrom": 2019,
   "yearTo": 2026,

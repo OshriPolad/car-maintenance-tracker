@@ -1,6 +1,12 @@
 {
   "make": "SYM",
   "model": "Joyride S 125",
+  "registry": {
+    "makes": [
+      "סאן יאנג"
+    ],
+    "models": []
+  },
   "vehicleType": "MOTORCYCLE",
   "yearFrom": 2017,
   "yearTo": 2026,

@@ -1,6 +1,12 @@
 {
   "make": "Kymco",
   "model": "Movie S 125i (מובי S 125)",
+  "registry": {
+    "makes": [
+      "קואנג יאנג"
+    ],
+    "models": []
+  },
   "vehicleType": "MOTORCYCLE",
   "bodyType": "SCOOTER",
   "yearFrom": 2019,

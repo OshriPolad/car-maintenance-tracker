@@ -1,6 +1,14 @@
 {
   "make": "Hyundai",
   "model": "i20",
+  "registry": {
+    "makes": [
+      "יונדאי"
+    ],
+    "models": [
+      "I20"
+    ]
+  },
   "vehicleType": "CAR",
   "yearFrom": 2015,
   "yearTo": 2018,

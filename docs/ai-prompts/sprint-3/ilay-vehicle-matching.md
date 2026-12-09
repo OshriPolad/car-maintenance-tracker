@@ -163,9 +163,10 @@ Step 0 - a small migration PR first (day 1), so Roei is not blocked
 
 Step 1 - match registry names to our files
 The problem: the registry gives make "יונדאי טורקיה" and model "I20"; our file says make "Hyundai", model "i20". Some of our model names carry extra text, like "Elantra (CN7) Hybrid" or "Movie S 125i (מובי S 125)".
-- Each vehicle file gets a new block: `"registry": { "makes": ["יונדאי"], "models": ["I20"] }`. Daniel collects the real values from data.gov.il for all 26 files and gives them to me. Do not guess them.
+- Each vehicle file gets a new block: `"registry": { "makes": ["יונדאי"], "models": ["I20"] }`. All 26 files already have this block, filled from real registry output (PR #41). Do not add or change names by guessing. For cars the registry model is the commercial name; for two-wheelers it is a type code such as "LFB3" or "SJ18", because that dataset has no commercial name.
 - The validator requires the block (a clear error names the file when it is missing). The loader saves it into the two new columns.
-- `findTemplatesForVehicle`: a template matches when (a) the vehicle's make STARTS WITH one of `registryMakes` after normalizing (the registry adds the country: "יונדאי טורקיה", "טויוטה יפן"), (b) the vehicle's model equals one of `registryModels` after normalizing (trim, uppercase, collapse spaces and dashes), (c) the year is inside `yearFrom`-`yearTo`, (d) the fuel type is equal. Keep the old exact make/model match as a fallback so the seed data still works.
+- `findTemplatesForVehicle`: a template matches when (a) the vehicle's make STARTS WITH one of `registryMakes` after normalizing (the registry adds the country: "יונדאי טורקיה", "טויוטה יפן"), (b) the vehicle's model equals one of `registryModels` after normalizing (trim, uppercase, collapse spaces and dashes), (c) the year is inside `yearFrom`-`yearTo`, (d) the fuel type is compatible - see the hybrid rule below.
+- THE HYBRID RULE (important): the registry reports a non-plug-in hybrid as "בנזין", so the plate lookup returns `fuelType: PETROL` for a Corolla hybrid or an Ioniq hybrid. If the fuel type had to be equal, none of our seven hybrid files would ever match. So: a HYBRID template accepts a vehicle whose fuel type is HYBRID or PETROL; every other template needs an equal fuel type. This is safe because the model names already separate the cars: the hybrid files list only names like "COROLLA SDN HSD", "RAV 4 HYBRID", "KONA HYBRID", and the plain "COROLLA", "RAV 4" and "KONA" are deliberately NOT listed. Keep the old exact make/model match as a fallback so the seed data still works.
 - Put the normalizing in one small pure function with its own tests.
 - Careful with look-alikes: "I20" must not match "I20 N LINE" or "I10" unless the file lists it. Picanto has two files split by year. Write a test for each.
 
@@ -179,10 +180,10 @@ Today the engine counts from 0 km, so a car added at 67,000 km shows every servi
 - Late first service still works (coolant first at 195,000 km, then every 90,000).
 
 Step 3 - tests
-- One test per case in steps 1 and 2, using real names from Daniel's list. Keep the coverage of `packages/shared/src/engine` at 70% or more (`pnpm --filter @cmt/shared test -- --coverage`).
+- One test per case in steps 1 and 2. For the matching, use `data/service-templates/_registry-samples.json`: 41 real registry combinations, each with the file it must match (`expectedFile`) or `null` when it must match nothing. Write one test that loops over all of them. Keep the coverage of `packages/shared/src/engine` at 70% or more (`pnpm --filter @cmt/shared test -- --coverage`).
 
 Done when: `pnpm db:load-templates` fills the registry columns; with Oshri's own vehicles as test input - make "יונדאי טורקיה" / model "I20" / 2019 / PETROL and make "אס וי אמ טאיו" / model "TL" - the first matches the i20 file ONLY if its year range covers 2019, and the second returns no template (that is correct: we have no file for it); a Corolla at 67,000 km with last service 60,000 shows oil due at 75,000; all checks pass.
 
-I depend on: Daniel (the real registry names, day 1-2). Roei waits for step 0, then for steps 1-2. If a file has no registry names yet, tell Oshri: it is a data gap, not a code problem.
+I depend on: nothing to start - the registry names are merged. Roei waits for step 0, then for steps 1-2. If a file has no registry names yet, tell Oshri: it is a data gap, not a code problem.
 
 Reply first with a 3-line summary of the project, my role and my sprint 3 task. Then give me a step-by-step plan (small steps, each ending in something I can run or see), and ask me to paste any existing files you need before writing code.

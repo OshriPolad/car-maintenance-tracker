@@ -8,6 +8,7 @@ export interface NextServicesResponse {
 }
 
 export interface CreateServiceRecordsRequest {
+  /** The day of the service, date only: "YYYY-MM-DD". Not a full timestamp. */
   date: string;
   km: number;
   serviceKeys: string[];
@@ -18,6 +19,7 @@ export interface CreateServiceRecordsRequest {
 export interface ServiceRecordResponse {
   id: string;
   serviceKey: string;
+  /** The day of the service, date only: "YYYY-MM-DD". */
   date: string;
   km: number;
   cost: number | null;

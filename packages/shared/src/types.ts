@@ -26,7 +26,7 @@ export interface Vehicle {
   currentKm: number;
   kmUpdatedAt: string; // ISO timestamp
   lastServiceKm?: number | null;
-  lastServiceDate?: string | null; // ISO date
+  lastServiceDate?: string | null; // date only: "YYYY-MM-DD"
   createdAt: string; // ISO timestamp
   updatedAt: string; // ISO timestamp
 }

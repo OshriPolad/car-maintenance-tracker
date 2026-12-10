@@ -25,6 +25,8 @@ export interface Vehicle {
   fuelType: FuelType;
   currentKm: number;
   kmUpdatedAt: string; // ISO timestamp
+  lastServiceKm?: number | null;
+  lastServiceDate?: string | null; // ISO date
   createdAt: string; // ISO timestamp
   updatedAt: string; // ISO timestamp
 }

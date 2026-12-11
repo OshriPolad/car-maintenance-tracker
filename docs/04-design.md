@@ -167,7 +167,7 @@ VehiclesService ──► PlateLookupService ──► DataGovMapper (Adapter) �
 
 ### חלוקת המשימות להמשך
 
-המשימות הפתוחות, עם עדיפות ואחראי לכל אחת, נמצאות ב-[Backlog](https://github.com/OshriPolad/car-maintenance-tracker/issues?q=is%3Aissue+label%3Abacklog+sort%3Acreated-asc). בקצרה:
+המשימות הפתוחות, עם עדיפות ואחראי לכל אחת, נמצאות ב-[Backlog](https://github.com/users/OshriPolad/projects/1). בקצרה:
 
 | ספרינט | משימה | אחראי |
 |---|---|---|

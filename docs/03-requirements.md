@@ -1,6 +1,6 @@
 # דרישות המערכת: מערכת לניטור טיפולים לרכב ולאופנוע
 
-מסמכים קשורים: [הצעה](01-proposal.md) · [תכן](04-design.md) · [Backlog](https://github.com/OshriPolad/car-maintenance-tracker/issues?q=is%3Aissue+label%3Abacklog+sort%3Acreated-asc) · תרשים ה-Use Case: [diagrams/use-case-diagram.png](diagrams/use-case-diagram.png) · תרשים הרצף של הסיפור המרכזי: [diagrams/sequence-diagram.png](diagrams/sequence-diagram.png)
+מסמכים קשורים: [הצעה](01-proposal.md) · [תכן](04-design.md) · [Backlog](https://github.com/users/OshriPolad/projects/1) · תרשים ה-Use Case: [diagrams/use-case-diagram.png](diagrams/use-case-diagram.png) · תרשים הרצף של הסיפור המרכזי: [diagrams/sequence-diagram.png](diagrams/sequence-diagram.png)
 
 ## 1. סקירת המערכת והקשר להגשה
 **Car Maintenance Tracker** היא אפליקציית ווב (Mobile-First PWA) למעקב אחר תחזוקת רכבים ואופנועים בישראל. המערכת מאפשרת למשתמשים להירשם ולהתחבר, להוסיף רכב באמצעות מספר רישוי הנשלף ממאגרי `data.gov.il` (עם שמירה במטמון ב-PostgreSQL ותאריך תוקף טסט `testValidUntil`), לעדכן קילומטראז', לצפות בטיפול הבא הנדרש (חלקים, פעולות וטווח עלות משוער) לפי קילומטראז' וזמן, לתעד היסטוריית טיפולים והוצאות, ולקבל תזכורות. תכונות מוסכים/עסקים, OCR לקבלות, התראות Push/SMS, אפליקציה נייטיבית, OBD ותשלומים אינן חלק מ-MVP זה.
@@ -82,9 +82,10 @@
 
 ## 4. Backlog
 
-ה-Backlog של הפרויקט מנוהל ב-GitHub Issues. לכל משימה יש כותרת, עדיפות (תווית `priority: must / should / could`), ספרינט (Milestone), אחראי וקישור לסיפור המשתמש שהיא משרתת.
+ה-Backlog של הפרויקט מנוהל בלוח GitHub Projects, שבנוי מ-GitHub Issues. לכל משימה יש כותרת, עדיפות (תווית `priority: must / should / could`), ספרינט (Milestone), אחראי וקישור לסיפור המשתמש שהיא משרתת.
 
-* **ה-Backlog המלא:** <https://github.com/OshriPolad/car-maintenance-tracker/issues?q=is%3Aissue+label%3Abacklog+sort%3Acreated-asc>
+* **לוח ה-Backlog (GitHub Projects):** <https://github.com/users/OshriPolad/projects/1>
+* **ה-Backlog כרשימה:** <https://github.com/OshriPolad/car-maintenance-tracker/issues?q=is%3Aissue+label%3Abacklog+sort%3Acreated-asc>
 * **משימות פתוחות בלבד:** <https://github.com/OshriPolad/car-maintenance-tracker/issues?q=is%3Aissue+is%3Aopen+label%3Abacklog>
 * **לפי ספרינט:** <https://github.com/OshriPolad/car-maintenance-tracker/milestones>
 

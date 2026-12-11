@@ -28,7 +28,7 @@
 |---|---|
 | הצעה והיקף | [docs/01-proposal.md](docs/01-proposal.md) |
 | דרישות: סיפורי משתמש, בדיקות קבלה, Use Case | [docs/03-requirements.md](docs/03-requirements.md) |
-| Backlog (GitHub Issues, עם עדיפות לכל משימה) | [https://github.com/OshriPolad/car-maintenance-tracker/issues?q=is:issue+label:backlog](https://github.com/OshriPolad/car-maintenance-tracker/issues?q=is%3Aissue+label%3Abacklog+sort%3Acreated-asc) |
+| Backlog: לוח GitHub Projects, עם עדיפות לכל משימה | [https://github.com/users/OshriPolad/projects/1](https://github.com/users/OshriPolad/projects/1) ([כרשימת Issues](https://github.com/OshriPolad/car-maintenance-tracker/issues?q=is%3Aissue+label%3Abacklog+sort%3Acreated-asc)) |
 | תכן המערכת: ארכיטקטורה, רכיבים, תבנית תכן, חלופות, חלוקת החלטות ומשימות | [docs/04-design.md](docs/04-design.md) |
 | תרשים Use Case | [docs/diagrams/use-case-diagram.png](docs/diagrams/use-case-diagram.png) |
 | תרשים מחלקות (Class) | [docs/diagrams/class-diagram.png](docs/diagrams/class-diagram.png) |

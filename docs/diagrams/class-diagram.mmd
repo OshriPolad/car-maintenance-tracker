@@ -1,0 +1,122 @@
+classDiagram
+  direction TB
+
+  class User {
+    +String id
+    +String email
+    -String passwordHash
+    +Role role
+  }
+  class RefreshToken {
+    +String id
+    +String familyId
+    +Date expiresAt
+    +Date revokedAt
+  }
+  class Vehicle {
+    +String id
+    +String plate
+    +String make
+    +String model
+    +int year
+    +VehicleType vehicleType
+    +FuelType fuelType
+    +int currentKm
+    +Date kmUpdatedAt
+  }
+  class ServiceRecord {
+    +String id
+    +String serviceKey
+    +Date date
+    +int km
+    +int cost
+    +String notes
+  }
+  class Reminder {
+    +String id
+    +ReminderType type
+    +Date dueDate
+    +int dueKm
+    +ReminderStatus status
+  }
+  class ServiceTemplate {
+    +String make
+    +String model
+    +int yearFrom
+    +int yearTo
+    +FuelType fuelType
+    +String serviceKey
+    +String name
+    +int intervalKm
+    +int intervalMonths
+    +int firstAtKm
+    +ServicePart[] parts
+    +int costMin
+    +int costMax
+    +boolean verified
+  }
+  class PlateLookupCache {
+    +String plate
+    +Json payload
+    +int schemaVersion
+    +Date expiresAt
+  }
+
+  class AuthService {
+    +register(email, password) Tokens
+    +login(email, password) Tokens
+    +refresh(refreshToken) Tokens
+    +logout(refreshToken) void
+  }
+  class VehiclesService {
+    +create(userId, plate, currentKm) Vehicle
+    +findAll(userId) Vehicle[]
+    +findOne(userId, id) Vehicle
+    +updateKm(userId, id, km) Vehicle
+    +remove(userId, id) void
+  }
+  class PlateLookupService {
+    +lookup(plate) VehicleLookupResult
+  }
+  class DataGovMapper {
+    <<Adapter>>
+    +normalizePlate(raw) String
+    +mapDataGovRecord(record) VehicleLookupResult
+    +mapFuelType(raw) FuelType
+  }
+  class DataGovIL {
+    <<external API>>
+    +datastore_search(plate) Record
+  }
+  class ServiceEngine {
+    <<pure functions - packages/shared>>
+    +findTemplatesForVehicle(templates, vehicle) ServiceTemplate[]
+    +getNextServices(vehicle, templates, history) NextServicesResult
+  }
+  class NextService {
+    +String serviceKey
+    +String name
+    +int dueAtKm
+    +Date dueAtDate
+    +Status status
+    +int costMin
+    +int costMax
+  }
+
+  User "1" *-- "0..*" Vehicle : owns
+  User "1" *-- "0..*" RefreshToken : sessions
+  Vehicle "1" *-- "0..*" ServiceRecord : history
+  Vehicle "1" *-- "0..*" Reminder : reminders
+  ServiceRecord "0..*" ..> "1" ServiceTemplate : serviceKey
+
+  AuthService ..> User
+  AuthService ..> RefreshToken
+  VehiclesService ..> Vehicle
+  VehiclesService --> PlateLookupService : lookup
+  PlateLookupService --> DataGovMapper : adapts
+  PlateLookupService ..> PlateLookupCache : cache 30 days
+  PlateLookupService ..> DataGovIL : HTTP
+  ServiceEngine ..> Vehicle
+  ServiceEngine ..> ServiceTemplate
+  ServiceEngine ..> ServiceRecord
+  ServiceEngine ..> NextService : creates

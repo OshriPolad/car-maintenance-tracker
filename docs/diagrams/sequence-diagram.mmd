@@ -1,0 +1,43 @@
+sequenceDiagram
+  autonumber
+  actor U as בעל רכב
+  participant W as Web (React)
+  participant A as API (NestJS)<br/>VehiclesService
+  participant L as PlateLookupService
+  participant D as PostgreSQL
+  participant G as data.gov.il
+
+  U->>W: מזין מספר רישוי
+  W->>A: GET /api/vehicles/lookup/:plate<br/>(Authorization: Bearer)
+  Note over W,L: בדיקות בכניסה: JwtAuthGuard, הגבלת קצב, ולידציית קלט
+  A->>L: lookup(plate)
+  L->>D: חיפוש ב-PlateLookupCache
+  alt יש רשומה בתוקף (עד 30 יום)
+    D-->>L: נתוני הרכב מהמטמון
+  else אין רשומה בתוקף
+    L->>G: datastore_search (רכבים, ואז דו-גלגליים)
+    break זרימה חלופית: מספר הרישוי לא נמצא
+      G-->>L: אין רשומות
+      L-->>A: NotFound
+      A-->>W: 404 Not Found
+      W-->>U: "מספר הרישוי לא נמצא במאגר" - אפשר לתקן ולנסות שוב
+    end
+    G-->>L: רשומת רישוי
+    Note over A,D: DataGovMapper ממיר את הרשומה לפורמט שלנו (Adapter)
+    L->>D: שמירה במטמון ל-30 יום
+  end
+  L-->>A: VehicleLookupResult
+  A-->>W: 200 פרטי הרכב
+  W-->>U: "זה הרכב שלך?" (יצרן, דגם, שנה)
+  U->>W: מאשר ומזין קילומטראז'
+  W->>A: POST /api/vehicles {plate, currentKm}
+  A->>L: lookup(plate) - מהמטמון
+  A->>D: INSERT Vehicle (userId מהטוקן בלבד)
+  alt הלוחית כבר קיימת אצל המשתמש
+    D-->>A: הפרת ייחודיות (userId, plate)
+    A-->>W: 409 Conflict
+  else נשמר
+    D-->>A: הרכב החדש
+    A-->>W: 201 Created
+    W-->>U: הרכב מופיע ב"הרכבים שלי"
+  end

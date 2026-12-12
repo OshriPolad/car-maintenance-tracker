@@ -71,6 +71,8 @@ export interface ServiceTemplate {
   id: string;
   make: string;
   model: string;
+  registryMakes?: string[];
+  registryModels?: string[];
   vehicleType?: VehicleType;
   yearFrom: number;
   yearTo: number;
@@ -127,6 +129,7 @@ export interface NextService {
   costMin: number | null;
   costMax: number | null;
   verified: boolean;
+  assumed?: boolean;
 }
 
 export interface AskGarageService {

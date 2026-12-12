@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { findTemplatesForVehicle } from "./find-templates";
+import { findTemplatesForVehicle, normalizeRegistryText } from "./find-templates";
 import type { ServiceTemplate } from "../types";
 
 const templates: ServiceTemplate[] = [
@@ -7,6 +7,8 @@ const templates: ServiceTemplate[] = [
     id: "t1",
     make: "Kia",
     model: "Picanto",
+    registryMakes: ["קיה"],
+    registryModels: ["PICANTO"],
     vehicleType: "CAR",
     yearFrom: 2017,
     yearTo: 2020,
@@ -27,6 +29,8 @@ const templates: ServiceTemplate[] = [
     id: "t2",
     make: "Kia",
     model: "Picanto",
+    registryMakes: ["קיה"],
+    registryModels: ["PICANTO"],
     vehicleType: "CAR",
     yearFrom: 2021,
     yearTo: 2024,
@@ -47,6 +51,8 @@ const templates: ServiceTemplate[] = [
     id: "t3",
     make: "Toyota",
     model: "Corolla",
+    registryMakes: ["טויוטה"],
+    registryModels: ["COROLLA", "COROLLA HYBRID"],
     vehicleType: "CAR",
     yearFrom: 2019,
     yearTo: 2026,
@@ -63,10 +69,62 @@ const templates: ServiceTemplate[] = [
     verified: false,
     source: "Toyota Manual",
   },
+  {
+    id: "t4",
+    make: "Hyundai",
+    model: "i20",
+    registryMakes: ["יונדאי"],
+    registryModels: ["I20"],
+    vehicleType: "CAR",
+    yearFrom: 2015,
+    yearTo: 2020,
+    fuelType: "PETROL",
+    serviceKey: "oil-change",
+    name: "i20 Oil change",
+    intervalKm: 15000,
+    intervalMonths: 12,
+    firstAtKm: null,
+    actions: ["Replace oil"],
+    parts: [],
+    costMin: 450,
+    costMax: 850,
+    verified: false,
+    source: "Hyundai Manual",
+  },
+  {
+    id: "t5",
+    make: "Hyundai",
+    model: "Elantra (CN7) Hybrid",
+    registryMakes: ["יונדאי"],
+    registryModels: ["ELANTRA HEV", "ELANTRA HYBRID"],
+    vehicleType: "CAR",
+    yearFrom: 2021,
+    yearTo: 2026,
+    fuelType: "HYBRID",
+    serviceKey: "oil-change",
+    name: "Elantra Hybrid Oil change",
+    intervalKm: 15000,
+    intervalMonths: 12,
+    firstAtKm: null,
+    actions: ["Replace oil"],
+    parts: [],
+    costMin: 500,
+    costMax: 950,
+    verified: false,
+    source: "Hyundai CN7 Manual",
+  },
 ];
 
+describe("normalizeRegistryText", () => {
+  it("trims, uppercases, and collapses spaces and dashes", () => {
+    expect(normalizeRegistryText("  elantra--hev  ")).toBe("ELANTRA HEV");
+    expect(normalizeRegistryText("יונדאי - טורקיה")).toBe("יונדאי טורקיה");
+    expect(normalizeRegistryText("  i20  ")).toBe("I20");
+  });
+});
+
 describe("findTemplatesForVehicle", () => {
-  it("matches make and model case-insensitively within the right year range", () => {
+  it("matches fallback exact make and model case-insensitively within the right year range", () => {
     const matched = findTemplatesForVehicle(
       { make: "  kia ", model: "PICANTO", year: 2022, fuelType: "PETROL" },
       templates,
@@ -75,33 +133,88 @@ describe("findTemplatesForVehicle", () => {
     expect(matched[0].id).toBe("t2");
   });
 
-  it("distinguishes between different year ranges of the same model", () => {
+  it("distinguishes between Picanto year splits (2017-2020 vs 2021-2024) using registry names", () => {
     const older = findTemplatesForVehicle(
-      { make: "Kia", model: "Picanto", year: 2018, fuelType: "PETROL" },
+      { make: "קיה סלובקיה", model: "PICANTO", year: 2018, fuelType: "PETROL" },
       templates,
     );
     expect(older).toHaveLength(1);
     expect(older[0].id).toBe("t1");
+
+    const newer = findTemplatesForVehicle(
+      { make: "קיה קוריאה", model: "picanto", year: 2023, fuelType: "PETROL" },
+      templates,
+    );
+    expect(newer).toHaveLength(1);
+    expect(newer[0].id).toBe("t2");
+  });
+
+  it("matches Oshri's Hyundai i20 (2019 PETROL) when year is in range, and rejects outside range", () => {
+    const inRange = findTemplatesForVehicle(
+      { make: "יונדאי טורקיה", model: "I20", year: 2019, fuelType: "PETROL" },
+      templates,
+    );
+    expect(inRange).toHaveLength(1);
+    expect(inRange[0].id).toBe("t4");
+
+    const outOfRange = findTemplatesForVehicle(
+      { make: "יונדאי טורקיה", model: "I20", year: 2022, fuelType: "PETROL" },
+      templates,
+    );
+    expect(outOfRange).toEqual([]);
+  });
+
+  it("returns no template for Oshri's SYM TL scooter when no file covers it", () => {
+    const symTl = findTemplatesForVehicle(
+      { make: "אס וי אמ טאיו", model: "TL", year: 2022, fuelType: "PETROL" },
+      templates,
+    );
+    expect(symTl).toEqual([]);
+  });
+
+  it("does not falsely match look-alike models like I20 N LINE or I10 against I20", () => {
+    expect(
+      findTemplatesForVehicle(
+        { make: "יונדאי טורקיה", model: "I20 N LINE", year: 2019, fuelType: "PETROL" },
+        templates,
+      ),
+    ).toEqual([]);
+
+    expect(
+      findTemplatesForVehicle(
+        { make: "יונדאי טורקיה", model: "I10", year: 2019, fuelType: "PETROL" },
+        templates,
+      ),
+    ).toEqual([]);
+  });
+
+  it("matches registry models with dashes/spaces (e.g. ELANTRA-HEV)", () => {
+    const elantra = findTemplatesForVehicle(
+      { make: "יונדאי קוריאה", model: "elantra-hev", year: 2023, fuelType: "HYBRID" },
+      templates,
+    );
+    expect(elantra).toHaveLength(1);
+    expect(elantra[0].id).toBe("t5");
   });
 
   it("returns an empty array when fuelType, year, or model does not match", () => {
     expect(
       findTemplatesForVehicle(
-        { make: "Toyota", model: "Corolla", year: 2021, fuelType: "PETROL" },
+        { make: "טויוטה יפן", model: "COROLLA", year: 2021, fuelType: "PETROL" },
         templates,
       ),
     ).toEqual([]);
 
     expect(
       findTemplatesForVehicle(
-        { make: "Kia", model: "Picanto", year: 2015, fuelType: "PETROL" },
+        { make: "קיה סלובקיה", model: "PICANTO", year: 2015, fuelType: "PETROL" },
         templates,
       ),
     ).toEqual([]);
 
     expect(
       findTemplatesForVehicle(
-        { make: "Mazda", model: "3", year: 2020, fuelType: "PETROL" },
+        { make: "מאזדה יפן", model: "3", year: 2020, fuelType: "PETROL" },
         templates,
       ),
     ).toEqual([]);

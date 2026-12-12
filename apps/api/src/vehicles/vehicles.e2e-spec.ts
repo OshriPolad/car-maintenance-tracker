@@ -135,6 +135,8 @@ function makeVehicle(id: string, userId: string, plate: string, createdAt: strin
     fuelType: "HYBRID",
     currentKm: 85000,
     kmUpdatedAt: date,
+    lastServiceKm: null,
+    lastServiceDate: null,
     createdAt: date,
     updatedAt: date,
   };

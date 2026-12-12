@@ -1,4 +1,9 @@
-import { ConflictException, Injectable, NotFoundException } from "@nestjs/common";
+import {
+  BadRequestException,
+  ConflictException,
+  Injectable,
+  NotFoundException,
+} from "@nestjs/common";
 import { Prisma } from "@prisma/client";
 import { PlateLookupService } from "../integrations/plate-lookup.service";
 import { PrismaService } from "../prisma/prisma.service";
@@ -53,6 +58,10 @@ export class VehiclesService {
   }
 
   async update(id: string, userId: string, dto: UpdateVehicleDto): Promise<VehicleResponseDto> {
+    if (dto.currentKm === undefined) {
+      throw new BadRequestException("At least one vehicle field must be provided");
+    }
+
     try {
       const vehicle = await this.prisma.vehicle.update({
         where: { id, userId },

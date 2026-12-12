@@ -1,4 +1,4 @@
-import { ConflictException, NotFoundException } from "@nestjs/common";
+import { BadRequestException, ConflictException, NotFoundException } from "@nestjs/common";
 import { Test } from "@nestjs/testing";
 import { Prisma, type Vehicle } from "@prisma/client";
 import type { VehicleLookupResult } from "@cmt/shared";
@@ -125,6 +125,11 @@ describe("VehiclesService", () => {
       where: { id: VEHICLE_ID, userId: USER_ID },
       data: { currentKm: 80000, kmUpdatedAt: expect.any(Date) },
     });
+  });
+
+  it("rejects an update with no supported fields", async () => {
+    await expect(service.update(VEHICLE_ID, USER_ID, {})).rejects.toThrow(BadRequestException);
+    expect(prismaMock.vehicle.update).not.toHaveBeenCalled();
   });
 
   it("returns 404 when an update targets a missing vehicle", async () => {

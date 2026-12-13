@@ -13,8 +13,22 @@
       "model": "I20",
       "year": 2019,
       "registryFuel": "בנזין",
+      "expectedFile": "hyundai-i20-1.0-tgdi.json"
+    },
+    {
+      "make": "יונדאי טורקיה",
+      "model": "I20",
+      "year": 2020,
+      "registryFuel": "בנזין",
+      "expectedFile": "hyundai-i20-1.0-tgdi.json"
+    },
+    {
+      "make": "יונדאי טורקיה",
+      "model": "I20",
+      "year": 2021,
+      "registryFuel": "בנזין",
       "expectedFile": null,
-      "why": "our i20 file covers 2015-2018"
+      "why": "2021 is mixed in the registry (engine codes G3LC and G3LE, two generations); our 1.0 T-GDi file stops at 2020"
     },
     {
       "make": "יונדאי הודו",

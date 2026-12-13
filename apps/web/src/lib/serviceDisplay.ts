@@ -1,0 +1,111 @@
+import type { DueStatus, ServicePart, ServiceRecordResponse } from "@cmt/shared";
+import { formatDate } from "./format";
+import type { ScheduledService } from "./services";
+
+export const STATUS_LABELS: Record<DueStatus, string> = {
+  overdue: "באיחור",
+  "due-soon": "בקרוב",
+  ok: "תקין",
+};
+
+const STATUS_ORDER: Record<DueStatus, number> = { overdue: 0, "due-soon": 1, ok: 2 };
+
+/** Overdue first, then due soon, then ok. Inside a group, the nearest km first. Does not change the input. */
+export function sortScheduled(services: ScheduledService[]): ScheduledService[] {
+  return [...services].sort((a, b) => {
+    const byStatus = STATUS_ORDER[a.status] - STATUS_ORDER[b.status];
+    if (byStatus !== 0) return byStatus;
+    return (a.dueAtKm ?? Infinity) - (b.dueAtKm ?? Infinity);
+  });
+}
+
+function km(value: number): string {
+  return `${value.toLocaleString("he-IL")} ק״מ`;
+}
+
+/** "בעוד 8,000 ק״מ" / "באיחור של 2,000 ק״מ" / null when the service has no km interval. */
+export function describeKmLeft(dueAtKm: number | null, currentKm: number): string | null {
+  if (dueAtKm === null) return null;
+  const left = dueAtKm - currentKm;
+  if (left > 0) return `בעוד ${km(left)}`;
+  if (left < 0) return `באיחור של ${km(-left)}`;
+  return "הגיע הזמן";
+}
+
+/** "עד 1.3.2027", or null when there is no date (or it is not a valid date). */
+export function describeDueDate(dueAtDate: string | null): string | null {
+  if (!dueAtDate) return null;
+  const date = formatDate(dueAtDate);
+  return date ? `עד ${date}` : null;
+}
+
+/** "₪250–400", "₪300" or null when the API has no price. Always left-to-right so it never flips. */
+export function formatPriceRange(min: number | null | undefined, max: number | null | undefined) {
+  const low = min ?? max;
+  const high = max ?? min;
+  if (low === null || low === undefined || high === null || high === undefined) return null;
+  const format = (value: number) => value.toLocaleString("he-IL");
+  return low === high ? `₪${format(low)}` : `₪${format(low)}–${format(high)}`;
+}
+
+export interface PriceLines {
+  independent: string | null;
+  authorized: string | null;
+  /** Used only when the template has no split between garage types. */
+  general: string | null;
+}
+
+export function priceLines(service: ScheduledService): PriceLines {
+  const cost = service.item.cost;
+  const independent = formatPriceRange(cost?.independentMin, cost?.independentMax);
+  const authorized = formatPriceRange(cost?.authorizedMin, cost?.authorizedMax);
+  const general =
+    independent || authorized ? null : formatPriceRange(service.costMin, service.costMax);
+  return { independent, authorized, general };
+}
+
+export interface Visit {
+  /** "2026-03-01|70000": the date and km that group the records of one garage visit. */
+  key: string;
+  date: string;
+  km: number;
+  records: ServiceRecordResponse[];
+  /** The visit's cost: the highest cost saved on its records (the form saves one cost per visit). */
+  cost: number | null;
+}
+
+/** Groups records with the same date and km into one visit. Newest first. */
+export function groupVisits(records: ServiceRecordResponse[]): Visit[] {
+  const byKey = new Map<string, Visit>();
+  for (const record of records) {
+    const key = `${record.date}|${record.km}`;
+    const visit = byKey.get(key) ?? {
+      key,
+      date: record.date,
+      km: record.km,
+      records: [],
+      cost: null,
+    };
+    visit.records.push(record);
+    if (record.cost !== null && (visit.cost === null || record.cost > visit.cost)) {
+      visit.cost = record.cost;
+    }
+    byKey.set(key, visit);
+  }
+  return [...byKey.values()].sort((a, b) => b.date.localeCompare(a.date) || b.km - a.km);
+}
+
+export function totalCost(visits: Visit[]): number {
+  return visits.reduce((sum, visit) => sum + (visit.cost ?? 0), 0);
+}
+
+/** "2026-03-01" -> "1.3.2026" (the date has no time, so no time zone shift). */
+export function formatDay(day: string): string {
+  return formatDate(`${day}T00:00:00.000Z`) ?? day;
+}
+
+/** "שמן מנוע (4 ליטר)", "מסנן שמן (1)", or just the name when the quantity is unknown. */
+export function formatPart(part: ServicePart): string {
+  if (part.quantity === null) return part.name;
+  return `${part.name} (${part.quantity}${part.unit ? ` ${part.unit}` : ""})`;
+}

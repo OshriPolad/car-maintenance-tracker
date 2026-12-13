@@ -6,6 +6,7 @@ import AddVehiclePage from "./pages/AddVehiclePage";
 import HomePage from "./pages/HomePage";
 import LoginPage from "./pages/LoginPage";
 import RegisterPage from "./pages/RegisterPage";
+import VehiclePage from "./pages/VehiclePage";
 import VehiclesPage from "./pages/VehiclesPage";
 
 export default function App() {
@@ -24,6 +25,7 @@ export default function App() {
         <Route element={<ProtectedRoute />}>
           <Route path="/vehicles" element={<VehiclesPage />} />
           <Route path="/vehicles/new" element={<AddVehiclePage />} />
+          <Route path="/vehicles/:id" element={<VehiclePage />} />
         </Route>
       </Route>
     </Routes>

@@ -41,3 +41,12 @@ export function apiGet<T>(path: string, options: ApiOptions = {}): Promise<T> {
 export function apiPost<T>(path: string, body: unknown, options: ApiOptions = {}): Promise<T> {
   return request<T>("POST", path, body, options.auth ?? true);
 }
+
+export function apiPatch<T>(path: string, body: unknown, options: ApiOptions = {}): Promise<T> {
+  return request<T>("PATCH", path, body, options.auth ?? true);
+}
+
+/** For DELETE endpoints, which answer 204 with no body: the result is `undefined`. */
+export function apiDelete(path: string, options: ApiOptions = {}): Promise<void> {
+  return request<void>("DELETE", path, undefined, options.auth ?? true);
+}

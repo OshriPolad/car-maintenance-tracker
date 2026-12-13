@@ -72,7 +72,7 @@
 
 ## Collected data (December 2026)
 
-The folder now holds 26 files for the 25 most common vehicles in Israel (19 cars, 6 scooters). `INDEX.md` lists every file with its state. The files use a richer format than `_template.json`:
+The folder now holds 27 files: 26 for the 25 most common vehicles in Israel (19 cars, 6 scooters), plus the i20 1.0 T-GDi (2019-2020), added on 2026-12-13. `INDEX.md` lists every file with its state. The files use a richer format than `_template.json`:
 
 | Field | Meaning |
 |---|---|

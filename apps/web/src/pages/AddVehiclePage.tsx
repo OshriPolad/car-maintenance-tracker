@@ -3,15 +3,25 @@ import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { Link, useNavigate } from "react-router";
 import Button from "../components/Button";
 import Card from "../components/Card";
+import Checkbox from "../components/Checkbox";
 import Input from "../components/Input";
 import SlowHint from "../components/SlowHint";
 import { ApiError } from "../lib/api";
 import { toUserMessage } from "../lib/errors";
 import { formatDate, formatPlate, formatYear } from "../lib/format";
 import { FUEL_TYPE_LABELS, VEHICLE_TYPE_LABELS } from "../lib/labels";
-import { normalizePlate, parseKm, validateKm, validatePlate } from "../lib/validation";
+import {
+  normalizePlate,
+  parseKm,
+  todayIso,
+  validateKm,
+  validateLastServiceKm,
+  validatePlate,
+  validateServiceDate,
+} from "../lib/validation";
 import {
   CREATE_ERROR_MESSAGES,
+  VEHICLE_LIMIT_MESSAGE,
   LOOKUP_ERROR_MESSAGES,
   createVehicle,
   lookupPlate,
@@ -137,7 +147,10 @@ function MileageStep({ found, onBack }: { found: PlateLookup; onBack: () => void
   const queryClient = useQueryClient();
   const navigate = useNavigate();
   const [km, setKm] = useState("");
-  const [error, setError] = useState<string>();
+  const [lastUnknown, setLastUnknown] = useState(false);
+  const [lastKm, setLastKm] = useState("");
+  const [lastDate, setLastDate] = useState("");
+  const [errors, setErrors] = useState<{ km?: string; lastKm?: string; lastDate?: string }>({});
 
   const create = useMutation({
     mutationFn: createVehicle,
@@ -148,16 +161,38 @@ function MileageStep({ found, onBack }: { found: PlateLookup; onBack: () => void
     },
   });
 
-  function handleSubmit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    const problem = validateKm(km);
-    setError(problem);
-    const currentKm = parseKm(km);
-    if (problem || currentKm === null) return;
-    create.mutate({ plate: found.plate, currentKm });
+  function edit(change: () => void) {
+    change();
+    setErrors({});
+    create.reset();
   }
 
-  const alreadyAdded = create.error instanceof ApiError && create.error.status === 409;
+  function handleSubmit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    const currentKm = parseKm(km);
+    const nextErrors = {
+      km: validateKm(km),
+      // "I don't know" hides the two fields, so they are not checked.
+      lastKm: lastUnknown ? undefined : validateLastServiceKm(lastKm, currentKm),
+      lastDate: lastUnknown ? undefined : validateServiceDate(lastDate),
+    };
+    setErrors(nextErrors);
+    if (nextErrors.km || nextErrors.lastKm || nextErrors.lastDate || currentKm === null) return;
+
+    create.mutate({
+      plate: found.plate,
+      currentKm,
+      // null (not missing) = "the user does not know / did not say".
+      lastServiceKm: lastUnknown ? null : parseKm(lastKm),
+      lastServiceDate: lastUnknown || !lastDate ? null : lastDate,
+    });
+  }
+
+  // The API answers 409 in two cases: this plate is already in the account, or the account
+  // reached the limit of 20 vehicles. The limit message is the one that says "at most".
+  const conflict = create.error instanceof ApiError && create.error.status === 409;
+  const limitReached = conflict && /at most/i.test((create.error as ApiError).serverMessage ?? "");
+  const alreadyAdded = conflict && !limitReached;
 
   return (
     <Card className="space-y-4">
@@ -170,18 +205,54 @@ function MileageStep({ found, onBack }: { found: PlateLookup; onBack: () => void
           autoComplete="off"
           placeholder="85000"
           value={km}
-          onChange={(event) => {
-            setKm(event.target.value);
-            setError(undefined);
-            create.reset();
-          }}
-          error={error}
+          onChange={(event) => edit(() => setKm(event.target.value))}
+          error={errors.km}
         />
+
+        <fieldset className="space-y-3 rounded-lg border border-slate-200 p-3">
+          <legend className="px-1 text-sm font-medium text-slate-700">הטיפול האחרון</legend>
+          <Checkbox
+            label="אני לא יודע/ת"
+            checked={lastUnknown}
+            onChange={(event) => edit(() => setLastUnknown(event.target.checked))}
+          />
+          {lastUnknown ? (
+            <p className="text-sm text-slate-600">נניח שהרכב טופל לפי הספר עד היום.</p>
+          ) : (
+            <>
+              <Input
+                label="קילומטראז׳ בטיפול האחרון"
+                dir="ltr"
+                inputMode="numeric"
+                autoComplete="off"
+                placeholder="70000"
+                value={lastKm}
+                onChange={(event) => edit(() => setLastKm(event.target.value))}
+                error={errors.lastKm}
+                hint="לא חובה"
+              />
+              <Input
+                label="תאריך הטיפול האחרון"
+                type="date"
+                dir="ltr"
+                max={todayIso()}
+                value={lastDate}
+                onChange={(event) => edit(() => setLastDate(event.target.value))}
+                error={errors.lastDate}
+                hint="לא חובה"
+              />
+            </>
+          )}
+        </fieldset>
 
         {create.isError && (
           <div role="alert" className="space-y-1 rounded-lg bg-red-50 p-3 text-sm text-red-700">
-            <p>{toUserMessage(create.error, CREATE_ERROR_MESSAGES)}</p>
-            {alreadyAdded && (
+            <p>
+              {limitReached
+                ? VEHICLE_LIMIT_MESSAGE
+                : toUserMessage(create.error, CREATE_ERROR_MESSAGES)}
+            </p>
+            {(alreadyAdded || limitReached) && (
               <Link to="/vehicles" className="font-medium underline">
                 לרכבים שלי
               </Link>

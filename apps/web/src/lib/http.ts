@@ -7,11 +7,17 @@ export type HttpMethod = "GET" | "POST" | "PATCH" | "DELETE";
 /** The API answered with a non-2xx status. */
 export class ApiError extends Error {
   readonly status: number;
+  /**
+   * The API's own `message` text, when it sent one. For telling two errors with the same status
+   * apart in code. It is English and written for developers: never show it to the user.
+   */
+  readonly serverMessage: string | null;
 
-  constructor(message: string, status: number) {
+  constructor(message: string, status: number, serverMessage: string | null = null) {
     super(message);
     this.name = "ApiError";
     this.status = status;
+    this.serverMessage = serverMessage;
   }
 }
 
@@ -49,10 +55,28 @@ export async function sendRequest<T>(
   }
 
   if (!res.ok) {
-    throw new ApiError(`${method} ${path} failed: ${res.status}`, res.status);
+    throw new ApiError(
+      `${method} ${path} failed: ${res.status}`,
+      res.status,
+      await readServerMessage(res),
+    );
   }
 
   // 204 No Content (logout, delete) has no body, so there is nothing to parse.
   const text = res.status === 204 ? "" : await res.text();
   return (text ? JSON.parse(text) : undefined) as T;
+}
+
+/** Reads `{ "message": "..." }` from an error answer. Any other shape gives null. */
+async function readServerMessage(res: Response): Promise<string | null> {
+  try {
+    const body: unknown = await res.json();
+    if (typeof body === "object" && body !== null && "message" in body) {
+      const { message } = body as { message: unknown };
+      return typeof message === "string" ? message : null;
+    }
+  } catch {
+    // Not JSON, or no body: there is no message to read.
+  }
+  return null;
 }

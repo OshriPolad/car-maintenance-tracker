@@ -114,7 +114,7 @@ describe("api", () => {
 
     await expect(
       apiPost("/auth/login", { email: "a@b.co", password: "12345678" }, { auth: false }),
-    ).rejects.toMatchObject({ status: 401 });
+    ).rejects.toMatchObject({ status: 401, serverMessage: "Invalid email or password" });
 
     expect(fetchMock).toHaveBeenCalledTimes(1);
   });

@@ -1,0 +1,480 @@
+{
+  "make": "Hyundai",
+  "model": "i20 1.0 T-GDi",
+  "registry": {
+    "makes": [
+      "יונדאי"
+    ],
+    "models": [
+      "I20"
+    ]
+  },
+  "vehicleType": "CAR",
+  "yearFrom": 2019,
+  "yearTo": 2020,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 998,
+    "engineCode": "G3LC",
+    "transmission": "7-speed dual-clutch automatic (7DCT)",
+    "note": "2nd generation (GB) facelift sold in Israel from late 2018 (launch article dated 26 Nov 2018, s10) with a 1.0 T-GDi turbo petrol, 3 cylinders, 100 hp, 998 cc and a 7-speed dual-clutch gearbox (s6, s7, s8, s10; cc from s8/s9). Engine code G3LC comes from the Ministry of Transport registry: every I20 of model years 2019 and 2020 carries it (s13). Model year 2021 is mixed (G3LC and G3LE), so this file stops at 2020. Israeli 2019 sales were all 1.0-litre versions (Prime 3,202, Prestige 1,327, Supreme 653, Supreme Plus 284 of 5,466, s9). Not covered: 3rd generation BC3 (2021+, registry code G3LE) and the earlier 1.4 MPI + 4AT car (separate file hyundai-i20.json). A manualslib page for the Indian Elite i20 (BI3) also showed up and was NOT used. Timing drive: chain (s2 lists a timing chain with no known interval for the 1.0 T-GDI; s16), so no timing replacement item is listed."
+  },
+  "israelInterval": {
+    "firstAtKm": null,
+    "km": 15000,
+    "months": 12,
+    "source": "s2",
+    "confidence": "low",
+    "note": "No importer (Colmobil) document for this engine was found, and the step pattern for Israel is OPEN. Engine oil for the 1.0 T-GDi: every 15,000 km or 12 months (German service site s2/s3, manual-gearbox rows; the European owner's manual s1 has a separate '1.0L T-GDI' oil row followed by 'every 15,000 km or 12 months'; a Greek survey s14). Service visits: the manual's schedule columns (s1) run 15, 35, 55, 75, 95 ... thousand km, s14 says first service at 15,000 km then every 20,000 km, and a generic Israeli i20 garage page says the same (s15, no engine named); another generic Israeli page says every 15,000 km or a year (s11), and Hyundai Turkey prices this engine in plain 15,000 km steps (s4, s5). So either 15,000 km steps, or 15,000 then every 20,000 km with the turbo's oil changed every 15,000 km. Recorded as the more cautious 15,000 km / 12 months. No 10,000 km or Middle East schedule was found for this engine. The importer's schedule must be checked."
+  },
+  "collectedBy": "Oshri (research agent with Claude, independently re-checked)",
+  "collectedAt": "2026-12-13",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "official manual",
+      "title": "Hyundai i20 Owner's Manual (English, 632 pages, 'for Europe' tables) - Normal maintenance schedule, gasoline engine (for Europe), page 481 on ManualsLib. Has separate rows for the 1.0 T-GDI engine (oil and filter; spark plugs). Table text came out scrambled: column alignment lost, so no row is recorded from it. The page does not state the generation; GB is inferred from the 1.0L T-GDI rows and the European content.",
+      "url": "https://www.manualslib.com/manual/2005155/Hyundai-I20.html?page=481",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s2",
+      "type": "market average",
+      "title": "repareo.de - Hyundai i20 inspection (GB, IB from 11/2014), 1.0 T-GDI 74 kW rows: 15,000 km / 12 months; lists a manual gearbox only for this engine",
+      "url": "https://www.repareo.de/inspektion-hyundai-i20/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s3",
+      "type": "market average",
+      "title": "repareo.de - Hyundai i20 oil change (GB, IB 1.0 T-GDI: 3.9 L fill, API SL, 12 months / 15,000 km manual gearbox)",
+      "url": "https://www.repareo.de/oelwechsel-hyundai-i20/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s4",
+      "type": "official distributor price list (Turkey)",
+      "title": "Hyundai Turkey official periodic maintenance price list, 29.07.2020 (i20 GB facelift 2018~, 1.0 T-GDI: steps every 15,000 km, TL incl. VAT; 75,000 km step priced much higher). Turkey, not Israel; prices only, no contents.",
+      "url": "https://www.hyundai.com/content/dam/hyundai/tr/tr/images/connect-to-service/maintenance/29072020-periyodik-bakim-fiyat-listesi.pdf",
+      "access": "opened",
+      "date": "2020-07-29"
+    },
+    {
+      "id": "s5",
+      "type": "official distributor price list (Turkey)",
+      "title": "Hyundai Turkey periodic maintenance table, August 2024 (i20 GB 1.0 T-GDI, same 15,000 km steps; TL incl. VAT). Turkey, not Israel; prices only.",
+      "url": "https://www.hyundai.com/content/dam/hyundai/tr/tr/images/connect-to-service/maintenance/Periyodik-Bakim-Tablosu-Agustos-2024.pdf",
+      "access": "opened",
+      "date": "2024-08"
+    },
+    {
+      "id": "s6",
+      "type": "press",
+      "title": "icar.co.il - road test of the facelifted Hyundai i20 1.0 turbo (3 cylinders, 100 hp, 7-speed dual-clutch); published 3 Dec 2018, updated 29 Jan 2019; price 97,900 NIS",
+      "url": "https://www.icar.co.il/מבחני_רכב/יונדאי_i20_(מנוע_1.0_טורבו)_-_מבחן_רכב/",
+      "access": "opened",
+      "date": "2019-01-29"
+    },
+    {
+      "id": "s7",
+      "type": "press",
+      "title": "auto.co.il - road test of the facelifted i20: 1.0 turbo, 3 cylinders, 100 hp, 7-speed dual-clutch automatic",
+      "url": "https://www.auto.co.il/articles/test-drives/road-tests/131362/",
+      "access": "opened",
+      "date": "2018-12-11"
+    },
+    {
+      "id": "s8",
+      "type": "press",
+      "title": "auto.co.il - Hyundai i20 2020 used-car spec page (Prestige, 998 cc turbo, 3 cylinders, 100 hp, 7-speed robotic dual-clutch)",
+      "url": "https://www.auto.co.il/cars/hyundai/i20/2020/529169/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s9",
+      "type": "press",
+      "title": "carzone.co.il - Hyundai i20 2019 (Israeli sales by trim, all 1.0 turbo 998 cc 100 hp)",
+      "url": "https://www.carzone.co.il/Hyundai/i20/2019",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s10",
+      "type": "press",
+      "title": "cartube.co.il - 2019 Hyundai i20 facelift in Israel (1.0 T-GDI 100 hp, 7-speed DCT, replaces the 1.4)",
+      "url": "https://www.cartube.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA-%D7%A8%D7%9B%D7%91/2019-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i20-%D7%94%D7%97%D7%93%D7%A9%D7%94-%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%9E%D7%97%D7%99%D7%A8-97900-%D7%A9%D7%A7%D7%9C",
+      "access": "opened",
+      "date": "2018-11-26"
+    },
+    {
+      "id": "s11",
+      "type": "Israeli garage",
+      "title": "mkmotors.co.il - annual service for Hyundai i20 (449 NIS; generic i20 page, no engine or year named; says service is usually every 15,000 km or one year, whichever comes first)",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99i20",
+      "access": "opened",
+      "date": "2026"
+    },
+    {
+      "id": "s12",
+      "type": "Israeli garage",
+      "title": "ad-raanana.co.il - Hyundai i20 periodic service (650 NIS incl. labour and VAT; generic i20 page, petrol cars; brake fluid and cabin filter every 2 years or 30,000 km, billed separately)",
+      "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i20/",
+      "access": "opened",
+      "date": "2026"
+    },
+    {
+      "id": "s13",
+      "type": "government registry",
+      "title": "Ministry of Transport vehicle registry (data.gov.il, private and commercial vehicles): distinct engine codes for commercial name I20 by model year - 2019: G3LC only (5,152 vehicles); 2020: G3LC only (6,339); 2021: G3LC (5,216) and G3LE (643); 2022-2024: G3LE only. Maker 'יונדאי טורקיה', fuel 'בנזין'.",
+      "url": "https://data.gov.il/dataset/private-and-commercial-vehicles/resource/053cea08-09bc-40ec-8f7a-156f0677aff3",
+      "access": "queried 2026-12-13",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "s14",
+      "type": "foreign press",
+      "title": "autotriti.gr (Greece), 16 Jul 2019 - 5-year service cost survey: for the i20 1.0 T-GDi 100 hp, first service at 15,000 km, then every 20,000 km; engine oil every 15,000 km or one year. The article does not name its data source.",
+      "url": "https://www.autotriti.gr/data/news/preview_news/MEGALH-EREYNA-To-kostos-Service-5etias-twn-best-seller-mikrwn_189857_41125.asp",
+      "access": "opened",
+      "date": "2019-07-16"
+    },
+    {
+      "id": "s15",
+      "type": "Israeli garage",
+      "title": "eyalm.co.il - service for Hyundai i20 (generic i20 page, no engine named, published 16 Nov 2020): first service at one year or 15,000 km, then every 20,000 km; routine service about 600-800 NIS, 35,000 km service about 1,200-1,600 NIS at authorized garages.",
+      "url": "https://eyalm.co.il/%D7%9E%D7%92%D7%96%D7%99%D7%9F-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%9E%D7%95%D7%A1%D7%9A/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9C%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i20/",
+      "access": "opened",
+      "date": "2020-11-16"
+    },
+    {
+      "id": "s16",
+      "type": "parts catalogue",
+      "title": "autodoc.co.uk - timing chain for Hyundai i20 (GB) 1.0 T-GDI: the engine (G3LC) uses a timing chain.",
+      "url": "https://www.autodoc.co.uk/car-parts/timing-chain-10511/hyundai/i20/i20-gb/118530-1-0-t-gdi",
+      "access": "opened",
+      "date": ""
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 3.6,
+          "unit": "ליטר",
+          "spec": "Change quantity 3.6 L and total fill 3.9 L for the 1.0 T-GDi GB/IB per a German site (s3, API SL, manual-gearbox listing; not confirmed for the 7DCT car). The viscosity grade for this engine was not found in a readable source (s1 page 598 lists 0W-30 C2/C3 and A5/B5 for petrol engines in Europe, per-engine assignment unreadable).",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "No Israeli listing naming this model found.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s2",
+        "s3",
+        "s1",
+        "s14",
+        "s11"
+      ],
+      "notes": "15,000 km / 12 months for this engine: s2/s3 (German site, manual-gearbox rows), the 1.0L T-GDI oil row of the European manual (s1, scrambled text) and a Greek survey (s14). Turkey (s4/s5) prices 15,000 km steps. No importer confirmation for Israel.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: no part prices."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן (מסנן אבקנים)",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "No Israeli listing naming this model found.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s2"
+      ],
+      "notes": "Weak: s2 only says the cabin filter is replaced as part of each inspection (15,000 km / 12 months) for the 1.0 T-GDi; it gives the filter no interval of its own. A generic Israeli i20 garage page replaces it every 2 years or 30,000 km (s12). Recorded as the more cautious value.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed: no part price."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן אוויר מנוע"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "No Israeli listing naming this model found.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "notes": "No replacement interval found. s2 says the air filter is only cleaned at the standard service for this engine (not replaced). s1 has an 'air cleaner filter' row but the table is scrambled.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "Grade for this car not found in an opened source.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s12",
+        "s2"
+      ],
+      "notes": "No interval found. s2 does not list brake fluid in the service scope for this engine (absence, not a statement that it is never changed). An Israeli garage page for the i20 (generic, no engine named) replaces brake fluid every 2 years or 30,000 km (s12); not a manufacturer figure for this engine, so the interval stays empty. Fluid type per s1 page 598: DOT-3 or DOT-4.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": null,
+          "unit": "יחידה",
+          "spec": "Engine has 3 cylinders (s6, s7, s8); number of plugs and plug type not printed in an opened source.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "notes": "UNCONFIRMED - conflict. s1 (European manual) has a separate spark-plug row for the 1.0 T-GDI and its scrambled text contains both 'replace every 75,000 km' and 'replace every 160,000 km', but which belongs to which row is not readable, so nothing is recorded. s2 says 160,000 km for this engine (manual-gearbox listing). Hyundai Turkey prices the 75,000 km step far higher than its neighbours (s4, s5), which fits a bigger job at 75,000 km but does not state its contents. Needs the manual page image or the importer table. The evidence leans to 75,000 km for the 1.0 T-GDi: in s1's text '160,000 km' comes before '75,000 km', in the order of the rows 'Spark plugs' and 'Spark plugs (for 1.0L T-GDI engine)', and in the Turkish price lists only the 1.0 T-GDi rows have an expensive 75,000 km step (s4, s5). This is inference from text order, so the interval stays empty until the page image or the booklet is seen.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור",
+      "intervalKm": 40000,
+      "intervalMonths": 24,
+      "firstAtKm": 210000,
+      "actions": [
+        "החלפת נוזל קירור מנוע"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "Capacity for this engine not found in an opened source.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s2"
+      ],
+      "notes": "One source only (s2, German site, 1.0 T-GDi 74 kW example): first at 210,000 km or 10 years, then every 40,000 km or 24 months. The 10-year limit cannot be stored in firstAtKm. No official table was readable.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed."
+    },
+    {
+      "id": "dct-fluid",
+      "name": "שמן תיבת הילוכים דו-מצמדית (7DCT)",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקה או החלפת שמן תיבה"
+      ],
+      "parts": [
+        {
+          "name": "שמן תיבה דו-מצמדית",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "Fluid type and capacity not found. A Hyundai manual page for the Indian i20 (BI3) was not used.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s2",
+        "s4"
+      ],
+      "notes": "No inspect/replace interval or 'no service' statement found. s2 lists only a manual gearbox for this engine (oil check every 60,000 km / 4 years), so not applicable to the DCT. s4/s5 only say automatic-transmission cars can cost more because gearbox oil and filter are changed; it does not name the DCT. s1 table of contents has a Dual Clutch Transmission section, but its content was not read.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed."
+    },
+    {
+      "id": "drive-belt",
+      "name": "בדיקת רצועת הנעה",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת רצועת אביזרים"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "notes": "s1 has a drive-belt row with an inspect interval of 'every 30,000 km (20,000 miles) or 24 months' appearing in its text, but the row it belongs to is not readable, so it is not recorded. s2 lists no belt item for the 1.0 T-GDI. The full phrase in s1 is 'At first, inspect at 90,000 km (60,000 miles) or 72 months, after that every 30,000 km (20,000 miles) or 24 months'; it probably belongs to the 'Drive belts' row, but the row is not readable, so the interval stays empty.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול תקופתי ליונדאי i20 (שמן מנוע לפי הוראות יצרן + מסנן שמן מקורי + בדיקות; מסנן אוויר, מסנן מזגן ונוזל בלמים בתוספת מחיר) - כולל עבודה ומע\"מ. דף כללי ל-i20, לא מציין מנוע. באותו דף: טיפול מוקטן לדגמי 2021 ומעלה - 600 ש\"ח כולל מע\"מ (דור אחר)",
+      "price": 650,
+      "priceMax": null,
+      "provider": "ad-raanana.co.il (מוסך עצמאי, רעננה)",
+      "date": "2026",
+      "sourceId": "s12"
+    },
+    {
+      "service": "טיפול שנתי ליונדאי i20 (שמן מנוע לפי תקן היצרן, מסנן שמן מקורי, מסנן אוויר). דף כללי ל-i20, לא מציין מנוע; לא מצוין אם כולל מע\"מ ועבודה. שירותי סיכה בלבד",
+      "price": 449,
+      "priceMax": null,
+      "provider": "mkmotors.co.il (מוסך עצמאי)",
+      "date": "2026",
+      "sourceId": "s11"
+    },
+    {
+      "service": "טיפול שגרתי ליונדאי i20 (15,000 ק\"מ או שנה) - מחיר ממוצע. דף כללי ל-i20 משנת 2020, לא מציין מנוע",
+      "price": 600,
+      "priceMax": 800,
+      "provider": "eyalm.co.il (מוסך עצמאי; מצטט מחירים ממוצעים)",
+      "date": "2020-11",
+      "sourceId": "s15"
+    },
+    {
+      "service": "טיפול 35,000 ק\"מ ליונדאי i20 - מחיר ממוצע במוסכים מורשים. דף כללי ל-i20 משנת 2020, לא מציין מנוע",
+      "price": 1200,
+      "priceMax": 1600,
+      "provider": "eyalm.co.il (מצטט מחיר ממוצע במוסכים מורשים)",
+      "date": "2020-11",
+      "sourceId": "s15"
+    }
+  ],
+  "missing": [
+    "Importer (Colmobil) schedule for this engine: is it 15,000 km steps, or 15,000 then every 20,000 km?",
+    "Readable row-by-row manual schedule table (s1 pages 481-487 and 597 come out scrambled or could not be opened; needs the page image or the service booklet)",
+    "Spark plug interval (75,000 vs 160,000 km conflict) and plug type",
+    "Brake fluid interval",
+    "Air filter replacement interval",
+    "DCT fluid: type, capacity, inspect/replace interval",
+    "Drive belt inspection interval for this engine",
+    "Engine oil viscosity grade for this engine and the capacity for the DCT car",
+    "All Israeli part prices naming this model (oil filter, oil, plugs, cabin filter, air filter, brake fluid, coolant, DCT oil)",
+    "Real Israeli service prices (importer, authorized, garages) for the 2019-2020 turbo car",
+    "Labour hours from a source"
+  ],
+  "status": "DRAFT - weak: car, engine and gearbox confirmed; engine oil every 15,000 km / 12 months has three foreign sources; the Israeli step pattern (15,000 steps, or 15,000 then every 20,000 km) is open with no importer document; five items have no interval and no part has a price",
+  "sourcesCount": 16,
+  "checkedAgainstSources": "2026-12-13"
+}

@@ -34,6 +34,19 @@ function renderPage() {
   );
 }
 
+/** Searches the plate, confirms the vehicle and waits for the mileage form. */
+async function goToMileageStep() {
+  mocks.lookupPlate.mockResolvedValue(FOUND);
+  renderPage();
+  search("22012602");
+  await screen.findByText("זה הרכב שלך?");
+  fireEvent.click(screen.getByRole("button", { name: "כן, זה הרכב שלי" }));
+}
+
+function save() {
+  fireEvent.click(screen.getByRole("button", { name: "הוספת הרכב" }));
+}
+
 function search(plate: string) {
   fireEvent.change(screen.getByLabelText("מספר רישוי"), { target: { value: plate } });
   fireEvent.click(screen.getByRole("button", { name: "חיפוש רכב" }));
@@ -108,11 +121,88 @@ describe("AddVehiclePage", () => {
     await screen.findByText("זה הרכב שלך?");
     fireEvent.click(screen.getByRole("button", { name: "כן, זה הרכב שלי" }));
 
-    fireEvent.change(screen.getByLabelText(/קילומטראז/), { target: { value: "85,000" } });
+    fireEvent.change(screen.getByLabelText("קילומטראז׳ נוכחי"), { target: { value: "85,000" } });
     fireEvent.click(screen.getByRole("button", { name: "הוספת הרכב" }));
 
     expect(await screen.findByText("רשימת הרכבים")).toBeTruthy();
-    expect(mocks.createVehicle.mock.calls[0]?.[0]).toEqual({ plate: "22012602", currentKm: 85000 });
+    expect(mocks.createVehicle.mock.calls[0]?.[0]).toEqual({
+      plate: "22012602",
+      currentKm: 85000,
+      lastServiceKm: null,
+      lastServiceDate: null,
+    });
+  });
+
+  it("sends the km and date of the last service when they are filled", async () => {
+    mocks.createVehicle.mockResolvedValue({ id: "v1" });
+    await goToMileageStep();
+
+    fireEvent.change(screen.getByLabelText("קילומטראז׳ נוכחי"), { target: { value: "85000" } });
+    fireEvent.change(screen.getByLabelText("קילומטראז׳ בטיפול האחרון"), {
+      target: { value: "70,000" },
+    });
+    fireEvent.change(screen.getByLabelText("תאריך הטיפול האחרון"), {
+      target: { value: "2026-03-01" },
+    });
+    save();
+
+    expect(await screen.findByText("רשימת הרכבים")).toBeTruthy();
+    expect(mocks.createVehicle.mock.calls[0]?.[0]).toEqual({
+      plate: "22012602",
+      currentKm: 85000,
+      lastServiceKm: 70000,
+      lastServiceDate: "2026-03-01",
+    });
+  });
+
+  it("hides the last-service fields and sends null when the user does not know", async () => {
+    mocks.createVehicle.mockResolvedValue({ id: "v1" });
+    await goToMileageStep();
+
+    fireEvent.change(screen.getByLabelText("קילומטראז׳ בטיפול האחרון"), {
+      target: { value: "70000" },
+    });
+    fireEvent.click(screen.getByLabelText("אני לא יודע/ת"));
+
+    expect(screen.queryByLabelText("קילומטראז׳ בטיפול האחרון")).toBeNull();
+    expect(screen.queryByLabelText("תאריך הטיפול האחרון")).toBeNull();
+
+    fireEvent.change(screen.getByLabelText("קילומטראז׳ נוכחי"), { target: { value: "85000" } });
+    save();
+
+    expect(await screen.findByText("רשימת הרכבים")).toBeTruthy();
+    expect(mocks.createVehicle.mock.calls[0]?.[0]).toEqual({
+      plate: "22012602",
+      currentKm: 85000,
+      lastServiceKm: null,
+      lastServiceDate: null,
+    });
+  });
+
+  it("does not save when the last service km is higher than the current km", async () => {
+    await goToMileageStep();
+
+    fireEvent.change(screen.getByLabelText("קילומטראז׳ נוכחי"), { target: { value: "85000" } });
+    fireEvent.change(screen.getByLabelText("קילומטראז׳ בטיפול האחרון"), {
+      target: { value: "90000" },
+    });
+    save();
+
+    expect(screen.getByText(/לא יכול להיות גבוה מהקילומטראז׳ הנוכחי/)).toBeTruthy();
+    expect(mocks.createVehicle).not.toHaveBeenCalled();
+  });
+
+  it("does not save when the last service date is in the future", async () => {
+    await goToMileageStep();
+
+    fireEvent.change(screen.getByLabelText("קילומטראז׳ נוכחי"), { target: { value: "85000" } });
+    fireEvent.change(screen.getByLabelText("תאריך הטיפול האחרון"), {
+      target: { value: "2999-01-01" },
+    });
+    save();
+
+    expect(screen.getByText("התאריך לא יכול להיות בעתיד")).toBeTruthy();
+    expect(mocks.createVehicle).not.toHaveBeenCalled();
   });
 
   it("does not save an invalid mileage", async () => {
@@ -122,7 +212,7 @@ describe("AddVehiclePage", () => {
     await screen.findByText("זה הרכב שלך?");
     fireEvent.click(screen.getByRole("button", { name: "כן, זה הרכב שלי" }));
 
-    fireEvent.change(screen.getByLabelText(/קילומטראז/), { target: { value: "abc" } });
+    fireEvent.change(screen.getByLabelText("קילומטראז׳ נוכחי"), { target: { value: "abc" } });
     fireEvent.click(screen.getByRole("button", { name: "הוספת הרכב" }));
 
     expect(screen.getByText(/מספר שלם/)).toBeTruthy();
@@ -137,10 +227,29 @@ describe("AddVehiclePage", () => {
     await screen.findByText("זה הרכב שלך?");
     fireEvent.click(screen.getByRole("button", { name: "כן, זה הרכב שלי" }));
 
-    fireEvent.change(screen.getByLabelText(/קילומטראז/), { target: { value: "85000" } });
+    fireEvent.change(screen.getByLabelText("קילומטראז׳ נוכחי"), { target: { value: "85000" } });
     fireEvent.click(screen.getByRole("button", { name: "הוספת הרכב" }));
 
     expect(await screen.findByText("הרכב כבר קיים אצלך")).toBeTruthy();
+    await waitFor(() => expect(screen.getByRole("link", { name: "לרכבים שלי" })).toBeTruthy());
+  });
+
+  it("says when the account reached the 20-vehicle limit (409)", async () => {
+    mocks.lookupPlate.mockResolvedValue(FOUND);
+    mocks.createVehicle.mockRejectedValue(
+      new ApiError("409", 409, "A user can have at most 20 vehicles. Delete one to add another."),
+    );
+    renderPage();
+    search("22012602");
+    await screen.findByText("זה הרכב שלך?");
+    fireEvent.click(screen.getByRole("button", { name: "כן, זה הרכב שלי" }));
+
+    fireEvent.change(screen.getByLabelText("קילומטראז׳ נוכחי"), { target: { value: "85000" } });
+    fireEvent.click(screen.getByRole("button", { name: "הוספת הרכב" }));
+
+    expect(
+      await screen.findByText("אפשר לשמור עד 20 רכבים בחשבון. מחקו רכב כדי להוסיף חדש"),
+    ).toBeTruthy();
     await waitFor(() => expect(screen.getByRole("link", { name: "לרכבים שלי" })).toBeTruthy());
   });
 });

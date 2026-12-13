@@ -126,3 +126,23 @@ how many parts got a price, what is missing, and anything you are unsure about.
 - Do not use figures from a sister model as if they were this model's; if you must, put them in `notes`
   and leave the interval empty.
 - A price printed next to a warranty-extension sentence is not a service price; read the sentence.
+
+## Lessons from batch 4 (mandatory)
+
+- **Check which engine each model year really has before you start.** The registry (`degem_manoa`) shows it
+  per year: every i20 of 2019-2020 is G3LC (1.0 T-GDi), 2021 is mixed, 2022+ is G3LE. End the file's year
+  range where the registry stops being uniform.
+- **Do not write "no source shows X" after reading scrambled text.** The first i20 1.0 T-GDi draft said no
+  source showed "15,000 then every 20,000 km"; the checker found exactly that column header (15, 35, 55,
+  75 ...) in the same scrambled manual page. If a table did not come out readable, say "unreadable", and
+  list the header values you can see.
+- **A separate row for one engine can carry a different interval than the visit steps.** The manual has
+  visit columns at 15/35/55 thousand km and a separate "1.0L T-GDI" oil row at every 15,000 km. Record the
+  item's own interval and describe the step pattern in `israelInterval.note`.
+- **"Part of the inspection" is not an interval.** A site that replaces the cabin filter at every inspection
+  gives the inspection's interval, not the filter's. Say so in `notes` and keep `sourcesCount` at what the
+  source really states.
+- **Fill quantity is not change quantity.** Oil: record the drain-and-refill quantity; put the dry/total
+  fill in `spec`.
+- **Generic garage pages ("service for i20") do not name the engine.** Use them as real prices for
+  calibration and label them generic; never as the interval of a specific engine.

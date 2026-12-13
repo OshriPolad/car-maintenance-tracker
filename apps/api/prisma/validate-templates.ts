@@ -39,6 +39,10 @@ export interface RawServiceItem {
 export interface RawTemplateFile {
   make: string;
   model: string;
+  registry: {
+    makes: string[];
+    models: string[];
+  };
   vehicleType: (typeof VALID_VEHICLE_TYPES)[number];
   yearFrom: number;
   yearTo: number;
@@ -68,6 +72,14 @@ function isPositiveOrNull(val: unknown): val is number | null {
   return val === null || (typeof val === "number" && Number.isFinite(val) && val > 0);
 }
 
+function isNonEmptyStringArray(val: unknown): val is string[] {
+  return (
+    Array.isArray(val) &&
+    val.length > 0 &&
+    val.every((item) => typeof item === "string" && item.trim() !== "")
+  );
+}
+
 export function validateTemplateObject(fileName: string, raw: unknown): ValidationResult {
   const errors: string[] = [];
 
@@ -82,6 +94,17 @@ export function validateTemplateObject(fileName: string, raw: unknown): Validati
   }
   if (typeof obj.model !== "string" || obj.model.trim() === "") {
     errors.push("Missing or empty 'model'");
+  }
+  if (!obj.registry || typeof obj.registry !== "object" || Array.isArray(obj.registry)) {
+    errors.push(`[${fileName}] Missing or invalid 'registry' object`);
+  } else {
+    const registry = obj.registry as Record<string, unknown>;
+    if (!isNonEmptyStringArray(registry.makes)) {
+      errors.push(`[${fileName}] 'registry.makes' must be a non-empty array of strings`);
+    }
+    if (!isNonEmptyStringArray(registry.models)) {
+      errors.push(`[${fileName}] 'registry.models' must be a non-empty array of strings`);
+    }
   }
   if (
     typeof obj.vehicleType !== "string" ||

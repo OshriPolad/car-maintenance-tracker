@@ -12,7 +12,7 @@ export interface CreateVehicleRequest {
 
 /** PATCH /api/vehicles/:id - update mileage or the last-service baseline. */
 export interface UpdateVehicleRequest {
-  currentKm: number;
+  currentKm?: number;
   /** Km at the last service. `null` or missing means the user does not know. */
   lastServiceKm?: number | null;
   /** Day of the last service, date only: "YYYY-MM-DD". `null` or missing means unknown. */

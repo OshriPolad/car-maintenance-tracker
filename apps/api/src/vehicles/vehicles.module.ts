@@ -1,11 +1,13 @@
 import { Module } from "@nestjs/common";
 import { IntegrationsModule } from "../integrations/integrations.module";
+import { VehicleServicesController } from "./vehicle-services.controller";
+import { VehicleServicesService } from "./vehicle-services.service";
 import { VehiclesController } from "./vehicles.controller";
 import { VehiclesService } from "./vehicles.service";
 
 @Module({
   imports: [IntegrationsModule],
-  controllers: [VehiclesController],
-  providers: [VehiclesService],
+  controllers: [VehiclesController, VehicleServicesController],
+  providers: [VehiclesService, VehicleServicesService],
 })
 export class VehiclesModule {}

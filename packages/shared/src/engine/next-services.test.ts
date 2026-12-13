@@ -26,9 +26,46 @@ describe("getNextServices", () => {
     expect(scheduled[0].dueAtKm).toBe(15000);
     expect(scheduled[0].dueAtDate).toBeNull();
     expect(scheduled[0].status).toBe("ok");
+    expect(scheduled[0].assumed).toBe(true);
     expect(scheduled[0].costMin).toBe(400);
     expect(scheduled[0].costMax).toBe(800);
     expect(scheduled[0].verified).toBe(false);
+  });
+
+  it("computes baseline from lastServiceKm or currentKm when history is empty (Corolla 67,000 km example)", () => {
+    const sparkPlugs: ServiceTemplateItem = {
+      id: "spark-plugs",
+      name: "Spark plugs",
+      intervalKm: 60000,
+      intervalMonths: null,
+      actions: ["Replace spark plugs"],
+      parts: [],
+    };
+
+    // Known lastServiceKm = 60,000 on a 67,000 km Corolla -> oil due at 75,000, plugs due at 120,000
+    const withLastKm = getNextServices(
+      { currentKm: 67000, lastServiceKm: 60000, lastServiceDate: "2026-01-15" },
+      [oilChange, sparkPlugs],
+      [],
+      { now },
+    );
+
+    const oilKnown = withLastKm.scheduled.find((s) => s.item.id === "oil-change")!;
+    expect(oilKnown.dueAtKm).toBe(75000);
+    expect(oilKnown.dueAtDate).toBe("2027-01-15");
+    expect(oilKnown.status).toBe("ok");
+    expect(oilKnown.assumed).toBe(true);
+
+    const plugsKnown = withLastKm.scheduled.find((s) => s.item.id === "spark-plugs")!;
+    expect(plugsKnown.dueAtKm).toBe(120000);
+    expect(plugsKnown.dueAtDate).toBeNull();
+    expect(plugsKnown.assumed).toBe(true);
+
+    // Unknown lastServiceKm ("I don't know") -> baseline = currentKm (67,000) -> oil due at 75,000
+    const unknownLastKm = getNextServices({ currentKm: 67000 }, [oilChange], [], { now });
+    expect(unknownLastKm.scheduled[0].dueAtKm).toBe(75000);
+    expect(unknownLastKm.scheduled[0].dueAtDate).toBeNull();
+    expect(unknownLastKm.scheduled[0].assumed).toBe(true);
   });
 
   it("handles early firstAtKm different from repeat intervalKm (e.g. Hyundai i10 & scooters)", () => {
@@ -44,6 +81,12 @@ describe("getNextServices", () => {
 
     const beforeFirst = getNextServices({ currentKm: 10000 }, [i10Oil], [], { now });
     expect(beforeFirst.scheduled[0].dueAtKm).toBe(15000);
+    expect(beforeFirst.scheduled[0].assumed).toBe(true);
+
+    // No history, baseline at 40,000 km -> schedule points are 15k, 35k, 55k -> due at 55,000
+    const assumedLater = getNextServices({ currentKm: 40000 }, [i10Oil], [], { now });
+    expect(assumedLater.scheduled[0].dueAtKm).toBe(55000);
+    expect(assumedLater.scheduled[0].assumed).toBe(true);
 
     const afterFirst = getNextServices(
       { currentKm: 22000 },
@@ -53,6 +96,7 @@ describe("getNextServices", () => {
     );
     expect(afterFirst.scheduled[0].dueAtKm).toBe(35000);
     expect(afterFirst.scheduled[0].dueAtDate).toBe("2027-01-01");
+    expect(afterFirst.scheduled[0].assumed).toBe(false);
   });
 
   it("handles late firstAtKm items (e.g. coolant first at 195,000 km, then every 90,000 km)", () => {
@@ -69,6 +113,7 @@ describe("getNextServices", () => {
     const initial = getNextServices({ currentKm: 80000 }, [coolant], [], { now });
     expect(initial.scheduled[0].dueAtKm).toBe(195000);
     expect(initial.scheduled[0].status).toBe("ok");
+    expect(initial.scheduled[0].assumed).toBe(true);
 
     const afterFirst = getNextServices(
       { currentKm: 210000 },
@@ -78,9 +123,10 @@ describe("getNextServices", () => {
     );
     expect(afterFirst.scheduled[0].dueAtKm).toBe(285000);
     expect(afterFirst.scheduled[0].dueAtDate).toBe("2030-06-01");
+    expect(afterFirst.scheduled[0].assumed).toBe(false);
   });
 
-  it("handles time-only and km-only intervals", () => {
+  it("handles time-only intervals with history, lastServiceDate, or unknown date -> askGarage", () => {
     const brakeFluidTimeOnly: ServiceTemplateItem = {
       id: "brake-fluid",
       name: "Brake fluid",
@@ -98,6 +144,7 @@ describe("getNextServices", () => {
       parts: [],
     };
 
+    // 1. With history record
     const { scheduled } = getNextServices(
       { currentKm: 25000 },
       [brakeFluidTimeOnly, sparkPlugsKmOnly],
@@ -109,11 +156,31 @@ describe("getNextServices", () => {
     expect(brake.dueAtKm).toBeNull();
     expect(brake.dueAtDate).toBe("2026-06-15");
     expect(brake.status).toBe("due-soon");
+    expect(brake.assumed).toBe(false);
 
     const plugs = scheduled.find((s) => s.item.id === "spark-plugs")!;
     expect(plugs.dueAtKm).toBe(60000);
     expect(plugs.dueAtDate).toBeNull();
     expect(plugs.status).toBe("ok");
+    expect(plugs.assumed).toBe(true);
+
+    // 2. No history, but vehicle has lastServiceDate
+    const withLastDate = getNextServices(
+      { currentKm: 25000, lastServiceDate: "2025-01-01" },
+      [brakeFluidTimeOnly],
+      [],
+      { now },
+    );
+    expect(withLastDate.askGarage).toEqual([]);
+    expect(withLastDate.scheduled[0].dueAtDate).toBe("2027-01-01");
+    expect(withLastDate.scheduled[0].assumed).toBe(true);
+
+    // 3. No history and no lastServiceDate -> moved to askGarage with note
+    const unknownDate = getNextServices({ currentKm: 25000 }, [brakeFluidTimeOnly], [], { now });
+    expect(unknownDate.scheduled).toEqual([]);
+    expect(unknownDate.askGarage).toHaveLength(1);
+    expect(unknownDate.askGarage[0].askGarage).toBe(true);
+    expect(unknownDate.askGarage[0].notes).toContain("תאריך הטיפול האחרון לא ידוע");
   });
 
   it("puts services with no km or time interval into askGarage without a due date", () => {
@@ -161,6 +228,7 @@ describe("getNextServices", () => {
     expect(scheduled[0].dueAtKm).toBe(30000);
     expect(scheduled[0].dueAtDate).toBe("2026-01-01");
     expect(scheduled[0].status).toBe("overdue");
+    expect(scheduled[0].assumed).toBe(false);
   });
 
   it("handles unsorted history and ignores records not in the template", () => {
@@ -179,6 +247,7 @@ describe("getNextServices", () => {
     expect(scheduled[0].dueAtKm).toBe(45000);
     expect(scheduled[0].dueAtDate).toBe("2027-02-01");
     expect(scheduled[0].status).toBe("ok");
+    expect(scheduled[0].assumed).toBe(false);
   });
 
   it("accepts database ServiceTemplate rows directly and sorts overdue before ok", () => {
@@ -225,10 +294,17 @@ describe("getNextServices", () => {
       },
     ];
 
-    const { scheduled } = getNextServices({ currentKm: 20000 }, dbTemplates, [], { now });
+    const { scheduled } = getNextServices(
+      { currentKm: 31000 },
+      dbTemplates,
+      [{ serviceKey: "oil-change", date: "2025-01-01", km: 15000 }],
+      { now },
+    );
     expect(scheduled.map((s) => s.item.id)).toEqual(["oil-change", "air-filter"]);
     expect(scheduled[0].status).toBe("overdue");
     expect(scheduled[0].verified).toBe(true);
+    expect(scheduled[0].assumed).toBe(false);
     expect(scheduled[1].status).toBe("ok");
+    expect(scheduled[1].assumed).toBe(true);
   });
 });

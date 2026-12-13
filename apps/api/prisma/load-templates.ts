@@ -46,6 +46,8 @@ export async function loadTemplates(
           : (svc.cost as unknown as Prisma.InputJsonValue);
 
       const data = {
+        registryMakes: file.registry.makes.map((m) => m.trim()),
+        registryModels: file.registry.models.map((m) => m.trim()),
         vehicleType,
         name: svc.name,
         intervalKm: svc.intervalKm ?? null,

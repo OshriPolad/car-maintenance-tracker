@@ -56,6 +56,9 @@ export const CREATE_ERROR_MESSAGES: StatusMessages = {
   502: REGISTRY_UNAVAILABLE,
 };
 
+/** Shown when the API refuses a new vehicle because the account already has 20. */
+export const VEHICLE_LIMIT_MESSAGE = "אפשר לשמור עד 20 רכבים בחשבון. מחקו רכב כדי להוסיף חדש";
+
 export const VEHICLE_ERROR_MESSAGES: StatusMessages = {
   400: "הקילומטראז׳ אינו תקין",
   404: "הרכב לא נמצא. ייתכן שהוא נמחק",

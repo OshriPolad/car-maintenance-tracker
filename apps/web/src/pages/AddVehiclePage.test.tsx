@@ -233,4 +233,23 @@ describe("AddVehiclePage", () => {
     expect(await screen.findByText("הרכב כבר קיים אצלך")).toBeTruthy();
     await waitFor(() => expect(screen.getByRole("link", { name: "לרכבים שלי" })).toBeTruthy());
   });
+
+  it("says when the account reached the 20-vehicle limit (409)", async () => {
+    mocks.lookupPlate.mockResolvedValue(FOUND);
+    mocks.createVehicle.mockRejectedValue(
+      new ApiError("409", 409, "A user can have at most 20 vehicles. Delete one to add another."),
+    );
+    renderPage();
+    search("22012602");
+    await screen.findByText("זה הרכב שלך?");
+    fireEvent.click(screen.getByRole("button", { name: "כן, זה הרכב שלי" }));
+
+    fireEvent.change(screen.getByLabelText("קילומטראז׳ נוכחי"), { target: { value: "85000" } });
+    fireEvent.click(screen.getByRole("button", { name: "הוספת הרכב" }));
+
+    expect(
+      await screen.findByText("אפשר לשמור עד 20 רכבים בחשבון. מחקו רכב כדי להוסיף חדש"),
+    ).toBeTruthy();
+    await waitFor(() => expect(screen.getByRole("link", { name: "לרכבים שלי" })).toBeTruthy());
+  });
 });

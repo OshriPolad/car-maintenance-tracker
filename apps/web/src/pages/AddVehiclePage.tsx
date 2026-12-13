@@ -21,6 +21,7 @@ import {
 } from "../lib/validation";
 import {
   CREATE_ERROR_MESSAGES,
+  VEHICLE_LIMIT_MESSAGE,
   LOOKUP_ERROR_MESSAGES,
   createVehicle,
   lookupPlate,
@@ -187,7 +188,11 @@ function MileageStep({ found, onBack }: { found: PlateLookup; onBack: () => void
     });
   }
 
-  const alreadyAdded = create.error instanceof ApiError && create.error.status === 409;
+  // The API answers 409 in two cases: this plate is already in the account, or the account
+  // reached the limit of 20 vehicles. The limit message is the one that says "at most".
+  const conflict = create.error instanceof ApiError && create.error.status === 409;
+  const limitReached = conflict && /at most/i.test((create.error as ApiError).serverMessage ?? "");
+  const alreadyAdded = conflict && !limitReached;
 
   return (
     <Card className="space-y-4">
@@ -242,8 +247,12 @@ function MileageStep({ found, onBack }: { found: PlateLookup; onBack: () => void
 
         {create.isError && (
           <div role="alert" className="space-y-1 rounded-lg bg-red-50 p-3 text-sm text-red-700">
-            <p>{toUserMessage(create.error, CREATE_ERROR_MESSAGES)}</p>
-            {alreadyAdded && (
+            <p>
+              {limitReached
+                ? VEHICLE_LIMIT_MESSAGE
+                : toUserMessage(create.error, CREATE_ERROR_MESSAGES)}
+            </p>
+            {(alreadyAdded || limitReached) && (
               <Link to="/vehicles" className="font-medium underline">
                 לרכבים שלי
               </Link>

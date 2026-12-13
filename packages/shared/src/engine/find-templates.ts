@@ -14,8 +14,23 @@ export function normalizeRegistryText(value: string): string {
 }
 
 /**
+ * The registry reports a non-plug-in hybrid as "בנזין", so the plate lookup returns
+ * PETROL for a hybrid car. A HYBRID template therefore accepts HYBRID or PETROL;
+ * every other template needs an equal fuel type. This is safe because the registry
+ * model names of the hybrid files ("COROLLA SDN HSD", "KONA HYBRID") do not appear
+ * in any petrol file.
+ */
+export function isFuelCompatible(
+  templateFuel: ServiceTemplate["fuelType"],
+  vehicleFuel: Vehicle["fuelType"],
+): boolean {
+  if (templateFuel === vehicleFuel) return true;
+  return templateFuel === "HYBRID" && vehicleFuel === "PETROL";
+}
+
+/**
  * Finds all service template rows matching a vehicle by:
- * 1. Year within [yearFrom, yearTo] and exact fuelType.
+ * 1. Year within [yearFrom, yearTo] and a compatible fuelType (see isFuelCompatible).
  * 2. Registry match: normalized vehicle.make starts with one of registryMakes,
  *    and normalized vehicle.model equals one of registryModels.
  *    Falls back to exact normalized make/model match so existing seed data still works.
@@ -33,7 +48,7 @@ export function findTemplatesForVehicle<
     if (vehicle.year < t.yearFrom || vehicle.year > t.yearTo) {
       return false;
     }
-    if (t.fuelType !== vehicle.fuelType) {
+    if (!isFuelCompatible(t.fuelType, vehicle.fuelType)) {
       return false;
     }
 

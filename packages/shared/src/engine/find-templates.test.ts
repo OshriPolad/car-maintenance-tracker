@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { findTemplatesForVehicle, normalizeRegistryText } from "./find-templates";
+import { findTemplatesForVehicle, isFuelCompatible, normalizeRegistryText } from "./find-templates";
 import type { ServiceTemplate } from "../types";
 
 const templates: ServiceTemplate[] = [
@@ -200,7 +200,7 @@ describe("findTemplatesForVehicle", () => {
   it("returns an empty array when fuelType, year, or model does not match", () => {
     expect(
       findTemplatesForVehicle(
-        { make: "טויוטה יפן", model: "COROLLA", year: 2021, fuelType: "PETROL" },
+        { make: "טויוטה יפן", model: "COROLLA", year: 2021, fuelType: "DIESEL" },
         templates,
       ),
     ).toEqual([]);
@@ -218,5 +218,40 @@ describe("findTemplatesForVehicle", () => {
         templates,
       ),
     ).toEqual([]);
+  });
+
+  describe("hybrid rule (the registry reports a non-plug-in hybrid as PETROL)", () => {
+    it("a HYBRID template accepts a vehicle that arrives as PETROL", () => {
+      const result = findTemplatesForVehicle(
+        { make: "טויוטה יפן", model: "COROLLA HYBRID", year: 2021, fuelType: "PETROL" },
+        templates,
+      );
+      expect(result.map((t) => t.fuelType)).toEqual(["HYBRID"]);
+    });
+
+    it("a HYBRID template still accepts HYBRID", () => {
+      expect(
+        findTemplatesForVehicle(
+          { make: "טויוטה יפן", model: "COROLLA HYBRID", year: 2021, fuelType: "HYBRID" },
+          templates,
+        ),
+      ).toHaveLength(1);
+    });
+
+    it("a PETROL template does not accept a HYBRID vehicle", () => {
+      expect(
+        findTemplatesForVehicle(
+          { make: "קיה סלובקיה", model: "PICANTO", year: 2018, fuelType: "HYBRID" },
+          templates,
+        ),
+      ).toEqual([]);
+    });
+
+    it("no other fuel type is treated as compatible", () => {
+      expect(isFuelCompatible("HYBRID", "DIESEL")).toBe(false);
+      expect(isFuelCompatible("HYBRID", "ELECTRIC")).toBe(false);
+      expect(isFuelCompatible("PLUGIN_HYBRID", "PETROL")).toBe(false);
+      expect(isFuelCompatible("PETROL", "PETROL")).toBe(true);
+    });
   });
 });

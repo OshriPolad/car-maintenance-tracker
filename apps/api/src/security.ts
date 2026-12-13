@@ -1,5 +1,6 @@
 import type { INestApplication } from "@nestjs/common";
 import helmet from "helmet";
+import { securityEventsMiddleware } from "./security-events";
 
 /**
  * HTTP security hardening, shared by main.ts and the tests. Owner: DevSecOps (Oshri).
@@ -11,8 +12,12 @@ import helmet from "helmet";
  * It also removes "X-Powered-By: Express", so we do not advertise the framework.
  *
  * Request bodies are limited to 100kb by the default NestJS body parser (large-payload DoS).
+ *
+ * It also adds the security event log (see security-events.ts): one line for every 400, 401,
+ * 403 and 429 answer, with the route pattern only and no personal data.
  */
 export function applySecurity(app: INestApplication): void {
+  app.use(securityEventsMiddleware);
   app.use(
     helmet({
       contentSecurityPolicy: {

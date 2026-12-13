@@ -22,7 +22,7 @@ import {
   ApiTooManyRequestsResponse,
   ApiUnauthorizedResponse,
 } from "@nestjs/swagger";
-import { Throttle, ThrottlerGuard } from "@nestjs/throttler";
+import { Throttle } from "@nestjs/throttler";
 import type { NextServicesResponse } from "@cmt/shared";
 import type { AuthUser } from "../auth/auth-user";
 import { CurrentUser } from "../auth/current-user.decorator";
@@ -57,7 +57,6 @@ export class VehicleServicesController {
   }
 
   @Post("service-records")
-  @UseGuards(ThrottlerGuard)
   @Throttle({ default: { ttl: 60_000, limit: 30 } })
   @ApiOperation({ summary: "Log one garage visit: one record per service, same date and km" })
   @ApiCreatedResponse({ type: ServiceRecordResponseDto, isArray: true })

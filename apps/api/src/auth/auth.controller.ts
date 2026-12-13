@@ -1,4 +1,4 @@
-import { Body, Controller, HttpCode, HttpStatus, Post, UseGuards } from "@nestjs/common";
+import { Body, Controller, HttpCode, HttpStatus, Post } from "@nestjs/common";
 import {
   ApiBadRequestResponse,
   ApiConflictResponse,
@@ -9,17 +9,20 @@ import {
   ApiTooManyRequestsResponse,
   ApiUnauthorizedResponse,
 } from "@nestjs/swagger";
-import { ThrottlerGuard } from "@nestjs/throttler";
+import { Throttle } from "@nestjs/throttler";
 import { AuthService } from "./auth.service";
 import { AuthTokensDto } from "./dto/auth-tokens.dto";
 import { LoginDto } from "./dto/login.dto";
 import { RefreshDto } from "./dto/refresh.dto";
 import { RegisterDto } from "./dto/register.dto";
 
+export const AUTH_RATE_LIMIT_PER_MINUTE = 10;
+
 @ApiTags("auth")
 @Controller("auth")
-// Rate limit (see AuthModule) against password guessing and mass sign-ups.
-@UseGuards(ThrottlerGuard)
+// Max 10 requests per minute per IP, against password guessing and mass sign-ups.
+// The guard itself is global (see AppModule); this only lowers the number for /auth.
+@Throttle({ default: { ttl: 60_000, limit: AUTH_RATE_LIMIT_PER_MINUTE } })
 @ApiTooManyRequestsResponse({ description: "Too many requests - try again in a minute" })
 export class AuthController {
   constructor(private readonly auth: AuthService) {}

@@ -64,3 +64,63 @@ export function validateKm(raw: string): string | undefined {
   if (km > MAX_KM) return `הקילומטראז׳ גבוה מדי (עד ${MAX_KM.toLocaleString("he-IL")})`;
   return undefined;
 }
+
+const ISO_DATE_PATTERN = /^(\d{4})-(\d{2})-(\d{2})$/;
+
+/** Today as "YYYY-MM-DD" in the user's own time zone (what a date input uses). */
+export function todayIso(now: Date = new Date()): string {
+  const month = String(now.getMonth() + 1).padStart(2, "0");
+  const day = String(now.getDate()).padStart(2, "0");
+  return `${now.getFullYear()}-${month}-${day}`;
+}
+
+/** "2026-02-30" is not a real day, even though it looks like one. */
+export function isRealIsoDate(value: string): boolean {
+  const match = ISO_DATE_PATTERN.exec(value);
+  if (!match) return false;
+  const [year, month, day] = [Number(match[1]), Number(match[2]), Number(match[3])];
+  const date = new Date(Date.UTC(year, month - 1, day));
+  return (
+    date.getUTCFullYear() === year && date.getUTCMonth() === month - 1 && date.getUTCDate() === day
+  );
+}
+
+/**
+ * The km of the last service is optional. When it is filled it must be a whole number and
+ * not higher than the current km. `currentKm` is null when the current km is not valid yet.
+ */
+export function validateLastServiceKm(raw: string, currentKm: number | null): string | undefined {
+  if (!raw.trim()) return undefined;
+  const km = parseKm(raw);
+  if (km === null) return "יש להזין מספר שלם, בלי אותיות או סימנים";
+  if (km > MAX_KM) return `הקילומטראז׳ גבוה מדי (עד ${MAX_KM.toLocaleString("he-IL")})`;
+  if (currentKm !== null && km > currentKm) {
+    return "הקילומטראז׳ בטיפול האחרון לא יכול להיות גבוה מהקילומטראז׳ הנוכחי";
+  }
+  return undefined;
+}
+
+/** The date of the last service is optional. When it is filled it must be a real day, not in the future. */
+export function validateServiceDate(raw: string, today: string = todayIso()): string | undefined {
+  if (!raw.trim()) return undefined;
+  if (!isRealIsoDate(raw)) return "התאריך אינו תקין";
+  if (raw > today) return "התאריך לא יכול להיות בעתיד";
+  return undefined;
+}
+
+export const MAX_COST = 1_000_000;
+
+/** The cost is optional, in whole shekels. */
+export function validateCost(raw: string): string | undefined {
+  if (!raw.trim()) return undefined;
+  const cost = parseKm(raw);
+  if (cost === null) return "יש להזין סכום במספרים שלמים";
+  if (cost > MAX_COST) return "הסכום גבוה מדי";
+  return undefined;
+}
+
+/** The date of a service that was done: required, a real day, not in the future. */
+export function validateRequiredDate(raw: string, today: string = todayIso()): string | undefined {
+  if (!raw.trim()) return "יש לבחור תאריך";
+  return validateServiceDate(raw, today);
+}

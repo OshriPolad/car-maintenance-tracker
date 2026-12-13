@@ -1,6 +1,6 @@
 import type { ButtonHTMLAttributes } from "react";
 
-export type ButtonVariant = "primary" | "secondary";
+export type ButtonVariant = "primary" | "secondary" | "danger";
 
 interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: ButtonVariant;
@@ -11,6 +11,7 @@ interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 const VARIANT_CLASSES: Record<ButtonVariant, string> = {
   primary: "bg-slate-900 text-white hover:bg-slate-700",
   secondary: "border border-slate-300 bg-white text-slate-900 hover:bg-slate-100",
+  danger: "bg-red-700 text-white hover:bg-red-800",
 };
 
 /** The look of a button. LinkButton uses it too, so links and buttons match. */

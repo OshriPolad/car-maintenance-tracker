@@ -25,7 +25,7 @@ import {
   ApiTooManyRequestsResponse,
   ApiUnauthorizedResponse,
 } from "@nestjs/swagger";
-import { Throttle, ThrottlerGuard } from "@nestjs/throttler";
+import { Throttle } from "@nestjs/throttler";
 import type { AuthUser } from "../auth/auth-user";
 import { CurrentUser } from "../auth/current-user.decorator";
 import { JwtAuthGuard } from "../auth/jwt-auth.guard";
@@ -43,7 +43,6 @@ export class VehiclesController {
   constructor(private readonly vehicles: VehiclesService) {}
 
   @Post()
-  @UseGuards(ThrottlerGuard)
   @Throttle({ default: { ttl: 60_000, limit: 10 } })
   @ApiCreatedResponse({ type: VehicleResponseDto })
   @ApiBadRequestResponse({ description: "Invalid license plate or mileage" })

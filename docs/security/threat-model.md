@@ -74,7 +74,7 @@ Status: **Done** = in place today. **Sprint 2** = being built now. **Open** = no
 | Threat | Mitigation | Status |
 |---|---|---|
 | A user denies changing or deleting data | `createdAt` / `updatedAt` on records | Open: no audit log of who did what |
-| No trace of security events (failed logins, token reuse) | Errors reach Sentry; host logs on Render | Open: no structured security log |
+| No trace of security events (failed logins, token reuse) | Structured security event log (`apps/api/src/security-events.ts`): failed logins, refresh-token reuse and every 400, 401, 403 and 429 answer, with the route pattern only and no personal data | Done (sprint 3). Not yet logged: vehicle create / delete |
 | A teammate denies a change | Git history; PR reviews; no direct pushes to `main` | Done |
 
 ### Information disclosure (leaking data)
@@ -89,7 +89,7 @@ Status: **Done** = in place today. **Sprint 2** = being built now. **Open** = no
 | Registration reveals whether an email is registered (409) | Rate limit only | Accepted risk, see section 5 |
 | The plate lookup is public: anyone can query the registry through us | Require login + rate limit | Sprint 2 (Daniel's PR) |
 | Error messages leak internals (stack traces, upstream errors) | NestJS default error shape; lookup errors mapped to 404 / 502 | Done; re-check in each review |
-| Personal data sent to Sentry | No request bodies captured by default | Open: review what Sentry stores, add scrubbing if needed |
+| Personal data sent to Sentry | `beforeSend` scrubbing in the API and the web app (`packages/shared/src/scrub.ts`): removes the Authorization header, cookies, bodies and query strings; masks emails, plates and tokens; keeps only the user id | Done (sprint 3) |
 | Swagger UI is public in production | It shows only the API shape, no data | Accepted for now; revisit before real users |
 | Data read in transit | HTTPS everywhere; HSTS from helmet on the API; TLS to Neon | Done |
 
@@ -98,7 +98,7 @@ Status: **Done** = in place today. **Sprint 2** = being built now. **Open** = no
 | Threat | Mitigation | Status |
 |---|---|---|
 | Flooding `/auth/*` | 10 requests per minute per IP | Done |
-| Flooding other endpoints | None yet | Open: add a global rate limit |
+| Flooding other endpoints | Global rate limit of 120 requests a minute per client IP on every route; stricter on `/auth` (10), vehicle creation (10), the lookup (20) and logging a visit (30); the health check is excluded | Done (sprint 3) |
 | Large request bodies | 100 kb body limit | Done |
 | Using our lookup to hammer data.gov.il | Login + rate limit + 30-day cache | Sprint 2 |
 | data.gov.il is slow or down | Timeout and a 502 answer; cache | Partly (cache in sprint 2) |
@@ -128,10 +128,10 @@ These are known and accepted for now. Each has an owner (Oshri) and is reviewed 
 
 ## 6. Security tasks for sprints 3-6, by priority
 
-1. **Global rate limit** on the whole API, not only `/auth/*` (sprint 3).
-2. **Audit log** of security events: logins, failed logins, token reuse, vehicle create / delete (sprint 3).
+1. ~~**Global rate limit** on the whole API, not only `/auth/*`~~ - done in sprint 3.
+2. **Audit log** of security events - partly done in sprint 3 (failed logins, token reuse, rejected requests). Still open: successful logins and vehicle create / delete.
 3. **Enforce two-factor authentication** on GitHub for all five team members, and add `permissions: contents: read` to `ci.yml` (now; small changes, not features).
-4. **Sentry data scrubbing**: confirm no emails, tokens or plates are stored; add a `beforeSend` filter (sprint 3).
+4. ~~**Sentry data scrubbing**: add a `beforeSend` filter~~ - done in sprint 3. Still to do by hand: look at the events already stored in Sentry and delete any that hold personal data.
 5. **Refresh token in an httpOnly, Secure, SameSite cookie** instead of sessionStorage, with CSRF protection (sprint 4).
 6. **Email verification and password reset**, built on the sprint 5 email integration, with single-use expiring tokens (sprint 5).
 7. **Reminder emails**: no personal data beyond what is needed; unsubscribe link; the email API key only in Render (sprint 5).

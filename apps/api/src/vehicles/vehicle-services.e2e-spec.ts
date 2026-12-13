@@ -3,7 +3,7 @@ import { ConfigService } from "@nestjs/config";
 import { JwtService } from "@nestjs/jwt";
 import { PassportModule } from "@nestjs/passport";
 import { Test } from "@nestjs/testing";
-import { ThrottlerGuard, ThrottlerModule } from "@nestjs/throttler";
+import { ThrottlerModule } from "@nestjs/throttler";
 import type { ServiceRecord, ServiceTemplate, Vehicle } from "@prisma/client";
 import request from "supertest";
 import type { JwtPayload } from "../auth/auth.service";
@@ -210,11 +210,7 @@ describe("Vehicle services API (e2e, fake database)", () => {
         { provide: PrismaService, useValue: fakePrisma },
         { provide: ConfigService, useValue: { getOrThrow: () => ACCESS_SECRET } },
       ],
-    })
-      // The rate limit is not what these tests check, and they send many requests.
-      .overrideGuard(ThrottlerGuard)
-      .useValue({ canActivate: () => true })
-      .compile();
+    }).compile();
     app = moduleRef.createNestApplication();
     app.setGlobalPrefix("api");
     app.useGlobalPipes(new ValidationPipe({ whitelist: true, transform: true }));

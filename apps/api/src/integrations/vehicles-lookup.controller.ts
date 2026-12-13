@@ -8,7 +8,7 @@ import {
   ApiTooManyRequestsResponse,
   ApiUnauthorizedResponse,
 } from "@nestjs/swagger";
-import { Throttle, ThrottlerGuard } from "@nestjs/throttler";
+import { Throttle } from "@nestjs/throttler";
 import { JwtAuthGuard } from "../auth/jwt-auth.guard";
 import type { VehicleLookupResult } from "./data-gov-mapper";
 import { PlateLookupService } from "./plate-lookup.service";
@@ -17,7 +17,7 @@ export type { VehicleLookupResult } from "./data-gov-mapper";
 
 @ApiTags("vehicles")
 @ApiBearerAuth()
-@UseGuards(JwtAuthGuard, ThrottlerGuard)
+@UseGuards(JwtAuthGuard)
 @ApiUnauthorizedResponse({ description: "Missing, invalid or expired access token" })
 @Controller("vehicles")
 export class VehiclesLookupController {

@@ -1,9 +1,12 @@
 import { Controller, Get, NotFoundException } from "@nestjs/common";
 import { ApiExcludeEndpoint, ApiOkResponse, ApiTags } from "@nestjs/swagger";
+import { SkipThrottle } from "@nestjs/throttler";
 import type { HealthResponse } from "@cmt/shared";
 import { HealthService } from "./health.service";
 
 @ApiTags("health")
+// Render calls the health check often; it must never be rate limited.
+@SkipThrottle()
 @Controller("health")
 export class HealthController {
   constructor(private readonly health: HealthService) {}

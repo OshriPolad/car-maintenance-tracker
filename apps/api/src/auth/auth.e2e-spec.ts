@@ -1,15 +1,16 @@
-import { type INestApplication, ValidationPipe } from "@nestjs/common";
+import { type INestApplication, Logger, ValidationPipe } from "@nestjs/common";
 import { ConfigService } from "@nestjs/config";
 import { JwtModule } from "@nestjs/jwt";
 import { PassportModule } from "@nestjs/passport";
 import { Test } from "@nestjs/testing";
-import { ThrottlerModule } from "@nestjs/throttler";
+import { APP_GUARD } from "@nestjs/core";
+import { ThrottlerGuard, ThrottlerModule } from "@nestjs/throttler";
 import { Prisma, type RefreshToken, type User } from "@prisma/client";
 import request from "supertest";
 import { PrismaService } from "../prisma/prisma.service";
 import { UsersController } from "../users/users.controller";
 import { UsersService } from "../users/users.service";
-import { AuthController } from "./auth.controller";
+import { AUTH_RATE_LIMIT_PER_MINUTE, AuthController } from "./auth.controller";
 import { AuthService } from "./auth.service";
 import { JwtStrategy } from "./jwt.strategy";
 import { RefreshTokensService } from "./refresh-tokens.service";
@@ -93,12 +94,12 @@ function createFakePrisma() {
  * Builds the auth + users HTTP layer like the real app (same ValidationPipe), with real
  * AuthService, UsersService, bcrypt, JWT and guards. Only the database is faked.
  */
-async function createApp(rateLimit: number): Promise<INestApplication> {
+async function createApp({ rateLimited }: { rateLimited: boolean }): Promise<INestApplication> {
   const moduleRef = await Test.createTestingModule({
     imports: [
       PassportModule,
       JwtModule.register({}),
-      ThrottlerModule.forRoot([{ ttl: 60_000, limit: rateLimit }]),
+      ThrottlerModule.forRoot([{ ttl: 60_000, limit: 120 }]),
     ],
     controllers: [AuthController, UsersController],
     providers: [
@@ -108,6 +109,9 @@ async function createApp(rateLimit: number): Promise<INestApplication> {
       JwtStrategy,
       { provide: PrismaService, useValue: createFakePrisma() },
       { provide: ConfigService, useValue: { getOrThrow: (key: string) => TEST_SECRETS[key] } },
+      // The real app registers one global ThrottlerGuard (AppModule). Only the rate-limit test
+      // turns it on; the other tests send more than 10 auth requests a minute on purpose.
+      ...(rateLimited ? [{ provide: APP_GUARD, useClass: ThrottlerGuard }] : []),
     ],
   }).compile();
   const app = moduleRef.createNestApplication();
@@ -121,7 +125,7 @@ describe("Auth API (e2e, fake database)", () => {
   const credentials = { email: "user@example.com", password: "a-long-password" };
 
   beforeAll(async () => {
-    app = await createApp(100);
+    app = await createApp({ rateLimited: false });
   });
 
   afterAll(async () => {
@@ -215,7 +219,7 @@ describe("Refresh token rotation and logout (e2e)", () => {
   const credentials = { email: "rotation@example.com", password: "a-long-password" };
 
   beforeAll(async () => {
-    app = await createApp(100);
+    app = await createApp({ rateLimited: false });
     await request(app.getHttpServer()).post("/auth/register").send(credentials).expect(201);
   });
 
@@ -267,17 +271,49 @@ describe("Refresh token rotation and logout (e2e)", () => {
 });
 
 describe("Auth API rate limit (e2e)", () => {
-  it("returns 429 after too many requests", async () => {
-    const app = await createApp(3);
+  it("returns 429 after 10 requests in a minute on /auth", async () => {
+    const app = await createApp({ rateLimited: true });
     const login = () =>
       request(app.getHttpServer())
         .post("/auth/login")
         .send({ email: "nobody@example.com", password: "a-long-password" });
 
-    for (let i = 0; i < 3; i++) {
+    for (let i = 0; i < AUTH_RATE_LIMIT_PER_MINUTE; i++) {
       await login().expect(401);
     }
     await login().expect(429);
+    await app.close();
+  });
+
+  it("logs a failed login and a reused refresh token, with no email and no token", async () => {
+    const warn = jest.spyOn(Logger.prototype, "warn").mockImplementation(() => undefined);
+    const app = await createApp({ rateLimited: false });
+    const server = app.getHttpServer();
+    const credentials = { email: "events@example.com", password: "a-long-password" };
+
+    const registered = await request(server).post("/auth/register").send(credentials).expect(201);
+    const { refreshToken } = registered.body as { refreshToken: string };
+    await request(server)
+      .post("/auth/login")
+      .send({ ...credentials, password: "wrong-password" })
+      .expect(401);
+    await request(server).post("/auth/refresh").send({ refreshToken }).expect(200);
+    // The same token again: reuse.
+    await request(server).post("/auth/refresh").send({ refreshToken }).expect(401);
+
+    const lines = warn.mock.calls.map(([line]) => String(line));
+    const logged = lines
+      .filter((line) => line.includes("security_event"))
+      .map((line) => JSON.parse(line) as { event: string; userId?: string });
+    expect(logged.map((entry) => entry.event)).toEqual(["login_failed", "refresh_token_reuse"]);
+    expect(logged[0]).not.toHaveProperty("userId");
+    expect(typeof logged[1].userId).toBe("string");
+    const all = lines.join("\n");
+    expect(all).not.toContain("events@example.com");
+    expect(all).not.toContain(refreshToken);
+    expect(all).not.toContain("wrong-password");
+
+    warn.mockRestore();
     await app.close();
   });
 });

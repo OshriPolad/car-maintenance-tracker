@@ -9,6 +9,7 @@ import type { AuthTokensDto } from "./dto/auth-tokens.dto";
 import type { LoginDto } from "./dto/login.dto";
 import type { RegisterDto } from "./dto/register.dto";
 import { RefreshTokensService } from "./refresh-tokens.service";
+import { logSecurityEvent } from "../security-events";
 
 /** bcrypt cost factor. 12 is a common default: slow for attackers, ~250ms for us. */
 export const BCRYPT_ROUNDS = 12;
@@ -57,6 +58,8 @@ export class AuthService {
       user?.passwordHash ?? DUMMY_PASSWORD_HASH,
     );
     if (!user || !passwordOk) {
+      // No email and no user id: the event must not say which account was tried.
+      logSecurityEvent("login_failed");
       throw new UnauthorizedException(INVALID_CREDENTIALS);
     }
     return this.issueTokens(user);
@@ -76,6 +79,8 @@ export class AuthService {
     }
     if (stored.revokedAt) {
       await this.refreshTokens.revokeFamily(stored.familyId);
+      // A used token came back: probably stolen. The whole session was just revoked.
+      logSecurityEvent("refresh_token_reuse", { userId: stored.userId });
       throw new UnauthorizedException(INVALID_REFRESH_TOKEN);
     }
     if (!(await this.refreshTokens.consume(stored.id))) {

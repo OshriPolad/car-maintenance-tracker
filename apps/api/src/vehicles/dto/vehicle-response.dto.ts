@@ -1,6 +1,7 @@
 import type { VehicleResponse } from "@cmt/shared";
 import { ApiProperty } from "@nestjs/swagger";
 import { FuelType, type Vehicle, VehicleType } from "@prisma/client";
+import { dateToDateOnly } from "./last-service.validators";
 
 export class VehicleResponseDto implements VehicleResponse {
   @ApiProperty({ format: "uuid" })
@@ -30,6 +31,12 @@ export class VehicleResponseDto implements VehicleResponse {
   @ApiProperty({ format: "date-time" })
   kmUpdatedAt!: string;
 
+  @ApiProperty({ example: 80000, nullable: true, type: Number })
+  lastServiceKm!: number | null;
+
+  @ApiProperty({ example: "2026-05-14", nullable: true, type: String })
+  lastServiceDate!: string | null;
+
   @ApiProperty({ format: "date-time" })
   createdAt!: string;
 
@@ -47,6 +54,8 @@ export class VehicleResponseDto implements VehicleResponse {
       fuelType: vehicle.fuelType,
       currentKm: vehicle.currentKm,
       kmUpdatedAt: vehicle.kmUpdatedAt.toISOString(),
+      lastServiceKm: vehicle.lastServiceKm,
+      lastServiceDate: vehicle.lastServiceDate ? dateToDateOnly(vehicle.lastServiceDate) : null,
       createdAt: vehicle.createdAt.toISOString(),
       updatedAt: vehicle.updatedAt.toISOString(),
     };

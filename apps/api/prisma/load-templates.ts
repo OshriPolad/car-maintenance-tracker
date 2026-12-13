@@ -60,7 +60,9 @@ export async function loadTemplates(
         cost: costJson,
         sourcesCount: svc.sourcesCount,
         verified: file.verified,
-        notes: svc.notes ?? null,
+        // Only the Hebrew user note is stored. `notes` in the file is research text for the
+        // team (English, with source ids) and must not reach the screen.
+        notes: svc.noteHe ?? null,
         source: formatSourceSummary(file, svc.sourceIds),
       };
 

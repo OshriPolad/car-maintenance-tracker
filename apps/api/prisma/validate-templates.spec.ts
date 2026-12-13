@@ -1,9 +1,10 @@
 import { validateAllTemplates, validateTemplateObject } from "./validate-templates";
 
 describe("validate-templates", () => {
-  it("validates all 26 production service template JSON files", () => {
+  it("validates every production service template JSON file", () => {
     const results = validateAllTemplates();
-    expect(results.length).toBe(26);
+    // 27 files today; the count only grows when a vehicle is added.
+    expect(results.length).toBeGreaterThanOrEqual(27);
 
     const failures = results.filter((r) => r.errors.length > 0);
     expect(failures).toEqual([]);

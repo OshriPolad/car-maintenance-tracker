@@ -80,6 +80,8 @@ export default function NextServiceCard({
         </div>
       )}
 
+      {item.notes && <p className="text-sm text-slate-600">{item.notes}</p>}
+
       {hasPrices && (
         <div className="space-y-1 text-sm">
           <p className="flex items-center gap-2 font-medium text-slate-700">

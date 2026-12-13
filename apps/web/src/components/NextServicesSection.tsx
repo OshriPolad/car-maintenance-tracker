@@ -9,6 +9,10 @@ import Card from "./Card";
 import NextServiceCard from "./NextServiceCard";
 import SlowHint from "./SlowHint";
 
+/** Shown for a service with no confirmed interval when the data file has no note of its own. */
+const ASK_GARAGE_DEFAULT_NOTE =
+  "אין לנו עדיין מרווח מבוסס לטיפול הזה. כדאי לשאול במוסך מתי לבצע אותו.";
+
 export default function NextServicesSection({ vehicle }: { vehicle: VehicleResponse }) {
   const next = useNextServices(vehicle.id);
 
@@ -99,7 +103,9 @@ function MatchedServices({
                 <li key={service.item.id}>
                   <Card className="space-y-2">
                     <p className="font-semibold">{service.item.name}</p>
-                    {service.notes && <p className="text-sm text-slate-700">{service.notes}</p>}
+                    <p className="text-sm text-slate-700">
+                      {service.notes ?? ASK_GARAGE_DEFAULT_NOTE}
+                    </p>
                     {price && (
                       <p className="flex items-center gap-2 text-sm">
                         <span dir="ltr" className="font-medium">

@@ -30,7 +30,10 @@ export interface RawServiceItem {
   parts: unknown[];
   sourcesCount: number;
   sourceIds: string[];
+  /** Research notes for the team, in English. Never shown to users. */
   notes?: string | null;
+  /** Short note for the USER, in Hebrew. This is what the app shows. */
+  noteHe?: string | null;
   cost?: RawServiceCost | null;
   costMin?: number | null;
   costMax?: number | null;

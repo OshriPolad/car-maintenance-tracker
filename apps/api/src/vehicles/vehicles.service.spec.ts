@@ -30,6 +30,8 @@ const vehicle: Vehicle = {
   fuelType: lookupResult.fuelType,
   currentKm: 85000,
   kmUpdatedAt: new Date("2026-01-02T00:00:00Z"),
+  lastServiceKm: null,
+  lastServiceDate: null,
   createdAt: new Date("2026-01-01T00:00:00Z"),
   updatedAt: new Date("2026-01-02T00:00:00Z"),
 };

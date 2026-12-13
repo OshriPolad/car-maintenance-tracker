@@ -72,8 +72,10 @@ model Vehicle {
   vehicleType VehicleType @default(CAR)
   fuelType    FuelType
   currentKm   Int         @default(0)
-  kmUpdatedAt DateTime    @default(now())
-  createdAt   DateTime    @default(now())
+  kmUpdatedAt     DateTime    @default(now())
+  lastServiceKm   Int?
+  lastServiceDate DateTime?
+  createdAt       DateTime    @default(now())
   updatedAt   DateTime    @updatedAt
 
   user           User            @relation(fields: [userId], references: [id], onDelete: Cascade)
@@ -88,6 +90,8 @@ model ServiceTemplate {
   id             String      @id @default(uuid())
   make           String
   model          String
+  registryMakes  String[]    @default([])
+  registryModels String[]    @default([])
   vehicleType    VehicleType @default(CAR)
   yearFrom       Int
   yearTo         Int

@@ -23,6 +23,11 @@ export interface EngineOptions {
 
 export type EngineTemplateInput = ServiceTemplateItem | ServiceTemplate;
 
+export type EngineVehicleInput = Pick<Vehicle, "currentKm"> &
+  Partial<Pick<Vehicle, "lastServiceKm" | "lastServiceDate">>;
+
+const UNKNOWN_LAST_DATE_NOTE = "תאריך הטיפול האחרון לא ידוע — מומלץ לבדוק מול המוסך";
+
 function toTemplateItem(entry: EngineTemplateInput): ServiceTemplateItem {
   if ("serviceKey" in entry) {
     return {
@@ -64,8 +69,25 @@ function findLatestRecord(
   })[0];
 }
 
+/**
+ * Computes the next scheduled due km for a service with NO history record,
+ * assuming all schedule points <= baselineKm were completed on time.
+ */
+function computeAssumedDueAtKm(
+  baselineKm: number,
+  intervalKm: number,
+  firstAtKm?: number | null,
+): number {
+  const firstPoint = firstAtKm ?? intervalKm;
+  if (baselineKm < firstPoint) {
+    return firstPoint;
+  }
+  const stepsAfterFirst = Math.floor((baselineKm - firstPoint) / intervalKm);
+  return firstPoint + (stepsAfterFirst + 1) * intervalKm;
+}
+
 export function getNextServices(
-  vehicle: Pick<Vehicle, "currentKm">,
+  vehicle: EngineVehicleInput,
   template: readonly EngineTemplateInput[],
   history: readonly ServiceRecord[],
   { now, dueSoonKm = 1000, dueSoonDays = 30 }: EngineOptions,
@@ -94,17 +116,40 @@ export function getNextServices(
 
     const last = findLatestRecord(history, item.id);
 
-    const dueAtKm =
-      item.intervalKm === null
-        ? null
-        : !last && item.firstAtKm != null
-          ? item.firstAtKm
-          : (last ? last.km : 0) + item.intervalKm;
+    // Time-only service with no record and no known lastServiceDate -> askGarage
+    if (item.intervalKm === null && !last && !vehicle.lastServiceDate) {
+      const combinedNotes = item.notes
+        ? `${item.notes} (${UNKNOWN_LAST_DATE_NOTE})`
+        : UNKNOWN_LAST_DATE_NOTE;
+      askGarage.push({
+        item,
+        askGarage: true,
+        notes: combinedNotes,
+        costMin,
+        costMax,
+        verified,
+      });
+      continue;
+    }
 
-    const dueAtDate =
-      item.intervalMonths !== null && last
-        ? addMonths(new Date(last.date), item.intervalMonths)
-        : null;
+    let dueAtKm: number | null = null;
+    if (item.intervalKm !== null) {
+      if (last) {
+        dueAtKm = last.km + item.intervalKm;
+      } else {
+        const baselineKm = vehicle.lastServiceKm ?? vehicle.currentKm;
+        dueAtKm = computeAssumedDueAtKm(baselineKm, item.intervalKm, item.firstAtKm);
+      }
+    }
+
+    let dueAtDate: Date | null = null;
+    if (item.intervalMonths !== null) {
+      if (last) {
+        dueAtDate = addMonths(new Date(last.date), item.intervalMonths);
+      } else if (vehicle.lastServiceDate) {
+        dueAtDate = addMonths(new Date(vehicle.lastServiceDate), item.intervalMonths);
+      }
+    }
 
     const kmLeft = dueAtKm === null ? Infinity : dueAtKm - vehicle.currentKm;
     const daysLeft =
@@ -125,6 +170,7 @@ export function getNextServices(
       costMin,
       costMax,
       verified,
+      assumed: !last,
     });
   }
 

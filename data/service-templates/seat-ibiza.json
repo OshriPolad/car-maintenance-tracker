@@ -247,7 +247,18 @@
         "independentMin": 488,
         "independentMax": 708,
         "authorizedMin": 608,
-        "authorizedMax": 928
+        "authorizedMax": 928,
+        "ownersPaid": {
+          "label": "טיפול תקופתי לסיאט איביזה",
+          "average": 803,
+          "min": 440,
+          "max": 1461,
+          "source": "דיווחי לקוחות באתר מידרג",
+          "sourceTitle": "טיפול תקופתי לסיאט איביזה",
+          "url": "https://www.midrag.co.il/Content/PriceList/119293",
+          "readOn": "2026-12-14",
+          "note": "What customers reported paying for a periodic service; whole visit incl. VAT, not tied to this engine or model year unless the title says so. See _community-prices.json."
+        }
       },
       "costMin": 488,
       "costMax": 928,

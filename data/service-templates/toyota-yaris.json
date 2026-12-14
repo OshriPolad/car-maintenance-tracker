@@ -266,7 +266,18 @@
         "independentMin": 470,
         "independentMax": 819,
         "authorizedMin": 590,
-        "authorizedMax": 1039
+        "authorizedMax": 1039,
+        "ownersPaid": {
+          "label": "טיפול תקופתי לרכבי טויוטה",
+          "average": 799,
+          "min": 579,
+          "max": 1269,
+          "source": "דיווחי לקוחות באתר מידרג",
+          "sourceTitle": "טיפול תקופתי לטויוטה",
+          "url": "https://www.midrag.co.il/Content/PriceList/221756",
+          "readOn": "2026-12-14",
+          "note": "What customers reported paying for a periodic service; whole visit incl. VAT, not tied to this engine or model year unless the title says so. See _community-prices.json."
+        }
       },
       "costMin": 470,
       "costMax": 1039,

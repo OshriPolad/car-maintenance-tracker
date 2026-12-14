@@ -4,6 +4,7 @@ import {
   describeDueDate,
   describeKmLeft,
   formatPart,
+  formatPriceRange,
   labourLines,
   partPrice,
   priceLines,
@@ -57,6 +58,7 @@ export default function NextServiceCard({
   const prices = priceLines(service);
   const hasPrices = Boolean(prices.independent ?? prices.authorized ?? prices.general);
   const labour = labourLines(service);
+  const ownersPaid = item.cost?.ownersPaid;
   // Missing means "not checked": only a service that is marked as verified is shown without the label.
   const isEstimate = !service.verified;
 
@@ -115,6 +117,19 @@ export default function NextServiceCard({
               {prices.general && <PriceRow label="סה״כ משוער" value={prices.general} />}
             </dl>
           )}
+        </div>
+      )}
+
+      {ownersPaid && (
+        <div className="space-y-0.5 rounded-lg bg-slate-50 p-3 text-sm">
+          <p className="font-medium text-slate-700">מה שילמו בעלי רכב: {ownersPaid.label}</p>
+          <p className="font-medium">
+            ממוצע <span dir="ltr">{formatPriceRange(ownersPaid.average, ownersPaid.average)}</span>
+            {" · "}טווח <span dir="ltr">{formatPriceRange(ownersPaid.min, ownersPaid.max)}</span>
+          </p>
+          <p className="text-xs text-slate-500">
+            {ownersPaid.source}. מחיר לביקור שלם, כולל מע״מ, ולא לפי המנוע או השנתון של הרכב שלך
+          </p>
         </div>
       )}
     </Card>

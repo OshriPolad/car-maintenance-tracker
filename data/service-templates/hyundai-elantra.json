@@ -163,7 +163,20 @@
         "s2"
       ],
       "notes": "s1: R at every 15,000 km / 12 month column (row 'except Middle East, Central & South America'). The Middle East row is every 10,000 km / 12 months and does not list Israel. Severe use: every 7,500 km / 6 months. s2 confirms km only and the first step only (oil and oil filter changed at 14,642 km at an authorized garage; whole visit took about 1.5 hours, which is a visit duration, not a labour figure). Unpriced candidates, generic and not model-specific: Shaked 'Hyundai/Kia oil filter - GDI engine' 58 NIS per unit; M.K. Motors Castrol Magnatec 5W-30 A5 179 NIS per 5 L pack (API SN / ACEA A5 - may not meet the C5 / latest-API requirement). 2023 edition: 12,000 km / 12 months.",
-      "cost": null,
+      "cost": {
+        "type": "no estimate; owners-paid figure only",
+        "ownersPaid": {
+          "label": "טיפול תקופתי לרכבי יונדאי",
+          "average": 976,
+          "min": 605,
+          "max": 1961,
+          "source": "דיווחי לקוחות באתר מידרג",
+          "sourceTitle": "טיפול תקופתי לרכב מסוג יונדאי",
+          "url": "https://www.midrag.co.il/Content/PriceList/290158",
+          "readOn": "2026-12-14",
+          "note": "What customers reported paying for a periodic service; whole visit incl. VAT, not tied to this engine or model year unless the title says so. See _community-prices.json."
+        }
+      },
       "costMin": null,
       "costMax": null,
       "costNote": "Not computed: a part price or the interval is missing."

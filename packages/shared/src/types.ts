@@ -53,6 +53,22 @@ export interface ServiceCostBreakdown {
   independentMax?: number | null;
   authorizedMin?: number | null;
   authorizedMax?: number | null;
+  /**
+   * What customers reported paying for this service (community data, for example Midrag).
+   * A whole-visit price including VAT. Shown beside our own estimate, never mixed into it.
+   */
+  ownersPaid?: OwnersPaid | null;
+}
+
+export interface OwnersPaid {
+  /** Hebrew, for example "טיפול תקופתי ליונדאי i20". Says how specific the figure is. */
+  label: string;
+  average: number;
+  min: number;
+  max: number;
+  /** Hebrew name of the source, for example "דיווחי לקוחות באתר מידרג". */
+  source: string;
+  url?: string;
 }
 
 /** One recurring service item, e.g. "oil change every 15,000 km or 12 months". */

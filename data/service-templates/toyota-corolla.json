@@ -214,7 +214,18 @@
         "independentMin": 520,
         "independentMax": 914,
         "authorizedMin": 640,
-        "authorizedMax": 1134
+        "authorizedMax": 1134,
+        "ownersPaid": {
+          "label": "טיפול תקופתי לטויוטה קורולה",
+          "average": 799,
+          "min": 528,
+          "max": 1540,
+          "source": "דיווחי לקוחות באתר מידרג",
+          "sourceTitle": "טיפול תקופתי לטויוטה קורולה",
+          "url": "https://www.midrag.co.il/Content/PriceList/293183",
+          "readOn": "2026-12-14",
+          "note": "What customers reported paying for a periodic service; whole visit incl. VAT, not tied to this engine or model year unless the title says so. See _community-prices.json."
+        }
       },
       "costMin": 520,
       "costMax": 1134,

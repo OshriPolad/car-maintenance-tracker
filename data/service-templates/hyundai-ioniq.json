@@ -178,7 +178,18 @@
         "independentMin": 440,
         "independentMax": 767,
         "authorizedMin": 560,
-        "authorizedMax": 987
+        "authorizedMax": 987,
+        "ownersPaid": {
+          "label": "טיפול תקופתי ליונדאי איוניק",
+          "average": 863,
+          "min": 605,
+          "max": 1466,
+          "source": "דיווחי לקוחות באתר מידרג",
+          "sourceTitle": "טיפול תקופתי לרכב מסוג יונדאי איוניק",
+          "url": "https://www.midrag.co.il/Content/PriceList/1744362",
+          "readOn": "2026-12-14",
+          "note": "What customers reported paying for a periodic service; whole visit incl. VAT, not tied to this engine or model year unless the title says so. See _community-prices.json."
+        }
       },
       "costMin": 440,
       "costMax": 987,

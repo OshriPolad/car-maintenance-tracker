@@ -210,7 +210,18 @@
         "independentMin": 449,
         "independentMax": 650,
         "authorizedMin": null,
-        "authorizedMax": null
+        "authorizedMax": null,
+        "ownersPaid": {
+          "label": "טיפול תקופתי ליונדאי i20",
+          "average": 927,
+          "min": 550,
+          "max": 1694,
+          "source": "דיווחי לקוחות באתר מידרג",
+          "sourceTitle": "טיפול 10 ליונדאי I20",
+          "url": "https://www.midrag.co.il/Content/PriceList/387200",
+          "readOn": "2026-12-14",
+          "note": "What customers reported paying for a periodic service; whole visit incl. VAT, not tied to this engine or model year unless the title says so. See _community-prices.json."
+        }
       },
       "costMin": 449,
       "costMax": 650,

@@ -175,7 +175,18 @@
         "independentMin": 419,
         "independentMax": 767,
         "authorizedMin": 539,
-        "authorizedMax": 987
+        "authorizedMax": 987,
+        "ownersPaid": {
+          "label": "טיפול תקופתי לרכבי יונדאי",
+          "average": 976,
+          "min": 605,
+          "max": 1961,
+          "source": "דיווחי לקוחות באתר מידרג",
+          "sourceTitle": "טיפול תקופתי לרכב מסוג יונדאי",
+          "url": "https://www.midrag.co.il/Content/PriceList/290158",
+          "readOn": "2026-12-14",
+          "note": "What customers reported paying for a periodic service; whole visit incl. VAT, not tied to this engine or model year unless the title says so. See _community-prices.json."
+        }
       },
       "costMin": 419,
       "costMax": 987,

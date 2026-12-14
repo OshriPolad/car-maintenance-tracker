@@ -230,6 +230,73 @@ describe("VehiclePage", () => {
       expect(screen.getByText("₪489–874")).toBeTruthy();
     });
 
+    it("groups services due at the same km into one garage visit with a total", async () => {
+      const plugs: ScheduledService = {
+        ...AIR,
+        item: {
+          ...AIR.item,
+          id: "plugs",
+          name: "החלפת מצתים",
+          cost: {
+            independentMin: 100,
+            independentMax: 200,
+            authorizedMin: 150,
+            authorizedMax: 300,
+          },
+        },
+        dueAtKm: OIL.dueAtKm,
+      };
+      const belt: ScheduledService = {
+        ...AIR,
+        item: { ...AIR.item, id: "belt", name: "בדיקת רצועה", cost: null },
+        dueAtKm: OIL.dueAtKm,
+      };
+      mocks.getNextServices.mockResolvedValue(nextServices({ scheduled: [OIL, plugs, belt, AIR] }));
+      renderPage();
+
+      // OIL (250-400 / 450-700) + plugs (100-200 / 150-300); the belt has no price.
+      expect(await screen.findByText(/ביקור במוסך ב-83,000 ק״מ/)).toBeTruthy();
+      expect(screen.getByText(/3 טיפולים/)).toBeTruthy();
+      expect(screen.getByText("סה״כ לביקור")).toBeTruthy();
+      expect(screen.getByText("₪350–600")).toBeTruthy();
+      expect(screen.getByText("₪600–1,000")).toBeTruthy();
+      expect(screen.getByText("לא כולל 1 טיפולים שעדיין אין לנו מחיר עבורם")).toBeTruthy();
+      // A service that is alone at its km stays a plain card, with no visit header.
+      expect(screen.getAllByText(/ביקור במוסך/)).toHaveLength(1);
+      expect(screen.getByRole("heading", { name: "החלפת מסנן אוויר" })).toBeTruthy();
+    });
+
+    it("shows what owners reported paying, beside our estimate", async () => {
+      mocks.getNextServices.mockResolvedValue(
+        nextServices({
+          scheduled: [
+            {
+              ...OIL,
+              item: {
+                ...OIL.item,
+                cost: {
+                  ...OIL.item.cost,
+                  ownersPaid: {
+                    label: "טיפול תקופתי ליונדאי i20",
+                    average: 927,
+                    min: 550,
+                    max: 1694,
+                    source: "דיווחי לקוחות באתר מידרג",
+                  },
+                },
+              },
+            },
+          ],
+        }),
+      );
+      renderPage();
+
+      expect(await screen.findByText("מה שילמו בעלי רכב: טיפול תקופתי ליונדאי i20")).toBeTruthy();
+      expect(screen.getByText("₪927")).toBeTruthy();
+      expect(screen.getByText("₪550–1,694")).toBeTruthy();
+      expect(screen.getByText(/דיווחי לקוחות באתר מידרג/)).toBeTruthy();
+    });
+
     it("shows no work line when the data has no parts total to subtract", async () => {
       mocks.getNextServices.mockResolvedValue(nextServices({ scheduled: [OIL] }));
       renderPage();

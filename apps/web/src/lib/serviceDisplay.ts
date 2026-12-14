@@ -152,3 +152,62 @@ export function formatPart(part: ServicePart): string {
   if (part.quantity === null) return part.name;
   return `${part.name} (${part.quantity}${part.unit ? ` ${part.unit}` : ""})`;
 }
+
+/** Services that fall due at the same mileage: one trip to the garage. */
+export interface GarageVisit {
+  key: string;
+  /** Null for a service that is due by date only; such a service is always alone in its visit. */
+  dueAtKm: number | null;
+  services: ScheduledService[];
+  /** The most urgent status among the services. */
+  status: DueStatus;
+  /** Sum of our estimates for the services that have one. Null when none has. */
+  independent: string | null;
+  authorized: string | null;
+  /** How many of the services have no estimate and are therefore missing from the totals. */
+  unpricedCount: number;
+}
+
+/**
+ * Groups scheduled services into garage visits by the km they are due at.
+ * Keeps the order of the input (already sorted by urgency): a visit sits where its first service was.
+ */
+export function groupIntoVisits(services: ScheduledService[]): GarageVisit[] {
+  const groups = new Map<string, ScheduledService[]>();
+  for (const service of services) {
+    const key = service.dueAtKm === null ? `single:${service.item.id}` : `km:${service.dueAtKm}`;
+    groups.set(key, [...(groups.get(key) ?? []), service]);
+  }
+
+  return [...groups.entries()].map(([key, members]) => {
+    const sum = (pick: (s: ScheduledService) => [number, number] | null) => {
+      const ranges = members.map(pick).filter((range): range is [number, number] => range !== null);
+      if (ranges.length === 0) return null;
+      return formatPriceRange(
+        ranges.reduce((total, [min]) => total + min, 0),
+        ranges.reduce((total, [, max]) => total + max, 0),
+      );
+    };
+    const range = (min?: number | null, max?: number | null): [number, number] | null => {
+      const low = min ?? max;
+      const high = max ?? min;
+      return low == null || high == null ? null : [low, high];
+    };
+    const independentOf = (s: ScheduledService) =>
+      range(s.item.cost?.independentMin, s.item.cost?.independentMax);
+    const authorizedOf = (s: ScheduledService) =>
+      range(s.item.cost?.authorizedMin, s.item.cost?.authorizedMax);
+    const status = [...members].sort((a, b) => STATUS_ORDER[a.status] - STATUS_ORDER[b.status])[0]
+      .status;
+
+    return {
+      key,
+      dueAtKm: members[0].dueAtKm,
+      services: members,
+      status,
+      independent: sum(independentOf),
+      authorized: sum(authorizedOf),
+      unpricedCount: members.filter((s) => !independentOf(s) && !authorizedOf(s)).length,
+    };
+  });
+}

@@ -242,7 +242,18 @@
         "independentMin": 411,
         "independentMax": 782,
         "authorizedMin": 531,
-        "authorizedMax": 1002
+        "authorizedMax": 1002,
+        "ownersPaid": {
+          "label": "טיפול תקופתי לרכבי מאזדה",
+          "average": 961,
+          "min": 600,
+          "max": 2188,
+          "source": "דיווחי לקוחות באתר מידרג",
+          "sourceTitle": "טיפול תקופתי לרכב מסוג מאזדה",
+          "url": "https://www.midrag.co.il/Content/PriceList/291305",
+          "readOn": "2026-12-14",
+          "note": "What customers reported paying for a periodic service; whole visit incl. VAT, not tied to this engine or model year unless the title says so. See _community-prices.json."
+        }
       },
       "costMin": 411,
       "costMax": 1002,

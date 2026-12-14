@@ -48,6 +48,49 @@ export function formatPriceRange(min: number | null | undefined, max: number | n
   return low === high ? `₪${format(low)}` : `₪${format(low)}–${format(high)}`;
 }
 
+export interface PartPrice {
+  /** "₪79–129", or null when we have no price for the part. */
+  text: string | null;
+  /**
+   * True when the price is the shelf price of a unit or a pack and we could not work out the
+   * price of the quantity the service needs (for example: a price "per plug or per set").
+   */
+  shelfPrice: boolean;
+}
+
+/** The price to show next to one part of a service. */
+export function partPrice(part: ServicePart): PartPrice {
+  const total = formatPriceRange(part.totalMin, part.totalMax);
+  if (total) return { text: total, shelfPrice: false };
+  const shelf = formatPriceRange(part.priceMin, part.priceMax);
+  return { text: shelf, shelfPrice: shelf !== null };
+}
+
+export interface LabourLines {
+  independent: string | null;
+  authorized: string | null;
+}
+
+/**
+ * The estimated price of the work alone: the garage total minus the parts total.
+ * Null when the template has no parts total or no garage total to subtract from.
+ */
+export function labourLines(service: ScheduledService): LabourLines {
+  const cost = service.item.cost;
+  const labour = (totalMin?: number | null, totalMax?: number | null) => {
+    const { partsMin, partsMax } = cost ?? {};
+    if (totalMin == null || totalMax == null || partsMin == null || partsMax == null) return null;
+    const low = totalMin - partsMin;
+    const high = totalMax - partsMax;
+    if (low <= 0 || high <= 0) return null;
+    return formatPriceRange(Math.min(low, high), Math.max(low, high));
+  };
+  return {
+    independent: labour(cost?.independentMin, cost?.independentMax),
+    authorized: labour(cost?.authorizedMin, cost?.authorizedMax),
+  };
+}
+
 export interface PriceLines {
   independent: string | null;
   authorized: string | null;

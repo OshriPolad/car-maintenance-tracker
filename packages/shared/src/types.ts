@@ -37,6 +37,12 @@ export interface ServicePart {
   quantity: number | null;
   unit?: string;
   spec?: string;
+  /** Shelf price range in NIS as the shops show it (per unit, pack or set). */
+  priceMin?: number | null;
+  priceMax?: number | null;
+  /** Price range in NIS for the quantity this service needs. Present when it could be worked out. */
+  totalMin?: number | null;
+  totalMax?: number | null;
 }
 
 export interface ServiceCostBreakdown {

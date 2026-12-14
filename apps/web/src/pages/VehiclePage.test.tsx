@@ -182,8 +182,60 @@ describe("VehiclePage", () => {
 
       expect(await screen.findByText("₪250–400")).toBeTruthy();
       expect(screen.getByText("₪450–700")).toBeTruthy();
-      expect(screen.getByText("מוסך עצמאי")).toBeTruthy();
-      expect(screen.getByText("מוסך מורשה")).toBeTruthy();
+      expect(screen.getByText("סה״כ במוסך עצמאי")).toBeTruthy();
+      expect(screen.getByText("סה״כ במוסך מורשה")).toBeTruthy();
+    });
+
+    it("breaks the price down: every part, the work, and the totals", async () => {
+      mocks.getNextServices.mockResolvedValue(
+        nextServices({
+          scheduled: [
+            {
+              ...OIL,
+              item: {
+                ...OIL.item,
+                parts: [
+                  { name: "שמן מנוע", quantity: 4, unit: "ליטר", totalMin: 79, totalMax: 129 },
+                  // Shelf price only: we do not know if it is per plug or per set.
+                  { name: "מצת", quantity: 4, unit: "יחידה", priceMin: 74, priceMax: 225 },
+                  { name: "אטם", quantity: 1, unit: "יחידה" },
+                ],
+                cost: {
+                  partsMin: 129,
+                  partsMax: 214,
+                  independentMin: 369,
+                  independentMax: 654,
+                  authorizedMin: 489,
+                  authorizedMax: 874,
+                },
+              },
+            },
+          ],
+        }),
+      );
+      renderPage();
+
+      // Parts: the price for the needed quantity, a shelf price with its label, and a missing one.
+      expect(await screen.findByText("₪79–129")).toBeTruthy();
+      expect(screen.getByText("₪74–225")).toBeTruthy();
+      expect(screen.getByText("(מחיר מדף)")).toBeTruthy();
+      expect(screen.getByText("אין עדיין מחיר")).toBeTruthy();
+      // Work = garage total minus parts.
+      expect(screen.getByText("עבודה (משוער) · מוסך עצמאי")).toBeTruthy();
+      expect(screen.getByText("₪240–440")).toBeTruthy();
+      expect(screen.getByText("עבודה (משוער) · מוסך מורשה")).toBeTruthy();
+      expect(screen.getByText("₪360–660")).toBeTruthy();
+      // Totals.
+      expect(screen.getByText("₪369–654")).toBeTruthy();
+      expect(screen.getByText("₪489–874")).toBeTruthy();
+    });
+
+    it("shows no work line when the data has no parts total to subtract", async () => {
+      mocks.getNextServices.mockResolvedValue(nextServices({ scheduled: [OIL] }));
+      renderPage();
+
+      await screen.findByText("סה״כ במוסך עצמאי");
+      expect(screen.queryByText(/עבודה \(משוער\)/)).toBeNull();
     });
 
     it("marks a service that was calculated by assuming the vehicle was serviced on schedule", async () => {

@@ -48,6 +48,49 @@ export function formatPriceRange(min: number | null | undefined, max: number | n
   return low === high ? `₪${format(low)}` : `₪${format(low)}–${format(high)}`;
 }
 
+export interface PartPrice {
+  /** "₪79–129", or null when we have no price for the part. */
+  text: string | null;
+  /**
+   * True when the price is the shelf price of a unit or a pack and we could not work out the
+   * price of the quantity the service needs (for example: a price "per plug or per set").
+   */
+  shelfPrice: boolean;
+}
+
+/** The price to show next to one part of a service. */
+export function partPrice(part: ServicePart): PartPrice {
+  const total = formatPriceRange(part.totalMin, part.totalMax);
+  if (total) return { text: total, shelfPrice: false };
+  const shelf = formatPriceRange(part.priceMin, part.priceMax);
+  return { text: shelf, shelfPrice: shelf !== null };
+}
+
+export interface LabourLines {
+  independent: string | null;
+  authorized: string | null;
+}
+
+/**
+ * The estimated price of the work alone: the garage total minus the parts total.
+ * Null when the template has no parts total or no garage total to subtract from.
+ */
+export function labourLines(service: ScheduledService): LabourLines {
+  const cost = service.item.cost;
+  const labour = (totalMin?: number | null, totalMax?: number | null) => {
+    const { partsMin, partsMax } = cost ?? {};
+    if (totalMin == null || totalMax == null || partsMin == null || partsMax == null) return null;
+    const low = totalMin - partsMin;
+    const high = totalMax - partsMax;
+    if (low <= 0 || high <= 0) return null;
+    return formatPriceRange(Math.min(low, high), Math.max(low, high));
+  };
+  return {
+    independent: labour(cost?.independentMin, cost?.independentMax),
+    authorized: labour(cost?.authorizedMin, cost?.authorizedMax),
+  };
+}
+
 export interface PriceLines {
   independent: string | null;
   authorized: string | null;
@@ -108,4 +151,63 @@ export function formatDay(day: string): string {
 export function formatPart(part: ServicePart): string {
   if (part.quantity === null) return part.name;
   return `${part.name} (${part.quantity}${part.unit ? ` ${part.unit}` : ""})`;
+}
+
+/** Services that fall due at the same mileage: one trip to the garage. */
+export interface GarageVisit {
+  key: string;
+  /** Null for a service that is due by date only; such a service is always alone in its visit. */
+  dueAtKm: number | null;
+  services: ScheduledService[];
+  /** The most urgent status among the services. */
+  status: DueStatus;
+  /** Sum of our estimates for the services that have one. Null when none has. */
+  independent: string | null;
+  authorized: string | null;
+  /** How many of the services have no estimate and are therefore missing from the totals. */
+  unpricedCount: number;
+}
+
+/**
+ * Groups scheduled services into garage visits by the km they are due at.
+ * Keeps the order of the input (already sorted by urgency): a visit sits where its first service was.
+ */
+export function groupIntoVisits(services: ScheduledService[]): GarageVisit[] {
+  const groups = new Map<string, ScheduledService[]>();
+  for (const service of services) {
+    const key = service.dueAtKm === null ? `single:${service.item.id}` : `km:${service.dueAtKm}`;
+    groups.set(key, [...(groups.get(key) ?? []), service]);
+  }
+
+  return [...groups.entries()].map(([key, members]) => {
+    const sum = (pick: (s: ScheduledService) => [number, number] | null) => {
+      const ranges = members.map(pick).filter((range): range is [number, number] => range !== null);
+      if (ranges.length === 0) return null;
+      return formatPriceRange(
+        ranges.reduce((total, [min]) => total + min, 0),
+        ranges.reduce((total, [, max]) => total + max, 0),
+      );
+    };
+    const range = (min?: number | null, max?: number | null): [number, number] | null => {
+      const low = min ?? max;
+      const high = max ?? min;
+      return low == null || high == null ? null : [low, high];
+    };
+    const independentOf = (s: ScheduledService) =>
+      range(s.item.cost?.independentMin, s.item.cost?.independentMax);
+    const authorizedOf = (s: ScheduledService) =>
+      range(s.item.cost?.authorizedMin, s.item.cost?.authorizedMax);
+    const status = [...members].sort((a, b) => STATUS_ORDER[a.status] - STATUS_ORDER[b.status])[0]
+      .status;
+
+    return {
+      key,
+      dueAtKm: members[0].dueAtKm,
+      services: members,
+      status,
+      independent: sum(independentOf),
+      authorized: sum(authorizedOf),
+      unpricedCount: members.filter((s) => !independentOf(s) && !authorizedOf(s)).length,
+    };
+  });
 }

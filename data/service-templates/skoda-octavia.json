@@ -232,7 +232,18 @@
         "independentMin": 379,
         "independentMax": 765,
         "authorizedMin": 499,
-        "authorizedMax": 985
+        "authorizedMax": 985,
+        "ownersPaid": {
+          "label": "טיפול תקופתי לרכבי סקודה",
+          "average": 1010,
+          "min": 708,
+          "max": 1724,
+          "source": "דיווחי לקוחות באתר מידרג",
+          "sourceTitle": "טיפול תקופתי לסקודה",
+          "url": "https://www.midrag.co.il/Content/PriceList/184438",
+          "readOn": "2026-12-14",
+          "note": "What customers reported paying for a periodic service; whole visit incl. VAT, not tied to this engine or model year unless the title says so. See _community-prices.json."
+        }
       },
       "costMin": 379,
       "costMax": 985,

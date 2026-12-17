@@ -1,7 +1,14 @@
 import type { VehicleResponse } from "@cmt/shared";
 import { toUserMessage } from "../lib/errors";
 import { useNextServices } from "../lib/queries";
-import { formatPriceRange, sortScheduled } from "../lib/serviceDisplay";
+import {
+  type GarageVisit,
+  STATUS_LABELS,
+  describeKmLeft,
+  formatPriceRange,
+  groupIntoVisits,
+  sortScheduled,
+} from "../lib/serviceDisplay";
 import { SERVICE_ERROR_MESSAGES } from "../lib/services";
 import Badge from "./Badge";
 import Button from "./Button";
@@ -65,6 +72,8 @@ function MatchedServices({
   data: NonNullable<ReturnType<typeof useNextServices>["data"]>;
 }) {
   const scheduled = sortScheduled(data.scheduled);
+  // Services due at the same mileage are one trip to the garage: show them together with a total.
+  const visits = groupIntoVisits(scheduled);
   const hasEstimates =
     data.scheduled.some((service) => !service.verified) ||
     data.askGarage.some((service) => !service.verified);
@@ -80,11 +89,17 @@ function MatchedServices({
   return (
     <>
       <ul className="space-y-3">
-        {scheduled.map((service) => (
-          <li key={service.item.id}>
-            <NextServiceCard service={service} currentKm={vehicle.currentKm} />
-          </li>
-        ))}
+        {visits.map((visit) =>
+          visit.services.length === 1 ? (
+            <li key={visit.key}>
+              <NextServiceCard service={visit.services[0]} currentKm={vehicle.currentKm} />
+            </li>
+          ) : (
+            <li key={visit.key}>
+              <VisitGroup visit={visit} currentKm={vehicle.currentKm} />
+            </li>
+          ),
+        )}
       </ul>
 
       {hasEstimates && (
@@ -122,5 +137,66 @@ function MatchedServices({
         </div>
       )}
     </>
+  );
+}
+
+const VISIT_TONE = { overdue: "red", "due-soon": "amber", ok: "green" } as const;
+
+/** Several services due at the same mileage: one garage visit with a total for all of them. */
+function VisitGroup({ visit, currentKm }: { visit: GarageVisit; currentKm: number }) {
+  const km = visit.dueAtKm === null ? null : `${visit.dueAtKm.toLocaleString("he-IL")} ק״מ`;
+  const when = describeKmLeft(visit.dueAtKm, currentKm);
+
+  return (
+    <section className="space-y-3 rounded-2xl border border-slate-300 bg-slate-100 p-3">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <h3 className="text-lg font-semibold">
+          ביקור במוסך{km && ` ב-${km}`}
+          <span className="ms-2 text-sm font-normal text-slate-600">
+            {visit.services.length} טיפולים{when && ` · ${when}`}
+          </span>
+        </h3>
+        <Badge tone={VISIT_TONE[visit.status]}>{STATUS_LABELS[visit.status]}</Badge>
+      </div>
+
+      <ul className="space-y-3">
+        {visit.services.map((service) => (
+          <li key={service.item.id}>
+            <NextServiceCard service={service} currentKm={currentKm} />
+          </li>
+        ))}
+      </ul>
+
+      {(visit.independent ?? visit.authorized) && (
+        <Card className="space-y-1 text-sm">
+          <p className="flex items-center gap-2 font-semibold">
+            סה״כ לביקור <Badge>הערכה</Badge>
+          </p>
+          <dl className="space-y-1">
+            {visit.independent && (
+              <div className="flex justify-between gap-3">
+                <dt className="text-slate-600">מוסך עצמאי</dt>
+                <dd dir="ltr" className="font-semibold">
+                  {visit.independent}
+                </dd>
+              </div>
+            )}
+            {visit.authorized && (
+              <div className="flex justify-between gap-3">
+                <dt className="text-slate-600">מוסך מורשה</dt>
+                <dd dir="ltr" className="font-semibold">
+                  {visit.authorized}
+                </dd>
+              </div>
+            )}
+          </dl>
+          {visit.unpricedCount > 0 && (
+            <p className="text-xs text-slate-500">
+              לא כולל {visit.unpricedCount} טיפולים שעדיין אין לנו מחיר עבורם
+            </p>
+          )}
+        </Card>
+      )}
+    </section>
   );
 }

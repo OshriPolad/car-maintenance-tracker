@@ -1,0 +1,621 @@
+{
+  "purpose": "Prices that Israeli customers reported paying at garages, as published by midrag.co.il. Community data for calibration and for showing owners what others paid. These are whole-visit prices, NOT part prices, and they are not tied to a model year or engine unless the title says so.",
+  "source": {
+    "name": "Midrag (midrag.co.il) garage price list",
+    "urls": [
+      "https://www.midrag.co.il/Content/SectorPriceList/10",
+      "https://www.midrag.co.il/Content/SectorPriceList/32"
+    ],
+    "method": "Per the site: averages of what Midrag members reported paying for services and repairs at garages; updated weekly. Each entry's own page gives the average, the lowest and the highest price paid. All prices include VAT.",
+    "readOn": "2026-12-14",
+    "readBy": "Oshri with Claude, through the browser (the pages cannot be opened by the research agents)"
+  },
+  "limits": [
+    "The site does not state how many reports are behind each average, or their dates.",
+    "Titles are as the site groups them; several overlap (for example two 'Toyota 15,000' entries with different averages).",
+    "'טיפול 10' and similar are the site's labels, not the manufacturer's step names for a specific engine.",
+    "Not split into parts and labour, and not split by authorized / independent garage."
+  ],
+  "byMake": {
+    "Hyundai": [
+      {
+        "title": "טיפול תקופתי לרכב מסוג יונדאי",
+        "average": 976.24,
+        "min": 605,
+        "max": 1961.3,
+        "url": "https://www.midrag.co.il/Content/PriceList/290158"
+      },
+      {
+        "title": "טיפול ברכב מסוג יונדאי",
+        "average": 1040.77,
+        "min": 605,
+        "max": 2200,
+        "url": "https://www.midrag.co.il/Content/PriceList/86966"
+      },
+      {
+        "title": "טיפול 15 לרכב יונדאי",
+        "average": 824.92,
+        "min": 643.5,
+        "max": 1225.4,
+        "url": "https://www.midrag.co.il/Content/PriceList/854174"
+      },
+      {
+        "title": "טיפול 10,000 לרכב מחברת יונדאי שנתון",
+        "average": 1023.76,
+        "min": 649,
+        "max": 1830.4,
+        "url": "https://www.midrag.co.il/Content/PriceList/1941473"
+      },
+      {
+        "title": "טיפול 10 ליונדאי I20",
+        "average": 927.02,
+        "min": 550,
+        "max": 1694,
+        "url": "https://www.midrag.co.il/Content/PriceList/387200"
+      },
+      {
+        "title": "טיפול לרכב יונדאי טוסון",
+        "average": 813.31,
+        "min": 550,
+        "max": 1298,
+        "url": "https://www.midrag.co.il/Content/PriceList/695744"
+      },
+      {
+        "title": "טיפול לרכב מסוג יונדאי איוניק",
+        "average": 832.74,
+        "min": 642.4,
+        "max": 1470.7,
+        "url": "https://www.midrag.co.il/Content/PriceList/1275478"
+      },
+      {
+        "title": "טיפול תקופתי לרכב מסוג יונדאי איוניק",
+        "average": 862.95,
+        "min": 605,
+        "max": 1466.3,
+        "url": "https://www.midrag.co.il/Content/PriceList/1744362"
+      },
+      {
+        "title": "החלפת שמן ברכב יונדאי",
+        "average": 564.37,
+        "min": 385,
+        "max": 928.4,
+        "url": "https://www.midrag.co.il/Content/PriceList/291277"
+      },
+      {
+        "title": "החלפת שמנים ביונדאי",
+        "average": 609.84,
+        "min": 440,
+        "max": 928.4,
+        "url": "https://www.midrag.co.il/Content/PriceList/184475"
+      },
+      {
+        "title": "החלפת פילטר שמן ברכב יונדאי",
+        "average": 624.95,
+        "min": 440,
+        "max": 860.2,
+        "url": "https://www.midrag.co.il/Content/PriceList/294547"
+      },
+      {
+        "title": "החלפת פילטרים ברכב מסוג יונדאי",
+        "average": 816.48,
+        "min": 616,
+        "max": 1463,
+        "url": "https://www.midrag.co.il/Content/PriceList/523466"
+      },
+      {
+        "title": "החלפת רפידות בלמים ביונדאי",
+        "average": 1007.27,
+        "min": 449.9,
+        "max": 1529,
+        "url": "https://www.midrag.co.il/Content/PriceList/126750"
+      },
+      {
+        "title": "החלפת ברקסים קדמיים ביונדאי",
+        "average": 1035.24,
+        "min": 638,
+        "max": 1659.9,
+        "url": "https://www.midrag.co.il/Content/PriceList/112773"
+      },
+      {
+        "title": "החלפת בלמים אחוריים ברכב יונדאי",
+        "average": 1128.88,
+        "min": 715,
+        "max": 1659.9,
+        "url": "https://www.midrag.co.il/Content/PriceList/184852"
+      },
+      {
+        "title": "החלפת סליל הצתה ביונדאי",
+        "average": 549.59,
+        "min": 386.1,
+        "max": 746.9,
+        "url": "https://www.midrag.co.il/Content/PriceList/26591"
+      }
+    ],
+    "Kia": [
+      {
+        "title": "טיפול תקופתי לקיה",
+        "average": 806.91,
+        "min": 528,
+        "max": 1980,
+        "url": "https://www.midrag.co.il/Content/PriceList/825460"
+      },
+      {
+        "title": "טיפול 10 אלף בקיה",
+        "average": 696.3,
+        "min": 539,
+        "max": 988.9,
+        "url": "https://www.midrag.co.il/Content/PriceList/294255"
+      },
+      {
+        "title": "טיפול 10 אלף לרכב מסוג קיה",
+        "average": 810.44,
+        "min": 539,
+        "max": 1518,
+        "url": "https://www.midrag.co.il/Content/PriceList/565921"
+      },
+      {
+        "title": "טיפול 10,000 לרכב מסוג קיה",
+        "average": 1064.52,
+        "min": 605,
+        "max": 1870,
+        "url": "https://www.midrag.co.il/Content/PriceList/99717"
+      },
+      {
+        "title": "טיפול 10,000 בקאיה",
+        "average": 1001.41,
+        "min": 605,
+        "max": 1870,
+        "url": "https://www.midrag.co.il/Content/PriceList/31853"
+      },
+      {
+        "title": "טיפול 15000 לקיה",
+        "average": 729.42,
+        "min": 385,
+        "max": 1166,
+        "url": "https://www.midrag.co.il/Content/PriceList/1271399"
+      },
+      {
+        "title": "טיפול 15,000 ברכב מסוג קיה",
+        "average": 907.32,
+        "min": 385,
+        "max": 1461.9,
+        "url": "https://www.midrag.co.il/Content/PriceList/99340"
+      },
+      {
+        "title": "טיפול 30,000 בקיה",
+        "average": 763.95,
+        "min": 579.7,
+        "max": 966.9,
+        "url": "https://www.midrag.co.il/Content/PriceList/119440"
+      },
+      {
+        "title": "החלפת בלמים ברכב מסוג קיה",
+        "average": 1527.53,
+        "min": 810.7,
+        "max": 2747.8,
+        "url": "https://www.midrag.co.il/Content/PriceList/391301"
+      }
+    ],
+    "Toyota": [
+      {
+        "title": "טיפול תקופתי לטויוטה",
+        "average": 798.97,
+        "min": 578.6,
+        "max": 1269.4,
+        "url": "https://www.midrag.co.il/Content/PriceList/221756"
+      },
+      {
+        "title": "טיפול תקופתי לטויוטה קורולה",
+        "average": 798.6,
+        "min": 528,
+        "max": 1540,
+        "url": "https://www.midrag.co.il/Content/PriceList/293183"
+      },
+      {
+        "title": "טיפול 10,000 בטויוטה",
+        "average": 807.64,
+        "min": 550,
+        "max": 1402.5,
+        "url": "https://www.midrag.co.il/Content/PriceList/10439"
+      },
+      {
+        "title": "טיפול 10,000 לרכב מסוג טויוטה",
+        "average": 766.74,
+        "min": 550,
+        "max": 1315.6,
+        "url": "https://www.midrag.co.il/Content/PriceList/73467"
+      },
+      {
+        "title": "טיפול 10,000 ברכב טויוטה קורולה",
+        "average": 697.81,
+        "min": 495,
+        "max": 1103.3,
+        "url": "https://www.midrag.co.il/Content/PriceList/78081"
+      },
+      {
+        "title": "טיפול 15 אלף לטויוטה",
+        "average": 692.87,
+        "min": 514.8,
+        "max": 935,
+        "url": "https://www.midrag.co.il/Content/PriceList/825153"
+      },
+      {
+        "title": "טיפול 15 אלף לרכב מסוג טויוטה",
+        "average": 740.52,
+        "min": 514.8,
+        "max": 1190.2,
+        "url": "https://www.midrag.co.il/Content/PriceList/815177"
+      },
+      {
+        "title": "טיפול 15,000 ברכב מסוג טויוטה",
+        "average": 818.9,
+        "min": 617.1,
+        "max": 1138.5,
+        "url": "https://www.midrag.co.il/Content/PriceList/119317"
+      },
+      {
+        "title": "טיפול תקופתי 15 אלף ברכב מחברת טויוטה",
+        "average": 688.19,
+        "min": 506,
+        "max": 935,
+        "url": "https://www.midrag.co.il/Content/PriceList/1794582"
+      },
+      {
+        "title": "החלפת שמנים ופילטרים ברכב מסוג טויוטה",
+        "average": 686.47,
+        "min": 495,
+        "max": 1155,
+        "url": "https://www.midrag.co.il/Content/PriceList/584035"
+      },
+      {
+        "title": "החלפת בלמים בטויוטה",
+        "average": 1044.38,
+        "min": 660,
+        "max": 1897.5,
+        "url": "https://www.midrag.co.il/Content/PriceList/161457"
+      },
+      {
+        "title": "החלפת בלמים ברכב מסוג טויוטה קורולה",
+        "average": 1441.81,
+        "min": 660,
+        "max": 2432.1,
+        "url": "https://www.midrag.co.il/Content/PriceList/570605"
+      }
+    ],
+    "Mazda": [
+      {
+        "title": "טיפול תקופתי במאזדה",
+        "average": 773.44,
+        "min": 660,
+        "max": 984.5,
+        "url": "https://www.midrag.co.il/Content/PriceList/63581"
+      },
+      {
+        "title": "טיפול תקופתי לרכב מסוג מאזדה",
+        "average": 960.52,
+        "min": 599.5,
+        "max": 2187.9,
+        "url": "https://www.midrag.co.il/Content/PriceList/291305"
+      },
+      {
+        "title": "טיפול ברכב מאזדה",
+        "average": 962.5,
+        "min": 643.5,
+        "max": 2025.1,
+        "url": "https://www.midrag.co.il/Content/PriceList/63653"
+      },
+      {
+        "title": "טיפול 10 אלף למאזדה",
+        "average": 734.53,
+        "min": 643.5,
+        "max": 952.6,
+        "url": "https://www.midrag.co.il/Content/PriceList/1022336"
+      },
+      {
+        "title": "טיפול 10,000 במאזדה",
+        "average": 1077.92,
+        "min": 598.4,
+        "max": 1833.7,
+        "url": "https://www.midrag.co.il/Content/PriceList/9817"
+      },
+      {
+        "title": "טיפול 10 אלף לרכב מסוג מאזדה",
+        "average": 1043.11,
+        "min": 660,
+        "max": 1870,
+        "url": "https://www.midrag.co.il/Content/PriceList/390391"
+      },
+      {
+        "title": "טיפול 15,000 במאזדה",
+        "average": 804.21,
+        "min": 605,
+        "max": 1332.1,
+        "url": "https://www.midrag.co.il/Content/PriceList/11372"
+      },
+      {
+        "title": "החלפת בלמים ברכב מסוג מאזדה",
+        "average": 1398.3,
+        "min": 488.4,
+        "max": 2420,
+        "url": "https://www.midrag.co.il/Content/PriceList/95744"
+      }
+    ],
+    "Mitsubishi": [
+      {
+        "title": "טיפול תקופתי למיצובישי",
+        "average": 1083.01,
+        "min": 550,
+        "max": 1676.4,
+        "url": "https://www.midrag.co.il/Content/PriceList/138596"
+      },
+      {
+        "title": "טיפול 15,000 במיצובישי",
+        "average": 926.32,
+        "min": 495,
+        "max": 1650,
+        "url": "https://www.midrag.co.il/Content/PriceList/11880"
+      }
+    ],
+    "Skoda": [
+      {
+        "title": "טיפול תקופתי לסקודה",
+        "average": 1009.8,
+        "min": 708.4,
+        "max": 1723.7,
+        "url": "https://www.midrag.co.il/Content/PriceList/184438"
+      },
+      {
+        "title": "החלפת רצועת טיימינג בסקודה",
+        "average": 1754.68,
+        "min": 1408,
+        "max": 2574,
+        "url": "https://www.midrag.co.il/Content/PriceList/1729301"
+      },
+      {
+        "title": "החלפת רצועת טיימינג ברכב מסוג סקודה",
+        "average": 1970.92,
+        "min": 1420.1,
+        "max": 2681.8,
+        "url": "https://www.midrag.co.il/Content/PriceList/896705"
+      },
+      {
+        "title": "החלפת משאבת מים ברכב מסוג סקודה",
+        "average": 2186.33,
+        "min": 1210,
+        "max": 3408.9,
+        "url": "https://www.midrag.co.il/Content/PriceList/522134"
+      },
+      {
+        "title": "טיפול בלמים ברכב מסוג סקודה",
+        "average": 2313.07,
+        "min": 1196.8,
+        "max": 3960,
+        "url": "https://www.midrag.co.il/Content/PriceList/1044214"
+      }
+    ],
+    "Seat": [
+      {
+        "title": "טיפול תקופתי לסיאט",
+        "average": 893.06,
+        "min": 528,
+        "max": 1460.8,
+        "url": "https://www.midrag.co.il/Content/PriceList/119292"
+      },
+      {
+        "title": "טיפול תקופתי לרכב מסוג סיאט",
+        "average": 865.33,
+        "min": 550,
+        "max": 1439.9,
+        "url": "https://www.midrag.co.il/Content/PriceList/388057"
+      },
+      {
+        "title": "טיפול לרכב מסוג סיאט",
+        "average": 951.04,
+        "min": 598.4,
+        "max": 1801.8,
+        "url": "https://www.midrag.co.il/Content/PriceList/805619"
+      },
+      {
+        "title": "טיפול תקופתי לסיאט איביזה",
+        "average": 802.76,
+        "min": 440,
+        "max": 1460.8,
+        "url": "https://www.midrag.co.il/Content/PriceList/119293"
+      },
+      {
+        "title": "טיפול לרכב מסוג סיאט איביזה",
+        "average": 863.76,
+        "min": 550,
+        "max": 1856.8,
+        "url": "https://www.midrag.co.il/Content/PriceList/859108"
+      },
+      {
+        "title": "טיפול 10,000 ברכב מסוג סיאט",
+        "average": 687.5,
+        "min": 440,
+        "max": 935,
+        "url": "https://www.midrag.co.il/Content/PriceList/112696"
+      },
+      {
+        "title": "טיפול 10 אלף לרכב מסוג סיאט",
+        "average": 765.93,
+        "min": 550,
+        "max": 1236.4,
+        "url": "https://www.midrag.co.il/Content/PriceList/226324"
+      },
+      {
+        "title": "טיפול 15 אלף לרכב מסוג סיאט",
+        "average": 802.59,
+        "min": 660,
+        "max": 1325.5,
+        "url": "https://www.midrag.co.il/Content/PriceList/292405"
+      }
+    ]
+  },
+  "anyCar": [
+    {
+      "title": "טיפול תקופתי לרכב פרטי",
+      "average": 744.37,
+      "min": 605,
+      "max": 996.6,
+      "url": "https://www.midrag.co.il/Content/PriceList/1278381"
+    },
+    {
+      "title": "טיפול תקופתי 10,000 לרכב",
+      "average": 786.82,
+      "min": 572,
+      "max": 1123.1,
+      "url": "https://www.midrag.co.il/Content/PriceList/99670"
+    },
+    {
+      "title": "טיפול 15 אלף לרכב",
+      "average": 755.53,
+      "min": 550,
+      "max": 1254,
+      "url": "https://www.midrag.co.il/Content/PriceList/160414"
+    },
+    {
+      "title": "טיפול 15,000 לרכב",
+      "average": 876.42,
+      "min": 617.1,
+      "max": 1464.1,
+      "url": "https://www.midrag.co.il/Content/PriceList/8869"
+    },
+    {
+      "title": "טיפול 30,000 לרכב",
+      "average": 728.15,
+      "min": 579.7,
+      "max": 1052.7,
+      "url": "https://www.midrag.co.il/Content/PriceList/10770"
+    },
+    {
+      "title": "טיפול 45 אלף לרכב",
+      "average": 703.78,
+      "min": 550,
+      "max": 836,
+      "url": "https://www.midrag.co.il/Content/PriceList/185084"
+    },
+    {
+      "title": "טיפול 75,000 ברכב",
+      "average": 804.89,
+      "min": 605,
+      "max": 1045,
+      "url": "https://www.midrag.co.il/Content/PriceList/9142"
+    },
+    {
+      "title": "החלפת פילטר ושמן מנוע ברכב",
+      "average": 636.24,
+      "min": 440,
+      "max": 880,
+      "url": "https://www.midrag.co.il/Content/PriceList/875449"
+    },
+    {
+      "title": "החלפת שמן מנוע פילטר אוויר",
+      "average": 632.26,
+      "min": 495,
+      "max": 1002.1,
+      "url": "https://www.midrag.co.il/Content/PriceList/1217135"
+    },
+    {
+      "title": "החלפת שמנים ופילטרים ברכב",
+      "average": 739.81,
+      "min": 550,
+      "max": 1100,
+      "url": "https://www.midrag.co.il/Content/PriceList/126328"
+    },
+    {
+      "title": "טיפול שמנים ופלאגים",
+      "average": 1159.81,
+      "min": 837.1,
+      "max": 2200,
+      "url": "https://www.midrag.co.il/Content/PriceList/1006156"
+    },
+    {
+      "title": "החלפת רפידות בלמים",
+      "average": 1033.37,
+      "min": 422.4,
+      "max": 1797.4,
+      "url": "https://www.midrag.co.il/Content/PriceList/61121"
+    },
+    {
+      "title": "החלפת רפידות בלמים קדמיים",
+      "average": 1190.46,
+      "min": 772.2,
+      "max": 1870,
+      "url": "https://www.midrag.co.il/Content/PriceList/391642"
+    },
+    {
+      "title": "החלפת רפידות בלמים אחוריים",
+      "average": 966.45,
+      "min": 449.9,
+      "max": 1870,
+      "url": "https://www.midrag.co.il/Content/PriceList/558681"
+    },
+    {
+      "title": "החלפת צלחות ורפידות בלמים קדמיים",
+      "average": 1192.86,
+      "min": 914.1,
+      "max": 1529,
+      "url": "https://www.midrag.co.il/Content/PriceList/392726"
+    },
+    {
+      "title": "החלפת רצועת טיימינג ברכב",
+      "average": 2236.44,
+      "min": 1287,
+      "max": 3949,
+      "url": "https://www.midrag.co.il/Content/PriceList/26304"
+    },
+    {
+      "title": "החלפת רצועת טיימינג ומשאבת מים",
+      "average": 2308.57,
+      "min": 1910.7,
+      "max": 3080,
+      "url": "https://www.midrag.co.il/Content/PriceList/57371"
+    },
+    {
+      "title": "החלפת שרשרת טיימינג",
+      "average": 3859.49,
+      "min": 2750,
+      "max": 5720,
+      "url": "https://www.midrag.co.il/Content/PriceList/11777"
+    },
+    {
+      "title": "החלפת סליל הצתה",
+      "average": 654.78,
+      "min": 489.5,
+      "max": 1312.3,
+      "url": "https://www.midrag.co.il/Content/PriceList/10664"
+    },
+    {
+      "title": "החלפת פלאגים וסליל הצתה",
+      "average": 1126.26,
+      "min": 531.3,
+      "max": 1762.2,
+      "url": "https://www.midrag.co.il/Content/PriceList/184410"
+    },
+    {
+      "title": "החלפת משאבת מים ברכב",
+      "average": 1550.47,
+      "min": 825,
+      "max": 3374.8,
+      "url": "https://www.midrag.co.il/Content/PriceList/63710"
+    }
+  ],
+  "twoWheelers": [
+    {
+      "title": "טיפול גדול בקטנוע",
+      "average": 1679.94,
+      "min": 1155,
+      "max": 2915,
+      "url": "https://www.midrag.co.il/Content/PriceList/29687"
+    },
+    {
+      "title": "החלפת צמיג בקטנוע",
+      "average": 548.35,
+      "min": 407,
+      "max": 660,
+      "url": "https://www.midrag.co.il/Content/PriceList/30107"
+    }
+  ],
+  "twoWheelersNote": "The motorcycle-garage price list on the site holds only these two entries."
+}

@@ -4,6 +4,9 @@ import {
   describeDueDate,
   describeKmLeft,
   formatPart,
+  formatPriceRange,
+  labourLines,
+  partPrice,
   priceLines,
 } from "../lib/serviceDisplay";
 import type { ScheduledService } from "../lib/services";
@@ -21,13 +24,21 @@ const STATUS_BORDER: Record<DueStatus, string> = {
   ok: "border-s-green-500",
 };
 
-function PriceRow({ label, value }: { label: string; value: string }) {
+/** One line of the price breakdown. A missing price is said in words, never left blank. */
+function PriceRow({ label, value, hint }: { label: string; value: string | null; hint?: string }) {
   return (
     <div className="flex justify-between gap-3">
-      <dt className="text-slate-600">{label}</dt>
-      <dd dir="ltr" className="font-medium">
-        {value}
-      </dd>
+      <dt className="text-slate-600">
+        {label}
+        {hint && <span className="text-xs text-slate-500"> ({hint})</span>}
+      </dt>
+      {value ? (
+        <dd dir="ltr" className="shrink-0 font-medium">
+          {value}
+        </dd>
+      ) : (
+        <dd className="shrink-0 text-slate-500">אין עדיין מחיר</dd>
+      )}
     </div>
   );
 }
@@ -46,6 +57,8 @@ export default function NextServiceCard({
     .join(" · ");
   const prices = priceLines(service);
   const hasPrices = Boolean(prices.independent ?? prices.authorized ?? prices.general);
+  const labour = labourLines(service);
+  const ownersPaid = item.cost?.ownersPaid;
   // Missing means "not checked": only a service that is marked as verified is shown without the label.
   const isEstimate = !service.verified;
 
@@ -69,29 +82,54 @@ export default function NextServiceCard({
         </p>
       )}
 
-      {item.parts.length > 0 && (
-        <div className="text-sm text-slate-700">
-          <p className="font-medium">חלקים:</p>
-          <ul className="list-disc ps-5">
-            {item.parts.map((part) => (
-              <li key={part.name}>{formatPart(part)}</li>
-            ))}
-          </ul>
+      {item.notes && <p className="text-sm text-slate-600">{item.notes}</p>}
+
+      {(item.parts.length > 0 || hasPrices) && (
+        <div className="space-y-1 text-sm">
+          <p className="flex items-center gap-2 font-medium text-slate-700">
+            פירוט מחיר {isEstimate && <Badge>הערכה</Badge>}
+          </p>
+          <dl className="space-y-1">
+            {item.parts.map((part) => {
+              const price = partPrice(part);
+              return (
+                <PriceRow
+                  key={part.name}
+                  label={formatPart(part)}
+                  value={price.text}
+                  hint={price.shelfPrice ? "מחיר מדף" : undefined}
+                />
+              );
+            })}
+            {labour.independent && (
+              <PriceRow label="עבודה (משוער) · מוסך עצמאי" value={labour.independent} />
+            )}
+            {labour.authorized && (
+              <PriceRow label="עבודה (משוער) · מוסך מורשה" value={labour.authorized} />
+            )}
+          </dl>
+          {hasPrices && (
+            <dl className="space-y-1 border-t border-slate-200 pt-2 font-medium">
+              {prices.independent && (
+                <PriceRow label="סה״כ במוסך עצמאי" value={prices.independent} />
+              )}
+              {prices.authorized && <PriceRow label="סה״כ במוסך מורשה" value={prices.authorized} />}
+              {prices.general && <PriceRow label="סה״כ משוער" value={prices.general} />}
+            </dl>
+          )}
         </div>
       )}
 
-      {item.notes && <p className="text-sm text-slate-600">{item.notes}</p>}
-
-      {hasPrices && (
-        <div className="space-y-1 text-sm">
-          <p className="flex items-center gap-2 font-medium text-slate-700">
-            טווח מחירים {isEstimate && <Badge>הערכה</Badge>}
+      {ownersPaid && (
+        <div className="space-y-0.5 rounded-lg bg-slate-50 p-3 text-sm">
+          <p className="font-medium text-slate-700">מה שילמו בעלי רכב: {ownersPaid.label}</p>
+          <p className="font-medium">
+            ממוצע <span dir="ltr">{formatPriceRange(ownersPaid.average, ownersPaid.average)}</span>
+            {" · "}טווח <span dir="ltr">{formatPriceRange(ownersPaid.min, ownersPaid.max)}</span>
           </p>
-          <dl className="space-y-1">
-            {prices.independent && <PriceRow label="מוסך עצמאי" value={prices.independent} />}
-            {prices.authorized && <PriceRow label="מוסך מורשה" value={prices.authorized} />}
-            {prices.general && <PriceRow label="מחיר משוער" value={prices.general} />}
-          </dl>
+          <p className="text-xs text-slate-500">
+            {ownersPaid.source}. מחיר לביקור שלם, כולל מע״מ, ולא לפי המנוע או השנתון של הרכב שלך
+          </p>
         </div>
       )}
     </Card>

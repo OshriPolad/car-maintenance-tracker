@@ -208,7 +208,18 @@
         "independentMin": 419,
         "independentMax": 767,
         "authorizedMin": 539,
-        "authorizedMax": 987
+        "authorizedMax": 987,
+        "ownersPaid": {
+          "label": "טיפול תקופתי לרכבי קיה",
+          "average": 807,
+          "min": 528,
+          "max": 1980,
+          "source": "דיווחי לקוחות באתר מידרג",
+          "sourceTitle": "טיפול תקופתי לקיה",
+          "url": "https://www.midrag.co.il/Content/PriceList/825460",
+          "readOn": "2026-12-14",
+          "note": "What customers reported paying for a periodic service; whole visit incl. VAT, not tied to this engine or model year unless the title says so. See _community-prices.json."
+        }
       },
       "costMin": 419,
       "costMax": 987,

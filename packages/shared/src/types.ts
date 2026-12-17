@@ -37,6 +37,12 @@ export interface ServicePart {
   quantity: number | null;
   unit?: string;
   spec?: string;
+  /** Shelf price range in NIS as the shops show it (per unit, pack or set). */
+  priceMin?: number | null;
+  priceMax?: number | null;
+  /** Price range in NIS for the quantity this service needs. Present when it could be worked out. */
+  totalMin?: number | null;
+  totalMax?: number | null;
 }
 
 export interface ServiceCostBreakdown {
@@ -47,6 +53,22 @@ export interface ServiceCostBreakdown {
   independentMax?: number | null;
   authorizedMin?: number | null;
   authorizedMax?: number | null;
+  /**
+   * What customers reported paying for this service (community data, for example Midrag).
+   * A whole-visit price including VAT. Shown beside our own estimate, never mixed into it.
+   */
+  ownersPaid?: OwnersPaid | null;
+}
+
+export interface OwnersPaid {
+  /** Hebrew, for example "טיפול תקופתי ליונדאי i20". Says how specific the figure is. */
+  label: string;
+  average: number;
+  min: number;
+  max: number;
+  /** Hebrew name of the source, for example "דיווחי לקוחות באתר מידרג". */
+  source: string;
+  url?: string;
 }
 
 /** One recurring service item, e.g. "oil change every 15,000 km or 12 months". */

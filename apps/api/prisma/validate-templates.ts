@@ -18,6 +18,15 @@ export interface RawServiceCost {
   independentMax?: number | null;
   authorizedMin?: number | null;
   authorizedMax?: number | null;
+  /** What customers reported paying for this service (community data), shown beside our estimate. */
+  ownersPaid?: {
+    label: string;
+    average: number;
+    min: number;
+    max: number;
+    source: string;
+    url?: string;
+  } | null;
 }
 
 export interface RawServiceItem {

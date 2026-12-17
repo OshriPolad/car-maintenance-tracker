@@ -222,7 +222,18 @@
         "independentMin": 419,
         "independentMax": 856,
         "authorizedMin": 539,
-        "authorizedMax": 1076
+        "authorizedMax": 1076,
+        "ownersPaid": {
+          "label": "טיפול תקופתי לרכבי מיצובישי",
+          "average": 1083,
+          "min": 550,
+          "max": 1676,
+          "source": "דיווחי לקוחות באתר מידרג",
+          "sourceTitle": "טיפול תקופתי למיצובישי",
+          "url": "https://www.midrag.co.il/Content/PriceList/138596",
+          "readOn": "2026-12-14",
+          "note": "What customers reported paying for a periodic service; whole visit incl. VAT, not tied to this engine or model year unless the title says so. See _community-prices.json."
+        }
       },
       "costMin": 419,
       "costMax": 1076,

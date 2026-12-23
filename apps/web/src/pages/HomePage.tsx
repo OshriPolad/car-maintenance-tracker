@@ -1,29 +1,33 @@
-import { useQuery } from "@tanstack/react-query";
-import type { HealthResponse } from "@cmt/shared";
-import { apiGet } from "../lib/api";
+import { Navigate } from "react-router";
+import { useAuth } from "../components/AuthProvider";
+import LinkButton from "../components/LinkButton";
 
 export default function HomePage() {
-  const health = useQuery({
-    queryKey: ["health"],
-    queryFn: () => apiGet<HealthResponse>("/health"),
-  });
+  const { status } = useAuth();
+
+  if (status === "loading") return <p className="text-slate-600">טוען…</p>;
+  if (status === "authenticated") return <Navigate to="/vehicles" replace />;
 
   return (
-    <section className="space-y-4">
-      <h1 className="text-2xl font-bold">ברוכים הבאים 👋</h1>
-      <p>מערכת לניטור טיפולים לרכב ולאופנוע.</p>
-
-      <div className="rounded-lg border bg-white p-4 shadow-sm">
-        <h2 className="mb-2 font-semibold">System status</h2>
-        {health.isPending && <p>Checking API…</p>}
-        {health.isError && <p className="text-red-600">API: unreachable ❌</p>}
-        {health.data && (
-          <ul dir="ltr" className="space-y-1 text-left">
-            <li>API: {health.data.status} ✅</li>
-            <li>Database: {health.data.db === "up" ? "up ✅" : "down ❌"}</li>
-          </ul>
-        )}
+    <section className="mx-auto max-w-xl space-y-6 py-6 text-center">
+      <h1 className="text-3xl font-bold">מעקב טיפולים לרכב ולאופנוע</h1>
+      <p className="text-lg text-slate-700">
+        מזינים מספר רישוי וקילומטראז׳, ורואים מתי הטיפול הבא, מה מחליפים בו וכמה הוא צפוי לעלות.
+      </p>
+      <ul className="list-disc space-y-2 ps-6 text-start">
+        <li>פרטי הרכב נמשכים ממאגר משרד התחבורה לפי מספר הרישוי</li>
+        <li>לכל טיפול: מה מחליפים, מתי, והערכת מחיר במוסך עצמאי ובמוסך מורשה</li>
+        <li>היסטוריית טיפולים והוצאות לכל רכב</li>
+      </ul>
+      <div className="flex flex-col justify-center gap-3 sm:flex-row">
+        <LinkButton to="/register">הרשמה</LinkButton>
+        <LinkButton to="/login" variant="secondary">
+          התחברות
+        </LinkButton>
       </div>
+      <p className="text-sm text-slate-600">
+        המחירים והמרווחים הם הערכה, ולא תחליף לספר הטיפולים של הרכב.
+      </p>
     </section>
   );
 }

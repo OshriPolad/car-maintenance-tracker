@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link, NavLink, Outlet } from "react-router";
 import { useAuth } from "./AuthProvider";
 
-const NAV_ITEM_CLASSES = "rounded-md px-3 py-2";
+const NAV_ITEM_CLASSES = "rounded-md px-2 py-2 whitespace-nowrap sm:px-3";
 
 function navClasses({ isActive }: { isActive: boolean }): string {
   return `${NAV_ITEM_CLASSES} ${isActive ? "bg-white/20 font-semibold" : "hover:bg-white/10"}`;
@@ -25,31 +25,12 @@ export default function Layout() {
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900">
       <header className="bg-slate-900 text-white">
-        <div className="mx-auto flex max-w-4xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-4 py-3">
-          <Link to="/" className="shrink-0 text-lg font-bold">
+        <div className="mx-auto flex max-w-4xl items-center justify-between gap-1 px-3 py-2 sm:gap-2 sm:px-4">
+          <Link to="/" className="shrink-0 text-base font-bold sm:text-lg">
             🚗 מעקב טיפולים
           </Link>
 
-          {status === "authenticated" && user && (
-            <div className="flex min-w-0 items-center gap-2 text-sm sm:order-3">
-              <span dir="ltr" title={user.email} className="max-w-40 truncate text-slate-300">
-                {user.email}
-              </span>
-              <button
-                type="button"
-                onClick={() => void handleSignOut()}
-                disabled={signingOut}
-                className="min-h-10 shrink-0 rounded-md border border-white/30 px-3 hover:bg-white/10 disabled:opacity-60"
-              >
-                {signingOut ? "מתנתק…" : "התנתקות"}
-              </button>
-            </div>
-          )}
-
-          <nav aria-label="ניווט ראשי" className="flex w-full flex-wrap gap-1 text-sm sm:w-auto">
-            <NavLink to="/" end className={navClasses}>
-              בית
-            </NavLink>
+          <nav aria-label="ניווט ראשי" className="flex items-center gap-1 text-sm">
             {status === "authenticated" && (
               <NavLink to="/vehicles" className={navClasses}>
                 הרכבים שלי
@@ -66,6 +47,26 @@ export default function Layout() {
               </>
             )}
           </nav>
+
+          {status === "authenticated" && user && (
+            <div className="flex min-w-0 items-center gap-2 text-sm">
+              <span
+                dir="ltr"
+                title={user.email}
+                className="hidden max-w-40 truncate text-slate-300 sm:inline"
+              >
+                {user.email}
+              </span>
+              <button
+                type="button"
+                onClick={() => void handleSignOut()}
+                disabled={signingOut}
+                className="min-h-10 shrink-0 rounded-md border border-white/30 px-2 whitespace-nowrap hover:bg-white/10 disabled:opacity-60 sm:px-3"
+              >
+                {signingOut ? "מתנתק…" : "התנתקות"}
+              </button>
+            </div>
+          )}
         </div>
       </header>
       <main className="mx-auto max-w-4xl p-4">

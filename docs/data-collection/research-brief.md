@@ -146,3 +146,13 @@ how many parts got a price, what is missing, and anything you are unsure about.
   fill in `spec`.
 - **Generic garage pages ("service for i20") do not name the engine.** Use them as real prices for
   calibration and label them generic; never as the interval of a specific engine.
+
+## Lessons from the importer-manual round (2026-12-23)
+
+- The Hyundai importer hosts Hebrew owner's manuals as PDFs on `prodmedia.colmobil.co.il`. Search finds the links, but they do not load through WebFetch. They open normally in a person's browser. Report such links under "blocked"; the lead opens them.
+- The PDF text layer of these manuals is unusable for tables: pages are rotated and the digits sit in a symbol font. Read the maintenance tables as page images, and have a second reader check each cell against the images.
+- A manual on the importer's site is not always for the generation in the data file. The "i10" manual there is for the later car (1.2 MPI, AMT gearbox), and the "Ioniq" file is the electric Ioniq 5. Identify the engines and gearboxes the manual names before using any value from it.
+- The importer's generic service book ("ספר שירות וכתב אחריות") holds warranty terms and stamp pages only. It sends the reader to the owner's manual for the schedule.
+- A row can contradict its own footnote (i20 drive belts: the row says replace, the footnote says inspect). Record the more cautious reading and say so.
+- Counting sources is not enough: three foreign sources pointed to 75,000 km for the i20 1.0 T-GDi spark plugs, and the importer's manual prints 160,000 km. One importer document outweighs several pages about other markets.
+

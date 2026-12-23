@@ -59,7 +59,8 @@ export default function NextServiceCard({
   const hasPrices = Boolean(prices.independent ?? prices.authorized ?? prices.general);
   const labour = labourLines(service);
   const ownersPaid = item.cost?.ownersPaid;
-  // Missing means "not checked": only a service that is marked as verified is shown without the label.
+  // `verified` is about the interval only (checked against a service booklet). Missing means
+  // "not checked". Prices are never verified: they are always shown as an estimate.
   const isEstimate = !service.verified;
 
   return (
@@ -71,7 +72,7 @@ export default function NextServiceCard({
 
       <div className="flex flex-wrap items-center gap-2">
         <p className="font-medium">{when || "לא הוגדר מועד"}</p>
-        {isEstimate && <Badge>הערכה</Badge>}
+        {isEstimate ? <Badge>הערכה</Badge> : <Badge tone="green">אומת מול ספר הרכב</Badge>}
         {service.assumed && <Badge tone="amber">בהנחה שהרכב טופל לפי הספר</Badge>}
       </div>
 
@@ -87,7 +88,7 @@ export default function NextServiceCard({
       {(item.parts.length > 0 || hasPrices) && (
         <div className="space-y-1 text-sm">
           <p className="flex items-center gap-2 font-medium text-slate-700">
-            פירוט מחיר {isEstimate && <Badge>הערכה</Badge>}
+            פירוט מחיר <Badge>הערכה</Badge>
           </p>
           <dl className="space-y-1">
             {item.parts.map((part) => {

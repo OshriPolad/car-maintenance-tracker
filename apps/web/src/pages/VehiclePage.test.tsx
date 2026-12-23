@@ -167,13 +167,31 @@ describe("VehiclePage", () => {
       expect(screen.getByText("הנתונים הם הערכה ולא אומתו מול ספר הטיפולים של הרכב")).toBeTruthy();
     });
 
-    it("shows no estimate label when everything is verified", async () => {
+    it("says the timing was checked against the booklet when everything is verified", async () => {
       mocks.getNextServices.mockResolvedValue(nextServices({ scheduled: [AIR] }));
       renderPage();
 
       await screen.findByText("החלפת מסנן אוויר", { selector: "h3" });
+      expect(screen.getByText("אומת מול ספר הרכב")).toBeTruthy();
+      // AIR has no parts and no price, so nothing on its card is an estimate.
       expect(screen.queryByText("הערכה")).toBeNull();
       expect(screen.queryByText(/לא אומתו/)).toBeNull();
+      expect(
+        screen.getByText("מועדי הטיפולים אומתו מול ספר הטיפולים של הרכב. המחירים הם הערכה"),
+      ).toBeTruthy();
+    });
+
+    it("keeps the estimate label on the prices of a verified service", async () => {
+      // A booklet confirms the interval, never the price.
+      mocks.getNextServices.mockResolvedValue(
+        nextServices({ scheduled: [{ ...OIL, verified: true }] }),
+      );
+      renderPage();
+
+      await screen.findByText("החלפת שמן", { selector: "h3" });
+      expect(screen.getByText("אומת מול ספר הרכב")).toBeTruthy();
+      // Exactly one label: on the price breakdown, not on the timing.
+      expect(screen.getAllByText("הערכה")).toHaveLength(1);
     });
 
     it("shows the prices for an independent and an authorized garage", async () => {

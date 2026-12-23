@@ -102,11 +102,11 @@ function MatchedServices({
         )}
       </ul>
 
-      {hasEstimates && (
-        <p className="text-sm text-slate-600">
-          הנתונים הם הערכה ולא אומתו מול ספר הטיפולים של הרכב
-        </p>
-      )}
+      <p className="text-sm text-slate-600">
+        {hasEstimates
+          ? "הנתונים הם הערכה ולא אומתו מול ספר הטיפולים של הרכב"
+          : "מועדי הטיפולים אומתו מול ספר הטיפולים של הרכב. המחירים הם הערכה"}
+      </p>
 
       {data.askGarage.length > 0 && (
         <div className="space-y-3 pt-2">
@@ -126,7 +126,7 @@ function MatchedServices({
                         <span dir="ltr" className="font-medium">
                           {price}
                         </span>
-                        {!service.verified && <Badge>הערכה</Badge>}
+                        <Badge>הערכה</Badge>
                       </p>
                     )}
                   </Card>

@@ -20,12 +20,12 @@
     "note": "2nd generation (GB), sold in Israel from March 2015 (s9). Covered version: 1.4 MPI naturally aspirated, 100 hp, 4 cylinders, 4-speed automatic - the bulk of Israeli registrations (2015: Inspire+Premium 1.4 = 86% of 3,332; 2017: all listed top versions are 1.4; 2018: 1.4 versions = ~99% of 1,628) (s6, s7, s8). The owner's manual calls the engine family 'Kappa 1.4 MPI' (s2); no engine code is recorded because no opened source prints it for this model. Other versions: 1.2/1.25 MPI 84 hp with 5-speed manual (Insight, ~12% in 2015); from the January 2019 facelift the 1.4 + 4AT was replaced by 1.0 T-GDi 100 hp with 7-speed dual-clutch and the manual was dropped (s10) - that engine has a different schedule (oil every 15,000 km/12 months, spark plugs every 75,000 km per s1) and is NOT covered here. 1st gen PB (2009-2014: 1.4/1.6 with 4AT or 5MT, 1.2 manual after the 2012 facelift) and 3rd gen BC3 (2021+) are also not covered. Timing drive: chain, no scheduled replacement (s4 says all i20 engines use a chain; s6/s7 warn the chain can wear out around 100,000 km) - therefore no timing item is listed."
   },
   "israelInterval": {
-    "firstAtKm": 15000,
-    "km": 20000,
+    "firstAtKm": null,
+    "km": 15000,
     "months": 12,
-    "source": "s20",
-    "confidence": "moderate",
-    "note": "Likely first at 15,000 km, then every 20,000 km, or once a year: Israeli press (Dec 2015), the importer's 2016 table for the previous generation, the same pattern on the i10, and a German automobile club table for this exact car. Generic Israeli garage pages say 'every 15,000 km or a year'. No importer document for the 2015-2018 car. If in doubt, the yearly limit applies either way."
+    "source": "s21",
+    "confidence": "medium",
+    "note": "The importer's Hebrew owner's manual (s21) covers this car ('Kappa 1.4 T-MPI, 4-speed automatic') and prints the regular schedule for petrol engines in columns of 15,000 km / 12 months (15, 30, 45 ... 120 thousand km), whichever comes first, with engine oil and filter replaced in every column. Read as page images and independently checked. CONFLICT, recorded on purpose: Israeli press (Dec 2015, s20), the importer's 2016 table for the previous generation and a German club table suggested 'first at 15,000 km, then every 20,000 km'. The importer manual for this generation outranks those, and 15,000 km is also the more cautious value, so the file now follows it (owner's decision, 2026-12-24). The edition date of the manual is not printed on the pages read; an earlier edition may differ. Not checked against a real service booklet or invoice for a 2015-2018 car."
   },
   "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
   "collectedAt": "2026-12-02",
@@ -190,15 +190,31 @@
       "url": "https://www.themarker.com/",
       "access": "opened by checker",
       "date": "2015-12-14"
+    },
+    {
+      "id": "s21",
+      "type": "importer",
+      "title": "Colmobil (Hyundai importer) - Hebrew owner's manual for the i20, 498 pages, on the importer's media server. Covers 'Kappa 1.0 T-GDI, 7-speed dual clutch' and 'Kappa 1.4 T-MPI, 4-speed automatic', 3 doors / 5 doors / Cross (PDF p.480, printed 7-5). Regular maintenance schedule for petrol engines on PDF p.391-394 (printed 6-12 to 6-15); lubricants and capacities on PDF p.482-483 (printed 7-7, 7-8). Read as page images on 2026-12-23 (the PDF text layer is scrambled) and checked value by value against the images by an independent checker. The edition date is not printed on the pages read; the severe-conditions table and the spark plug type were not read.",
+      "url": "https://prodmedia.colmobil.co.il/media/sites/2/2023/06/%D7%A1%D7%A4%D7%A8-%D7%A8%D7%9B%D7%91-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i20.pdf",
+      "access": "opened",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "s22",
+      "type": "parts shop",
+      "title": "Autohitech - original Hyundai automatic gearbox fluid SP3, 1 L (SKU 04500-00100), 75 NIS per litre; read by a price agent and confirmed by an independent checker",
+      "url": "https://www.autohitech.co.il/",
+      "access": "opened",
+      "date": "2026-12-23"
     }
   ],
   "services": [
     {
       "id": "oil-change",
       "name": "החלפת שמן מנוע ומסנן שמן",
-      "intervalKm": 20000,
+      "intervalKm": 15000,
       "intervalMonths": 12,
-      "firstAtKm": 15000,
+      "firstAtKm": null,
       "actions": [
         "החלפת שמן מנוע",
         "החלפת מסנן שמן",
@@ -238,12 +254,13 @@
       },
       "sourcesCount": 2,
       "sourceIds": [
+        "s21",
         "s20",
         "s5",
         "s11",
         "s1"
       ],
-      "notes": "See israelInterval. Two foreign sites and Hyundai Turkey list plain 15,000 km steps for this car.",
+      "notes": "Importer manual (s21, PDF p.391-394): engine oil and oil filter replaced in every column, i.e. every 15,000 km or 12 months. Capacity 3.5 L drain and refill (PDF p.482); 5W-20 or 5W-30 recommended for the MPI engine. Earlier evidence for 'then every 20,000 km' (s20) is kept as a recorded conflict, see israelInterval.",
       "cost": {
         "type": "estimated",
         "partsMin": 129,
@@ -266,14 +283,15 @@
       },
       "costMin": 369,
       "costMax": 874,
-      "costNote": "Full visit: parts + labour."
+      "costNote": "Full visit: parts + labour.",
+      "noteHe": "כל 15,000 ק\"מ או שנה, לפי ספר הרכב של היבואן. המחיר הוא הערכה."
     },
     {
       "id": "air-filter",
       "name": "החלפת מסנן אוויר",
-      "intervalKm": 40000,
+      "intervalKm": 30000,
       "intervalMonths": 24,
-      "firstAtKm": 35000,
+      "firstAtKm": null,
       "actions": [
         "החלפת מסנן אוויר מנוע"
       ],
@@ -298,12 +316,13 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
+        "s21",
         "s1",
         "s11",
         "s4",
         "s3"
       ],
-      "notes": "Importer table (2016, previous generation): replaced at the 35,000 and 75,000 km services, i.e. every 40,000 km or two years. Low confidence for this generation.",
+      "notes": "Importer manual (s21, PDF p.391-394): air cleaner element inspected at 15,000 km and replaced at 30,000 km, alternating: replace every 30,000 km or 24 months. Replaces the earlier figure taken from the previous generation's table (35,000 / 75,000 km).",
       "cost": {
         "type": "estimated",
         "partsMin": 45,
@@ -315,14 +334,15 @@
       },
       "costMin": 105,
       "costMax": 470,
-      "costNote": "Added to a periodic visit: parts + extra labour only."
+      "costNote": "Added to a periodic visit: parts + extra labour only.",
+      "noteHe": "החלפה כל 30,000 ק\"מ או שנתיים, ובדיקה בכל טיפול. לפי ספר הרכב של היבואן. המחיר הוא הערכה."
     },
     {
       "id": "cabin-filter",
       "name": "החלפת מסנן מזגן (מסנן אבקנים)",
-      "intervalKm": 40000,
-      "intervalMonths": 24,
-      "firstAtKm": 35000,
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
       "actions": [
         "החלפת מסנן מזגן"
       ],
@@ -347,12 +367,13 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
+        "s21",
         "s12",
         "s4",
         "s11",
         "s3"
       ],
-      "notes": "Importer table (2016, previous generation): replaced at the 35,000 and 75,000 km services, i.e. every 40,000 km or two years. An independent garage says every two years or 30,000 km.",
+      "notes": "Importer manual (s21, PDF p.391-394): climate-control air filter replaced in every column: every 15,000 km or 12 months. Replaces the earlier figure from the previous generation's table. An independent garage says every two years or 30,000 km.",
       "cost": {
         "type": "estimated",
         "partsMin": 60,
@@ -364,14 +385,15 @@
       },
       "costMin": 150,
       "costMax": 510,
-      "costNote": "Added to a periodic visit: parts + extra labour only."
+      "costNote": "Added to a periodic visit: parts + extra labour only.",
+      "noteHe": "מוחלף בכל טיפול (15,000 ק\"מ או שנה), לפי ספר הרכב של היבואן. המחיר הוא הערכה."
     },
     {
       "id": "brake-fluid",
       "name": "החלפת נוזל בלמים",
-      "intervalKm": 40000,
+      "intervalKm": 30000,
       "intervalMonths": 24,
-      "firstAtKm": 35000,
+      "firstAtKm": null,
       "actions": [
         "החלפת נוזל בלמים"
       ],
@@ -397,12 +419,13 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
+        "s21",
         "s12",
         "s4",
         "s11",
         "s2"
       ],
-      "notes": "Importer table (2016, previous generation): replaced at the 35,000 and 75,000 km services, i.e. every 40,000 km or two years. An independent garage says every two years or 30,000 km.",
+      "notes": "ESTIMATE: every 2 years or 30,000 km, from an independent Israeli garage. Importer manual (s21, PDF p.391-394) only INSPECTS the brake/clutch fluid in every column and prints no replacement interval. The earlier 40,000 km figure came from the previous generation's table and no longer fits the 15,000 km steps. Fluid: FMVSS116 DOT-4, 0.7-0.8 L (PDF p.483).",
       "cost": {
         "type": "estimated",
         "partsMin": 35,
@@ -414,12 +437,13 @@
       },
       "costMin": 215,
       "costMax": 395,
-      "costNote": "Added to a periodic visit: parts + extra labour only."
+      "costNote": "Added to a periodic visit: parts + extra labour only.",
+      "noteHe": "הערכה: כל שנתיים או 30,000 ק\"מ, לפי נוהג של מוסכים בישראל. בספר הרכב של היבואן הנוזל רק נבדק בכל טיפול, ולא מודפס מועד להחלפה."
     },
     {
       "id": "spark-plugs",
       "name": "החלפת מצתים",
-      "intervalKm": null,
+      "intervalKm": 160000,
       "intervalMonths": null,
       "firstAtKm": null,
       "actions": [
@@ -438,19 +462,21 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 0,
+      "sourcesCount": 1,
       "sourceIds": [
+        "s21",
         "s1",
         "s3",
         "s4",
         "s11",
         "s5"
       ],
-      "notes": "UNCONFIRMED. One foreign site gives 160,000 km for this generation (example engine differs); the importer changed plugs at 35,000 km on the previous generation. Left empty.",
+      "notes": "Importer manual (s21, PDF p.391-394): spark plugs 'replace every 160,000 km' (no month value). One foreign site gave the same figure. The previous generation's importer table changed plugs at 35,000 km; that is a different car.",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Not computed: labour for this job is not established.",
+      "noteHe": "החלפה כל 160,000 ק\"מ, לפי ספר הרכב של היבואן."
     },
     {
       "id": "drive-belt-inspection",
@@ -477,21 +503,23 @@
       "labourHours": null,
       "sourcesCount": 2,
       "sourceIds": [
+        "s21",
         "s1",
         "s4"
       ],
-      "notes": "Inspection item, not a fixed replacement: first at 90,000 km or 72 months, then every 30,000 km or 24 months (s1, Europe table). s4 confirms the first check at 90,000 km or 6 years.",
+      "notes": "Importer manual (s21, PDF p.391-394): drive belts, first at 90,000 km or 72 months, then every 30,000 km or 24 months. The Hebrew row says 'replace' while its own footnote says inspect and repair or replace if needed; recorded as an inspection, matching s1 and s4.",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Not computed: a part price or the interval is missing.",
+      "noteHe": "בדיקה ראשונה ב-90,000 ק\"מ או 6 שנים, ואז כל 30,000 ק\"מ או שנתיים. לפי ספר הרכב של היבואן."
     },
     {
       "id": "coolant",
       "name": "החלפת נוזל קירור",
       "intervalKm": 40000,
       "intervalMonths": 24,
-      "firstAtKm": 210000,
+      "firstAtKm": 200000,
       "actions": [
         "החלפת נוזל קירור מנוע"
       ],
@@ -510,48 +538,52 @@
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
+        "s21",
         "s3"
       ],
-      "notes": "One foreign site, for this generation in general: first at 210,000 km / 10 years, then every 40,000 km / 24 months. The importer's previous-generation table had coolant at 95,000 km.",
+      "notes": "Importer manual (s21, PDF p.391-394): engine coolant, first replacement at 200,000 km or 120 months, then every 40,000 km or 24 months. Capacity 4.3 L for the 1.25 / 1.4 engines (PDF p.482). The earlier 210,000 km figure came from one foreign site.",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Not computed: a part price or the interval is missing.",
+      "noteHe": "החלפה ראשונה ב-200,000 ק\"מ או 10 שנים, ואז כל 40,000 ק\"מ או שנתיים. לפי ספר הרכב של היבואן."
     },
     {
       "id": "automatic-transmission-fluid",
-      "name": "החלפת שמן תיבת הילוכים אוטומטית",
-      "intervalKm": null,
-      "intervalMonths": null,
+      "name": "בדיקת שמן תיבת הילוכים אוטומטית",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
       "firstAtKm": null,
       "actions": [
-        "בדיקת מפלס שמן תיבה",
-        "החלפת שמן תיבה אוטומטית"
+        "בדיקת שמן התיבה האוטומטית"
       ],
       "parts": [
         {
           "name": "שמן תיבה אוטומטית ATF SP-III",
           "quantity": 6.8,
           "unit": "ליטר",
-          "spec": "Total capacity 6.8 L, fluid type SP-III (Diamond ATF SP-III / SK ATF SP-III) per s2. No Israeli price found.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "spec": "Total capacity 6.8 L, fluid type SP-III (importer manual). Only needed if the fluid is replaced; the scheduled item is an inspection.",
+          "priceMin": 75,
+          "priceMax": 75,
+          "priceSource": "s22",
+          "priceBasis": "per 1 L, original"
         }
       ],
       "labourHours": null,
-      "sourcesCount": 0,
+      "sourcesCount": 1,
       "sourceIds": [
+        "s21",
         "s2",
         "s4",
-        "s11"
+        "s11",
+        "s22"
       ],
-      "notes": "No replacement interval found for normal use on the 4-speed automatic. s4 mentions only a level check every 4 years. Israeli importer schedule for the previous generation (same 4-speed automatic layout) replaced gearbox fluid at 95,000 km (s11) - different generation, not applied. the amount drained in a service is not stated.",
+      "notes": "Importer manual (s21, PDF p.391-394): automatic transmission fluid 'inspect every 60,000 km or every 48 months'. This is an inspection, not a replacement; no replacement interval is printed for normal use. Fluid for a replacement: 6.8 L, DIAMOND ATF SP-III / SK ATF SP-III (PDF p.482). Israeli price of the original fluid: 75 NIS per 1 L (s22); the amount drained in a service is not stated, so no total is computed.",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Not computed: a part price or the interval is missing.",
+      "noteHe": "בדיקה כל 60,000 ק\"מ או 4 שנים, לפי ספר הרכב של היבואן. זו בדיקה ולא החלפה."
     }
   ],
   "realServicePrices": [
@@ -626,12 +658,12 @@
     }
   ],
   "missing": [
-    "Importer schedule for the 2015-2018 car",
-    "Spark plug interval",
-    "Manufacturer rows for air filter, cabin filter, brake fluid",
-    "Gearbox fluid interval",
+    "A real service booklet or invoice for a 2015-2018 car (the importer manual's edition date is not known)",
+    "Brake fluid replacement interval from the importer (the manual only inspects it)",
+    "Fuel filter (manual: replace every 60,000 km / 48 months) and valve clearance check (every 90,000 km / 6 years) are not yet separate services in this file",
+    "Severe-conditions table of the importer manual (not read)",
     "Authorized-centre prices for this generation"
   ],
-  "status": "DRAFT - service pattern likely 15,000 then every 20,000 km (moderate evidence); several intervals unconfirmed",
-  "checkedAgainstSources": "2026-12-02"
+  "status": "DRAFT - schedule from the importer's Hebrew owner's manual (read as page images, independently checked): 15,000 km / 12 month steps. Brake fluid replacement is a labelled estimate. The earlier '15,000 then every 20,000 km' evidence is recorded as a conflict. Not checked against a service booklet",
+  "checkedAgainstSources": "2026-12-24"
 }

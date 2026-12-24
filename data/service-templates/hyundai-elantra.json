@@ -22,10 +22,11 @@
   },
   "israelInterval": {
     "firstAtKm": null,
-    "km": 15000,
+    "km": 12000,
     "months": 12,
-    "source": "s1",
-    "note": "15,000 km / 12 months in the 2025 edition of the official manual; the 2023 edition prints 12,000 km / 12 months. An Israeli press car had its first service at an authorized garage at 14,642 km (2022). The yearly limit is the same in both editions. No importer statement found."
+    "source": "s12",
+    "confidence": "medium",
+    "note": "The importer's Hebrew manual (s12, 2021 edition) prints the schedule in 15,000 km / 12 month columns but gives the engine oil and filter its own row: 'replace every 12,000 km or every 12 months'. A note on the page says this holds for the recommended oil; with another oil the severe-conditions interval applies (6,000 km / 6 months). CONFLICT, recorded on purpose: the 2025 English edition prints 15,000 km, and an Israeli press car had its first service at an authorized garage at 14,642 km (2022). The importer's document outranks those and 12,000 km is the more cautious value, so it is used and labelled. The yearly limit is the same everywhere. Needs a service booklet or invoice."
   },
   "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
   "collectedAt": "2026-12-02",
@@ -118,13 +119,37 @@
       "url": "https://www.midrag.co.il/Content/Price/2251",
       "access": "search result text",
       "date": "2026-12-04"
+    },
+    {
+      "id": "s12",
+      "type": "importer",
+      "title": "Colmobil (Hyundai importer) - Hebrew owner's manual for the Elantra Hybrid, 551 pages, PDF title '2021 Elantra Hybrid Owners Manual', on the importer's media server. Regular maintenance schedule on PDF p.479-482 (printed 9-8 to 9-11). Read as page images on 2026-12-23 and checked value by value by an independent checker (22 confirmed, 0 wrong). Capacity pages and the rest of the severe-conditions table were not read.",
+      "url": "https://prodmedia.colmobil.co.il/media/sites/2/2024/02/%D7%A1%D7%A4%D7%A8-%D7%A8%D7%9B%D7%91-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%90%D7%9C%D7%A0%D7%98%D7%A8%D7%94-%D7%94%D7%99%D7%91%D7%A8%D7%99%D7%93%D7%99%D7%AA.pdf",
+      "access": "opened",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "s13",
+      "type": "parts shop",
+      "title": "Ambil Shop - aftermarket air filter for the Elantra hybrid from 2022 (cross number 28113-AA100), 46 NIS; original Hyundai DCT fluid 70W, 1 L (04300-KX1B0), 229 NIS, page names the Ioniq. Confirmed by an independent checker",
+      "url": "https://www.ambil-shop.co.il/",
+      "access": "opened",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "s14",
+      "type": "parts shop",
+      "title": "Otopoint and SOLO - Motul DOT 4 LV brake fluid, 500 ml bottle: 42 and 42.33 NIS. Generic by grade, not model-specific. Confirmed by an independent checker",
+      "url": "https://www.otopoint.co.il/",
+      "access": "opened",
+      "date": "2026-12-23"
     }
   ],
   "services": [
     {
       "id": "oil-change",
       "name": "החלפת שמן מנוע ומסנן שמן",
-      "intervalKm": 15000,
+      "intervalKm": 12000,
       "intervalMonths": 12,
       "firstAtKm": null,
       "actions": [
@@ -159,10 +184,11 @@
       "labourHours": null,
       "sourcesCount": 2,
       "sourceIds": [
+        "s12",
         "s1",
         "s2"
       ],
-      "notes": "s1: R at every 15,000 km / 12 month column (row 'except Middle East, Central & South America'). The Middle East row is every 10,000 km / 12 months and does not list Israel. Severe use: every 7,500 km / 6 months. s2 confirms km only and the first step only (oil and oil filter changed at 14,642 km at an authorized garage; whole visit took about 1.5 hours, which is a visit duration, not a labour figure). Unpriced candidates, generic and not model-specific: Shaked 'Hyundai/Kia oil filter - GDI engine' 58 NIS per unit; M.K. Motors Castrol Magnatec 5W-30 A5 179 NIS per 5 L pack (API SN / ACEA A5 - may not meet the C5 / latest-API requirement). 2023 edition: 12,000 km / 12 months.",
+      "notes": "Importer manual (s12, PDF p.479-482): 'replace every 12,000 km or every 12 months' (text row, not the 15,000 km column step), valid for the recommended oil; otherwise 6,000 km / 6 months as in the severe table. CONFLICT with 15,000 km in the 2025 English edition (s1) - see israelInterval.",
       "cost": {
         "type": "no estimate; owners-paid figure only",
         "ownersPaid": {
@@ -179,7 +205,8 @@
       },
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Not computed: a part price or the interval is missing.",
+      "noteHe": "כל 12,000 ק\"מ או שנה, לפי ספר הרכב של היבואן (מהדורת 2021). במהדורה מאוחרת יותר באנגלית מודפס 15,000 ק\"מ; נבחר הערך הזהיר יותר."
     },
     {
       "id": "cabin-filter",
@@ -205,20 +232,22 @@
       "labourHours": null,
       "sourcesCount": 2,
       "sourceIds": [
+        "s12",
         "s1",
         "s11"
       ],
-      "notes": "s1: R at every column. An independent Israeli garage page for the Elantra (s5) instead quotes every two years or 30,000 km and bills it separately; that page does not state generation, so it is not counted. 2023 edition: every 16,000 miles (no km printed). An Israeli garage says every 2 years or 30,000 km. Israeli evidence: a customer-reported 15,000 km service on a 2022 Elantra hybrid included a cabin filter replacement (s11).",
+      "notes": "Importer manual (s12, PDF p.479-482): 'replace every 24,000 km' (no month value). CONFLICT: the file keeps 15,000 km / 12 months from the 2025 edition (s1) and Israeli garage pages (s11), the more cautious value. s1: R at every column. An independent Israeli garage page for the Elantra (s5) instead quotes every two years or 30,000 km and bills it separately; that page does not state generation, so it is not counted. 2023 edition: every 16,000 miles (no km printed). An Israeli garage says every 2 years or 30,000 km. Israeli evidence: a customer-reported 15,000 km service on a 2022 Elantra hybrid included a cabin filter replacement (s11).",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Not computed: a part price or the interval is missing.",
+      "noteHe": "כל 15,000 ק\"מ או שנה (הערך הזהיר). בספר הרכב של היבואן מודפס 24,000 ק\"מ."
     },
     {
       "id": "air-filter",
       "name": "החלפת מסנן אוויר מנוע",
-      "intervalKm": 15000,
-      "intervalMonths": 12,
+      "intervalKm": 45000,
+      "intervalMonths": 36,
       "firstAtKm": null,
       "actions": [
         "בדיקת מסנן אוויר בכל טיפול",
@@ -230,30 +259,32 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "Shaked lists an air filter titled for 'Elantra and Kona' at 30 NIS per unit, but with no years, so fit to the CN7 hybrid is not confirmed and the price is not recorded.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 46,
+          "priceMax": 46,
+          "priceSource": "s13",
+          "priceBasis": "one filter, aftermarket, listed for 2022 onward"
         }
       ],
       "labourHours": null,
-      "sourcesCount": 2,
+      "sourcesCount": 1,
       "sourceIds": [
+        "s12",
         "s10",
         "s2",
         "s1"
       ],
-      "notes": "CAUTIOUS VALUE: every service. The 2023 edition replaces it at every service, and an Israeli authorized garage replaced it at the first service of a 2022 car. The 2025 edition says 45,000 km / 36 months.",
+      "notes": "Importer manual (s12, PDF p.479-482): air filter inspected at 15,000 and 30,000 km and replaced at 45,000 km, repeating: replace every 45,000 km or 36 months, inspect at every service. The earlier 15,000 km figure was the inspection step.",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Not computed: a part price or the interval is missing.",
+      "noteHe": "החלפה כל 45,000 ק\"מ או 3 שנים, ובדיקה בכל טיפול. לפי ספר הרכב של היבואן."
     },
     {
       "id": "brake-fluid",
       "name": "החלפת נוזל בלמים",
-      "intervalKm": null,
-      "intervalMonths": null,
+      "intervalKm": 30000,
+      "intervalMonths": 24,
       "firstAtKm": null,
       "actions": [
         "בדיקת נוזל בלמים בכל טיפול",
@@ -265,27 +296,29 @@
           "quantity": null,
           "unit": "ליטר",
           "spec": "DOT 4 (SAE J1704 DOT-4 LV, ISO 4925 Class 6). Manual gives no capacity ('as required').",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 42,
+          "priceMax": 42.33,
+          "priceSource": "s14",
+          "priceBasis": "per 500 ml bottle, DOT 4 LV, generic by grade"
         }
       ],
       "labourHours": null,
-      "sourcesCount": 0,
+      "sourcesCount": 1,
       "sourceIds": [
+        "s12",
         "s1"
       ],
-      "notes": "UNRESOLVED: 2025 edition 45,000 km / 36 months; 2023 edition 78,000 km / 48 months; an Israeli garage says every 2 years or 30,000 km. Left empty.",
+      "notes": "Importer manual (s12, PDF p.479-482): brake fluid inspected at 15,000 km and replaced at 30,000 km, alternating: replace every 30,000 km or 24 months.",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Not computed: a part price or the interval is missing.",
+      "noteHe": "החלפה כל 30,000 ק\"מ או שנתיים, לפי ספר הרכב של היבואן."
     },
     {
       "id": "spark-plugs",
       "name": "החלפת מצתים",
-      "intervalKm": 150000,
+      "intervalKm": 165000,
       "intervalMonths": null,
       "firstAtKm": null,
       "actions": [
@@ -306,18 +339,20 @@
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
+        "s12",
         "s1"
       ],
-      "notes": "s1 prints km only (every 150,000 km), no months; may be done earlier together with other work. Severe use: more often, no figure. 2023 edition: 165,000 km.",
+      "notes": "Importer manual (s12, PDF p.479-482): 'replace every 165,000 km' (no month value; may be replaced earlier). The English edition (s1) gave 150,000 km as read earlier.",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Not computed: a part price or the interval is missing.",
+      "noteHe": "החלפה כל 165,000 ק\"מ, לפי ספר הרכב של היבואן."
     },
     {
       "id": "coolant",
       "name": "החלפת נוזל קירור מנוע ונוזל קירור ממיר (אינוורטר)",
-      "intervalKm": 30000,
+      "intervalKm": 50000,
       "intervalMonths": 24,
       "firstAtKm": 195000,
       "actions": [
@@ -349,18 +384,20 @@
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
+        "s12",
         "s1"
       ],
-      "notes": "s1: first replacement at 195,000 km or 120 months, afterwards every 30,000 km or 24 months. 2023 edition: after the first change, every 50,000 km / 24 months.",
+      "notes": "Importer manual (s12, PDF p.479-482): engine / inverter coolant, first replacement at 195,000 km or 120 months, then every 50,000 km or 24 months. The English edition (s1) gave 30,000 km for the repeat as read earlier.",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Not computed: a part price or the interval is missing.",
+      "noteHe": "החלפה ראשונה ב-195,000 ק\"מ או 10 שנים, ואז כל 50,000 ק\"מ או שנתיים. לפי ספר הרכב של היבואן."
     },
     {
       "id": "hsg-belt",
       "name": "החלפת רצועת מתנע-גנרטור היברידי (HSG)",
-      "intervalKm": 105000,
+      "intervalKm": 108000,
       "intervalMonths": 48,
       "firstAtKm": null,
       "actions": [
@@ -382,13 +419,15 @@
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
+        "s12",
         "s1"
       ],
-      "notes": "s1: inspect every 15,000 km / 12 months; replace every 105,000 km or 48 months. Severe use: replace every 45,000 km / 24 months. This is the only drive belt in the schedule; no timing-belt row exists in the schedule read. 2023 edition: 108,000 km / 48 months.",
+      "notes": "Importer manual (s12, PDF p.479-482): HSG belt 'inspect every 12,000 km or 12 months and replace every 108,000 km or every 48 months'. The English edition (s1) gave 105,000 km as read earlier.",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Not computed: a part price or the interval is missing.",
+      "noteHe": "החלפה כל 108,000 ק\"מ או 4 שנים, ובדיקה בכל טיפול. לפי ספר הרכב של היבואן."
     },
     {
       "id": "engine-clutch-actuator-fluid",
@@ -405,18 +444,19 @@
           "quantity": null,
           "unit": "ליטר",
           "spec": "DOT-4 LV, quantity as required (manual)",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 42,
+          "priceMax": 42.33,
+          "priceSource": "s14",
+          "priceBasis": "per 500 ml bottle, DOT 4 LV, generic by grade"
         }
       ],
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
+        "s12",
         "s1"
       ],
-      "notes": "s1: replace every 40,000 km or 24 months. Does not fall on a 15,000 km step; in practice it would be done by the 24-month limit or at the nearest visit - which one Israeli garages use is unknown.",
+      "notes": "Importer manual (s12, PDF p.479-482): clutch actuator fluid 'replace every 40,000 km or every 24 months'. s1: replace every 40,000 km or 24 months. Does not fall on a 15,000 km step; in practice it would be done by the 24-month limit or at the nearest visit - which one Israeli garages use is unknown.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -424,12 +464,12 @@
     },
     {
       "id": "dct-fluid",
-      "name": "שמן תיבת הילוכים כפולת מצמדים (DCT)",
-      "intervalKm": null,
-      "intervalMonths": null,
+      "name": "בדיקת שמן תיבת הילוכים כפולת מצמדים (DCT)",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
       "firstAtKm": null,
       "actions": [
-        "ללא בדיקה וללא החלפה בתנאי שימוש רגילים"
+        "בדיקת שמן תיבת ה-DCT"
       ],
       "parts": [
         {
@@ -437,22 +477,24 @@
           "quantity": 1.7,
           "unit": "ליטר",
           "spec": "SAE 70W, API GL-4 DCT fluid. Manual prints 1.6-1.7 L.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 229,
+          "priceMax": 229,
+          "priceSource": "s13",
+          "priceBasis": "per 1 L, original 70W DCT fluid; page names the Ioniq"
         }
       ],
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
+        "s12",
         "s1"
       ],
-      "notes": "s1 normal schedule: no check, no service required. Severe-use table: replace every 120,000 km. Interval left empty because the normal schedule has none.",
+      "notes": "Importer manual (s12, PDF p.479-482): dual-clutch transmission fluid inspected at 60,000 and 120,000 km (every 60,000 km / 48 months); replace only if it was submerged in water. Inspection, not a replacement.",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Not computed: a part price or the interval is missing.",
+      "noteHe": "בדיקה כל 60,000 ק\"מ או 4 שנים, לפי ספר הרכב של היבואן. זו בדיקה ולא החלפה."
     }
   ],
   "realServicePrices": [
@@ -500,13 +542,13 @@
     }
   ],
   "missing": [
-    "Which manual edition applies to 2021-2023 Israeli cars",
-    "Brake fluid interval",
     "Any Israeli report of the second service and its contents",
     "Part prices on pages naming the Elantra hybrid",
-    "Hebrew manual or service booklet",
-    "The 2011-2016 petrol model (about as many were sold) is not covered"
+    "The 2011-2016 petrol model (about as many were sold) is not covered",
+    "A service booklet or invoice to settle oil 12,000 km (importer manual) against 15,000 km (2025 edition, press car)",
+    "Capacity pages and the full severe-conditions table of the importer manual (not read)",
+    "Oil filter price on a page that names the hybrid (two candidates were rejected by the checker)"
   ],
-  "status": "DRAFT - weak: the manual's 2023 and 2025 editions print different schedules; one Israeli first-service report is the only local evidence",
-  "checkedAgainstSources": "2026-12-02"
+  "status": "DRAFT - schedule from the importer's Hebrew owner's manual (2021 edition, read as page images, independently checked). Oil interval 12,000 km and cabin filter are recorded conflicts with the 2025 edition; not checked against a service booklet",
+  "checkedAgainstSources": "2026-12-24"
 }

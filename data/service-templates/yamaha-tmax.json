@@ -304,9 +304,9 @@
           "unit": "יחידה",
           "spec": "Low: KHAN aftermarket filter, page has a 530/560 selector but no years (s4). High: original Yamaha filter, page names TMAX 530 17-19 and TMAX 560 (s5).",
           "priceMin": 69,
-          "priceMax": 129,
-          "priceSource": "s4, s5",
-          "priceBasis": "per unit"
+          "priceMax": 141.29,
+          "priceSource": "s4, s5, s9",
+          "priceBasis": "per unit; importer (Metro) list price incl. VAT: 141.29, original part"
         }
       ],
       "labourHours": null,
@@ -314,7 +314,8 @@
       "sourceIds": [
         "s8",
         "m1",
-        "m2"
+        "m2",
+        "s9"
       ],
       "notes": "Read from the manual's chart with column positions (2026-12-02). Replace at 1,000 km, then every 20,000 km.",
       "cost": null,
@@ -339,9 +340,9 @@
           "unit": "יחידה",
           "spec": "Both prices are aftermarket parts taken from category listings whose product name says T MAX 560 / Tmax560 (no years shown). Original Yamaha price not found.",
           "priceMin": 65,
-          "priceMax": 100,
-          "priceSource": "s6, s7",
-          "priceBasis": "per unit"
+          "priceMax": 280.11,
+          "priceSource": "s6, s7, s9",
+          "priceBasis": "per unit; importer (Metro) list price incl. VAT: 280.11, original part; OUTLIER: the highest price is more than three times the lowest (aftermarket against original), kept as a range and not averaged"
         }
       ],
       "labourHours": null,
@@ -349,7 +350,8 @@
       "sourceIds": [
         "s8",
         "m1",
-        "m2"
+        "m2",
+        "s9"
       ],
       "notes": "Read from the manual's chart with column positions (2026-12-02). Replace every 20,000 km.",
       "cost": null,
@@ -373,10 +375,10 @@
           "quantity": null,
           "unit": "יחידה",
           "spec": "",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 228.97,
+          "priceMax": 228.97,
+          "priceSource": "s9",
+          "priceBasis": "importer (Metro) list price incl. VAT: 228.97, original part; importer lists it for 2015-2022; price per element"
         }
       ],
       "labourHours": null,
@@ -384,7 +386,8 @@
       "sourceIds": [
         "s8",
         "m1",
-        "m2"
+        "m2",
+        "s9"
       ],
       "notes": "Read from the manual's chart with column positions (2026-12-02). V-belt case air filter elements: clean at 10,000 and 30,000 km, replace at 20,000 and 40,000 km.",
       "cost": null,
@@ -409,9 +412,9 @@
           "unit": "יחידה",
           "spec": "Low: belt listed for TMAX 560, brand and original/aftermarket not stated (s3). High: Polini reinforced aftermarket belt for TMAX 530 2012-2019 and 560 2020-2022 (s2). The same shop lists a Malossi belt at 1,100 with an unclear 'T-MAX 560/500' title. Original Yamaha V-belt price not obtained (motostore.co.il lists one for TMAX 560 20-24 but the page would not open).",
           "priceMin": 790,
-          "priceMax": 1261,
-          "priceSource": "s3, s2",
-          "priceBasis": "per unit"
+          "priceMax": 1405.68,
+          "priceSource": "s3, s2, s9",
+          "priceBasis": "per unit; importer (Metro) list price incl. VAT: 1405.68, original part"
         }
       ],
       "labourHours": null,
@@ -419,7 +422,8 @@
       "sourceIds": [
         "m1",
         "m2",
-        "m3"
+        "m3",
+        "s9"
       ],
       "notes": "Replace when the V-belt indicator comes on, printed as every 20,000 km in the Europe-type 560 manuals (m1, m2) and also in the Thai manual (m3). Same 20,000 km in the 530 manual (m4). The manual chart lists no variator roller / clutch item.",
       "cost": null,
@@ -443,10 +447,10 @@
           "quantity": 2,
           "unit": "יחידה",
           "spec": "NGK LMAR7G, gap 0.7-0.8 mm (manual m1). Twin-cylinder engine = 2 plugs.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 150.66,
+          "priceMax": 150.66,
+          "priceSource": "s9",
+          "priceBasis": "importer (Metro) list price incl. VAT: 150.66, original part; price per plug; importer lists it for 2020-2022"
         }
       ],
       "labourHours": null,
@@ -454,7 +458,8 @@
       "sourceIds": [
         "s8",
         "m1",
-        "m2"
+        "m2",
+        "s9"
       ],
       "notes": "Read from the manual's chart with column positions (2026-12-02). Two plugs. Check, clean and gap at 10,000 and 30,000 km; replace every 20,000 km.",
       "cost": null,
@@ -605,17 +610,18 @@
           "quantity": null,
           "unit": "סט",
           "spec": "",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 263.77,
+          "priceMax": 295.94,
+          "priceSource": "s9",
+          "priceBasis": "importer (Metro) list price incl. VAT: 263.77 / 295.94, original part; rear set 263.77, front set 295.94; importer lists both for 2015-2022"
         }
       ],
       "labourHours": null,
       "sourcesCount": 2,
       "sourceIds": [
         "m1",
-        "m2"
+        "m2",
+        "s9"
       ],
       "notes": "Front and rear brake rows carry 6 marks = every chart column (1,000 / 10,000 / 20,000 / 30,000 / 40,000 km) plus the annual check; pads replaced on condition. No Israeli pad price for the 560 was collected.",
       "cost": null,

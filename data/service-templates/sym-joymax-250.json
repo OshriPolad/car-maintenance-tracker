@@ -310,9 +310,9 @@
           "unit": "יחידה",
           "spec": "Aftermarket belt listed by totalos for 'SYM Joymax 250 I/XI/Z'. No original price found. A generic AOLIDA belt listing (90, regular 170) on the same shop does not name a model and is not used.",
           "priceMin": 305,
-          "priceMax": null,
-          "priceBasis": "per unit",
-          "priceSource": "s6"
+          "priceMax": 542.1,
+          "priceBasis": "per unit; importer (Metro) list price incl. VAT: 542.10, original part",
+          "priceSource": "s6, s14"
         },
         {
           "name": "רולרים (משקולות וריאטור)",
@@ -329,7 +329,8 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s13",
-        "s2"
+        "s2",
+        "s14"
       ],
       "notes": "Read from the official manual's chart with column positions (2026-12-02). Drive belt, rollers and variator: clean every 10,000 km, replace every 15,000 km. From the Joymax Z+ 300 manual; the importer's manuals use one chart for the 125 / 250 / 300.",
       "cost": null,
@@ -353,9 +354,9 @@
           "unit": "יחידה",
           "spec": "NGK CR8E, gap 0.6-0.7 mm (s1, 250 and 300). Price is totalos 'original SYM spark plug', a generic listing shown in the Joymax collections without naming the model or plug type.",
           "priceMin": 60,
-          "priceMax": 60,
-          "priceBasis": "unknown",
-          "priceSource": "s6"
+          "priceMax": 78.1,
+          "priceBasis": "importer (Metro) list price incl. VAT: 78.10, original part",
+          "priceSource": "s6, s14"
         }
       ],
       "labourHours": null,
@@ -363,7 +364,8 @@
       "sourceIds": [
         "s13",
         "s1",
-        "s2"
+        "s2",
+        "s14"
       ],
       "notes": "Read from the official manual's chart with column positions (2026-12-02). Inspect at every 5,000 km service and replace when needed; the chart gives no fixed replacement step (NGK CR8E). From the Joymax Z+ 300 manual; the importer's manuals use one chart for the 125 / 250 / 300.",
       "cost": null,
@@ -487,15 +489,16 @@
           "unit": "סט",
           "spec": "zor.co.il rear pad 'new Joyride / Joymax / Dialis' (generic fitment, generation not stated).",
           "priceMin": 48,
-          "priceMax": 48,
-          "priceBasis": "unknown",
-          "priceSource": "s10"
+          "priceMax": 247.0,
+          "priceBasis": "importer (Metro) list price incl. VAT: 247.00, original part; importer lists it for 2022-2026; OUTLIER: the highest price is more than three times the lowest (aftermarket against original), kept as a range and not averaged",
+          "priceSource": "s10, s14"
         }
       ],
       "labourHours": null,
       "sourcesCount": 0,
       "sourceIds": [
-        "s2"
+        "s2",
+        "s14"
       ],
       "notes": "Inspection row in the chart (s2); column lost in the scrambled grid. Wear item, replaced by condition.",
       "cost": null,

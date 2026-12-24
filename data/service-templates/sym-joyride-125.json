@@ -168,6 +168,14 @@
       "url": "https://www.metro.co.il/parts",
       "access": "opened",
       "date": "2026-11-30"
+    },
+    {
+      "id": "s18",
+      "type": "official importer parts price list",
+      "title": "Metro Motor / Metro freesbe (importer) - full parts price file 'availableParts' (1,148 pages, updated 23/12/2026), prices incl. VAT; each price re-read in the importer's live part-number lookup on 2026-12-24",
+      "url": "https://www.metro.co.il/parts",
+      "access": "opened",
+      "date": "2026-12-23"
     }
   ],
   "services": [
@@ -609,7 +617,7 @@
       "price": 161.09,
       "priceWithoutVat": 136.52,
       "original": true,
-      "sourceId": "s17"
+      "sourceId": "s18"
     },
     {
       "part": "רצועת הנעה (מקורית) JR125 08-16",
@@ -628,6 +636,57 @@
       "original": true,
       "sourceId": "s17",
       "note": "Listed for 2008-2016"
+    },
+    {
+      "part": "מסנן אוויר חלופי JOYRIDE125/200 09-23",
+      "partNumber": "MTR-17211-HLK-000-DA",
+      "price": 27.38,
+      "original": false,
+      "sourceId": "s18"
+    },
+    {
+      "part": "מסנן שמן רשתי JR125iS/200/JM250/300 Z+ 22-24",
+      "partNumber": "MTR-15421B9D001",
+      "price": 16.9,
+      "original": true,
+      "sourceId": "s18",
+      "note": "Oil strainer (screen), not a cartridge"
+    },
+    {
+      "part": "מצת JR125/200S 17-24/ADX 23/JM125 16-24",
+      "partNumber": "MTR-1PCPR8EA-9-3",
+      "price": 136.47,
+      "original": true,
+      "sourceId": "s18"
+    },
+    {
+      "part": "סט משקולות JR125 S 17-24/CRUISYM125a 23-24",
+      "partNumber": "MTR-22121L1N000A",
+      "price": 128.3,
+      "original": true,
+      "sourceId": "s18"
+    },
+    {
+      "part": "רצועת הנעה JM/CRUISYM125a 23-24/JR125 17-24",
+      "partNumber": "MTR-23100L1N000",
+      "price": 489.9,
+      "original": true,
+      "sourceId": "s18"
+    },
+    {
+      "part": "רפידות בלם קד JR125/200S 17-24",
+      "partNumber": "MTR-45105HKF800A1",
+      "price": 126.0,
+      "original": true,
+      "sourceId": "s18"
+    },
+    {
+      "part": "רפידות בלם אח JR125/200/JM/CRUISYM300a 22-26",
+      "partNumber": "MTR-43108L1A000A",
+      "price": 247.0,
+      "original": true,
+      "sourceId": "s18",
+      "note": "Listed for 2022-2026"
     }
   ],
   "bodyType": "SCOOTER"

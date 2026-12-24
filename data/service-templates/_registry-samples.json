@@ -292,8 +292,8 @@
       "model": "TL",
       "year": 2023,
       "registryFuel": "בנזין",
-      "expectedFile": null,
-      "why": "SYM TL: we have no file for it"
+      "expectedFile": "sym-maxsym-tl-508.json",
+      "why": "SYM TL 508 cc (registry model name 'TL', 2021 and later)"
     },
     {
       "make": "ימאהה יפן",

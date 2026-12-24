@@ -213,6 +213,14 @@
       "url": "https://www.bike-parts-yam.com/thumbs/y/pdf/pb3t28199e0e.pdf",
       "access": "opened by checker",
       "date": ""
+    },
+    {
+      "id": "s9",
+      "type": "official importer parts price list",
+      "title": "Metro Motor / Metro freesbe (importer) - full parts price file 'availableParts' (1,148 pages, updated 23/12/2026), prices incl. VAT; each price re-read in the importer's live part-number lookup on 2026-12-24",
+      "url": "https://www.metro.co.il/parts",
+      "access": "opened",
+      "date": "2026-12-23"
     }
   ],
   "services": [
@@ -741,5 +749,60 @@
   ],
   "status": "DRAFT - schedule read from the official manual's chart (TMAX 560, European edition), not yet independently checked; no Israeli interval or price for the 560 (older-model prices only)",
   "checkedAgainstSources": "2026-12-02",
-  "bodyType": "SCOOTER"
+  "bodyType": "SCOOTER",
+  "importerPartPrices": [
+    {
+      "part": "מסנן שמן T-MAX 560 17-22/CP2-3",
+      "partNumber": "MTR-5GH134408000",
+      "price": 141.29,
+      "original": true,
+      "sourceId": "s9"
+    },
+    {
+      "part": "מסנן אויר T-MAX 560 20-25",
+      "partNumber": "MTR-B7M144510100",
+      "price": 280.11,
+      "original": true,
+      "sourceId": "s9"
+    },
+    {
+      "part": "מסנן אוויר וריאטור 2 T-MAX 15-22",
+      "partNumber": "MTR-59C154080000",
+      "price": 228.97,
+      "original": true,
+      "sourceId": "s9",
+      "note": "V-belt case air filter; listed for 2015-2022"
+    },
+    {
+      "part": "מצת NGK LMAR7G T-MAX 20-22",
+      "partNumber": "MTR-947010044300",
+      "price": 150.66,
+      "original": true,
+      "sourceId": "s9",
+      "note": "Price per plug"
+    },
+    {
+      "part": "רצועת וריאטור T-MAX 560 20-23",
+      "partNumber": "MTR-B7M176411000",
+      "price": 1405.68,
+      "original": true,
+      "sourceId": "s9"
+    },
+    {
+      "part": "רפידות בלם קדמי T-MAX 15-22",
+      "partNumber": "MTR-4B5258050000",
+      "price": 295.94,
+      "original": true,
+      "sourceId": "s9",
+      "note": "Listed for 2015-2022"
+    },
+    {
+      "part": "רפידות בלם אחורי T-MAX 15-22",
+      "partNumber": "MTR-59C258060000",
+      "price": 263.77,
+      "original": true,
+      "sourceId": "s9",
+      "note": "Listed for 2015-2022"
+    }
+  ]
 }

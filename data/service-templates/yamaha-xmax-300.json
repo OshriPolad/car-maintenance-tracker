@@ -174,6 +174,14 @@
       "url": "https://www.metro.co.il/parts",
       "access": "opened",
       "date": "2026-11-30"
+    },
+    {
+      "id": "s19",
+      "type": "official importer parts price list",
+      "title": "Metro Motor / Metro freesbe (importer) - full parts price file 'availableParts' (1,148 pages, updated 23/12/2026), prices incl. VAT; each price re-read in the importer's live part-number lookup on 2026-12-24",
+      "url": "https://www.metro.co.il/parts",
+      "access": "opened",
+      "date": "2026-12-23"
     }
   ],
   "services": [
@@ -626,7 +634,8 @@
     "Current Israeli small / large service prices specific to the XMAX 300 (midrag.co.il pages did not open).",
     "Israeli prices for: air filter, sub air filter, V-belt case filter, spark plug (NGK LMAR8A-9), gear oil, coolant, brake fluid.",
     "Manual for the 2025 update of the XMAX 300 was not opened.",
-    "labourHours: no source states labour time."
+    "labourHours: no source states labour time.",
+    "Importer price for the XMAX 300 spark plug: no row naming the 300 in the importer's parts file"
   ],
   "status": "DRAFT - good: full schedule read from the official manual's chart (European edition); Israeli steps and prices from 2017 press",
   "checkedAgainstSources": "2026-12-02",
@@ -648,6 +657,58 @@
       "original": false,
       "sourceId": "s18",
       "note": "Shown as not in stock"
+    },
+    {
+      "part": "מסנן שמן X-MAX 300 17-23",
+      "partNumber": "MTR-1S7E34400000",
+      "price": 90.8,
+      "original": true,
+      "sourceId": "s19"
+    },
+    {
+      "part": "מסנן שמן רשת X-MAX 300 17-23",
+      "partNumber": "MTR-4STE34110000",
+      "price": 52.98,
+      "original": true,
+      "sourceId": "s19",
+      "note": "Oil strainer (screen)"
+    },
+    {
+      "part": "מסנן אוויר X-MAX 300 17-25",
+      "partNumber": "MTR-B74WE4450000",
+      "price": 135.7,
+      "original": true,
+      "sourceId": "s19"
+    },
+    {
+      "part": "מסנן אוויר וואריאטור X-MAX 300 17-23",
+      "partNumber": "MTR-B74E54070000",
+      "price": 74.09,
+      "original": true,
+      "sourceId": "s19",
+      "note": "V-belt case air filter"
+    },
+    {
+      "part": "רצועת הנעה X-MAX 300 17-23",
+      "partNumber": "MTR-B5XE76410000",
+      "price": 541.57,
+      "original": true,
+      "sourceId": "s19",
+      "note": "The importer file has a second row with the same description, part number B5X-E7641-00, at 3,395.10. Which one is the correct belt price is open"
+    },
+    {
+      "part": "רפידות בלם קדמי X-MAX 300 17-23",
+      "partNumber": "MTR-B74F58050000",
+      "price": 268.19,
+      "original": true,
+      "sourceId": "s19"
+    },
+    {
+      "part": "רפידות בלם אח X-MAX 300 17-23",
+      "partNumber": "MTR-B74F58060000",
+      "price": 255.4,
+      "original": true,
+      "sourceId": "s19"
     }
   ],
   "bodyType": "SCOOTER"

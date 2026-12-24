@@ -16,7 +16,7 @@ Collected 2026-12-02. Every file is `"verified": false` until checked against a 
 | `kia-picanto-2017-2020.json` | Kia Picanto | 2017-2020 | 15,000 km | 7/7 | 365-755 | 485-975 | 450-1150 (10) | DRAFT |
 | `kia-picanto-2021-2024.json` | Kia Picanto | 2021-2024 | 15,000 km | 7/7 | 520-755 | 640-975 | 450-1150 (10) | DRAFT |
 | `kia-sportage.json` | Kia Sportage | 2016-2021 | 15,000 km | 7/7 | 442-725 | 562-945 | 650-1000 (3) | DRAFT |
-| `kymco-movie-125.json` | Kymco Movie S 125i (מובי S 125) | 2019-2025 | 1,000 then every 4,000 km | 7/9 | - | 374-1433 (6) | USABLE WITH GAPS, not independently checked |
+| `kymco-movie-125.json` | Kymco Movie S 125i (מובי S 125) | 2019-2025 | 1,000 then every 4,000 km (importer price list) | 7/9 | - | 374-1753 (21) | USABLE WITH GAPS, importer service prices 2026 |
 | `mazda-2.json` | Mazda 2 | 2015-2025 | 15,000 km | 8/8 | 405-782 | 525-1002 | 500-975 (4) | DRAFT |
 | `mazda-3.json` | Mazda 3 | 2013-2018 | 15,000 km | 8/8 | 452-870 | 572-1090 | 400-975 (4) | DRAFT |
 | `mazda-cx-5.json` | Mazda CX-5 | 2017-2025 | 15,000 km | 7/7 | 411-782 | 531-1002 | 499-975 (4) | DRAFT |
@@ -26,6 +26,7 @@ Collected 2026-12-02. Every file is `"verified": false` until checked against a 
 | `sym-cruisym-300.json` | SYM Cruisym 300 | 2017-2026 | 1,000 then every 5,000 km | 8/9 | - | 323-1440 (5) | DRAFT |
 | `sym-joymax-250.json` | SYM Joymax Z 250 / Joymax Z+ 250 | 2019-2026 | 1,000 then every 5,000 km | 8/11 | - | 373-1897 (10) | DRAFT |
 | `sym-joyride-125.json` | SYM Joyride S 125 | 2017-2026 | 1,000 then every 5,000 km | 9/10 | - | 196-4161 (12) | DRAFT |
+| `sym-maxsym-tl-508.json` | SYM Maxsym TL 508 | 2021-2026 | not found (manufacturer manual: 1,000 then every 5,000 km oil, 10,000 km inspections) | 17/17 | - | none | DRAFT |
 | `toyota-corolla.json` | Toyota Corolla | 2019-2026 | 15,000 km | 7/9 | 520-914 | 640-1134 | 499-650 (2) | DRAFT |
 | `toyota-rav4.json` | Toyota RAV4 | 2019-2025 | 15,000 km | 8/8 | 515-904 | 635-1124 | 599-650 (2) | DRAFT |
 | `toyota-yaris.json` | Toyota Yaris | 2011-2017 | 15,000 km | 4/7 | 470-819 | 590-1039 | 179-938 (5) | DRAFT |

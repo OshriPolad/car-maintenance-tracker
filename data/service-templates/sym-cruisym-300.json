@@ -167,6 +167,14 @@
       "url": "https://sym-motor.de/wp-content/uploads/2024/02/Bedienungsanleitung_Cruisym-α-300_LV30W2-EU_V02-min.pdf",
       "access": "opened by checker",
       "date": "2024-02"
+    },
+    {
+      "id": "s18",
+      "type": "official importer parts price list",
+      "title": "Metro Motor / Metro freesbe (importer) - full parts price file 'availableParts' (1,148 pages, updated 23/12/2026), prices incl. VAT; each price re-read in the importer's live part-number lookup on 2026-12-24",
+      "url": "https://www.metro.co.il/parts",
+      "access": "opened",
+      "date": "2026-12-23"
     }
   ],
   "services": [
@@ -540,9 +548,57 @@
     "Israeli service interval from Metro Motor, Israeli press or an Israeli garage (none found; israelInterval holds the manual's oil-change steps only)",
     "Hebrew owner's manual / Israeli service booklet",
     "Cruisym 250 fluid capacities (spec table scrambled)",
-    "Labour hours (no source states them)"
+    "Labour hours (no source states them)",
+    "Importer price for the engine air filter element and front brake pads: not found in the importer's parts file (only complete air-filter assemblies are listed)"
   ],
   "status": "DRAFT - good: full schedule read from the official manual's chart (edition covering the 125 and 300); Israeli steps implied by a 2017 press price table",
   "checkedAgainstSources": "2026-12-02",
-  "bodyType": "SCOOTER"
+  "bodyType": "SCOOTER",
+  "importerPartPrices": [
+    {
+      "part": "מסנן שמן רשתי JR125iS/200/JM250/300 Z+ 22-24",
+      "partNumber": "MTR-15421B9D001",
+      "price": 16.9,
+      "original": true,
+      "sourceId": "s18",
+      "note": "Oil strainer (screen); the description names the JM250/300, not the Cruisym - fit not confirmed"
+    },
+    {
+      "part": "מצת CR8E JM/CRUISYM300a/JR200-125",
+      "partNumber": "MTR-CR8E",
+      "price": 78.1,
+      "original": true,
+      "sourceId": "s18"
+    },
+    {
+      "part": "סט משקולות JR/CRUISYM300a/JM300Z 22-24",
+      "partNumber": "MTR-22121LM7000A1",
+      "price": 231.4,
+      "original": true,
+      "sourceId": "s18"
+    },
+    {
+      "part": "רצועת הנעה CRUISYM300a/JM300 Z+ 22-24",
+      "partNumber": "MTR-23100L3A003",
+      "price": 1087.2,
+      "original": true,
+      "sourceId": "s18"
+    },
+    {
+      "part": "מסנן אוויר ואריאטור CRUISYM250/300 17-24/JM 250 23",
+      "partNumber": "MTR-11344HMA000",
+      "price": 50.6,
+      "original": true,
+      "sourceId": "s18",
+      "note": "V-belt case air filter"
+    },
+    {
+      "part": "רפידות בלם אח JR125/200/JM/CRUISYM300a 22-26",
+      "partNumber": "MTR-43108L1A000A",
+      "price": 247.0,
+      "original": true,
+      "sourceId": "s18",
+      "note": "Listed for 2022-2026"
+    }
+  ]
 }

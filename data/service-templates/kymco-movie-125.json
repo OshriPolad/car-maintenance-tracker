@@ -28,7 +28,7 @@
     "km": 4000,
     "months": null,
     "source": "s1",
-    "note": "fullgaz first-ride article (16.04.2019) prints a service price table at 1,000 / 4,000 / 8,000 / 12,000 / 16,000 / 20,000 km. Kilometres only, no months printed. The table does not name its origin (presumably the importer) and does not say what each service includes. Only one source found for the Israeli interval."
+    "note": "fullgaz first-ride article (16.04.2019) prints a service price table at 1,000 / 4,000 / 8,000 / 12,000 / 16,000 / 20,000 km. Kilometres only, no months printed. The table does not name its origin (presumably the importer) and does not say what each service includes. Only one source found for the Israeli interval. UPDATE 2026-12-24: the importer's own service price list (s20) lists the same steps (1000 / 4000 / 8000 / 12000 / 16000) for the Movie S 125I and the Movie S 125 CBS, which is a second, importer source for the step pattern. It lists the S 125I and the CBS as separate models with different prices; this file covers both and records both price sets."
   },
   "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
   "collectedAt": "2026-12-02",
@@ -185,6 +185,14 @@
       "url": "https://www.totalos.com/collections/d7-9e-d7-95-d7-91-d7-99-125-s",
       "access": "search result text",
       "date": "2026-12-04"
+    },
+    {
+      "id": "s20",
+      "type": "official importer service price list",
+      "title": "Ofer Avnir (Kymco importer) - service price list by manufacturer and model; totals incl. VAT, valid at the importer's own service centres for the day displayed; gives no step contents, months or parts/labour split",
+      "url": "https://www.oferavnir.co.il/treatment-price-list/",
+      "access": "opened",
+      "date": "2026-12-24"
     }
   ],
   "services": [
@@ -545,20 +553,132 @@
       "date": "2026-12-04",
       "sourceId": "s17",
       "note": "Parts only, no labour or oil. Aftermarket kits 390-513 NIS."
+    },
+    {
+      "service": "טיפול 1,000 ק\"מ (MOVIE S 125I)",
+      "price": 556,
+      "priceMax": null,
+      "provider": "Ofer Avnir importer price list, listing 'MOVIE S 125I - קטנוע'; total incl. VAT at the importer's service centres. Numbers independently checked against a saved page image; the unit (km) is not printed in the list",
+      "date": "2026-12-24",
+      "sourceId": "s20"
+    },
+    {
+      "service": "טיפול 4,000 ק\"מ (MOVIE S 125I)",
+      "price": 680,
+      "priceMax": null,
+      "provider": "Ofer Avnir importer price list, listing 'MOVIE S 125I - קטנוע'; total incl. VAT at the importer's service centres. Numbers independently checked against a saved page image; the unit (km) is not printed in the list",
+      "date": "2026-12-24",
+      "sourceId": "s20"
+    },
+    {
+      "service": "טיפול 8,000 ק\"מ (MOVIE S 125I)",
+      "price": 1753,
+      "priceMax": null,
+      "provider": "Ofer Avnir importer price list, listing 'MOVIE S 125I - קטנוע'; total incl. VAT at the importer's service centres. Numbers independently checked against a saved page image; the unit (km) is not printed in the list",
+      "date": "2026-12-24",
+      "sourceId": "s20"
+    },
+    {
+      "service": "טיפול 12,000 ק\"מ (MOVIE S 125I)",
+      "price": 680,
+      "priceMax": null,
+      "provider": "Ofer Avnir importer price list, listing 'MOVIE S 125I - קטנוע'; total incl. VAT at the importer's service centres. Numbers independently checked against a saved page image; the unit (km) is not printed in the list",
+      "date": "2026-12-24",
+      "sourceId": "s20"
+    },
+    {
+      "service": "טיפול 16,000 ק\"מ (MOVIE S 125I)",
+      "price": 1753,
+      "priceMax": null,
+      "provider": "Ofer Avnir importer price list, listing 'MOVIE S 125I - קטנוע'; total incl. VAT at the importer's service centres. Numbers independently checked against a saved page image; the unit (km) is not printed in the list",
+      "date": "2026-12-24",
+      "sourceId": "s20"
+    },
+    {
+      "service": "טיפול 1,000 ק\"מ (MOVIE S 125 CBS)",
+      "price": 550,
+      "priceMax": null,
+      "provider": "Ofer Avnir importer price list, listing 'KYMCO MOVIE S 125 CBS - קטנוע'; total incl. VAT. Read by the lead from the page text, not independently checked",
+      "date": "2026-12-24",
+      "sourceId": "s20"
+    },
+    {
+      "service": "טיפול 4,000 ק\"מ (MOVIE S 125 CBS)",
+      "price": 761,
+      "priceMax": null,
+      "provider": "Ofer Avnir importer price list, listing 'KYMCO MOVIE S 125 CBS - קטנוע'; total incl. VAT. Read by the lead from the page text, not independently checked",
+      "date": "2026-12-24",
+      "sourceId": "s20"
+    },
+    {
+      "service": "טיפול 8,000 ק\"מ (MOVIE S 125 CBS)",
+      "price": 1747,
+      "priceMax": null,
+      "provider": "Ofer Avnir importer price list, listing 'KYMCO MOVIE S 125 CBS - קטנוע'; total incl. VAT. Read by the lead from the page text, not independently checked",
+      "date": "2026-12-24",
+      "sourceId": "s20"
+    },
+    {
+      "service": "טיפול 12,000 ק\"מ (MOVIE S 125 CBS)",
+      "price": 761,
+      "priceMax": null,
+      "provider": "Ofer Avnir importer price list, listing 'KYMCO MOVIE S 125 CBS - קטנוע'; total incl. VAT. Read by the lead from the page text, not independently checked",
+      "date": "2026-12-24",
+      "sourceId": "s20"
+    },
+    {
+      "service": "טיפול 16,000 ק\"מ (MOVIE S 125 CBS)",
+      "price": 1747,
+      "priceMax": null,
+      "provider": "Ofer Avnir importer price list, listing 'KYMCO MOVIE S 125 CBS - קטנוע'; total incl. VAT. Read by the lead from the page text, not independently checked",
+      "date": "2026-12-24",
+      "sourceId": "s20"
+    },
+    {
+      "service": "טיפול 1,000 ק\"מ (LTD MOVIE S 125I)",
+      "price": 556,
+      "priceMax": null,
+      "provider": "Ofer Avnir importer price list, listing 'LTD MOVIE S 125I - קטנוע' (no 16,000 row); total incl. VAT. Read by the lead from the page text, not independently checked",
+      "date": "2026-12-24",
+      "sourceId": "s20"
+    },
+    {
+      "service": "טיפול 4,000 ק\"מ (LTD MOVIE S 125I)",
+      "price": 680,
+      "priceMax": null,
+      "provider": "Ofer Avnir importer price list, listing 'LTD MOVIE S 125I - קטנוע' (no 16,000 row); total incl. VAT. Read by the lead from the page text, not independently checked",
+      "date": "2026-12-24",
+      "sourceId": "s20"
+    },
+    {
+      "service": "טיפול 8,000 ק\"מ (LTD MOVIE S 125I)",
+      "price": 1753,
+      "priceMax": null,
+      "provider": "Ofer Avnir importer price list, listing 'LTD MOVIE S 125I - קטנוע' (no 16,000 row); total incl. VAT. Read by the lead from the page text, not independently checked",
+      "date": "2026-12-24",
+      "sourceId": "s20"
+    },
+    {
+      "service": "טיפול 12,000 ק\"מ (LTD MOVIE S 125I)",
+      "price": 680,
+      "priceMax": null,
+      "provider": "Ofer Avnir importer price list, listing 'LTD MOVIE S 125I - קטנוע' (no 16,000 row); total incl. VAT. Read by the lead from the page text, not independently checked",
+      "date": "2026-12-24",
+      "sourceId": "s20"
     }
   ],
   "missing": [
     "No owner's manual (Hebrew or English) for the Movie S 125i found online; only the service manual",
     "Time-based interval (months) - no source prints one",
-    "Second independent source for the Israeli 1,000 + every 4,000 km interval",
     "Israeli prices: single spark plug (CR7HSA), gear oil, aftermarket belt and aftermarket air filter as separate parts, original brake pads",
-    "Service prices newer than 2019 for this model (midrag pages failed to open)",
     "Exact last model year of the Movie S in Israel and whether engine data is identical between the Israeli rear-disc CBS version and the SR25BA manual version",
     "labourHours - no source states them",
     "Whether oil is changed between the 4,000 km visits in Israel (manual says every 2,000 km)",
     "Engine oil grade/viscosity; gear oil grade; brake fluid type and interval",
-    "A single Israeli document (booklet or invoice) printing the 8,000 km large-service contents; today it is combined from the importer kit, the 2019 price table and a forum post"
+    "A single Israeli document (booklet or invoice) printing the 8,000 km large-service contents; today it is combined from the importer kit, the 2019 price table and a forum post",
+    "What each importer service step includes: the importer's price list prints totals only",
+    "Which importer listing (MOVIE S 125I or MOVIE S 125 CBS) applies to a given scooter; the prices differ"
   ],
-  "status": "USABLE WITH GAPS, not independently checked - Israeli steps (1,000 km, then every 4,000 km; large service every 8,000 km) from a 2019 price table plus the importer's large-service kit; small-service items from the Kymco manual chart",
-  "checkedAgainstSources": "2026-12-04"
+  "status": "USABLE WITH GAPS - Israeli steps (1,000 km, then every 4,000 km; larger service every 8,000 km) and current service prices from the importer's own price list (2026-12-24, S 125I prices independently checked); contents of each step still combined from the importer's large-service kit and the Kymco manual chart",
+  "checkedAgainstSources": "2026-12-24"
 }

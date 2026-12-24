@@ -1,0 +1,834 @@
+{
+  "make": "SYM",
+  "model": "Maxsym TL 508",
+  "registry": {
+    "makes": [
+      "סאן יאנג",
+      "אס וי אמ"
+    ],
+    "models": [
+      "TL"
+    ]
+  },
+  "vehicleType": "MOTORCYCLE",
+  "bodyType": "SCOOTER",
+  "yearFrom": 2021,
+  "yearTo": 2026,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 508,
+    "engineCode": "",
+    "transmission": "CVT",
+    "note": "Liquid-cooled parallel twin, DOHC, chain final drive (final ratio 2.813), wet clutch. Model code TL50W1-EU (s1); a TL50W2-EU edition exists (s3). The earlier TL 500 sold in Israel from January 2020 is 465 cc (s12), manual TL47W1-EU (s4), and is NOT covered: its final ratio (3.067 as read) and coolant capacity (1.3 L) differ. 508 cc from 2021 (s13). yearTo 2026 is not confirmed by a registry check; no registry model names were collected. Registry (s17): the model name is 'TL' for both engines; 508 cc records exist for model years 2021-2025 and 465 cc records for 2020-2021. A 2021 scooter can therefore be either engine, and the registry model name alone cannot tell them apart."
+  },
+  "israelInterval": {
+    "firstAtKm": 1000,
+    "km": 5000,
+    "months": 12,
+    "source": "s1",
+    "note": "NOT an Israeli source. These are the European owner's manual's oil-change steps (first at 1,000 km, then every 5,000 km, or annually per its '#' footnote); the manual's inspection columns are 1,000 km and then every 10,000 km or annually. No Israeli importer interval was found: the importer (Metro) publishes no service schedule or service price list. One Israeli used-bike listing mentions a 5K service (s15). CONFLICT: the Taiwan manual (s2) is stricter - oil every 3,000 km, coolant every year, brake fluid every 10 months or 10,000 km."
+  },
+  "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
+  "collectedAt": "2026-12-24",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "official manual",
+      "title": "SYM MAXSYM TL 508 owner's manual TL50W1-EU, English, code SYMEN 202105 (manufacturer, not Israel); chart pp.54-55 - maintenance chart on PDF pages 55-56, read as page images",
+      "url": "https://www.sym-global.com/storage/architecture/product~126/product~134/product~166/product~177/MAXSYMTL508Manual.pdf",
+      "access": "opened",
+      "date": "2021-05"
+    },
+    {
+      "id": "s2",
+      "type": "official manual",
+      "title": "SYM MAXSYM TL owner's manual TL50W1, Traditional Chinese, Taiwan market, printed 26.06.2024; chart pp.29-30",
+      "url": "https://tw.sym-global.com/storage/system/product/over250/maxsymTL508/1130627-MAXSYMTL-manual.pdf",
+      "access": "opened",
+      "date": "2024-06-26"
+    },
+    {
+      "id": "s3",
+      "type": "official manual",
+      "title": "SYM MAXSYM TL owner's manual TL50W2-EU, Spanish (Spanish distributor; text names TL / TL 500; engine cc not seen). Read up to character 100,000 of 102,055",
+      "url": "https://www.sym.com.es/downloads/manual-usuario-maxsym-tl-508.pdf",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s4",
+      "type": "official manual",
+      "title": "SYM MAXSYM TL 500 owner's manual TL47W1-EU, ManualsLib copy (465 cc predecessor, NOT the 508); pages 34, 35, 37, 38, 43, 52, 53",
+      "url": "https://www.manualslib.com/manual/1799833/Sym-Maxsym-Tl-Tl-500.html",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s5",
+      "type": "official manual",
+      "title": "Same TL47W1-EU manual, French section, manualslib.fr page 104 (465 cc; columns scrambled)",
+      "url": "https://www.manualslib.fr/manual/52345/Sym-Maxsym-Tl-500.html?page=104",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s6",
+      "type": "importer",
+      "title": "SYM Turkey 2026 periodic maintenance table, TL 508 TCS ABS (foreign distributor, not Israel)",
+      "url": "https://www.sym-tr.com/wp-content/uploads/2026/01/SYM_periyodik_bakim_tablosu_2026.pdf",
+      "access": "opened",
+      "date": "2026-01"
+    },
+    {
+      "id": "s7",
+      "type": "parts shop",
+      "title": "pieces-origine-sym.fr - service kit Maxsym TL500 10,000 km (contents only; no model years)",
+      "url": "https://www.pieces-origine-sym.fr/en/service-kits/6128-service-kit-maxsym-tl500-10-000km-3000413721896.html",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s8",
+      "type": "parts shop",
+      "title": "pieces-origine-sym.fr - service kit Maxsym TL500 20,000 km (contents only; no model years)",
+      "url": "https://www.pieces-origine-sym.fr/en/service-kits/6130-service-kit-maxsym-tl500-20-000km-3000413721919.html",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s9",
+      "type": "parts shop",
+      "title": "EasyParts - maintenance kit Maxsym TL 508i E5 2021-2023 (20,000 km), contents only",
+      "url": "https://www.easyparts.com/Maintenance-kit-SYM-Maxsym-TL-508I-4T-E5-2021-2023-(20.000km)-p33909298",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s10",
+      "type": "forum",
+      "title": "rollerfreunde.de (German owners' forum) - Sym TL thread. Weak",
+      "url": "https://www.rollerfreunde.de/t107f17919-Sym-TL.html",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s11",
+      "type": "press",
+      "title": "Le Repaire des Motards (France) - TL 500 test: first service 1,000 km, then every 5,000 km. Weak, 465 cc",
+      "url": "https://www.lerepairedesmotards.com/essais/scooters/sym-maxsym-tl-500.php",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s12",
+      "type": "press",
+      "title": "FullGaz - SYM TL500 new in Israel: 465 cc, importer Metro Motor",
+      "url": "https://fullgaz.co.il/%D7%97%D7%93%D7%A9-%D7%91%D7%90%D7%A8%D7%A5-%D7%A1%D7%90%D7%9F-%D7%99%D7%90%D7%A0%D7%92-maxsym-tl500/",
+      "access": "opened",
+      "date": "2020-01-22"
+    },
+    {
+      "id": "s13",
+      "type": "press",
+      "title": "FullGaz - TL500 grows for 2021 to 508 cc (Euro 5), expected in Israel during 2021",
+      "url": "http://fullgaz.co.il/%D7%A1%D7%90%D7%9F-%D7%99%D7%90%D7%A0%D7%92-%D7%94-tl500-%D7%92%D7%93%D7%9C-%D7%9C-2021/",
+      "access": "opened",
+      "date": "2020-12-01"
+    },
+    {
+      "id": "s14",
+      "type": "press",
+      "title": "FullGaz - TL508 update for model year 2022 (traction control)",
+      "url": "https://fullgaz.co.il/%D7%A1%D7%90%D7%9F-%D7%99%D7%90%D7%A0%D7%92-%D7%94%D7%9E%D7%A7%D7%A1%D7%99%D7%9D-tl508-%D7%9E%D7%A9%D7%AA%D7%93%D7%A8%D7%92/",
+      "access": "opened",
+      "date": "2021-11-25"
+    },
+    {
+      "id": "s15",
+      "type": "forum",
+      "title": "Memoto used-bike listing (Israel): 2025 TL508, 5,200 km, says the 5K service was done; no price, garage or service date",
+      "url": "https://memoto.co.il/listing/0999b2e1-e547-48fe-822d-54afa468723d",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s16",
+      "type": "official importer parts price list",
+      "title": "Metro Motor / Metro freesbe (importer) - full parts price file 'availableParts' (1,148 pages, updated 23/12/2026), prices incl. VAT; each price re-read in the importer's live part-number lookup on 2026-12-24",
+      "url": "https://www.metro.co.il/parts",
+      "access": "opened",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "s17",
+      "type": "government registry",
+      "title": "Ministry of Transport two-wheeler registry (data.gov.il): make 'סאן יאנג טאיוו', model name 'TL'; 508 cc records for model years 2021-2025, 465 cc records for 2020-2021 (query read 2026-12-24)",
+      "url": "https://data.gov.il/api/3/action/datastore_search?resource_id=bf9df4e2-d90d-4c0a-a400-19e15af8e95f&q=TL",
+      "access": "opened",
+      "date": "2026-12-24"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע",
+      "intervalKm": 5000,
+      "intervalMonths": 12,
+      "firstAtKm": 1000,
+      "actions": [
+        "החלפת שמן מנוע",
+        "בדיקת מפלס שמן כל 1,000 ק\"מ"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 2.7,
+          "unit": "ליטר",
+          "spec": "Change quantity 2.7 L without filter cartridge, 2.9 L with cartridge, 3.5 L total (s1 p.38, p.56-57). SAE 10W-40 or higher, API SL, JASO MA (s1); SYMOIL S6800 API SM JASO MA2 recommended (s1).",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s3",
+        "s6",
+        "s2",
+        "s4"
+      ],
+      "notes": "s1 p.38: first change at 1,000 km, every 5,000 km from the third change; chart remark: second at 5,000 km, then every 5,000 km. 12 months comes from the chart footnote for '#' rows (annually or at the km interval, whichever first), not from a month figure in the oil row. s3 and s6 agree on 5,000 km (count of 3 = km only; s1 and s3 are the same manufacturer document family). CONFLICT: s2 (Taiwan) says first 1,000 km then every 3,000 km. s4 (465 cc) says 1,000 km then every 5,000 km.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers. No Israeli service price was found."
+    },
+    {
+      "id": "oil-filter-screen",
+      "name": "ניקוי מסננת שמן (רשת)",
+      "intervalKm": 5000,
+      "intervalMonths": 12,
+      "firstAtKm": 1000,
+      "actions": [
+        "ניקוי מסננת שמן"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "s1 chart (PDF pages 55-56, read as page images by column position) row 5: clean at 1,000 km, second at the first 5,000 km, every 5,000 km thereafter; also at the annual service ('#' footnote: annually or at the km interval, whichever comes first).",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers. No Israeli service price was found."
+    },
+    {
+      "id": "oil-filter-cartridge",
+      "name": "החלפת מסנן שמן",
+      "intervalKm": 10000,
+      "intervalMonths": null,
+      "firstAtKm": 1000,
+      "actions": [
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Cartridge; torque 1.8 kgf-m (s1 p.38)",
+          "priceMin": 175.3,
+          "priceMax": 175.3,
+          "priceBasis": "per unit, original, importer price incl. VAT",
+          "priceSource": "s16"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s6",
+        "s7"
+      ],
+      "notes": "s1 chart (PDF pages 55-56, read as page images by column position) row 6: replace at 1,000 km and at 10,000 / 20,000 / 30,000 / 40,000 km; the annual column is blank. CONFLICT: the Taiwan manual (s2) says at 1,000 km, then every 12,000 km or 1 year. A shop kit (s7) includes it at 10,000 km.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers. No Israeli service price was found."
+    },
+    {
+      "id": "air-filter",
+      "name": "מסנן אוויר מנוע",
+      "intervalKm": 10000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת אלמנט מסנן האוויר"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Low = non-original listed for the TL500, high = original TL508 21-26.",
+          "priceMin": 84.75,
+          "priceMax": 173.63,
+          "priceBasis": "per unit, importer price incl. VAT",
+          "priceSource": "s16"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "notes": "s1 chart (PDF pages 55-56, read as page images by column position) row 2: replace at 10,000 / 20,000 / 30,000 / 40,000 km; more often in severe conditions. Shop kits include it at 10,000 and 20,000 km (s7, s8, s9).",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers. No Israeli service price was found."
+    },
+    {
+      "id": "cvt-air-filter",
+      "name": "מסנני אוויר של בית הרצועה",
+      "intervalKm": 10000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "ניקוי מסנני האוויר של בית הרצועה כל 10,000 ק\"מ",
+        "החלפה כל 20,000 ק\"מ"
+      ],
+      "parts": [
+        {
+          "name": "אלמנט סינון לבית הרצועה",
+          "quantity": 2,
+          "unit": "יחידה",
+          "spec": "Two elements (s1 p.49) Right element 166.69, left element 167.38.",
+          "priceMin": 166.69,
+          "priceMax": 167.38,
+          "priceBasis": "per unit, original, importer price incl. VAT",
+          "priceSource": "s16"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s8",
+        "s9"
+      ],
+      "notes": "s1 chart (PDF pages 55-56, read as page images by column position) row 3: clean at 10,000 km, replace at 20,000 km, clean at 30,000 km, replace at 40,000 km; more often in severe conditions. So the visit is every 10,000 km and the replacement every 20,000 km. Both elements are in the 20,000 km kits (s8, s9).",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers. No Israeli service price was found."
+    },
+    {
+      "id": "v-belt",
+      "name": "החלפת רצועת וריאטור",
+      "intervalKm": 20000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת רצועת CVT"
+      ],
+      "parts": [
+        {
+          "name": "רצועת וריאטור",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Importer lists this belt for the 2025-2026 model only.",
+          "priceMin": 1348.4,
+          "priceMax": 1348.4,
+          "priceBasis": "per unit, original, importer price incl. VAT",
+          "priceSource": "s16"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s3",
+        "s2",
+        "s10",
+        "s8",
+        "s9"
+      ],
+      "notes": "s1 row 8 and s3: replace every 20,000 km. s2 p.30: recommended about every 20,000 km, earlier for hard use. s10 (forum) agrees. s8/s9 kits for 20,000 km contain the belt.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers. No Israeli service price was found."
+    },
+    {
+      "id": "cvt-rollers",
+      "name": "וריאטור - משקולות, מובילים ומצמד",
+      "intervalKm": 20000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקה / שימון / החלפה של משקולות וצירי הווריאטור"
+      ],
+      "parts": [
+        {
+          "name": "סט משקולות",
+          "quantity": null,
+          "unit": "סט",
+          "spec": "279.49 for the 2025 model, 422.50 for 2021-2024.",
+          "priceMin": 279.49,
+          "priceMax": 422.5,
+          "priceBasis": "per set, original, importer price incl. VAT",
+          "priceSource": "s16"
+        },
+        {
+          "name": "מובילי וריאטור",
+          "quantity": null,
+          "unit": "סט",
+          "spec": "",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s8",
+        "s9"
+      ],
+      "notes": "s1 chart (PDF pages 55-56, read as page images by column position) row 20 (CVT system: rollers / shafts / drive pulley cushion): inspect, lubricate or replace at 20,000 and 40,000 km. s8/s9: rollers and guides are part of the 20,000 km kit.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers. No Israeli service price was found."
+    },
+    {
+      "id": "chain-replace",
+      "name": "החלפת שרשרת הנעה",
+      "intervalKm": 15000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שרשרת"
+      ],
+      "parts": [
+        {
+          "name": "שרשרת הנעה",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Chain size and sprockets not stated in any source read Low = non-original chain only (listed for the TL500), high = original chain and sprocket kit TL 508 20-24.",
+          "priceMin": 593.2,
+          "priceMax": 1514.11,
+          "priceBasis": "importer price incl. VAT",
+          "priceSource": "s16"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s3",
+        "s10"
+      ],
+      "notes": "s1 chart (PDF pages 55-56, read as page images by column position) rows 12-13: drive chain and chain slider, replace every 15,000 km; row 11: chain and sprocket wear inspected every 10,000 km. CONFLICT: a forum (s10) says a well-kept chain lasts about 30,000 km.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers. No Israeli service price was found."
+    },
+    {
+      "id": "chain-lube",
+      "name": "בדיקת שימון שרשרת",
+      "intervalKm": 500,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת שימון, ניקוי ושימון לפי הצורך"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "notes": "s1 row 9: inspect lubrication every 500 km. CONFLICT: s2 says check every 1,000 km (row 37, adjust/clean/lubricate).",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers. No Israeli service price was found."
+    },
+    {
+      "id": "chain-slack",
+      "name": "בדיקת מתיחת שרשרת",
+      "intervalKm": 1000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת חופש שרשרת 10-15 מ\"מ וכיוון"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "notes": "s1 row 10: inspect every 1,000 km; slack 10-15 mm (s1 p.47; s2 p.22; s4 p.43). s4 p.43 also says to check before riding.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers. No Israeli service price was found."
+    },
+    {
+      "id": "spark-plug",
+      "name": "מצתים",
+      "intervalKm": 10000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת המצתים והחלפה לפי הצורך"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": null,
+          "unit": "יחידה",
+          "spec": "NGK CPR7EA-9, gap 0.8-0.9 mm (s1). Number of plugs is not stated in the 508 cc sources (the figure 2 came from a TL 500 kit and was removed).",
+          "priceMin": 122.86,
+          "priceMax": 122.86,
+          "priceBasis": "per plug, original, importer price incl. VAT",
+          "priceSource": "s16"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s7",
+        "s8"
+      ],
+      "notes": "s1 chart (PDF pages 55-56, read as page images by column position) row 14: 'I/R' (inspect or replace) at 10,000 / 20,000 / 30,000 / 40,000 km. The manual does not print a fixed replacement step. Shop kits include plugs at 10,000 and 20,000 km (s7, s8).",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers. No Israeli service price was found."
+    },
+    {
+      "id": "valve-clearance",
+      "name": "בדיקת מרווח שסתומים",
+      "intervalKm": 30000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקה וכיוון מרווח שסתומים"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s10"
+      ],
+      "notes": "s1 chart (PDF pages 55-56, read as page images by column position) row 1: inspect at 30,000 km only (blank at 1,000, 10,000, 20,000 and 40,000 km). The Taiwan manual (s2) and a forum (s10) say every 30,000 km. Clearance values not found.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers. No Israeli service price was found."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור",
+      "intervalKm": null,
+      "intervalMonths": 36,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת מפלס",
+        "החלפת נוזל קירור, צינורות ואטמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": 1.4,
+          "unit": "ליטר",
+          "spec": "Coolant capacity 1.4 L (s1 p.41); s2 says 1,400 cc plus 270 cc reserve tank; the 465 cc TL 500 manual says 1.3 L (s4). 50% ethylene glycol.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s6",
+        "s2",
+        "s3"
+      ],
+      "notes": "s1 row 18, s3 and s6: replace every 3 years (coolant, hoses, O-rings). No km figure. CONFLICT: s2 (Taiwan) p.26 says every year.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers. No Israeli service price was found."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת מפלס",
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "DOT 4 (s1 p.41); quantity not stated",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s6",
+        "s5",
+        "s2"
+      ],
+      "notes": "s1 row 23 and s6: every 2 years or 30,000 km (s5, 465 cc, prints the same legend). CONFLICT: s2 p.30 says every 10 months or 10,000 km.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers. No Israeli service price was found."
+    },
+    {
+      "id": "brake-hoses",
+      "name": "החלפת צינורות בלם",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת צינורות בלם"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s6",
+        "s5"
+      ],
+      "notes": "s1 row 25 and s6: every 4 years or 60,000 km. s2 says about 4 years maximum.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers. No Israeli service price was found."
+    },
+    {
+      "id": "fuel-hose",
+      "name": "החלפת צינור דלק",
+      "intervalKm": null,
+      "intervalMonths": 60,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת צינור דלק"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "s1 row 34: replace every 5 years.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers. No Israeli service price was found."
+    },
+    {
+      "id": "periodic-inspection",
+      "name": "בדיקות תקופתיות (בלמים, צמיגים, מערכת דלק, מצערת)",
+      "intervalKm": 10000,
+      "intervalMonths": 12,
+      "firstAtKm": 1000,
+      "actions": [
+        "בדיקת מערכת הבלמים והפעלתם",
+        "בדיקת מפלס נוזל בלמים",
+        "בדיקת מתג אור בלם",
+        "בדיקת גלגלים, צמיגים ולחץ אוויר",
+        "בדיקת מערכת הדלק",
+        "בדיקת מצערת"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "s1 chart (PDF pages 55-56, read as page images by column position): brake system, brake operation, brake fluid level, brake light switch, throttle, wheels and tires, tire pressure, fuel system are marked 'I' at 1,000 / 10,000 / 20,000 / 30,000 / 40,000 km and at the annual service. Each mark was seen on the page image and independently checked; the manual has no sentence stating 'every 10,000 km or annually' - the interval is taken from the column layout.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Not computed for two-wheelers. No Israeli service price was found."
+    }
+  ],
+  "realServicePrices": [],
+  "notes": "Schedule from the manufacturer's European owner's manual (TL50W1-EU), chart read as page images by column position on 2026-12-24. Chart columns: 1,000 / 10,000 / 20,000 / 30,000 / 40,000 km and annual service; for higher readings the manual says to repeat at the same frequency. Part prices are the Israeli importer's (Metro) list prices incl. VAT, parts only. Turkey 2026 table (s6) has steps 1,000 / 5,000 / 10,000 / 15,000 / 20,000 km - Turkey, not Israel. s6 also lists a gearbox oil row, while the chain-drive manual (s1) has no gear-oil item: no gear-oil service was created.",
+  "missing": [
+    "Israeli service interval (importer, booklet, invoice or garage)",
+    "Israeli service prices: the importer publishes none; an invoice or a quote is needed",
+    "Hebrew owner's manual / Israeli service booklet",
+    "Importer price for the drive belt of the 2021-2024 model",
+    "Number of spark plugs; chain size; roller weights; valve clearance values; brake fluid quantity",
+    "Labour hours",
+    "A file for the 465 cc TL 500 (2020-2021); a 2021 TL with the 465 cc engine currently matches this 508 cc file, because the registry model name is the same"
+  ],
+  "status": "DRAFT - schedule from the manufacturer's European manual chart (read as page images), part prices from the Israeli importer's price list; no Israeli service interval or service price",
+  "checkedAgainstSources": "2026-12-24",
+  "importerPartPrices": [
+    {
+      "part": "מסנן שמן TL508 20-26",
+      "partNumber": "MTR-1540ATL1000",
+      "price": 175.3,
+      "original": true,
+      "sourceId": "s16"
+    },
+    {
+      "part": "מסנן שמן רשת TL508 20-23",
+      "partNumber": "MTR-15421M8Q000",
+      "price": 13.81,
+      "original": true,
+      "sourceId": "s16",
+      "note": "Oil strainer (screen); listed for 2020-2023"
+    },
+    {
+      "part": "מסנן אוויר TL508 21-26",
+      "partNumber": "MTR-17211TLA000",
+      "price": 173.63,
+      "original": true,
+      "sourceId": "s16"
+    },
+    {
+      "part": "מסנן אוויר תואם מקורי MAXSYM TL500",
+      "partNumber": "MTR-17211-TL1-000-TW",
+      "price": 84.75,
+      "original": false,
+      "sourceId": "s16",
+      "note": "Description names the TL500; fit for the 508 not confirmed"
+    },
+    {
+      "part": "מסנן אויר וריאטור שמאל TL508 20-26",
+      "partNumber": "MTR-11106TL1000",
+      "price": 167.38,
+      "original": true,
+      "sourceId": "s16"
+    },
+    {
+      "part": "מסנן אויר וריאטור ימין TL508 20-26",
+      "partNumber": "MTR-11335TL1000",
+      "price": 166.69,
+      "original": true,
+      "sourceId": "s16"
+    },
+    {
+      "part": "מצת NGK CPR7EA-9 TL508 20-26",
+      "partNumber": "MTR-98056FZK000",
+      "price": 122.86,
+      "original": true,
+      "sourceId": "s16",
+      "note": "Price per plug"
+    },
+    {
+      "part": "סט משקולות TL508 21-24",
+      "partNumber": "MTR-22121TLA000A1",
+      "price": 422.5,
+      "original": true,
+      "sourceId": "s16"
+    },
+    {
+      "part": "סט משקולות TL508 ABS TCS 25",
+      "partNumber": "MTR-22121TLH000A",
+      "price": 279.49,
+      "original": true,
+      "sourceId": "s16"
+    },
+    {
+      "part": "משקולות מצמד TL500 20-24",
+      "partNumber": "MTR-22530TL1000A1",
+      "price": 446.3,
+      "original": true,
+      "sourceId": "s16"
+    },
+    {
+      "part": "רצועת הנעה TL508 ABS TCS 25-26",
+      "partNumber": "MTR-23100TT1000",
+      "price": 1348.4,
+      "original": true,
+      "sourceId": "s16",
+      "note": "Listed for the 2025-2026 model only; no belt row for 2021-2024 was found"
+    },
+    {
+      "part": "קיט גלגלי שיניים + שרשרת הינע TL 508 20-24",
+      "partNumber": "MTR-SYM-CHAINKIT-TL508",
+      "price": 1514.11,
+      "original": true,
+      "sourceId": "s16",
+      "note": "Chain and sprocket kit"
+    },
+    {
+      "part": "שרשרת הינע TL500 DID",
+      "partNumber": "MTR-1C40530-TL1-000",
+      "price": 593.2,
+      "original": false,
+      "sourceId": "s16",
+      "note": "Chain only; description names the TL500"
+    },
+    {
+      "part": "רפידות בלם קד TL508 23-26/MAXSYM400 21-24",
+      "partNumber": "MTR-45130L4A900",
+      "price": 266.4,
+      "original": true,
+      "sourceId": "s16"
+    },
+    {
+      "part": "רפידות בלם אח TL500 ABS 23/MAXSYM400 21-24",
+      "partNumber": "MTR-43140L6H900",
+      "price": 272.5,
+      "original": true,
+      "sourceId": "s16"
+    },
+    {
+      "part": "רפידות בלם אח MAXSYM400/TL500 20-22",
+      "partNumber": "MTR-43140L4A300",
+      "price": 246.2,
+      "original": true,
+      "sourceId": "s16"
+    }
+  ]
+}

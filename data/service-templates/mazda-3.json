@@ -23,7 +23,8 @@
   "israelInterval": {
     "km": 15000,
     "months": 12,
-    "source": "s1"
+    "source": "s1",
+    "note": " A Mazda service specification sheet in Hebrew (s17) states the same: service every 15,000 km or 12 months."
   },
   "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
   "collectedAt": "2026-12-02",
@@ -156,6 +157,14 @@
       "url": "https://www.midrag.co.il/Content/Price/14839",
       "access": "opened",
       "date": "not shown on page; opened 2026-12-02"
+    },
+    {
+      "id": "s17",
+      "type": "official service specification sheet",
+      "title": "Mazda service specification sheet in Hebrew ('מפרט טיפולים Mazda'), sheet 'MAZDA3', production years 2013 to 2019: interval per item, standard labour times ('שעתוני טיפולים') and fluid specifications. One-page PDF dated 28/10/2024, supplied by team member Daniel, who reports taking it from the manufacturer's site and an authorized garage; the sheet shows the Mazda logo but prints no issuer and no link was recorded. Read as a page image and compared with the PDF's text layer; not checked by an independent checker",
+      "url": "",
+      "access": "document supplied (PDF)",
+      "date": "2026-12-24"
     }
   ],
   "services": [
@@ -198,25 +207,26 @@
         }
       ],
       "labourHours": {
-        "min": 0.8,
+        "min": 1.1,
         "max": 1.1,
-        "origin": "see _pricing-assumptions.json"
+        "origin": "Mazda service sheet (s17), standard time"
       },
       "sourcesCount": 2,
       "sourceIds": [
         "s1",
         "s3",
         "s4",
-        "s5"
+        "s5",
+        "s17"
       ],
-      "notes": "Interval confirmed by the manual's Israel table (s1) and Israeli press (s3); s2 shows the same interval for the current generation. Severe use (dust, short trips, long idling, taxi/driving school): every 10,000 km or sooner. Capacity 4.2 L with filter (s4), grade from s5. Oil prices are PER LITRE of 0W-20: low = Motul 8100 Eco-lite 5 L at 190 NIS divided by 5; high = Mobil 1 in a 1 L bottle. Oil filter: 52 = shop listing for Mazda 3 from 2013 (brand not stated), 55 = listing described as original (fitment list not explicit on that page). An oil-pan drain washer is usually replaced too; no interval/price recorded.",
+      "notes": "Interval confirmed by the manual's Israel table (s1) and Israeli press (s3); s2 shows the same interval for the current generation. Severe use (dust, short trips, long idling, taxi/driving school): every 10,000 km or sooner. Capacity 4.2 L with filter (s4), grade from s5. Oil prices are PER LITRE of 0W-20: low = Motul 8100 Eco-lite 5 L at 190 NIS divided by 5; high = Mobil 1 in a 1 L bottle. Oil filter: 52 = shop listing for Mazda 3 from 2013 (brand not stated), 55 = listing described as original (fitment list not explicit on that page). An oil-pan drain washer is usually replaced too; no interval/price recorded. Service sheet (s17): service every 15,000 km or 12 months; engine oil and oil filter at every service. Standard time for a periodic service: 1.1 h (1.4 h at the 45,000 / 90,000 / 135,000 / 180,000 km services). Oil: 5W-30, ACEA A3/A5, API SL/SM.",
       "cost": {
         "type": "estimated",
         "partsMin": 212,
         "partsMax": 430,
-        "independentMin": 452,
+        "independentMin": 542,
         "independentMax": 870,
-        "authorizedMin": 572,
+        "authorizedMin": 707,
         "authorizedMax": 1090,
         "ownersPaid": {
           "label": "טיפול תקופתי לרכבי מאזדה",
@@ -230,15 +240,15 @@
           "note": "What customers reported paying for a periodic service; whole visit incl. VAT, not tied to this engine or model year unless the title says so. See _community-prices.json."
         }
       },
-      "costMin": 452,
+      "costMin": 542,
       "costMax": 1090,
       "costNote": "Full visit: parts + labour."
     },
     {
       "id": "cabin-filter",
       "name": "החלפת מסנן מזגן (תא נוסעים)",
-      "intervalKm": 30000,
-      "intervalMonths": 24,
+      "intervalKm": 15000,
+      "intervalMonths": 12,
       "firstAtKm": null,
       "actions": [
         "החלפת מסנן מזגן"
@@ -258,27 +268,29 @@
         }
       ],
       "labourHours": {
-        "min": 0.3,
-        "max": 0.4,
-        "origin": "see _pricing-assumptions.json"
+        "min": 0.2,
+        "max": 0.2,
+        "origin": "Mazda service sheet (s17), standard time"
       },
       "sourcesCount": 1,
       "sourceIds": [
+        "s17",
         "s1"
       ],
-      "notes": "Only one Israeli price found (aftermarket, brand not stated); no genuine-part price found.",
+      "notes": "Service sheet (s17): cabin (air-conditioning) air filter every 15,000 km or a year; standard time 0.2 h. CONFLICT, recorded: the Mazda owner's manual's Israel table replaces it at the 24-month columns (30,000 km steps), which was the earlier value in this file. The Israeli service sheet is used (owner's decision, 2026-12-24); it is also the more cautious value. Earlier note: Only one Israeli price found (aftermarket, brand not stated); no genuine-part price found.",
       "cost": {
         "type": "estimated",
         "partsMin": 30,
         "partsMax": 30,
-        "independentMin": 120,
-        "independentMax": 190,
-        "authorizedMin": 165,
-        "authorizedMax": 270
+        "independentMin": 90,
+        "independentMax": 110,
+        "authorizedMin": 120,
+        "authorizedMax": 150
       },
-      "costMin": 120,
-      "costMax": 270,
-      "costNote": "Added to a periodic visit: parts + extra labour only."
+      "costMin": 90,
+      "costMax": 150,
+      "costNote": "Added to a periodic visit: parts + extra labour only.",
+      "noteHe": "כל 15,000 ק\"מ או שנה, לפי מפרט הטיפולים של מאזדה. בספר הרכב מופיעה החלפה כל שנתיים. המחיר הוא הערכה."
     },
     {
       "id": "air-filter",
@@ -306,25 +318,26 @@
       ],
       "labourHours": {
         "min": 0.2,
-        "max": 0.3,
-        "origin": "see _pricing-assumptions.json"
+        "max": 0.2,
+        "origin": "Mazda service sheet (s17), standard time"
       },
       "sourcesCount": 1,
       "sourceIds": [
-        "s1"
+        "s1",
+        "s17"
       ],
-      "notes": "Israel table: clean at the other annual services, replace at 48/96/144 months (60k/120k/180k km); more often in dusty or sandy conditions. The shop lists two different Mazda 3 2013+ air filters at the same price (one shared with Mazda 6/CX-5, one with Mazda 2), likely 2.0 vs 1.5 - not confirmed. No genuine-part price found.",
+      "notes": "Israel table: clean at the other annual services, replace at 48/96/144 months (60k/120k/180k km); more often in dusty or sandy conditions. The shop lists two different Mazda 3 2013+ air filters at the same price (one shared with Mazda 6/CX-5, one with Mazda 2), likely 2.0 vs 1.5 - not confirmed. No genuine-part price found. Service sheet (s17): engine air filter every 60,000 km if not earlier; standard time 0.2 h.",
       "cost": {
         "type": "estimated",
         "partsMin": 30,
         "partsMax": 30,
         "independentMin": 90,
-        "independentMax": 150,
+        "independentMax": 110,
         "authorizedMin": 120,
-        "authorizedMax": 210
+        "authorizedMax": 150
       },
       "costMin": 90,
-      "costMax": 210,
+      "costMax": 150,
       "costNote": "Added to a periodic visit: parts + extra labour only."
     },
     {
@@ -353,28 +366,29 @@
         }
       ],
       "labourHours": {
-        "min": 0.6,
-        "max": 0.6,
-        "origin": "see _pricing-assumptions.json"
+        "min": 0.4,
+        "max": 0.4,
+        "origin": "Mazda service sheet (s17), standard time"
       },
       "sourcesCount": 2,
       "sourceIds": [
         "s1",
         "s14",
-        "s5"
+        "s5",
+        "s17"
       ],
-      "notes": "The Israel table gives replacement at 24, 48, 72... months; the 30,000 km figure is the matching column of the 15,000 km/12 month grid. An Israeli garage (s14) also states every two years. Yearly if brakes are used hard or in very humid climate. System fill quantity not found; prices are per 500 ml bottle (Bosch/Liqui Moly DOT 4 low, Motul DOT 3&4 high). The Israel table gives 24 months; 30,000 km is the matching column of the grid.",
+      "notes": "The Israel table gives replacement at 24, 48, 72... months; the 30,000 km figure is the matching column of the 15,000 km/12 month grid. An Israeli garage (s14) also states every two years. Yearly if brakes are used hard or in very humid climate. System fill quantity not found; prices are per 500 ml bottle (Bosch/Liqui Moly DOT 4 low, Motul DOT 3&4 high). The Israel table gives 24 months; 30,000 km is the matching column of the grid. Service sheet (s17): brake fluid every two years (no km figure printed); DOT4; standard time 0.4 h.",
       "cost": {
         "type": "estimated",
         "partsMin": 70,
         "partsMax": 90,
-        "independentMin": 250,
-        "independentMax": 330,
-        "authorizedMin": 340,
-        "authorizedMax": 450
+        "independentMin": 190,
+        "independentMax": 250,
+        "authorizedMin": 250,
+        "authorizedMax": 330
       },
-      "costMin": 250,
-      "costMax": 450,
+      "costMin": 190,
+      "costMax": 330,
       "costNote": "Added to a periodic visit: parts + extra labour only."
     },
     {
@@ -401,27 +415,28 @@
         }
       ],
       "labourHours": {
-        "min": 0.5,
-        "max": 0.8,
-        "origin": "see _pricing-assumptions.json"
+        "min": 0.4,
+        "max": 0.4,
+        "origin": "Mazda service sheet (s17), standard time"
       },
       "sourcesCount": 2,
       "sourceIds": [
         "s1",
-        "s3"
+        "s3",
+        "s17"
       ],
-      "notes": "120,000 km or 6 years in both the manual's Israel table and Israeli press. Price is for the whole set from one shop: 320 sale price, 368 regular price of the same NGK iridium set (the page does not state the plug count explicitly; a 4-cylinder engine needs 4). No Israeli price found for the genuine Mazda plug.",
+      "notes": "120,000 km or 6 years in both the manual's Israel table and Israeli press. Price is for the whole set from one shop: 320 sale price, 368 regular price of the same NGK iridium set (the page does not state the plug count explicitly; a 4-cylinder engine needs 4). No Israeli price found for the genuine Mazda plug. Service sheet (s17): spark plugs every 120,000 km or 6 years; standard time 0.4 h.",
       "cost": {
         "type": "estimated",
         "partsMin": 320,
         "partsMax": 368,
-        "independentMin": 470,
-        "independentMax": 688,
-        "authorizedMin": 545,
-        "authorizedMax": 848
+        "independentMin": 440,
+        "independentMax": 528,
+        "authorizedMin": 500,
+        "authorizedMax": 608
       },
-      "costMin": 470,
-      "costMax": 848,
+      "costMin": 440,
+      "costMax": 608,
       "costNote": "Added to a periodic visit: parts + extra labour only."
     },
     {
@@ -444,12 +459,17 @@
           "priceSource": ""
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.9,
+        "max": 0.9,
+        "origin": "Mazda service sheet (s17), standard time"
+      },
       "sourcesCount": 1,
       "sourceIds": [
-        "s1"
+        "s1",
+        "s17"
       ],
-      "notes": "Listed in the Israel table with a km interval only. The Europe table (s6) lists fuel-filter replacement only for the diesel, so this item is Israel/non-Europe specific. No Israeli price found.",
+      "notes": "Listed in the Israel table with a km interval only. The Europe table (s6) lists fuel-filter replacement only for the diesel, so this item is Israel/non-Europe specific. No Israeli price found. Service sheet (s17): fuel filter every 135,000 km; standard time 0.9 h.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -481,26 +501,27 @@
       ],
       "labourHours": {
         "min": 0.5,
-        "max": 0.7,
-        "origin": "see _pricing-assumptions.json"
+        "max": 0.5,
+        "origin": "Mazda service sheet (s17), standard time"
       },
       "sourcesCount": 1,
       "sourceIds": [
         "s1",
-        "s4"
+        "s4",
+        "s17"
       ],
-      "notes": "First replacement at 195,000 km or 10 years, then every 90,000 km or 5 years. Capacity 6.5 L is for the 2.0 automatic, left-hand drive, outside Europe (1.5 automatic LHD: 6.0 L). Price is for one genuine 4 L container, so two are needed; no aftermarket FL-22 price recorded. Cooling system is inspected every 24 months/30,000 km.",
+      "notes": "First replacement at 195,000 km or 10 years, then every 90,000 km or 5 years. Capacity 6.5 L is for the 2.0 automatic, left-hand drive, outside Europe (1.5 automatic LHD: 6.0 L). Price is for one genuine 4 L container, so two are needed; no aftermarket FL-22 price recorded. Cooling system is inspected every 24 months/30,000 km. Service sheet (s17): coolant at 195,000 km or 10 years, then every 90,000 km or 5 years; original green coolant, Mazda FL22; standard time 0.5 h.",
       "cost": {
         "type": "estimated",
         "partsMin": 430,
         "partsMax": 430,
         "independentMin": 580,
-        "independentMax": 710,
+        "independentMax": 630,
         "authorizedMin": 655,
-        "authorizedMax": 850
+        "authorizedMax": 730
       },
       "costMin": 580,
-      "costMax": 850,
+      "costMax": 730,
       "costNote": "Added to a periodic visit: parts + extra labour only."
     },
     {
@@ -572,8 +593,11 @@
     "4th generation (BP, 2019+) per-item schedule, oil capacity and prices: not researched.",
     "Oil filter part number for the 2.0 petrol",
     "Spark plug count per set on the shop page",
-    "Brake fluid fill quantity"
+    "Brake fluid fill quantity",
+    "The service sheet covers production years 2013 to 2019; this file ends at 2018 because the registry model name is shared with the next generation - 2019 cars need a registry check before the range is extended",
+    "Issuer and link of the Mazda service sheet (s17); an independent check of its reading"
   ],
-  "status": "DRAFT - schedule confirmed against the official manual's Israel table; needs a service-booklet check",
-  "checkedAgainstSources": "2026-12-02"
+  "status": "DRAFT - schedule confirmed against the official manual's Israel table; needs a service-booklet check; cabin filter interval and labour times from the Mazda service sheet supplied by Daniel (2026-12-24)",
+  "checkedAgainstSources": "2026-12-24",
+  "notes": "Labour times in this file are the standard times printed on the Mazda service sheet (s17), replacing the generic assumptions; costs were recomputed with the hourly rates in _pricing-assumptions.json. Other standard times on the sheet, not used by a service here: water-pump belt 0.4, alternator belt 0.3, front pads 0.4, front discs and pads 0.5, rear pads 0.5, rear discs and pads 0.8. Gearbox fluid on the sheet: blue fluid, Mazda FZ specification."
 }

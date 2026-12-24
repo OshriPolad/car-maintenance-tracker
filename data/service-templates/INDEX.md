@@ -4,14 +4,14 @@ Collected 2026-12-02. Every file is `"verified": false` until checked against a 
 
 | File | Vehicle | Years | Israeli interval | Items with interval | Basic service: independent / authorized (NIS) | Real prices found: min-max (count) | State |
 |---|---|---|---|---|---|---|---|
-| `hyundai-elantra.json` | Hyundai Elantra (CN7) Hybrid | 2021-2026 | 15,000 km | 7/9 | - | 499-949 (5) | DRAFT |
+| `hyundai-elantra.json` | Hyundai Elantra (CN7) Hybrid | 2021-2026 | 12,000 km (importer's Hebrew manual, 2021 edition; 15,000 km in the 2025 edition) | 9/9 (1 is an inspection) | - | 499-949 (5) | DRAFT |
 | `hyundai-i10.json` | Hyundai i10 | 2014-2019 | 15,000 then every 20,000 km | 6/6 | 380-690 | 500-910 | 433-1347 (8) | DRAFT |
-| `hyundai-i20.json` | Hyundai i20 | 2015-2018 | 15,000 then every 20,000 km | 6/8 | 369-654 | 489-874 | 433-970 (8) | DRAFT |
+| `hyundai-i20.json` | Hyundai i20 | 2015-2018 | 15,000 km (importer's Hebrew manual; earlier '15,000 then 20,000' recorded as a conflict) | 8/8 (brake fluid is a labelled estimate; 2 are inspections) | 369-654 | 489-874 | 433-970 (8) | DRAFT |
 | `hyundai-i20-1.0-tgdi.json` | Hyundai i20 1.0 T-GDi | 2019-2020 | 15,000 km (importer's Hebrew manual) | 8/8 (brake fluid is a labelled estimate; 2 are inspections) | 449-650 independent only (from real prices) | 449-1600 (4, generic i20 pages) | DRAFT |
 | `hyundai-i30.json` | Hyundai i30 | 2007-2012 | 20,000 km | 8/10 | 419-767 | 539-987 | 499-1400 (10) | DRAFT |
 | `hyundai-ioniq.json` | Hyundai Ioniq (AE) Hybrid | 2016-2022 | 15,000 km | 8/9 | 440-767 | 560-987 | 499-1194 (5) | DRAFT |
 | `hyundai-kona.json` | Hyundai Kona | 2023-2026 | 15,000 km | 8/8 | 439-757 | 559-977 | 812 avg, all Hyundai (1) | DRAFT |
-| `hyundai-tucson.json` | Hyundai Tucson | 2016-2020 | 15,000 km | 7/8 | 440-688 | 560-908 | 450-1200 (5) | DRAFT |
+| `hyundai-tucson.json` | Hyundai Tucson | 2016-2020 | 15,000 km (importer's Hebrew manual, 2015-2017 edition) | 7/8 (brake fluid interval is an open conflict) | 440-688 | 560-908 | 450-1200 (5) | DRAFT |
 | `kia-niro.json` | Kia Niro | 2017-2022 | 15,000 km | 8/9 | 419-767 | 539-987 | 499-650 (3) | DRAFT |
 | `kia-picanto-2017-2020.json` | Kia Picanto | 2017-2020 | 15,000 km | 7/7 | 365-755 | 485-975 | 450-1150 (10) | DRAFT |
 | `kia-picanto-2021-2024.json` | Kia Picanto | 2021-2024 | 15,000 km | 7/7 | 520-755 | 640-975 | 450-1150 (10) | DRAFT |

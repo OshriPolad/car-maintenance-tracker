@@ -167,6 +167,14 @@
       "url": "https://data.gov.il/api/3/action/datastore_search?resource_id=bf9df4e2-d90d-4c0a-a400-19e15af8e95f&q=TL",
       "access": "opened",
       "date": "2026-12-24"
+    },
+    {
+      "id": "s18",
+      "type": "official service manual",
+      "title": "SYM Maxsym TL 508 service manual, model TL50W1 (third-party host of the manufacturer's manual; manufacturer, not Israel) - maintenance schedule p.2-2, valve clearance p.2-8, belt and rollers p.8-2, coolant p.14-2. Read by text with coordinates, not independently checked",
+      "url": "https://sandlander.com/adat/jarmu/50/fajlok/maxsym-tl-508---service-manual.pdf",
+      "access": "opened",
+      "date": "2026-12-24"
     }
   ],
   "services": [
@@ -199,9 +207,10 @@
         "s3",
         "s6",
         "s2",
-        "s4"
+        "s4",
+        "s18"
       ],
-      "notes": "s1 p.38: first change at 1,000 km, every 5,000 km from the third change; chart remark: second at 5,000 km, then every 5,000 km. 12 months comes from the chart footnote for '#' rows (annually or at the km interval, whichever first), not from a month figure in the oil row. s3 and s6 agree on 5,000 km (count of 3 = km only; s1 and s3 are the same manufacturer document family). CONFLICT: s2 (Taiwan) says first 1,000 km then every 3,000 km. s4 (465 cc) says 1,000 km then every 5,000 km.",
+      "notes": "s1 p.38: first change at 1,000 km, every 5,000 km from the third change; chart remark: second at 5,000 km, then every 5,000 km. 12 months comes from the chart footnote for '#' rows (annually or at the km interval, whichever first), not from a month figure in the oil row. s3 and s6 agree on 5,000 km (count of 3 = km only; s1 and s3 are the same manufacturer document family). CONFLICT: s2 (Taiwan) says first 1,000 km then every 3,000 km. s4 (465 cc) says 1,000 km then every 5,000 km. The service manual's schedule (s18 p.2-2) prints the same marks (same manufacturer, so not an extra source). Service manual (s18 p.2-3): SAE 10W-40 API SL; 3,500 c.c. total, 2,700 c.c. at change, 2,900 c.c. with the oil filter.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -220,9 +229,10 @@
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
-        "s1"
+        "s1",
+        "s18"
       ],
-      "notes": "s1 chart (PDF pages 55-56, read as page images by column position) row 5: clean at 1,000 km, second at the first 5,000 km, every 5,000 km thereafter; also at the annual service ('#' footnote: annually or at the km interval, whichever comes first).",
+      "notes": "s1 chart (PDF pages 55-56, read as page images by column position) row 5: clean at 1,000 km, second at the first 5,000 km, every 5,000 km thereafter; also at the annual service ('#' footnote: annually or at the km interval, whichever comes first). The service manual's schedule (s18 p.2-2) prints the same marks (same manufacturer, so not an extra source).",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -255,9 +265,10 @@
         "s1",
         "s2",
         "s6",
-        "s7"
+        "s7",
+        "s18"
       ],
-      "notes": "s1 chart (PDF pages 55-56, read as page images by column position) row 6: replace at 1,000 km and at 10,000 / 20,000 / 30,000 / 40,000 km; the annual column is blank. CONFLICT: the Taiwan manual (s2) says at 1,000 km, then every 12,000 km or 1 year. A shop kit (s7) includes it at 10,000 km.",
+      "notes": "s1 chart (PDF pages 55-56, read as page images by column position) row 6: replace at 1,000 km and at 10,000 / 20,000 / 30,000 / 40,000 km; the annual column is blank. CONFLICT: the Taiwan manual (s2) says at 1,000 km, then every 12,000 km or 1 year. A shop kit (s7) includes it at 10,000 km. The service manual's schedule (s18 p.2-2) prints the same marks (same manufacturer, so not an extra source).",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -291,9 +302,10 @@
         "s2",
         "s7",
         "s8",
-        "s9"
+        "s9",
+        "s18"
       ],
-      "notes": "s1 chart (PDF pages 55-56, read as page images by column position) row 2: replace at 10,000 / 20,000 / 30,000 / 40,000 km; more often in severe conditions. Shop kits include it at 10,000 and 20,000 km (s7, s8, s9).",
+      "notes": "s1 chart (PDF pages 55-56, read as page images by column position) row 2: replace at 10,000 / 20,000 / 30,000 / 40,000 km; more often in severe conditions. Shop kits include it at 10,000 and 20,000 km (s7, s8, s9). The service manual's schedule (s18 p.2-2) prints the same marks (same manufacturer, so not an extra source).",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -327,9 +339,10 @@
         "s1",
         "s2",
         "s8",
-        "s9"
+        "s9",
+        "s18"
       ],
-      "notes": "s1 chart (PDF pages 55-56, read as page images by column position) row 3: clean at 10,000 km, replace at 20,000 km, clean at 30,000 km, replace at 40,000 km; more often in severe conditions. So the visit is every 10,000 km and the replacement every 20,000 km. Both elements are in the 20,000 km kits (s8, s9).",
+      "notes": "s1 chart (PDF pages 55-56, read as page images by column position) row 3: clean at 10,000 km, replace at 20,000 km, clean at 30,000 km, replace at 40,000 km; more often in severe conditions. So the visit is every 10,000 km and the replacement every 20,000 km. Both elements are in the 20,000 km kits (s8, s9). The service manual's schedule (s18 p.2-2) prints the same marks (same manufacturer, so not an extra source).",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -364,9 +377,10 @@
         "s2",
         "s10",
         "s8",
-        "s9"
+        "s9",
+        "s18"
       ],
-      "notes": "s1 row 8 and s3: replace every 20,000 km. s2 p.30: recommended about every 20,000 km, earlier for hard use. s10 (forum) agrees. s8/s9 kits for 20,000 km contain the belt.",
+      "notes": "s1 row 8 and s3: replace every 20,000 km. s2 p.30: recommended about every 20,000 km, earlier for hard use. s10 (forum) agrees. s8/s9 kits for 20,000 km contain the belt. The service manual's schedule (s18 p.2-2) prints the same marks (same manufacturer, so not an extra source). Belt width 32.2 +/- 0.6 mm, service limit 30.7 mm (s18 p.8-2).",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -409,9 +423,10 @@
         "s1",
         "s2",
         "s8",
-        "s9"
+        "s9",
+        "s18"
       ],
-      "notes": "s1 chart (PDF pages 55-56, read as page images by column position) row 20 (CVT system: rollers / shafts / drive pulley cushion): inspect, lubricate or replace at 20,000 and 40,000 km. s8/s9: rollers and guides are part of the 20,000 km kit.",
+      "notes": "s1 chart (PDF pages 55-56, read as page images by column position) row 20 (CVT system: rollers / shafts / drive pulley cushion): inspect, lubricate or replace at 20,000 and 40,000 km. s8/s9: rollers and guides are part of the 20,000 km kit. Roller weight 15.0 +/- 0.3 g, outer diameter 25 mm, limit 24.4 mm (s18 p.8-2). CONFLICT inside the manufacturer's documents: the service manual's schedule marks this row 'I/L' (inspect, lubricate) at 20,000 and 40,000 km, the owner's manual 'I/L/R'.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -443,9 +458,10 @@
       "sourceIds": [
         "s1",
         "s3",
-        "s10"
+        "s10",
+        "s18"
       ],
-      "notes": "s1 chart (PDF pages 55-56, read as page images by column position) rows 12-13: drive chain and chain slider, replace every 15,000 km; row 11: chain and sprocket wear inspected every 10,000 km. CONFLICT: a forum (s10) says a well-kept chain lasts about 30,000 km.",
+      "notes": "s1 chart (PDF pages 55-56, read as page images by column position) rows 12-13: drive chain and chain slider, replace every 15,000 km; row 11: chain and sprocket wear inspected every 10,000 km. CONFLICT: a forum (s10) says a well-kept chain lasts about 30,000 km. The service manual's schedule (s18 p.2-2) prints the same marks (same manufacturer, so not an extra source).",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -465,9 +481,10 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s1",
-        "s2"
+        "s2",
+        "s18"
       ],
-      "notes": "s1 row 9: inspect lubrication every 500 km. CONFLICT: s2 says check every 1,000 km (row 37, adjust/clean/lubricate).",
+      "notes": "s1 row 9: inspect lubrication every 500 km. CONFLICT: s2 says check every 1,000 km (row 37, adjust/clean/lubricate). The service manual's schedule (s18 p.2-2) prints the same marks (same manufacturer, so not an extra source).",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -489,9 +506,10 @@
         "s1",
         "s2",
         "s3",
-        "s4"
+        "s4",
+        "s18"
       ],
-      "notes": "s1 row 10: inspect every 1,000 km; slack 10-15 mm (s1 p.47; s2 p.22; s4 p.43). s4 p.43 also says to check before riding.",
+      "notes": "s1 row 10: inspect every 1,000 km; slack 10-15 mm (s1 p.47; s2 p.22; s4 p.43). s4 p.43 also says to check before riding. The service manual's schedule (s18 p.2-2) prints the same marks (same manufacturer, so not an extra source).",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -524,9 +542,10 @@
         "s1",
         "s2",
         "s7",
-        "s8"
+        "s8",
+        "s18"
       ],
-      "notes": "s1 chart (PDF pages 55-56, read as page images by column position) row 14: 'I/R' (inspect or replace) at 10,000 / 20,000 / 30,000 / 40,000 km. The manual does not print a fixed replacement step. Shop kits include plugs at 10,000 and 20,000 km (s7, s8).",
+      "notes": "s1 chart (PDF pages 55-56, read as page images by column position) row 14: 'I/R' (inspect or replace) at 10,000 / 20,000 / 30,000 / 40,000 km. The manual does not print a fixed replacement step. Shop kits include plugs at 10,000 and 20,000 km (s7, s8). The service manual's schedule (s18 p.2-2) prints the same marks (same manufacturer, so not an extra source). Service manual (s18 p.2-10): torque 1.0-1.2 kgf-m; plug count still not printed.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -547,9 +566,10 @@
       "sourceIds": [
         "s1",
         "s2",
-        "s10"
+        "s10",
+        "s18"
       ],
-      "notes": "s1 chart (PDF pages 55-56, read as page images by column position) row 1: inspect at 30,000 km only (blank at 1,000, 10,000, 20,000 and 40,000 km). The Taiwan manual (s2) and a forum (s10) say every 30,000 km. Clearance values not found.",
+      "notes": "s1 chart (PDF pages 55-56, read as page images by column position) row 1: inspect at 30,000 km only (blank at 1,000, 10,000, 20,000 and 40,000 km). The Taiwan manual (s2) and a forum (s10) say every 30,000 km. Clearance values not found. Clearance values (s18 p.2-8): intake 0.15 +/- 0.02 mm, exhaust 0.20 +/- 0.02 mm, shim type, both cylinders. Note: the service manual's schedule has no valve-clearance row; the 30,000 km inspection comes from the owner's manual chart.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -583,9 +603,10 @@
         "s1",
         "s6",
         "s2",
-        "s3"
+        "s3",
+        "s18"
       ],
-      "notes": "s1 row 18, s3 and s6: replace every 3 years (coolant, hoses, O-rings). No km figure. CONFLICT: s2 (Taiwan) p.26 says every year.",
+      "notes": "s1 row 18, s3 and s6: replace every 3 years (coolant, hoses, O-rings). No km figure. CONFLICT: s2 (Taiwan) p.26 says every year. The service manual's schedule (s18 p.2-2) prints the same marks (same manufacturer, so not an extra source). Capacity (s18 p.14-2): engine + radiator 1,300 c.c., reserve tank 270 c.c.; the owner's manual (s1) gives 1.4 L for the system.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -619,9 +640,10 @@
         "s1",
         "s6",
         "s5",
-        "s2"
+        "s2",
+        "s18"
       ],
-      "notes": "s1 row 23 and s6: every 2 years or 30,000 km (s5, 465 cc, prints the same legend). CONFLICT: s2 p.30 says every 10 months or 10,000 km.",
+      "notes": "s1 row 23 and s6: every 2 years or 30,000 km (s5, 465 cc, prints the same legend). CONFLICT: s2 p.30 says every 10 months or 10,000 km. The service manual's schedule (s18 p.2-2) prints the same marks (same manufacturer, so not an extra source). Fluid type DOT 4 (s18 p.2-13).",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -642,9 +664,10 @@
       "sourceIds": [
         "s1",
         "s6",
-        "s5"
+        "s5",
+        "s18"
       ],
-      "notes": "s1 row 25 and s6: every 4 years or 60,000 km. s2 says about 4 years maximum.",
+      "notes": "s1 row 25 and s6: every 4 years or 60,000 km. s2 says about 4 years maximum. The service manual's schedule (s18 p.2-2) prints the same marks (same manufacturer, so not an extra source).",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -663,9 +686,10 @@
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
-        "s1"
+        "s1",
+        "s18"
       ],
-      "notes": "s1 row 34: replace every 5 years.",
+      "notes": "s1 row 34: replace every 5 years. The service manual's schedule (s18 p.2-2) prints the same marks (same manufacturer, so not an extra source).",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -689,9 +713,10 @@
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
-        "s1"
+        "s1",
+        "s18"
       ],
-      "notes": "s1 chart (PDF pages 55-56, read as page images by column position): brake system, brake operation, brake fluid level, brake light switch, throttle, wheels and tires, tire pressure, fuel system are marked 'I' at 1,000 / 10,000 / 20,000 / 30,000 / 40,000 km and at the annual service. Each mark was seen on the page image and independently checked; the manual has no sentence stating 'every 10,000 km or annually' - the interval is taken from the column layout.",
+      "notes": "s1 chart (PDF pages 55-56, read as page images by column position): brake system, brake operation, brake fluid level, brake light switch, throttle, wheels and tires, tire pressure, fuel system are marked 'I' at 1,000 / 10,000 / 20,000 / 30,000 / 40,000 km and at the annual service. Each mark was seen on the page image and independently checked; the manual has no sentence stating 'every 10,000 km or annually' - the interval is taken from the column layout. The service manual's schedule (s18) also lists wheel bearings: inspect every 10,000 km.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -699,15 +724,15 @@
     }
   ],
   "realServicePrices": [],
-  "notes": "Schedule from the manufacturer's European owner's manual (TL50W1-EU), chart read as page images by column position on 2026-12-24. Chart columns: 1,000 / 10,000 / 20,000 / 30,000 / 40,000 km and annual service; for higher readings the manual says to repeat at the same frequency. Part prices are the Israeli importer's (Metro) list prices incl. VAT, parts only. Turkey 2026 table (s6) has steps 1,000 / 5,000 / 10,000 / 15,000 / 20,000 km - Turkey, not Israel. s6 also lists a gearbox oil row, while the chain-drive manual (s1) has no gear-oil item: no gear-oil service was created.",
+  "notes": "Schedule from the manufacturer's European owner's manual (TL50W1-EU), chart read as page images by column position on 2026-12-24. Chart columns: 1,000 / 10,000 / 20,000 / 30,000 / 40,000 km and annual service; for higher readings the manual says to repeat at the same frequency. Part prices are the Israeli importer's (Metro) list prices incl. VAT, parts only. Turkey 2026 table (s6) has steps 1,000 / 5,000 / 10,000 / 15,000 / 20,000 km - Turkey, not Israel. s6 also lists a gearbox oil row, while the chain-drive manual (s1) has no gear-oil item: no gear-oil service was created. The manufacturer's service manual (s18) was read on 2026-12-24 for specifications; its schedule matches the owner's manual chart except where noted (valve clearance row, CVT row).",
   "missing": [
     "Israeli service interval (importer, booklet, invoice or garage)",
     "Israeli service prices: the importer publishes none; an invoice or a quote is needed",
     "Hebrew owner's manual / Israeli service booklet",
     "Importer price for the drive belt of the 2021-2024 model",
-    "Number of spark plugs; chain size; roller weights; valve clearance values; brake fluid quantity",
     "Labour hours",
-    "A file for the 465 cc TL 500 (2020-2021); a 2021 TL with the 465 cc engine currently matches this 508 cc file, because the registry model name is the same"
+    "A file for the 465 cc TL 500 (2020-2021); a 2021 TL with the 465 cc engine currently matches this 508 cc file, because the registry model name is the same",
+    "Number of spark plugs; chain size and sprocket teeth; brake fluid quantity (not printed in the owner's or the service manual pages read)"
   ],
   "status": "DRAFT - schedule from the manufacturer's European manual chart (read as page images), part prices from the Israeli importer's price list; no Israeli service interval or service price",
   "checkedAgainstSources": "2026-12-24",

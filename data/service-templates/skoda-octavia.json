@@ -581,7 +581,8 @@
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Not computed: a part price or the interval is missing.",
+      "noteHe": "לא נמצא מרווח רשמי להחלפה. מומלץ לברר במוסך מורשה."
     },
     {
       "id": "dsg-oil",
@@ -601,7 +602,8 @@
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Not computed: a part price or the interval is missing.",
+      "noteHe": "לפי המקורות שנמצאו אין החלפת שמן תקופתית בתיבה זו (DQ200)."
     },
     {
       "id": "coolant",
@@ -622,7 +624,8 @@
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Not computed: a part price or the interval is missing.",
+      "noteHe": "לפי נתוני היצרן: בדיקה בלבד, ללא החלפה תקופתית."
     }
   ],
   "realServicePrices": [

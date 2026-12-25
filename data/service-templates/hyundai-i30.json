@@ -676,7 +676,8 @@
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Not computed: a part price or the interval is missing.",
+      "noteHe": "למנוע 1.6 שרשרת תזמון. ספר הרכב של היבואן אינו קובע החלפה תקופתית."
     }
   ],
   "realServicePrices": [

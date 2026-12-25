@@ -452,12 +452,13 @@
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices.",
+      "noteHe": "לא נמצא מרווח רשמי להחלפה. מומלץ לברר במוסך מורשה."
     },
     {
       "id": "brake-pads",
       "name": "בדיקת רפידות בלם",
-      "intervalKm": null,
+      "intervalKm": 4000,
       "intervalMonths": null,
       "firstAtKm": null,
       "actions": [
@@ -486,16 +487,18 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 0,
+      "sourcesCount": 1,
       "sourceIds": [
         "s9",
-        "s10"
+        "s10",
+        "s15"
       ],
-      "notes": "Wear item, no fixed interval found.",
+      "notes": "INSPECTION STEP [s15]: the manual's chart says 'brake system: inspect' at every service; the Israeli importer's service step is every 4,000 km. No fixed replacement interval; replaced by condition. | Earlier notes: Wear item, no fixed interval found.",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices.",
+      "noteHe": "בדיקה בכל טיפול (כל 4,000 ק\"מ). החלפה לפי בלאי."
     }
   ],
   "realServicePrices": [

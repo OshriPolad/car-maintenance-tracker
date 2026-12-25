@@ -20,11 +20,11 @@
     "note": "1st generation (FD), 1.6 petrol with 4-speed automatic, hatchback and i30CW estate. Chosen by Israeli deliveries on carzone.co.il: 2008 6,520; 2009 8,526; 2010 11,915; 2011 8,901; 2012 4,484 (about 40,000, almost all 1.6; 2012 may include some early 2nd-gen cars). 2nd gen (GD) 1.6 135 hp: 2013 8,018; 2014 5,094; 2015 2,152; 2016 2,106 (about 17,400). 3rd gen (PD) 1.4 turbo: 444 in 2018, 410 in 2019. The FD sold roughly twice the GD, but these cars are now 14-19 years old, so which generation is most numerous on the road today was NOT verified (no fleet data found). Power of the 1.6 is printed differently by source (120, 122 or 126 hp). 1,591 cc is from carzone. Timing: chain on the 1.6 (auto.co.il used-car review and carzone); only the 2.0 petrol has a timing belt in the manual. Also sold in Israel in small numbers: 2.0 petrol, 1.6 diesel, 1.4 manual (from 2011)."
   },
   "israelInterval": {
-    "firstAtKm": null,
+    "firstAtKm": 15000,
     "km": 20000,
     "months": 12,
     "source": "s2",
-    "note": "Every 20,000 km or once a year: an Israeli press article (28.02.2013) on the used first-generation i30 quotes the importer's prices at 20/40/60/80/100 thousand km (666 / 1,146 / 789 / 1,146 / 919 NIS before VAT). The official Europe-market manual uses the same columns; a non-Europe edition uses 15,000 km steps. No model years are named in the article."
+    "note": "Importer's Hebrew manual (s28, i30 2009): first service at 15,000 km, then every 20,000 km or 12 months (columns 15 / 35 / 55 / 75 ... thousand km). DIFFERENCE: an Israeli press article (28.02.2013) on the used first-generation i30 quotes the importer's prices at 20/40/60/80/100 thousand km (666 / 1,146 / 789 / 1,146 / 919 NIS before VAT). The official Europe-market manual uses the same columns; a non-Europe edition uses 15,000 km steps. No model years are named in the article. So the 20,000 km / 12 months step is agreed; only the first step differs (15,000 km in the manual, 20,000 km in the 2013 price steps). The manual's earlier first service is recorded as the more cautious."
   },
   "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
   "collectedAt": "2026-12-02",
@@ -245,6 +245,14 @@
       "url": "https://www.motorstore.co.il/items/2650767-%D7%A9%D7%9E%D7%9F-%D7%92%D7%99%D7%A8-%D7%90%D7%95%D7%98%D7%95%D7%9E%D7%98-HYUNDAI-SP-III-1L-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99",
       "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s28",
+      "type": "importer owner's manual (Hebrew, Colmobil)",
+      "title": "Colmobil (Hyundai importer) Hebrew driver's manual for the i30, 2009 (350 pages): 'לוח זמנים לאחזקה מתוכננת רגילה - מנוע בנזין', printed pages 7-9 to 7-13. Archived copy; the file was removed from the importer's site. One table for the petrol engines: first service at 15,000 km, then every 20,000 km, or every 12 months.",
+      "url": "https://web.archive.org/web/20210502152806/https://www.hyundaimotors.co.il/wp-content/uploads/2019/06/i30_2009_heb-compressed.pdf",
+      "access": "opened in a browser by the lead from the Internet Archive; pages are stored sideways, so the tables were rendered upright and read from the page images, once",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -253,7 +261,7 @@
       "name": "החלפת שמן מנוע ומסנן שמן",
       "intervalKm": 20000,
       "intervalMonths": 12,
-      "firstAtKm": null,
+      "firstAtKm": 15000,
       "actions": [
         "החלפת שמן מנוע",
         "החלפת מסנן שמן"
@@ -290,8 +298,9 @@
         "max": 1.1,
         "origin": "see _pricing-assumptions.json"
       },
-      "sourcesCount": 2,
+      "sourcesCount": 3,
       "sourceIds": [
+        "s28",
         "s1",
         "s2",
         "s12",
@@ -299,7 +308,7 @@
         "s14",
         "s15"
       ],
-      "notes": "s1 (official FD manual, Europe): replace at every 20,000 km / 12 month column; severe use 7,500 km / 6 months. s2 (Walla quoting importer): service every 20,000 km or once a year (does not list what each service contains). s5 (garage) also says 20,000 km / 1 year but names no model years, so not counted. s6 says 15,000 km / 1 year without model years (conflict, not counted).",
+      "notes": "IMPORTER DOCUMENT [s28]: Engine oil and filter: R in every column (15,000, 35,000, 55,000 ... km; 12, 24, 36 ... months), p. 7-9. Severe use: every 7,500 km or 6 months. Changed from 20000 km / 12 months, which came from the Finnish (Europe-market) manual. | Earlier notes: s1 (official FD manual, Europe): replace at every 20,000 km / 12 month column; severe use 7,500 km / 6 months. s2 (Walla quoting importer): service every 20,000 km or once a year (does not list what each service contains). s5 (garage) also says 20,000 km / 1 year but names no model years, so not counted. s6 says 15,000 km / 1 year without model years (conflict, not counted).",
       "cost": {
         "type": "estimated",
         "partsMin": 161,
@@ -322,14 +331,15 @@
       },
       "costMin": 401,
       "costMax": 1037,
-      "costNote": "Full visit: parts + labour."
+      "costNote": "Full visit: parts + labour.",
+      "noteHe": "לפי ספר הרכב של היבואן: טיפול ראשון ב-15,000 ק\"מ, ואז כל 20,000 ק\"מ או פעם בשנה."
     },
     {
       "id": "cabin-filter",
       "name": "החלפת מסנן מזגן (מסנן אבקנים)",
       "intervalKm": 20000,
       "intervalMonths": 12,
-      "firstAtKm": null,
+      "firstAtKm": 15000,
       "actions": [
         "החלפת מסנן מזגן"
       ],
@@ -352,13 +362,14 @@
         "max": 0.4,
         "origin": "see _pricing-assumptions.json"
       },
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s28",
         "s1",
         "s12",
         "s16"
       ],
-      "notes": "Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: replace at every service (20,000 km / 12 months). An Israeli garage says every 2 years or 30,000 km.",
+      "notes": "IMPORTER DOCUMENT [s28]: Climate-control air filter: R in every column, i.e. at every service (p. 7-12). Changed from 20000 km / 12 months, which came from the Finnish (Europe-market) manual. | Earlier notes: Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: replace at every service (20,000 km / 12 months). An Israeli garage says every 2 years or 30,000 km.",
       "cost": {
         "type": "estimated",
         "partsMin": 30,
@@ -370,14 +381,15 @@
       },
       "costMin": 120,
       "costMax": 510,
-      "costNote": "Added to a periodic visit: parts + extra labour only."
+      "costNote": "Added to a periodic visit: parts + extra labour only.",
+      "noteHe": "לפי ספר הרכב של היבואן: החלפה בכל טיפול (15,000 ק\"מ ואז כל 20,000 ק\"מ, או פעם בשנה)."
     },
     {
       "id": "air-filter",
       "name": "החלפת מסנן אוויר",
       "intervalKm": 40000,
       "intervalMonths": 24,
-      "firstAtKm": null,
+      "firstAtKm": 35000,
       "actions": [
         "בדיקת מסנן אוויר בכל טיפול",
         "החלפת מסנן אוויר"
@@ -401,13 +413,14 @@
         "max": 0.3,
         "origin": "see _pricing-assumptions.json"
       },
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s28",
         "s1",
         "s12",
         "s17"
       ],
-      "notes": "Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: inspect at 20,000 km steps, replace every 40,000 km / 24 months.",
+      "notes": "IMPORTER DOCUMENT [s28]: Air cleaner filter: I at 15,000 km, R at 35,000 km, then alternating: replace at 35,000 km and every 40,000 km / 24 months after it (p. 7-9). Changed from 40000 km / 24 months, which came from the Finnish (Europe-market) manual. | Earlier notes: Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: inspect at 20,000 km steps, replace every 40,000 km / 24 months.",
       "cost": {
         "type": "estimated",
         "partsMin": 30,
@@ -419,14 +432,15 @@
       },
       "costMin": 90,
       "costMax": 470,
-      "costNote": "Added to a periodic visit: parts + extra labour only."
+      "costNote": "Added to a periodic visit: parts + extra labour only.",
+      "noteHe": "לפי ספר הרכב של היבואן: החלפה ב-35,000 ק\"מ ואז כל 40,000 ק\"מ או שנתיים."
     },
     {
       "id": "spark-plugs",
       "name": "החלפת מצתים",
       "intervalKm": 40000,
       "intervalMonths": 24,
-      "firstAtKm": null,
+      "firstAtKm": 35000,
       "actions": [
         "החלפת מצתים"
       ],
@@ -446,23 +460,25 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s28",
         "s1",
         "s12"
       ],
-      "notes": "Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: replace every 40,000 km / 24 months.",
+      "notes": "IMPORTER DOCUMENT [s28]: Spark plugs: R at 35,000, 75,000, 115,000, 155,000 km: replace at 35,000 km and every 40,000 km / 24 months after it (p. 7-9). Changed from 40000 km / 24 months, which came from the Finnish (Europe-market) manual. | Earlier notes: Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: replace every 40,000 km / 24 months.",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Not computed: a part price or the interval is missing.",
+      "noteHe": "לפי ספר הרכב של היבואן: החלפה ב-35,000 ק\"מ ואז כל 40,000 ק\"מ או שנתיים."
     },
     {
       "id": "brake-fluid",
       "name": "נוזל בלמים/מצמד",
-      "intervalKm": null,
-      "intervalMonths": null,
-      "firstAtKm": null,
+      "intervalKm": 40000,
+      "intervalMonths": 24,
+      "firstAtKm": 35000,
       "actions": [
         "בדיקת תכולת מים בנוזל הבלמים",
         "החלפה אם תכולת המים גבוהה"
@@ -483,26 +499,28 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s28",
         "s1",
         "s19",
         "s20",
         "s21",
         "s22"
       ],
-      "notes": "Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: no scheduled replacement; the water content of the brake and clutch fluid is checked every 40,000 km / 24 months and the fluid is replaced if needed. An Israeli garage says every 2 years or 30,000 km.",
+      "notes": "IMPORTER DOCUMENT [s28]: Brake / clutch fluid: I at 15,000 km, R at 35,000 km, then alternating: replace at 35,000 km and every 40,000 km / 24 months after it (p. 7-11). Changed from None km / None months, (no interval was recorded before). | Earlier notes: Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: no scheduled replacement; the water content of the brake and clutch fluid is checked every 40,000 km / 24 months and the fluid is replaced if needed. An Israeli garage says every 2 years or 30,000 km.",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Not computed: a part price or the interval is missing.",
+      "noteHe": "לפי ספר הרכב של היבואן: החלפה ב-35,000 ק\"מ ואז כל 40,000 ק\"מ או שנתיים."
     },
     {
       "id": "coolant",
       "name": "נוזל קירור",
       "intervalKm": 40000,
       "intervalMonths": 24,
-      "firstAtKm": 100000,
+      "firstAtKm": 95000,
       "actions": [
         "בדיקת מערכת הקירור בכל טיפול",
         "החלפת נוזל קירור"
@@ -523,24 +541,26 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 2,
+      "sourcesCount": 3,
       "sourceIds": [
+        "s28",
         "s1",
         "s23",
         "s12"
       ],
-      "notes": "Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: first at 100,000 km / 60 months, then every 40,000 km / 24 months (an English edition of the manual says the same). 6.0 L system capacity.",
+      "notes": "IMPORTER DOCUMENT [s28]: 'החלפה ראשונה - 95,000 ק\"מ או 60 חודשים, לאחר מכן החלף כל 40,000 ק\"מ' (p. 7-11). The footnote after the km figure was not read, so the months of the repeat stay from the earlier source. Changed from 40000 km / 24 months (first at 100000 km), which came from the Finnish (Europe-market) manual. | Earlier notes: Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: first at 100,000 km / 60 months, then every 40,000 km / 24 months (an English edition of the manual says the same). 6.0 L system capacity.",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Not computed: a part price or the interval is missing.",
+      "noteHe": "לפי ספר הרכב של היבואן: החלפה ראשונה ב-95,000 ק\"מ או 5 שנים, ואז כל 40,000 ק\"מ."
     },
     {
       "id": "automatic-transmission-fluid",
       "name": "שמן תיבת הילוכים אוטומטית",
-      "intervalKm": 60000,
-      "intervalMonths": 36,
-      "firstAtKm": null,
+      "intervalKm": 40000,
+      "intervalMonths": 24,
+      "firstAtKm": 55000,
       "actions": [
         "בדיקת מפלס שמן הגיר",
         "החלפת שמן גיר"
@@ -561,8 +581,9 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s28",
         "s1",
         "s24",
         "s25",
@@ -570,28 +591,30 @@
         "s27",
         "s12"
       ],
-      "notes": "Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: automatic transmission fluid: inspect at each service, replace every 60,000 km / 36 months. Severe use: 40,000 km.",
+      "notes": "IMPORTER DOCUMENT [s28]: Automatic transmission fluid: I at 15,000 and 35,000 km, R at 55,000 km, then I / R alternating (R at 55,000, 95,000, 135,000 km): replace at 55,000 km and every 40,000 km / 24 months after it (p. 7-12). Severe use: every 40,000 km. Changed from 60000 km / 36 months, which came from the Finnish (Europe-market) manual. | Earlier notes: Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: automatic transmission fluid: inspect at each service, replace every 60,000 km / 36 months. Severe use: 40,000 km.",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Not computed: a part price or the interval is missing.",
+      "noteHe": "לפי ספר הרכב של היבואן: החלפה ב-55,000 ק\"מ ואז כל 40,000 ק\"מ או שנתיים."
     },
     {
       "id": "drive-belt",
       "name": "בדיקת רצועות עזר",
       "intervalKm": 20000,
       "intervalMonths": 12,
-      "firstAtKm": null,
+      "firstAtKm": 15000,
       "actions": [
         "בדיקת רצועות עזר"
       ],
       "parts": [],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s28",
         "s1"
       ],
-      "notes": "Inspection only (I in every column); no scheduled replacement in the manual.",
+      "notes": "IMPORTER DOCUMENT [s28]: Drive belts: I (inspect) in every column (p. 7-9). Changed from 20000 km / 12 months, which came from the Finnish (Europe-market) manual. | Earlier notes: Inspection only (I in every column); no scheduled replacement in the manual.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -600,9 +623,9 @@
     {
       "id": "fuel-filter",
       "name": "החלפת מסנן דלק",
-      "intervalKm": 120000,
-      "intervalMonths": null,
-      "firstAtKm": null,
+      "intervalKm": 60000,
+      "intervalMonths": 36,
+      "firstAtKm": 55000,
       "actions": [
         "החלפת מסנן דלק"
       ],
@@ -619,17 +642,19 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s28",
         "s1",
         "s12",
         "s18"
       ],
-      "notes": "Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: replace at 60,000 and 120,000 km; a footnote says every 120,000 km when the filter is inside the tank, which is the case here.",
+      "notes": "IMPORTER DOCUMENT [s28]: Fuel filter: R at 55,000 and 115,000 km: every 60,000 km / 36 months, first at 55,000 km (p. 7-10). Changed from 120000 km / None months, which came from the Finnish (Europe-market) manual. | Earlier notes: Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: replace at 60,000 and 120,000 km; a footnote says every 120,000 km when the filter is inside the tank, which is the case here.",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Not computed: a part price or the interval is missing.",
+      "noteHe": "לפי ספר הרכב של היבואן: החלפה ב-55,000 ק\"מ ואז כל 60,000 ק\"מ או 3 שנים."
     },
     {
       "id": "timing-chain",
@@ -647,7 +672,7 @@
         "s3",
         "s10"
       ],
-      "notes": "The 1.6 has a timing chain with no fixed replacement interval (s3: replaced only when needed). s10's review text says the chain tends to wear around 150,000 km - an opinion, not a schedule. The manual lists a timing belt only for the 2.0 petrol (not covered here). Valve clearance: the manual says check/adjust if the valve train is noisy; s10 says adjustment is needed roughly every 100,000 km (no hydraulic lifters) - not a manual interval.",
+      "notes": "The importer's Hebrew manual [s28] (p. 7-9) lists a timing BELT only for the 2.0 petrol (inspect every 95,000 km / 48 months, replace every 135,000 km or 72 months) and has no timing-drive row for the 1.6 petrol. No interval recorded. | The 1.6 has a timing chain with no fixed replacement interval (s3: replaced only when needed). s10's review text says the chain tends to wear around 150,000 km - an opinion, not a schedule. The manual lists a timing belt only for the 2.0 petrol (not covered here). Valve clearance: the manual says check/adjust if the valve train is noisy; s10 says adjustment is needed roughly every 100,000 km (no hydraulic lifters) - not a manual interval.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -737,13 +762,14 @@
     }
   ],
   "missing": [
-    "Model years the 20,000 km interval applies to (a non-Europe edition of the manual uses 15,000 km steps)",
-    "Valve clearance: inspect at 100,000 km / 60 months per the chart (not a service entry)",
+    "Valve clearance: the importer's manual says inspect every 95,000 km or 48 months (not a service entry)",
     "The 2013-2016 model: no Israeli interval or prices found",
     "Contents of each importer service step",
-    "Part prices on model-specific pages"
+    "Part prices on model-specific pages",
+    "Whether Israeli garages did the first service at 15,000 km (manual) or 20,000 km (2013 importer price steps)",
+    "Months for the coolant repeat (footnote not read)"
   ],
-  "status": "DRAFT - schedule read from the official manual's chart (Europe-market edition); the 20,000 km interval also matches a 2013 Israeli article quoting the importer; the 2013-2016 model is not covered",
+  "status": "DRAFT - schedule from the importer's Hebrew driver's manual (i30 2009, archived copy): first service at 15,000 km, then every 20,000 km or 12 months",
   "checkedAgainstSources": "2026-12-02",
   "importerPartPrices": [
     {

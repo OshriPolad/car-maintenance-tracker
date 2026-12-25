@@ -173,6 +173,86 @@
       "access": "opened by checker",
       "date": "",
       "note": "Site named by the checker; exact page URL not recorded"
+    },
+    {
+      "id": "s19",
+      "type": "importer parts price list",
+      "title": "Talcar (Kia importer) online parts price list: search by catalogue number or description; rows give number, suffix, description naming models in the importer's shorthand (פיק17 = Picanto 2017 on, נירו/19 = Niro, ספ16 = Sportage 2016 generation), price before VAT and stock",
+      "url": "https://kia-israel.co.il/מחירון-חלפים",
+      "access": "opened in a browser by the lead; each row used was read twice on 2026-12-25",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s20",
+      "type": "Israeli parts shop (price page)",
+      "title": "AM Parts: oil filter titled original for Picanto 1.2 2011-2027, sold under number 26300-2Y500 (a number the importer describes for other models)",
+      "url": "https://amparts.co.il/catalog.asp?page=newshowprod.asp&prodid=2307166",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s21",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autohitech: oil filter titled original, Picanto 1.2 2011-2020, sold under number 26300-2Y500",
+      "url": "https://autohitech.co.il/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F-%D7%A7%D7%99%D7%94-%D7%9E%D7%A7%D7%95%D7%A8%D7%99%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i10-%D7%97%D7%99%D7%A6%D7%95%D7%A0%D7%99",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s22",
+      "type": "Israeli parts shop (price page)",
+      "title": "Shaked Parts, Kia cabin filters: unbranded filters titled 'פיקנטו מ16' (sale 30 / list 60) and 'טוסון מ16 / ספורטאז מ16' (sale 30 / list 50)",
+      "url": "https://www.shakedparts.com/c/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%9E%D7%96%D7%92%D7%9F-%D7%A7%D7%99%D7%94",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s23",
+      "type": "Israeli parts shop (price page)",
+      "title": "Shaked Parts: unbranded air filter 'Picanto 2017+ JA 1.0/1.2'",
+      "url": "https://www.shakedparts.com/p/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%90%D7%95%D7%95%D7%99%D7%A8-%D7%92%D7%9C%D7%99%D7%9C-%D7%A7%D7%99%D7%94-%D7%A4%D7%99%D7%A7%D7%A0%D7%98%D7%95-%D7%9E-17",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s24",
+      "type": "Israeli parts shop (price page)",
+      "title": "Ambil: air filter (MYO house brand) cross-referenced to 28113-G6000, titled 'פיקנטו מ-16'",
+      "url": "https://ambil-shop.co.il/product/11713/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s25",
+      "type": "Israeli parts shop (price page)",
+      "title": "Otopoint: Brembo DOT 4 brake fluid, 500 ml",
+      "url": "https://www.otopoint.co.il/items/7956255-%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-DOT-4-brembo-%D7%91%D7%A8%D7%9E%D7%91%D7%95",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s26",
+      "type": "Israeli parts shop (price page)",
+      "title": "MK Motors brake-fluid page: Liqui Moly DOT4 500 ml and Motul DOT 3 & 4 500 ml",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%9E%D7%A0%D7%99%D7%9D-%D7%95%D7%AA%D7%95%D7%A1%D7%A4%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A9%D7%9E%D7%9F-%D7%91%D7%9C%D7%9E%D7%99%D7%9D",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s27",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autohitech: Brembo DOT4 brake fluid, 500 ml",
+      "url": "https://autohitech.co.il/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-dot4",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s28",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autostore brake-fluid category page: Castrol React Performance DOT4 1 L and Motul DOT 3&4 500 ml",
+      "url": "https://www.autostore.co.il/product-category/%D7%A0%D7%95%D7%96%D7%9C%D7%99%D7%9D/%D7%A0%D7%95%D7%96%D7%9C%D7%99-%D7%A9%D7%9E%D7%A0%D7%99-%D7%91%D7%9C%D7%9E%D7%99%D7%9D/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -205,12 +285,12 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "Generic replacement 50, MANN 65, original 78, Knecht 85",
-          "priceMin": 50,
-          "priceMax": 85,
-          "priceSource": "s8",
-          "priceBasis": "per unit; catalogue page, fitment by category only",
-          "totalMin": 50,
-          "totalMax": 85
+          "priceMin": 28,
+          "priceMax": 155.0,
+          "priceSource": "s8, s19, s20, s21",
+          "priceBasis": "per unit; catalogue page, fitment by category only. Prices read December 2026: Talcar (Kia importer) parts price list: 131.36 before VAT as printed (155.00 with 18% VAT added by us), original, part number 26300-02503 (importer row names the Picanto) [s19]; AM Parts: 28, VAT not stated, original or aftermarket not stated (titled original; sold under 26300-2Y500) [s20]; Autohitech: 39, VAT not stated, original or aftermarket not stated (titled original, Picanto 1.2 2011-2020; sold under 26300-2Y500) [s21]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "totalMin": 28,
+          "totalMax": 155.0
         }
       ],
       "labourHours": {
@@ -225,17 +305,20 @@
         "s3",
         "s5",
         "s6",
-        "s7"
+        "s7",
+        "s19",
+        "s20",
+        "s21"
       ],
       "notes": "Same 15,000 km / 12 months in the Europe column and in the general (Except Europe) column, so no conflict. The manual's Middle East sub-row (10,000 km / 12 months) is not what Israeli authorized centres use. Severe-use schedule: 7,500 km / 6 months. s1-s3 are one manufacturer manual and are counted once; the other confirmations are the authorized Modiin centre, the Tel Aviv Kia centre's 15,000-step list for the JA, and 2016 press quoting importer prices for the previous generation. Oil capacity 3.5 L is drain-and-refill for the 1.2 MPI (s4).",
       "cost": {
         "type": "estimated",
-        "partsMin": 125,
-        "partsMax": 315,
-        "independentMin": 365,
-        "independentMax": 755,
-        "authorizedMin": 485,
-        "authorizedMax": 975,
+        "partsMin": 103,
+        "partsMax": 385,
+        "independentMin": 343,
+        "independentMax": 825,
+        "authorizedMin": 463,
+        "authorizedMax": 1045,
         "ownersPaid": {
           "label": "טיפול תקופתי לרכבי קיה",
           "average": 807,
@@ -248,8 +331,8 @@
           "note": "What customers reported paying for a periodic service; whole visit incl. VAT, not tied to this engine or model year unless the title says so. See _community-prices.json."
         }
       },
-      "costMin": 365,
-      "costMax": 975,
+      "costMin": 343,
+      "costMax": 1045,
       "costNote": "Full visit: parts + labour."
     },
     {
@@ -269,8 +352,8 @@
           "spec": "Original part no. 97133G6000 (per s9). Low = replacement on sale at s9 (list price 60); replacement 60 and original 270 at s8.",
           "priceMin": 30,
           "priceMax": 270,
-          "priceSource": "s9, s8",
-          "priceBasis": "per unit (30 is a sale price, shown out of stock)",
+          "priceSource": "s9, s8, s19, s22",
+          "priceBasis": "per unit (30 is a sale price, shown out of stock). Prices read December 2026: Talcar (Kia importer) parts price list: 194.92 before VAT as printed (230.01 with 18% VAT added by us), original, part number 97133-G6000 (importer row names the Picanto from 2017) [s19]; Shaked Parts: 30, VAT not stated, aftermarket (sale price, 60 list; unbranded, 'פיקנטו מ16') [s22]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
           "totalMin": 30,
           "totalMax": 270
         }
@@ -283,7 +366,9 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s1",
-        "s2"
+        "s2",
+        "s19",
+        "s22"
       ],
       "notes": "General column: every service. Europe column: 30,000 km / 24 months. An authorized Kia centre says the ventilation filter is replaced only at some services. Unresolved; every service recorded.",
       "cost": {
@@ -315,11 +400,11 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "Generic replacement 45, Knecht 65, MANN 75, original 290",
-          "priceMin": 45,
+          "priceMin": 40,
           "priceMax": 290,
-          "priceSource": "s8",
-          "priceBasis": "per unit; catalogue page",
-          "totalMin": 45,
+          "priceSource": "s8, s19, s23, s24",
+          "priceBasis": "per unit; catalogue page. Prices read December 2026: Talcar (Kia importer) parts price list: 220.34 before VAT as printed (260.00 with 18% VAT added by us), original, part number 28113-G6000 (importer row names the Picanto from 2017) [s19]; Shaked Parts: 40, VAT not stated, aftermarket (unbranded, 'Picanto 2017+ JA') [s23]; Ambil: 50, VAT not stated, aftermarket, part number 28113-G6000 (sale price, 62 regular) [s24]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "totalMin": 40,
           "totalMax": 290
         }
       ],
@@ -332,19 +417,22 @@
       "sourceIds": [
         "s1",
         "s2",
-        "s6"
+        "s6",
+        "s19",
+        "s23",
+        "s24"
       ],
       "notes": "General column: inspect each service, replace every 45,000 km / 36 months. Europe column (s3): replace every 60,000 km / 48 months. The 2016 importer list for the previous generation (s6) replaced it at 45,000 and 90,000 km, which matches the general column.",
       "cost": {
         "type": "estimated",
-        "partsMin": 45,
+        "partsMin": 40,
         "partsMax": 290,
-        "independentMin": 105,
+        "independentMin": 100,
         "independentMax": 410,
-        "authorizedMin": 135,
+        "authorizedMin": 130,
         "authorizedMax": 470
       },
-      "costMin": 105,
+      "costMin": 100,
       "costMax": 470,
       "costNote": "Added to a periodic visit: parts + extra labour only."
     },
@@ -364,9 +452,13 @@
           "quantity": 0.44,
           "unit": "ליטר",
           "spec": "DOT-4 LV (SAE J1704, ISO 4925 Class 6, FMVSS 116 DOT-4); system capacity 0.4-0.44 L",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": ""
+          "priceMin": 30,
+          "priceMax": 35,
+          "priceSource": "s25, s26, s27, s28",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 500 ml bottle, which covers the 0.4-0.44 L system. CONFLICT, recorded: the importer's Hebrew manual for the 2017 car prints DOT 3 or DOT 4 (FMVSS 116), not DOT-4 LV as written earlier in this file; the price here is for plain DOT 4. Prices read December 2026: Otopoint: 30, VAT not stated, original or aftermarket not stated (Brembo DOT 4, 500 ml) [s25]; MK Motors: 35, VAT not stated, original or aftermarket not stated (Liqui Moly DOT4, 500 ml) [s26]; Autohitech: 35, VAT not stated, original or aftermarket not stated (Brembo DOT4, 500 ml) [s27]. Not in the range (other pack size): Autostore: 79, VAT not stated, original or aftermarket not stated (Castrol React Performance DOT4, 1 L bottle) [s28].",
+          "totalMin": 30,
+          "totalMax": 35,
+          "totalNote": "one pack or unit covers the job"
         }
       ],
       "labourHours": null,
@@ -375,7 +467,11 @@
         "s3",
         "s6",
         "s17",
-        "s18"
+        "s18",
+        "s25",
+        "s26",
+        "s27",
+        "s28"
       ],
       "notes": "WORKING VALUE. The manual's general column says 45,000 km / 36 months; its Europe column says 30,000 km / 24 months. Israeli evidence leans to the shorter one: the importer's 2016 list changed it at 30/60/90 thousand km and two independent garages change it every two years. No authorized Kia document settles it.",
       "cost": null,
@@ -563,5 +659,34 @@
     "Current authorized-centre prices"
   ],
   "status": "DRAFT - manual values confirmed; brake fluid and cabin filter intervals need a service-booklet check",
-  "checkedAgainstSources": "2026-12-02"
+  "checkedAgainstSources": "2026-12-02",
+  "importerPartPrices": [
+    {
+      "part": "מסנן שמן",
+      "partNumber": "26300-02503",
+      "price": 155.0,
+      "priceWithoutVat": 131.36,
+      "original": true,
+      "sourceId": "s19",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer row names the Picanto"
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "97133-G6000",
+      "price": 230.01,
+      "priceWithoutVat": 194.92,
+      "original": true,
+      "sourceId": "s19",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer row names the Picanto from 2017"
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "28113-G6000",
+      "price": 260.0,
+      "priceWithoutVat": 220.34,
+      "original": true,
+      "sourceId": "s19",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer row names the Picanto from 2017"
+    }
+  ]
 }

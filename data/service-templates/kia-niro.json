@@ -148,6 +148,70 @@
       "url": "https://ownersmanual.kia.com/full_pdf/DE/2020/en_GB",
       "access": "opened by checker",
       "date": "2020"
+    },
+    {
+      "id": "s15",
+      "type": "importer parts price list",
+      "title": "Talcar (Kia importer) online parts price list: search by catalogue number or description; rows give number, suffix, description naming models in the importer's shorthand (פיק17 = Picanto 2017 on, נירו/19 = Niro, ספ16 = Sportage 2016 generation), price before VAT and stock",
+      "url": "https://kia-israel.co.il/מחירון-חלפים",
+      "access": "opened in a browser by the lead; each row used was read twice on 2026-12-25",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s16",
+      "type": "Israeli parts shop (price page)",
+      "title": "MK Motors: oil filter 26300-35505, tied by part number only",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/2630035505",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s17",
+      "type": "Israeli parts shop (price page)",
+      "title": "Topaz Parts: air filter titled for Hyundai Ioniq / Kia Niro, no years and no part number, price incl. VAT",
+      "url": "https://topazparts.co.il/product/%D7%A4-%D7%90%D7%95%D7%99%D7%A8-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%90%D7%99%D7%95%D7%A0%D7%99%D7%A7-%D7%A7%D7%99%D7%94-%D7%A0%D7%99%D7%A8%D7%95/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s18",
+      "type": "Israeli parts shop (price page)",
+      "title": "Topaz Parts: spark plug for Kia Niro 1.6 from 2017, brand 'KOREA', price per plug incl. VAT",
+      "url": "https://topazparts.co.il/product/%D7%A4%D7%9C%D7%90%D7%92-%D7%9E%D7%A6%D7%AA-%D7%A7%D7%99%D7%94-%D7%A0%D7%99%D7%A8%D7%95-%D7%A0%D7%A4%D7%97-1-6-%D7%9E%D7%A9%D7%A0%D7%AA-2017-korea/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s19",
+      "type": "Israeli parts shop (price page)",
+      "title": "Ambil: Hyundai original spark plug cross-referenced to 18868-08095, single plug, text names Niro 1.6 GDI hybrid",
+      "url": "https://ambil-shop.co.il/product/19419/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s20",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autostore brake-fluid category page: Castrol React Performance DOT4 1 L and Motul DOT 3&4 500 ml",
+      "url": "https://www.autostore.co.il/product-category/%D7%A0%D7%95%D7%96%D7%9C%D7%99%D7%9D/%D7%A0%D7%95%D7%96%D7%9C%D7%99-%D7%A9%D7%9E%D7%A0%D7%99-%D7%91%D7%9C%D7%9E%D7%99%D7%9D/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s21",
+      "type": "Israeli parts shop (price page)",
+      "title": "MK Motors brake-fluid page: Liqui Moly DOT4 500 ml and Motul DOT 3 & 4 500 ml",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%9E%D7%A0%D7%99%D7%9D-%D7%95%D7%AA%D7%95%D7%A1%D7%A4%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A9%D7%9E%D7%9F-%D7%91%D7%9C%D7%9E%D7%99%D7%9D",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s22",
+      "type": "Israeli parts shop (price page)",
+      "title": "O-Racing: Motul DOT 3&4 brake fluid, 500 ml",
+      "url": "https://oracing.co.il/collections/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9D",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -181,12 +245,12 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "carpartsonline lists an 'original' oil filter for Niro 1600 2016 but shows only a range '0.00-225.00' - not usable as a price.",
-          "priceMin": 50,
-          "priceMax": 85,
-          "priceSource": "generic",
-          "priceBasis": "LOW CONFIDENCE: catalogue range seen for the same engine in the Hyundai Ioniq; no Niro-named oil filter price found",
-          "totalMin": 50,
-          "totalMax": 85
+          "priceMin": 39,
+          "priceMax": 145.0,
+          "priceSource": "generic, s15, s16",
+          "priceBasis": "LOW CONFIDENCE: catalogue range seen for the same engine in the Hyundai Ioniq; no Niro-named oil filter price found. Prices read December 2026: Talcar (Kia importer) parts price list: 122.88 before VAT as printed (145.00 with 18% VAT added by us), original, part number 26300-35505 (the importer's row names other models, not the Niro; a US parts catalogue lists this number for the Niro 1.6) [s15]; MK Motors: 39, VAT not stated, original or aftermarket not stated, part number 26300-35505 [s16]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "totalMin": 39,
+          "totalMax": 145.0
         }
       ],
       "labourHours": {
@@ -198,17 +262,19 @@
       "sourceIds": [
         "s2",
         "s3",
-        "s14"
+        "s14",
+        "s15",
+        "s16"
       ],
       "notes": "s3 (manual, Europe table): replace at every 15,000 km / 12 months. s2 (Israeli press): 15,000 km or one year. s7 (Kia Tel Aviv): 15,000 km steps, km only. Manual general-market table (s4): 15,000 km / 12 months by default, but Middle East / India / Central & South America 10,000 km / 12 months. Israeli evidence points to the 15,000 km column. A service kit naming the Niro hybrid 2016-2023 (4 L of 5W-30, oil filter, air and cabin filters) is listed at 237 sale / 338 regular; its oil is ACEA C2, not the A5/B5 the manual asks for.",
       "cost": {
         "type": "estimated",
-        "partsMin": 179,
-        "partsMax": 327,
-        "independentMin": 419,
-        "independentMax": 767,
-        "authorizedMin": 539,
-        "authorizedMax": 987,
+        "partsMin": 168,
+        "partsMax": 387,
+        "independentMin": 408,
+        "independentMax": 827,
+        "authorizedMin": 528,
+        "authorizedMax": 1047,
         "ownersPaid": {
           "label": "טיפול תקופתי לרכבי קיה",
           "average": 807,
@@ -221,8 +287,8 @@
           "note": "What customers reported paying for a periodic service; whole visit incl. VAT, not tied to this engine or model year unless the title says so. See _community-prices.json."
         }
       },
-      "costMin": 419,
-      "costMax": 987,
+      "costMin": 408,
+      "costMax": 1047,
       "costNote": "Full visit: parts + labour."
     },
     {
@@ -241,11 +307,11 @@
           "unit": "יחידה",
           "spec": "Low: UNI aftermarket, page names Kia Niro 1600 2017 (55). High: listing labelled 'original' for Kia Niro 1600 2017 (270), but that page's compatibility list shows other makes, so low confidence. VAT not stated on either page.",
           "priceMin": 55,
-          "priceMax": 55,
-          "priceSource": "s12",
-          "priceBasis": "per unit implied; the 270 'original' listing looks like a catalogue artefact and was dropped",
+          "priceMax": 247.0,
+          "priceSource": "s12, s15",
+          "priceBasis": "per unit implied; the 270 'original' listing looks like a catalogue artefact and was dropped. Prices read December 2026: Talcar (Kia importer) parts price list: 209.32 before VAT as printed (247.00 with 18% VAT added by us), original, part number 97133-G2000 (importer row names the Niro) [s15]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
           "totalMin": 55,
-          "totalMax": 55
+          "totalMax": 247.0
         }
       ],
       "labourHours": {
@@ -255,20 +321,21 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
-        "s6"
+        "s6",
+        "s15"
       ],
       "notes": "Interval taken from the Israeli garage page s6 (every 2 years or 30,000 km). Manual Europe table (s3) shows four replacements across the eight 15,000 km steps but the marks could not be tied to columns in the fetched text, so it is not counted as a confirmation. Manual general-market table (s4): replace at every step, 15,000 km / 12 months. The 2nd-gen manual (s5) prints 30,000 km / 24 months for Europe. Kia manual: non-Europe table says every 15,000 km / 12 months; the Europe table's columns could not be placed.",
       "cost": {
         "type": "estimated",
         "partsMin": 55,
-        "partsMax": 55,
+        "partsMax": 247,
         "independentMin": 145,
-        "independentMax": 215,
+        "independentMax": 407,
         "authorizedMin": 190,
-        "authorizedMax": 295
+        "authorizedMax": 487
       },
       "costMin": 145,
-      "costMax": 295,
+      "costMax": 487,
       "costNote": "Added to a periodic visit: parts + extra labour only."
     },
     {
@@ -287,17 +354,19 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "carpartsonline shows a UNI air filter for Niro 1600 2016 only as '0.00-155.00'; otopoint's 146 NIS original filter is for the 2022+ (2nd-gen) car. Neither counts.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 40,
+          "priceMax": 304.0,
+          "priceSource": "s15, s17",
+          "priceBasis": "Prices read December 2026: Talcar (Kia importer) parts price list: 257.63 before VAT as printed (304.00 with 18% VAT added by us), original, part number 28113-G2100 (importer row names the Niro) [s15]; Topaz Parts: 40 incl. VAT, original or aftermarket not stated (titled for Ioniq / Niro without years; fit is an estimate) [s17]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged."
         }
       ],
       "labourHours": null,
       "sourcesCount": 2,
       "sourceIds": [
         "s3",
-        "s14"
+        "s14",
+        "s15",
+        "s17"
       ],
       "notes": "Both tables of the same manual (s3 Europe, s4 general) show inspect at each step and replace at 45,000 km / 36 months and 90,000 km / 72 months; counted as one source. General-market exception: China / India / Middle East replace every 15,000 km / 12 months. No Israeli source states the air-filter interval (s6 lists it as an as-needed extra). The 2nd-gen manual (s5) prints 60,000 km / 48 months for Europe.",
       "cost": null,
@@ -370,10 +439,13 @@
           "quantity": 0.1,
           "unit": "ליטר",
           "spec": "auto.co.il (s2) states 100 ml of DOT 3. Not confirmed from the manual's capacities page.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 35,
+          "priceMax": 49,
+          "priceSource": "s20, s21, s22",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 500 ml bottle (about 0.1 L is needed). The importer's Hebrew manual (facelift edition) gives DOT 3 or DOT 4 for the clutch actuator, about 100 cc. Prices read December 2026: Autostore: 35, VAT not stated, original or aftermarket not stated (Motul DOT 3&4, 500 ml) [s20]; MK Motors: 45, VAT not stated, original or aftermarket not stated (Motul DOT 3 & 4, 500 ml) [s21]; O-Racing: 49, VAT not stated, original or aftermarket not stated (Motul DOT 3&4, 500 ml, sale price, 58 regular) [s22].",
+          "totalMin": 35,
+          "totalMax": 49,
+          "totalNote": "one pack or unit covers the job"
         }
       ],
       "labourHours": null,
@@ -381,7 +453,10 @@
       "sourceIds": [
         "s3",
         "s2",
-        "s14"
+        "s14",
+        "s20",
+        "s21",
+        "s22"
       ],
       "notes": "s3 (manual, Europe): replace at 30,000 km / 24 months. s2 (Israeli press): replaced every two services (i.e. every second 15,000 km service; months not stated). Manual general-market table (s4): 40,000 km / 24 months. The Israeli description matches the Europe column.",
       "cost": null,
@@ -404,10 +479,13 @@
           "quantity": 4,
           "unit": "יחידה",
           "spec": "Number of plugs not printed in any opened source (engine is a 1.6 petrol); no Israeli price naming the Niro was found.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 80,
+          "priceMax": 269.0,
+          "priceSource": "s15, s18, s19",
+          "priceBasis": "Prices read December 2026: Talcar (Kia importer) parts price list: 227.97 before VAT as printed (269.00 with 18% VAT added by us), original, part number 18868-08095 (price per plug; importer row names the Niro) [s15]; Topaz Parts: 80 incl. VAT, original or aftermarket not stated (per plug, brand 'KOREA') [s18]; Ambil: 90, VAT not stated, original, part number 18868-08095 (sale price, 113 regular; single plug) [s19]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "totalMin": 320,
+          "totalMax": 1076.0,
+          "totalNote": "price per unit multiplied by 4"
         }
       ],
       "labourHours": null,
@@ -415,7 +493,10 @@
       "sourceIds": [
         "s3",
         "s2",
-        "s14"
+        "s14",
+        "s15",
+        "s18",
+        "s19"
       ],
       "notes": "s3 and s4 (manual, both tables): every 150,000 km or 120 months. s2 (Israeli press): 150,000 km or 10 years. Note this is NOT the sister Hyundai Ioniq's 165,000 km.",
       "cost": null,
@@ -472,17 +553,18 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 431.0,
+          "priceMax": 431.0,
+          "priceSource": "s15",
+          "priceBasis": "Part number 25212-03HA0: the only drive belt listed for the hybrid engine. No page calls it the HSG belt by name, so the match to this service is an estimate. One seller only: the importer. Prices read December 2026: Talcar (Kia importer) parts price list: 365.25 before VAT as printed (431.00 with 18% VAT added by us), original, part number 25212-03HA0 (the importer calls it 'רצועת מנוע' and names the Niro) [s15]."
         }
       ],
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
         "s14",
-        "s2"
+        "s2",
+        "s15"
       ],
       "notes": "UNRESOLVED. Kia manual: replace at 105,000 km; the months differ by table (84 months in the Europe table, 48 in the non-Europe one). An Israeli press review says the Niro needs no periodic replacement of this belt. Inspect at every service; ask an authorized garage.",
       "cost": null,
@@ -550,5 +632,52 @@
     "Oil viscosity from a Kia source"
   ],
   "status": "DRAFT - good: Israeli interval from the press and a Kia service centre; item intervals confirmed in Kia's own manual (Europe table); starter belt unresolved",
-  "checkedAgainstSources": "2026-12-02"
+  "checkedAgainstSources": "2026-12-02",
+  "importerPartPrices": [
+    {
+      "part": "מסנן שמן",
+      "partNumber": "26300-35505",
+      "price": 145.0,
+      "priceWithoutVat": 122.88,
+      "original": true,
+      "sourceId": "s15",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's row names other models, not the Niro; a US parts catalogue lists this number for the Niro 1.6"
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "97133-G2000",
+      "price": 247.0,
+      "priceWithoutVat": 209.32,
+      "original": true,
+      "sourceId": "s15",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer row names the Niro"
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "28113-G2100",
+      "price": 304.0,
+      "priceWithoutVat": 257.63,
+      "original": true,
+      "sourceId": "s15",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer row names the Niro"
+    },
+    {
+      "part": "מצת",
+      "partNumber": "18868-08095",
+      "price": 269.0,
+      "priceWithoutVat": 227.97,
+      "original": true,
+      "sourceId": "s15",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. price per plug; importer row names the Niro"
+    },
+    {
+      "part": "רצועת HSG",
+      "partNumber": "25212-03HA0",
+      "price": 431.0,
+      "priceWithoutVat": 365.25,
+      "original": true,
+      "sourceId": "s15",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer calls it 'רצועת מנוע' and names the Niro"
+    }
+  ]
 }

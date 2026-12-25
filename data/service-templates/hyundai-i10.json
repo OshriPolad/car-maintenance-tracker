@@ -189,6 +189,46 @@
       "url": "https://dmassets.hyundai.com/is/content/hyundaiautoever/i10+IApdf",
       "access": "opened by checker",
       "date": ""
+    },
+    {
+      "id": "s21",
+      "type": "importer parts price list",
+      "title": "Colmobil spare-parts price list for Hyundai (HYU.PDF, 495 pages, about 22,000 rows; the page says the list is in force from 03.01.2024). Rows give catalogue number, description, price before VAT and availability; they do not name car models, so fit to the car comes from the part number. Each row used was read twice by the lead on 2026-12-25",
+      "url": "https://prodmedia.colmobil.co.il/spare-parts/HYU.PDF",
+      "access": "opened in a browser by the lead (PDF text read by position)",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s22",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autostore Hyundai/Kia brand page: oil filter 26300-02752; original or not is not stated on the page read",
+      "url": "https://www.autostore.co.il/product-brands/hyundai-kia/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s23",
+      "type": "Israeli parts shop (price page)",
+      "title": "Ambil: cabin filter (MYO house brand) cross-referenced to 97133-07010, titled for i10 / Picanto 'up to 15'",
+      "url": "https://ambil-shop.co.il/product/12234/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s24",
+      "type": "Israeli parts shop (price page)",
+      "title": "Shaked Parts: aftermarket cabin filter for i10 / Picanto 'up to 2015', sale 30 / list 60, out of stock (stored copy of 2026-12-02)",
+      "url": "https://www.shakedparts.com/p/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%9E%D7%96%D7%92%D7%9F-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-I10-%D7%A7%D7%99%D7%94-%D7%A4%D7%99%D7%A7%D7%A0%D7%98%D7%95",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s25",
+      "type": "Israeli parts shop (price page)",
+      "title": "Ambil: air filter (MYO house brand) cross-referenced to 28113-B9000, titled 'I10 from 14'",
+      "url": "https://ambil-shop.co.il/product/11793/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -222,12 +262,12 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "carpartsonline i10 1250 2016 page: unbranded aftermarket 50, MANN 65, original 78, Knecht 85 (generic catalogue). shakedparts original filter for i10/Picanto (no years shown): 77 list, 40 sale (s16).",
-          "priceMin": 50,
-          "priceMax": 85,
-          "priceSource": "s8",
-          "priceBasis": "unit not stated; catalogue page names i10 1250 2016",
-          "totalMin": 50,
-          "totalMax": 85
+          "priceMin": 30,
+          "priceMax": 110.6,
+          "priceSource": "s8, s21, s22",
+          "priceBasis": "unit not stated; catalogue page names i10 1250 2016. Prices read December 2026: Colmobil (importer) parts price list: 93.73 before VAT as printed (110.60 with 18% VAT added by us), original, part number 26300-02752 (a Hyundai dealer page names the i10 1.2 MPI 2014-2016; 2017-2019 by cross-reference) [s21]; Autostore: 30, VAT not stated, original or aftermarket not stated, part number 26300-02752 [s22]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "totalMin": 30,
+          "totalMax": 110.6
         }
       ],
       "labourHours": {
@@ -238,17 +278,19 @@
       "sourcesCount": 2,
       "sourceIds": [
         "s1",
-        "s2"
+        "s2",
+        "s21",
+        "s22"
       ],
       "notes": "First at 15,000 km, then every 20,000 km, or once a year (manual Europe table + importer table 2016). A press car's first service at a Hyundai centre was at about 15,000 km. New drain plug washer at each change.",
       "cost": {
         "type": "estimated",
-        "partsMin": 140,
-        "partsMax": 250,
-        "independentMin": 380,
-        "independentMax": 690,
-        "authorizedMin": 500,
-        "authorizedMax": 910,
+        "partsMin": 120,
+        "partsMax": 276,
+        "independentMin": 360,
+        "independentMax": 716,
+        "authorizedMin": 480,
+        "authorizedMax": 936,
         "ownersPaid": {
           "label": "טיפול תקופתי לרכבי יונדאי",
           "average": 976,
@@ -261,8 +303,8 @@
           "note": "What customers reported paying for a periodic service; whole visit incl. VAT, not tied to this engine or model year unless the title says so. See _community-prices.json."
         }
       },
-      "costMin": 380,
-      "costMax": 910,
+      "costMin": 360,
+      "costMax": 936,
       "costNote": "Full visit: parts + labour."
     },
     {
@@ -328,11 +370,11 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "carpartsonline i10 1250 2016: aftermarket 60, original 270 (generic catalogue). shakedparts aftermarket for i10/Picanto 'up to 2015': 60 list, 30 sale.",
-          "priceMin": 60,
+          "priceMin": 23,
           "priceMax": 270,
-          "priceSource": "s8",
-          "priceBasis": "unit not stated",
-          "totalMin": 60,
+          "priceSource": "s8, s21, s23, s24",
+          "priceBasis": "unit not stated. Prices read December 2026: Colmobil (importer) parts price list: 177.00 before VAT as printed (208.86 with 18% VAT added by us), original, part number 97133-07010 (dealer page names the 1.2 for 2014-2016 only) [s21]; Ambil: 23, VAT not stated, aftermarket, part number 97133-07010 (sale price, 29 before; titled 'up to 15') [s23]; Shaked Parts: 30, VAT not stated, aftermarket (sale price, 60 list; out of stock) [s24]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "totalMin": 23,
           "totalMax": 270
         }
       ],
@@ -344,19 +386,22 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s2",
-        "s4"
+        "s4",
+        "s21",
+        "s23",
+        "s24"
       ],
       "notes": "Importer table (2016): replaced at the 35,000 and 75,000 km services, i.e. every 40,000 km or two years. An independent garage says every two years or 30,000 km.",
       "cost": {
         "type": "estimated",
-        "partsMin": 60,
+        "partsMin": 23,
         "partsMax": 270,
-        "independentMin": 150,
+        "independentMin": 113,
         "independentMax": 430,
-        "authorizedMin": 195,
+        "authorizedMin": 158,
         "authorizedMax": 510
       },
-      "costMin": 150,
+      "costMin": 113,
       "costMax": 510,
       "costNote": "Added to a periodic visit: parts + extra labour only."
     },
@@ -375,11 +420,11 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "Purflux for i10 1.0/1.2 2014-2018: 39 (s9). shakedparts aftermarket i10 from 2014: 60 list, 30 sale (s13). carpartsonline i10 1250 2016: aftermarket 45, Knecht 65, MANN 75, original 290 (s8, generic catalogue).",
-          "priceMin": 39,
+          "priceMin": 31,
           "priceMax": 290,
-          "priceSource": "s9, s8",
-          "priceBasis": "per unit",
-          "totalMin": 39,
+          "priceSource": "s9, s8, s21, s25",
+          "priceBasis": "per unit. Prices read December 2026: Colmobil (importer) parts price list: 165.83 before VAT as printed (195.68 with 18% VAT added by us), original, part number 28113-B9000 (dealer page names the 1.2 for 2014-2016 only) [s21]; Ambil: 31, VAT not stated, aftermarket, part number 28113-B9000 (sale price, 39 before) [s25]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "totalMin": 31,
           "totalMax": 290
         }
       ],
@@ -391,19 +436,21 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s2",
-        "s4"
+        "s4",
+        "s21",
+        "s25"
       ],
       "notes": "Importer table (2016): replaced at the 35,000 and 75,000 km services, i.e. every 40,000 km or two years. The manual's mark counts are consistent with this but could not be read cleanly.",
       "cost": {
         "type": "estimated",
-        "partsMin": 39,
+        "partsMin": 31,
         "partsMax": 290,
-        "independentMin": 99,
+        "independentMin": 91,
         "independentMax": 410,
-        "authorizedMin": 129,
+        "authorizedMin": 121,
         "authorizedMax": 470
       },
-      "costMin": 99,
+      "costMin": 91,
       "costMax": 470,
       "costNote": "Added to a periodic visit: parts + extra labour only."
     },
@@ -424,8 +471,8 @@
           "spec": "shakedparts original set for i10 1.0/1.2 from 2014: 374 list, 282 sale; number of plugs in the set not stated. carpartsonline i10 1250 2016 lists plugs at 74 (aftermarket) to 160 (original), basis unknown (s8).",
           "priceMin": 282,
           "priceMax": 374,
-          "priceSource": "s14",
-          "priceBasis": "per original set (sale 282 / regular 374); plug count not stated; shown out of stock",
+          "priceSource": "s14, s21, s15",
+          "priceBasis": "per original set (sale 282 / regular 374); plug count not stated; shown out of stock.  Not in the range (the range above is per set; these are single-plug prices, 4 plugs per engine): Colmobil (importer) parts price list: 121.54 before VAT as printed (143.42 with 18% VAT added by us), original, part number 18848-10080 (price per single plug) [s21]; MK Motors: 65, VAT not stated, original, part number 18848-10080 (unit not stated) [s15].",
           "totalMin": 282,
           "totalMax": 374
         }
@@ -437,7 +484,9 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
-        "s1"
+        "s1",
+        "s21",
+        "s15"
       ],
       "notes": "Manual, Europe table: replace every 160,000 km (100,000 miles); no months figure printed (s1). The 'except Europe' value was not readable. Third-party auto-abc gives 45,000 km (s19) and Haynes a generic 30,000-60,000 km (s10) - both conflict with the manual and were not used. Does not fall inside a normal ownership horizon for most cars; garages may replace earlier. A single original plug is listed at 65 without saying per plug or per set.",
       "cost": {
@@ -585,5 +634,43 @@
       ]
     }
   ],
-  "checkedAgainstSources": "2026-12-02"
+  "checkedAgainstSources": "2026-12-02",
+  "importerPartPrices": [
+    {
+      "part": "מסנן שמן",
+      "partNumber": "26300-02752",
+      "price": 110.6,
+      "priceWithoutVat": 93.73,
+      "original": true,
+      "sourceId": "s21",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. a Hyundai dealer page names the i10 1.2 MPI 2014-2016; 2017-2019 by cross-reference"
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "97133-07010",
+      "price": 208.86,
+      "priceWithoutVat": 177.0,
+      "original": true,
+      "sourceId": "s21",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. dealer page names the 1.2 for 2014-2016 only"
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "28113-B9000",
+      "price": 195.68,
+      "priceWithoutVat": 165.83,
+      "original": true,
+      "sourceId": "s21",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. dealer page names the 1.2 for 2014-2016 only"
+    },
+    {
+      "part": "סט מצתים מקורי",
+      "partNumber": "18848-10080",
+      "price": 143.42,
+      "priceWithoutVat": 121.54,
+      "original": true,
+      "sourceId": "s21",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. price per single plug"
+    }
+  ]
 }

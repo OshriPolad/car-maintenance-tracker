@@ -117,6 +117,54 @@
       "url": "https://www.hyundai.fi/wp-content/uploads/sites/6/ioniq_plug-in_my2018-2019_owners_manual_eng_lt.pdf",
       "access": "opened by checker",
       "date": ""
+    },
+    {
+      "id": "s12",
+      "type": "importer parts price list",
+      "title": "Colmobil spare-parts price list for Hyundai (HYU.PDF, 495 pages, about 22,000 rows; the page says the list is in force from 03.01.2024). Rows give catalogue number, description, price before VAT and availability; they do not name car models, so fit to the car comes from the part number. Each row used was read twice by the lead on 2026-12-25",
+      "url": "https://prodmedia.colmobil.co.il/spare-parts/HYU.PDF",
+      "access": "opened in a browser by the lead (PDF text read by position)",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s13",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autohitech: original Hyundai oil filter 26300-35505; fit rows name Ioniq hybrid 2016-2022, Elantra hybrid 2016-2022, Tucson 2.0 2017-2020 and i30 2008-2011 petrol",
+      "url": "https://autohitech.co.il/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-%D7%9B%D7%9C%D7%9C%D7%99-%D7%97%D7%99%D7%A6%D7%95%D7%A0%D7%99",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s14",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autostore: original Hyundai/Kia oil filter 26300-35505, one unit, price incl. VAT (stored copy of 2026-12-02); no fit list, tied by part number",
+      "url": "https://www.autostore.co.il/product/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F-hyundai-kia-26300-35505/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s15",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autostore brake-fluid category page: Castrol React Performance DOT4 1 L and Motul DOT 3&4 500 ml",
+      "url": "https://www.autostore.co.il/product-category/%D7%A0%D7%95%D7%96%D7%9C%D7%99%D7%9D/%D7%A0%D7%95%D7%96%D7%9C%D7%99-%D7%A9%D7%9E%D7%A0%D7%99-%D7%91%D7%9C%D7%9E%D7%99%D7%9D/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s16",
+      "type": "Israeli parts shop (price page)",
+      "title": "MK Motors brake-fluid page: Liqui Moly DOT4 500 ml and Motul DOT 3 & 4 500 ml",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%9E%D7%A0%D7%99%D7%9D-%D7%95%D7%AA%D7%95%D7%A1%D7%A4%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A9%D7%9E%D7%9F-%D7%91%D7%9C%D7%9E%D7%99%D7%9D",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s17",
+      "type": "Israeli parts shop (price page)",
+      "title": "O-Racing: Motul DOT 3&4 brake fluid, 500 ml",
+      "url": "https://oracing.co.il/collections/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9D",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -150,12 +198,12 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "Listed on the Ioniq 1600 2018 page of a generic catalogue (s7), low confidence: replacement 50, MANN 65, original 78, Knecht 85. No pack size shown.",
-          "priceMin": 50,
-          "priceMax": 85,
-          "priceSource": "s7",
-          "priceBasis": "unit not stated; generic catalogue page headed Ioniq 1600 2018",
-          "totalMin": 50,
-          "totalMax": 85
+          "priceMin": 32,
+          "priceMax": 134.91,
+          "priceSource": "s7, s12, s13, s14",
+          "priceBasis": "unit not stated; generic catalogue page headed Ioniq 1600 2018. Prices read December 2026: Colmobil (importer) parts price list: 114.33 before VAT as printed (134.91 with 18% VAT added by us), original, part number 26300-35505 [s12]; Autohitech: 65, VAT not stated, original, part number 26300-35505 (unit not stated) [s13]; Autostore: 32 incl. VAT, original, part number 26300-35505 [s14]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "totalMin": 32,
+          "totalMax": 134.91
         }
       ],
       "labourHours": {
@@ -168,17 +216,20 @@
         "s1",
         "s3",
         "s4",
-        "s11"
+        "s11",
+        "s12",
+        "s13",
+        "s14"
       ],
       "notes": "s1 and s3 state 15,000 km or one year for the routine service; s4 says this is the usual interval (its page tags also mention 10,000 km, so it is the weakest of the three). s3 shows steps at 15,000, 30,000 and 45,000 km, so no 20,000 km stepping. The manual's own Europe / general tables could not be opened (see missing).",
       "cost": {
         "type": "estimated",
-        "partsMin": 200,
-        "partsMax": 327,
-        "independentMin": 440,
-        "independentMax": 767,
-        "authorizedMin": 560,
-        "authorizedMax": 987,
+        "partsMin": 182,
+        "partsMax": 377,
+        "independentMin": 422,
+        "independentMax": 817,
+        "authorizedMin": 542,
+        "authorizedMax": 1037,
         "ownersPaid": {
           "label": "טיפול תקופתי ליונדאי איוניק",
           "average": 863,
@@ -191,8 +242,8 @@
           "note": "What customers reported paying for a periodic service; whole visit incl. VAT, not tied to this engine or model year unless the title says so. See _community-prices.json."
         }
       },
-      "costMin": 440,
-      "costMax": 987,
+      "costMin": 422,
+      "costMax": 1037,
       "costNote": "Full visit: parts + labour."
     },
     {
@@ -212,8 +263,8 @@
           "spec": "Generic catalogue page for Ioniq 1600 2018 (s7), low confidence: replacement 60, original 270.",
           "priceMin": 60,
           "priceMax": 270,
-          "priceSource": "s7",
-          "priceBasis": "unit not stated; generic catalogue page",
+          "priceSource": "s7, s12",
+          "priceBasis": "unit not stated; generic catalogue page. Prices read December 2026: Colmobil (importer) parts price list: 200.00 before VAT as printed (236.00 with 18% VAT added by us), original, part number 97133-G2000 (catalogue lists this number for 2017-2019; 2020-2022 cars may take 97133-K4000, which the importer also lists at 200.00 before VAT) [s12]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
           "totalMin": 60,
           "totalMax": 270
         }
@@ -226,7 +277,8 @@
       "sourcesCount": 2,
       "sourceIds": [
         "s5",
-        "s11"
+        "s11",
+        "s12"
       ],
       "notes": "An Israeli garage says every 2 years or 30,000 km; the manual's Europe table appears to agree. The manual's non-Europe table says every 15,000 km / 12 months.",
       "cost": {
@@ -307,8 +359,8 @@
           "spec": "Generic catalogue page for Ioniq 1600 2018 (s7), low confidence: replacement 45, Knecht 65, MANN 75, original 290.",
           "priceMin": 45,
           "priceMax": 290,
-          "priceSource": "s7",
-          "priceBasis": "unit not stated; generic catalogue page",
+          "priceSource": "s7, s12",
+          "priceBasis": "unit not stated; generic catalogue page. Prices read December 2026: Colmobil (importer) parts price list: 198.79 before VAT as printed (234.57 with 18% VAT added by us), original, part number 28113-G2700 [s12]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
           "totalMin": 45,
           "totalMax": 290
         }
@@ -320,7 +372,8 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
-        "s11"
+        "s11",
+        "s12"
       ],
       "notes": "Manual (both tables): inspect at each service, replace every 45,000 km / 36 months. A Middle East row (which does not list Israel) says every service.",
       "cost": {
@@ -352,16 +405,20 @@
           "unit": "יחידות",
           "spec": "Quantity 4 is from the 4-cylinder engine, not from a manual page. Generic catalogue page for Ioniq 1600 2018 (s7), low confidence, plug type not stated: replacement 74, BOCHE 78, NGK 120, Denso 125, original 160, Champion 225. Page does not say per plug or per set.",
           "priceMin": 74,
-          "priceMax": 225,
-          "priceSource": "s7",
-          "priceBasis": "unknown"
+          "priceMax": 232.14,
+          "priceSource": "s7, s12",
+          "priceBasis": "Prices read December 2026: Colmobil (importer) parts price list: 196.73 before VAT as printed (232.14 with 18% VAT added by us), original, part number 18868-08095 (price per plug) [s12]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "totalMin": 296,
+          "totalMax": 928.56,
+          "totalNote": "price per unit multiplied by 4"
         }
       ],
       "labourHours": null,
       "sourcesCount": 2,
       "sourceIds": [
         "s1",
-        "s11"
+        "s11",
+        "s12"
       ],
       "notes": "s1 gives 165,000 km with no time limit (km only). Single source.",
       "cost": null,
@@ -385,17 +442,18 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 606.48,
+          "priceMax": 606.48,
+          "priceSource": "s12",
+          "priceBasis": "Part number 25212-03HA0: the only drive belt in the hybrid engine's parts diagrams. No page calls it the HSG belt by name, so the match to this service is an estimate. One seller only: the importer. Prices read December 2026: Colmobil (importer) parts price list: 513.97 before VAT as printed (606.48 with 18% VAT added by us), original, part number 25212-03HA0 (the importer calls it 'רצועת V למנוע') [s12]."
         }
       ],
       "labourHours": null,
       "sourcesCount": 2,
       "sourceIds": [
         "s1",
-        "s11"
+        "s11",
+        "s12"
       ],
       "notes": "Inspect at every service; replace every 105,000 km / 48 months (Israeli press and the manual).",
       "cost": null,
@@ -451,17 +509,23 @@
           "quantity": 0.1,
           "unit": "ליטר",
           "spec": "100 ml of DOT 3 per s1.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 35,
+          "priceMax": 49,
+          "priceSource": "s15, s16, s17",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 500 ml bottle (about 0.1 L is needed). The DOT 3 grade for this car comes from a press guide; the manual page read by the checker gives DOT 3 for the actuator, 100 cc. Prices read December 2026: Autostore: 35, VAT not stated, original or aftermarket not stated (Motul DOT 3&4, 500 ml) [s15]; MK Motors: 45, VAT not stated, original or aftermarket not stated (Motul DOT 3 & 4, 500 ml) [s16]; O-Racing: 49, VAT not stated, original or aftermarket not stated (Motul DOT 3&4, 500 ml, sale price, 58 regular) [s17].",
+          "totalMin": 35,
+          "totalMax": 49,
+          "totalNote": "one pack or unit covers the job"
         }
       ],
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
         "s1",
-        "s11"
+        "s11",
+        "s15",
+        "s16",
+        "s17"
       ],
       "notes": "Manual, Europe table: replace every 30,000 km / 24 months (non-Europe table: 40,000 km / 24 months). About 100 ml of DOT 3.",
       "cost": null,
@@ -555,5 +619,52 @@
     "Importer document or Hebrew manual"
   ],
   "status": "DRAFT - Israeli interval confirmed by three Israeli sources; item intervals from an official manual (Europe table)",
-  "checkedAgainstSources": "2026-12-02"
+  "checkedAgainstSources": "2026-12-02",
+  "importerPartPrices": [
+    {
+      "part": "מסנן שמן",
+      "partNumber": "26300-35505",
+      "price": 134.91,
+      "priceWithoutVat": 114.33,
+      "original": true,
+      "sourceId": "s12",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us."
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "97133-G2000",
+      "price": 236.0,
+      "priceWithoutVat": 200.0,
+      "original": true,
+      "sourceId": "s12",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. catalogue lists this number for 2017-2019; 2020-2022 cars may take 97133-K4000, which the importer also lists at 200.00 before VAT"
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "28113-G2700",
+      "price": 234.57,
+      "priceWithoutVat": 198.79,
+      "original": true,
+      "sourceId": "s12",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us."
+    },
+    {
+      "part": "מצת",
+      "partNumber": "18868-08095",
+      "price": 232.14,
+      "priceWithoutVat": 196.73,
+      "original": true,
+      "sourceId": "s12",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. price per plug"
+    },
+    {
+      "part": "רצועת HSG",
+      "partNumber": "25212-03HA0",
+      "price": 606.48,
+      "priceWithoutVat": 513.97,
+      "original": true,
+      "sourceId": "s12",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer calls it 'רצועת V למנוע'"
+    }
+  ]
 }

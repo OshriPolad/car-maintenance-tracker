@@ -117,6 +117,134 @@
       "url": "https://www.hyundai.fi/wp-content/uploads/i30_kacc88sikirja_2012-2015.pdf",
       "access": "opened",
       "date": "2012-2015"
+    },
+    {
+      "id": "s12",
+      "type": "importer parts price list",
+      "title": "Colmobil spare-parts price list for Hyundai (HYU.PDF, 495 pages, about 22,000 rows; the page says the list is in force from 03.01.2024). Rows give catalogue number, description, price before VAT and availability; they do not name car models, so fit to the car comes from the part number. Each row used was read twice by the lead on 2026-12-25",
+      "url": "https://prodmedia.colmobil.co.il/spare-parts/HYU.PDF",
+      "access": "opened in a browser by the lead (PDF text read by position)",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s13",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autohitech: original Hyundai oil filter 26300-35505; fit rows name Ioniq hybrid 2016-2022, Elantra hybrid 2016-2022, Tucson 2.0 2017-2020 and i30 2008-2011 petrol",
+      "url": "https://autohitech.co.il/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-%D7%9B%D7%9C%D7%9C%D7%99-%D7%97%D7%99%D7%A6%D7%95%D7%A0%D7%99",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s14",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autostore: original Hyundai/Kia oil filter 26300-35505, one unit, price incl. VAT (stored copy of 2026-12-02); no fit list, tied by part number",
+      "url": "https://www.autostore.co.il/product/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F-hyundai-kia-26300-35505/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s15",
+      "type": "Israeli parts shop (price page)",
+      "title": "Shaked Parts: 'original' Hyundai/Kia oil filter 26300-35505, sale 50 / list 95, shown out of stock (stored copy of 2026-12-02)",
+      "url": "https://www.shakedparts.com/p/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%A7%D7%99%D7%94",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s16",
+      "type": "Israeli parts shop (price page)",
+      "title": "Shaked Parts: aftermarket cabin filter for i30 2008-2013, sale 30 / list 55",
+      "url": "https://www.shakedparts.com/p/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%9E%D7%96%D7%92%D7%9F-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-I30-%D7%9E08-%D7%A7%D7%99%D7%94-%D7%A1%D7%99%D7%93-%D7%9E08-%D7%A7%D7%99%D7%94-%D7%A4%D7%95%D7%A8%D7%98%D7%94-%D7%9E08",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s17",
+      "type": "Israeli parts shop (price page)",
+      "title": "Shaked Parts: aftermarket air filter for i30 2007-2011 petrol, sale 30 / list 60",
+      "url": "https://www.shakedparts.com/p/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%90%D7%95%D7%95%D7%99%D7%A8-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-I30-%D7%9E07-%D7%A7%D7%99%D7%94-%D7%A1%D7%99%D7%93-%D7%9E07-%D7%A7%D7%99%D7%94-%D7%A4%D7%95%D7%A8%D7%98%D7%94-%D7%9E07",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s18",
+      "type": "Israeli parts shop (price page)",
+      "title": "Just Motor: original Hyundai fuel filter 31910-2H000, 'fits Hyundai I30'",
+      "url": "https://www.justmotor.co.il/product/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%93%D7%9C%D7%A7-%D7%9E%D7%A7%D7%95%D7%A8%D7%99",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s19",
+      "type": "Israeli parts shop (price page)",
+      "title": "Otopoint: Brembo DOT 4 brake fluid, 500 ml",
+      "url": "https://www.otopoint.co.il/items/7956255-%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-DOT-4-brembo-%D7%91%D7%A8%D7%9E%D7%91%D7%95",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s20",
+      "type": "Israeli parts shop (price page)",
+      "title": "MK Motors brake-fluid page: Liqui Moly DOT4 500 ml and Motul DOT 3 & 4 500 ml",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%9E%D7%A0%D7%99%D7%9D-%D7%95%D7%AA%D7%95%D7%A1%D7%A4%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A9%D7%9E%D7%9F-%D7%91%D7%9C%D7%9E%D7%99%D7%9D",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s21",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autohitech: Brembo DOT4 brake fluid, 500 ml",
+      "url": "https://autohitech.co.il/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-dot4",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s22",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autostore brake-fluid category page: Castrol React Performance DOT4 1 L and Motul DOT 3&4 500 ml",
+      "url": "https://www.autostore.co.il/product-category/%D7%A0%D7%95%D7%96%D7%9C%D7%99%D7%9D/%D7%A0%D7%95%D7%96%D7%9C%D7%99-%D7%A9%D7%9E%D7%A0%D7%99-%D7%91%D7%9C%D7%9E%D7%99%D7%9D/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s23",
+      "type": "Israeli parts shop (price page)",
+      "title": "Petrotech: blue concentrated radiator coolant (ethylene glycol, for aluminium radiators), 4 L; the page says taxes are included",
+      "url": "https://www.petrotech.co.il/products/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%9C%D7%A8%D7%93%D7%99%D7%90%D7%98%D7%95%D7%A8-%D7%9B%D7%97%D7%95%D7%9C-%D7%9E%D7%A8%D7%95%D7%9B%D7%96-%D7%90%D7%91",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s24",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autostore: Hyundai/Kia ATF SP-III, 1 L, incl. VAT, shown out of stock",
+      "url": "https://www.autostore.co.il/product/%D7%A9%D7%9E%D7%9F-hyundai-kia-atf-sp-iii/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s25",
+      "type": "Israeli parts shop (price page)",
+      "title": "Topaz Parts: Hyundai ATF SP-III, 1 L, incl. VAT, shown out of stock",
+      "url": "https://topazparts.co.il/product/%D7%A9%D7%9E%D7%9F-%D7%92%D7%99%D7%A8-hyundai-atf-sp-iii-1l/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s26",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autohitech: Hyundai SP3 automatic gearbox fluid 04500-00100, 1 L",
+      "url": "https://autohitech.co.il/%D7%A0%D7%95%D7%96%D7%9C-%D7%92%D7%99%D7%A8-%D7%90%D7%95%D7%98-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-1l-sp3",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s27",
+      "type": "Israeli parts shop (price page)",
+      "title": "Motorstore: Hyundai SP III automatic gearbox fluid 04500-00100, 1 L",
+      "url": "https://www.motorstore.co.il/items/2650767-%D7%A9%D7%9E%D7%9F-%D7%92%D7%99%D7%A8-%D7%90%D7%95%D7%98%D7%95%D7%9E%D7%98-HYUNDAI-SP-III-1L-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -149,12 +277,12 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "carpartsonline catalogue page for i30 1600 2010: 'replacement' 50, MANN 65, original 70 and 78, Knecht 85. Generic catalogue, low confidence. The 38 NIS diesel insert on the same page was excluded.",
-          "priceMin": 50,
-          "priceMax": 85,
-          "priceSource": "s8",
-          "priceBasis": "unit not stated; generic catalogue page for i30 1600 2010",
-          "totalMin": 50,
-          "totalMax": 85
+          "priceMin": 32,
+          "priceMax": 134.91,
+          "priceSource": "s8, s12, s13, s14, s15",
+          "priceBasis": "unit not stated; generic catalogue page for i30 1600 2010. Prices read December 2026: Colmobil (importer) parts price list: 114.33 before VAT as printed (134.91 with 18% VAT added by us), original, part number 26300-35505 [s12]; Autohitech: 65, VAT not stated, original, part number 26300-35505 (unit not stated) [s13]; Autostore: 32 incl. VAT, original, part number 26300-35505 [s14]; Shaked Parts: 50, VAT not stated, original, part number 26300-35505 (sale price, 95 list; out of stock) [s15]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "totalMin": 32,
+          "totalMax": 134.91
         }
       ],
       "labourHours": {
@@ -165,17 +293,21 @@
       "sourcesCount": 2,
       "sourceIds": [
         "s1",
-        "s2"
+        "s2",
+        "s12",
+        "s13",
+        "s14",
+        "s15"
       ],
       "notes": "s1 (official FD manual, Europe): replace at every 20,000 km / 12 month column; severe use 7,500 km / 6 months. s2 (Walla quoting importer): service every 20,000 km or once a year (does not list what each service contains). s5 (garage) also says 20,000 km / 1 year but names no model years, so not counted. s6 says 15,000 km / 1 year without model years (conflict, not counted).",
       "cost": {
         "type": "estimated",
-        "partsMin": 179,
-        "partsMax": 327,
-        "independentMin": 419,
-        "independentMax": 767,
-        "authorizedMin": 539,
-        "authorizedMax": 987,
+        "partsMin": 161,
+        "partsMax": 377,
+        "independentMin": 401,
+        "independentMax": 817,
+        "authorizedMin": 521,
+        "authorizedMax": 1037,
         "ownersPaid": {
           "label": "טיפול תקופתי לרכבי יונדאי",
           "average": 976,
@@ -188,8 +320,8 @@
           "note": "What customers reported paying for a periodic service; whole visit incl. VAT, not tied to this engine or model year unless the title says so. See _community-prices.json."
         }
       },
-      "costMin": 419,
-      "costMax": 987,
+      "costMin": 401,
+      "costMax": 1037,
       "costNote": "Full visit: parts + labour."
     },
     {
@@ -207,11 +339,11 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "carpartsonline page for i30 1600 2010: AMC 55, 'replacement' 60, unbranded 84, original 270. Generic catalogue, low confidence.",
-          "priceMin": 55,
+          "priceMin": 30,
           "priceMax": 270,
-          "priceSource": "s8",
-          "priceBasis": "unit not stated; generic catalogue page",
-          "totalMin": 55,
+          "priceSource": "s8, s12, s16",
+          "priceBasis": "unit not stated; generic catalogue page. Prices read December 2026: Colmobil (importer) parts price list: 201.00 before VAT as printed (237.18 with 18% VAT added by us), original, part number 97133-2L000 [s12]; Shaked Parts: 30, VAT not stated, aftermarket (sale price, 55 list) [s16]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "totalMin": 30,
           "totalMax": 270
         }
       ],
@@ -222,19 +354,21 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
-        "s1"
+        "s1",
+        "s12",
+        "s16"
       ],
       "notes": "Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: replace at every service (20,000 km / 12 months). An Israeli garage says every 2 years or 30,000 km.",
       "cost": {
         "type": "estimated",
-        "partsMin": 55,
+        "partsMin": 30,
         "partsMax": 270,
-        "independentMin": 145,
+        "independentMin": 120,
         "independentMax": 430,
-        "authorizedMin": 190,
+        "authorizedMin": 165,
         "authorizedMax": 510
       },
-      "costMin": 145,
+      "costMin": 120,
       "costMax": 510,
       "costNote": "Added to a periodic visit: parts + extra labour only."
     },
@@ -254,11 +388,11 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "carpartsonline page for i30 1600 2010: UNI 45, 'replacement' 45, Knecht 65, unbranded 68, MANN 75, original 290. Generic catalogue, low confidence.",
-          "priceMin": 45,
+          "priceMin": 30,
           "priceMax": 290,
-          "priceSource": "s8",
-          "priceBasis": "unit not stated; generic catalogue page",
-          "totalMin": 45,
+          "priceSource": "s8, s12, s17",
+          "priceBasis": "unit not stated; generic catalogue page. Prices read December 2026: Colmobil (importer) parts price list: 168.92 before VAT as printed (199.33 with 18% VAT added by us), original, part number 28113-2H000 (fit by cross-reference rows naming the FD 1.6) [s12]; Shaked Parts: 30, VAT not stated, aftermarket (sale price, 60 list) [s17]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "totalMin": 30,
           "totalMax": 290
         }
       ],
@@ -269,19 +403,21 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
-        "s1"
+        "s1",
+        "s12",
+        "s17"
       ],
       "notes": "Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: inspect at 20,000 km steps, replace every 40,000 km / 24 months.",
       "cost": {
         "type": "estimated",
-        "partsMin": 45,
+        "partsMin": 30,
         "partsMax": 290,
-        "independentMin": 105,
+        "independentMin": 90,
         "independentMax": 410,
-        "authorizedMin": 135,
+        "authorizedMin": 120,
         "authorizedMax": 470
       },
-      "costMin": 105,
+      "costMin": 90,
       "costMax": 470,
       "costNote": "Added to a periodic visit: parts + extra labour only."
     },
@@ -302,14 +438,18 @@
           "spec": "4-cylinder engine (4 plugs; the s9 service kit for i30 1600 2010 also lists 4). carpartsonline listings for i30 1600 2010 run from 26 to 225 NIS (original 160) and the page does not say per plug or per set. Generic catalogue, low confidence.",
           "priceMin": 26,
           "priceMax": 225,
-          "priceSource": "s8",
-          "priceBasis": "unknown"
+          "priceSource": "s8, s12",
+          "priceBasis": "Prices read December 2026: Colmobil (importer) parts price list: 88.58 before VAT as printed (104.52 with 18% VAT added by us), original, part number 18855-10060 (price per plug; fit by cross-reference rows naming the FD 1.6) [s12]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "totalMin": 104,
+          "totalMax": 900,
+          "totalNote": "price per unit multiplied by 4"
         }
       ],
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
-        "s1"
+        "s1",
+        "s12"
       ],
       "notes": "Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: replace every 40,000 km / 24 months.",
       "cost": null,
@@ -332,17 +472,24 @@
           "name": "נוזל בלמים",
           "quantity": 0.8,
           "unit": "ליטר",
-          "spec": "DOT 3 or DOT 4; system capacity 0.7-0.8 L per manual p. 9-4. No Israeli price found.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "spec": "DOT 3 or DOT 4; system capacity 0.7-0.8 L per manual p. 9-4.",
+          "priceMin": 30,
+          "priceMax": 35,
+          "priceSource": "s19, s20, s21, s22",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 500 ml bottle; two bottles cover the 0.7-0.8 L system. Prices read December 2026: Otopoint: 30, VAT not stated, original or aftermarket not stated (Brembo DOT 4, 500 ml) [s19]; MK Motors: 35, VAT not stated, original or aftermarket not stated (Liqui Moly DOT4, 500 ml) [s20]; Autohitech: 35, VAT not stated, original or aftermarket not stated (Brembo DOT4, 500 ml) [s21]. Not in the range (other pack size): Autostore: 79, VAT not stated, original or aftermarket not stated (Castrol React Performance DOT4, 1 L bottle) [s22].",
+          "totalMin": 60,
+          "totalMax": 70,
+          "totalNote": "price per unit multiplied by 2"
         }
       ],
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
-        "s1"
+        "s1",
+        "s19",
+        "s20",
+        "s21",
+        "s22"
       ],
       "notes": "Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: no scheduled replacement; the water content of the brake and clutch fluid is checked every 40,000 km / 24 months and the fluid is replaced if needed. An Israeli garage says every 2 years or 30,000 km.",
       "cost": null,
@@ -365,17 +512,22 @@
           "name": "נוזל קירור",
           "quantity": 6.0,
           "unit": "ליטר",
-          "spec": "Ethylene-glycol coolant for aluminium radiators; system capacity 6.0 L for the 1.6 petrol as read from manual p. 9-4 (column layout ambiguous). No Israeli price found.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "spec": "Ethylene-glycol coolant for aluminium radiators; system capacity 6.0 L for the 1.6 petrol as read from manual p. 9-4 (column layout ambiguous).",
+          "priceMin": 70.88,
+          "priceMax": 70.88,
+          "priceSource": "s23, s12",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). One shop only. A 4 L concentrate mixed 1:1 gives 8 L, which covers the 6.0 L system. Prices read December 2026: Petrotech: 70.88 incl. VAT, original or aftermarket not stated (blue concentrate, 4 L, sale price; page says taxes included) [s23]. Not in the range (importer's own coolant, per 1 L): Colmobil (importer) parts price list: 95.79 before VAT as printed (113.03 with 18% VAT added by us), original, part number 99927ADEP02 (the importer's 'נוזל קירור 1 ליטר'; the list does not say which models it is for or whether it is concentrate) [s12].",
+          "totalMin": 70.88,
+          "totalMax": 70.88,
+          "totalNote": "one pack or unit covers the job"
         }
       ],
       "labourHours": null,
       "sourcesCount": 2,
       "sourceIds": [
-        "s1"
+        "s1",
+        "s23",
+        "s12"
       ],
       "notes": "Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: first at 100,000 km / 60 months, then every 40,000 km / 24 months (an English edition of the manual says the same). 6.0 L system capacity.",
       "cost": null,
@@ -398,17 +550,25 @@
           "name": "שמן גיר אוטומטי",
           "quantity": 6.8,
           "unit": "ליטר",
-          "spec": "ATF SP-III (Diamond / SK); system capacity 6.8 L for the 1.6 petrol per manual p. 9-4. No Israeli price found.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "spec": "ATF SP-III (Diamond / SK); system capacity 6.8 L for the 1.6 petrol per manual p. 9-4.",
+          "priceMin": 55,
+          "priceMax": 181.09,
+          "priceSource": "s24, s25, s26, s27, s12",
+          "priceBasis": "SP-III fluid, per 1 L bottle; seven bottles for the 6.8 L total capacity (a drain-and-fill takes less). Prices read December 2026: Autostore: 55 incl. VAT, original (1 L, out of stock) [s24]; Topaz Parts: 70 incl. VAT, original (1 L, out of stock) [s25]; Autohitech: 75, VAT not stated, original (04500-00100, 1 L) [s26]; Motorstore: 100, VAT not stated, original (04500-00100, 1 L; shipping extra) [s27]; Colmobil (importer) parts price list: 153.47 before VAT as printed (181.09 with 18% VAT added by us), original, part number 04500-00100 (the importer's SP-III, per litre) [s12]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "totalMin": 385,
+          "totalMax": 1267.63,
+          "totalNote": "price per unit multiplied by 7"
         }
       ],
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
-        "s1"
+        "s1",
+        "s24",
+        "s25",
+        "s26",
+        "s27",
+        "s12"
       ],
       "notes": "Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: automatic transmission fluid: inspect at each service, replace every 60,000 km / 36 months. Severe use: 40,000 km.",
       "cost": null,
@@ -451,17 +611,19 @@
           "name": "מסנן דלק",
           "quantity": 1,
           "unit": "יחידה",
-          "spec": "No Israeli price found.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "spec": "",
+          "priceMin": 202,
+          "priceMax": 289.27,
+          "priceSource": "s12, s18",
+          "priceBasis": "Prices read December 2026: Colmobil (importer) parts price list: 245.14 before VAT as printed (289.27 with 18% VAT added by us), original, part number 31910-2H000 (fit by a cross-reference row naming the FD 1.6) [s12]; Just Motor: 202, VAT not stated, original, part number 31910-2H000 (unit not stated) [s18]."
         }
       ],
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
-        "s1"
+        "s1",
+        "s12",
+        "s18"
       ],
       "notes": "Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: replace at 60,000 and 120,000 km; a footnote says every 120,000 km when the filter is inside the tank, which is the case here.",
       "cost": null,
@@ -582,5 +744,70 @@
     "Part prices on model-specific pages"
   ],
   "status": "DRAFT - schedule read from the official manual's chart (Europe-market edition); the 20,000 km interval also matches a 2013 Israeli article quoting the importer; the 2013-2016 model is not covered",
-  "checkedAgainstSources": "2026-12-02"
+  "checkedAgainstSources": "2026-12-02",
+  "importerPartPrices": [
+    {
+      "part": "מסנן שמן",
+      "partNumber": "26300-35505",
+      "price": 134.91,
+      "priceWithoutVat": 114.33,
+      "original": true,
+      "sourceId": "s12",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us."
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "97133-2L000",
+      "price": 237.18,
+      "priceWithoutVat": 201.0,
+      "original": true,
+      "sourceId": "s12",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us."
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "28113-2H000",
+      "price": 199.33,
+      "priceWithoutVat": 168.92,
+      "original": true,
+      "sourceId": "s12",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. fit by cross-reference rows naming the FD 1.6"
+    },
+    {
+      "part": "מצת",
+      "partNumber": "18855-10060",
+      "price": 104.52,
+      "priceWithoutVat": 88.58,
+      "original": true,
+      "sourceId": "s12",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. price per plug; fit by cross-reference rows naming the FD 1.6"
+    },
+    {
+      "part": "מסנן דלק",
+      "partNumber": "31910-2H000",
+      "price": 289.27,
+      "priceWithoutVat": 245.14,
+      "original": true,
+      "sourceId": "s12",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. fit by a cross-reference row naming the FD 1.6"
+    },
+    {
+      "part": "נוזל קירור",
+      "partNumber": "99927ADEP02",
+      "price": 113.03,
+      "priceWithoutVat": 95.79,
+      "original": true,
+      "sourceId": "s12",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's 'נוזל קירור 1 ליטר'; the list does not say which models it is for or whether it is concentrate"
+    },
+    {
+      "part": "שמן גיר אוטומטי",
+      "partNumber": "04500-00100",
+      "price": 181.09,
+      "priceWithoutVat": 153.47,
+      "original": true,
+      "sourceId": "s12",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's SP-III, per litre"
+    }
+  ]
 }

@@ -143,6 +143,38 @@
       "url": "https://www.otopoint.co.il/",
       "access": "opened",
       "date": "2026-12-23"
+    },
+    {
+      "id": "s15",
+      "type": "importer parts price list",
+      "title": "Colmobil spare-parts price list for Hyundai (HYU.PDF, 495 pages, about 22,000 rows; the page says the list is in force from 03.01.2024). Rows give catalogue number, description, price before VAT and availability; they do not name car models, so fit to the car comes from the part number. Each row used was read twice by the lead on 2026-12-25",
+      "url": "https://prodmedia.colmobil.co.il/spare-parts/HYU.PDF",
+      "access": "opened in a browser by the lead (PDF text read by position)",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s16",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autohitech: original Hyundai oil filter 26300-35505; fit rows name Ioniq hybrid 2016-2022, Elantra hybrid 2016-2022, Tucson 2.0 2017-2020 and i30 2008-2011 petrol",
+      "url": "https://autohitech.co.il/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-%D7%9B%D7%9C%D7%9C%D7%99-%D7%97%D7%99%D7%A6%D7%95%D7%A0%D7%99",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s17",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autostore: original Hyundai/Kia oil filter 26300-35505, one unit, price incl. VAT (stored copy of 2026-12-02); no fit list, tied by part number",
+      "url": "https://www.autostore.co.il/product/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F-hyundai-kia-26300-35505/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s18",
+      "type": "Israeli parts shop (price page)",
+      "title": "Ambil: 'EHYBRID' coolant for hybrid and regular cars, 5 L, sale price 158 (regular 198)",
+      "url": "https://ambil-shop.co.il/product/28298/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -174,11 +206,11 @@
           "name": "מסנן שמן",
           "quantity": 1,
           "unit": "יחידה",
-          "spec": "No Israeli listing naming the Elantra hybrid 2021+ was found.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "spec": "",
+          "priceMin": 32,
+          "priceMax": 134.91,
+          "priceSource": "s15, s16, s17",
+          "priceBasis": "Prices read December 2026: Colmobil (importer) parts price list: 114.33 before VAT as printed (134.91 with 18% VAT added by us), original, part number 26300-35505 [s15]; Autohitech: 65, VAT not stated, original, part number 26300-35505 (unit not stated) [s16]; Autostore: 32 incl. VAT, original, part number 26300-35505 [s17]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged."
         }
       ],
       "labourHours": null,
@@ -186,7 +218,10 @@
       "sourceIds": [
         "s12",
         "s1",
-        "s2"
+        "s2",
+        "s15",
+        "s16",
+        "s17"
       ],
       "notes": "Importer manual (s12, PDF p.479-482): 'replace every 12,000 km or every 12 months' (text row, not the 15,000 km column step), valid for the recommended oil; otherwise 6,000 km / 6 months as in the severe table. CONFLICT with 15,000 km in the 2025 English edition (s1) - see israelInterval.",
       "cost": {
@@ -222,11 +257,11 @@
           "name": "מסנן מזגן",
           "quantity": 1,
           "unit": "יחידה",
-          "spec": "No Israeli listing naming the Elantra 2021+ was found (Shaked's 11 Hyundai cabin filters do not include it).",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "spec": "",
+          "priceMin": 359.9,
+          "priceMax": 359.9,
+          "priceSource": "s15",
+          "priceBasis": "Part number 97133-L1000 (US parts catalogue for the Elantra Hybrid). One seller only: the importer. Prices read December 2026: Colmobil (importer) parts price list: 305.00 before VAT as printed (359.90 with 18% VAT added by us), original, part number 97133-L1000 [s15]."
         }
       ],
       "labourHours": null,
@@ -234,7 +269,8 @@
       "sourceIds": [
         "s12",
         "s1",
-        "s11"
+        "s11",
+        "s15"
       ],
       "notes": "Importer manual (s12, PDF p.479-482): 'replace every 24,000 km' (no month value). CONFLICT: the file keeps 15,000 km / 12 months from the 2025 edition (s1) and Israeli garage pages (s11), the more cautious value. s1: R at every column. An independent Israeli garage page for the Elantra (s5) instead quotes every two years or 30,000 km and bills it separately; that page does not state generation, so it is not counted. 2023 edition: every 16,000 miles (no km printed). An Israeli garage says every 2 years or 30,000 km. Israeli evidence: a customer-reported 15,000 km service on a 2022 Elantra hybrid included a cabin filter replacement (s11).",
       "cost": null,
@@ -259,10 +295,10 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "Shaked lists an air filter titled for 'Elantra and Kona' at 30 NIS per unit, but with no years, so fit to the CN7 hybrid is not confirmed and the price is not recorded.",
-          "priceMin": 46,
-          "priceMax": 46,
-          "priceSource": "s13",
-          "priceBasis": "one filter, aftermarket, listed for 2022 onward"
+          "priceMin": 246.73,
+          "priceMax": 246.73,
+          "priceSource": "s15",
+          "priceBasis": "Part number 28113-BY100: the only air filter in the 2022 and 2023 Elantra Hybrid parts diagrams. The earlier 46 NIS price was removed: that filter is cross-referenced to 28113-AA100, which the catalogues list for the non-hybrid engines only. One seller only: the importer. Prices read December 2026: Colmobil (importer) parts price list: 209.09 before VAT as printed (246.73 with 18% VAT added by us), original, part number 28113-BY100 [s15]."
         }
       ],
       "labourHours": null,
@@ -271,7 +307,8 @@
         "s12",
         "s10",
         "s2",
-        "s1"
+        "s1",
+        "s15"
       ],
       "notes": "Importer manual (s12, PDF p.479-482): air filter inspected at 15,000 and 30,000 km and replaced at 45,000 km, repeating: replace every 45,000 km or 36 months, inspect at every service. The earlier 15,000 km figure was the inspection step.",
       "cost": null,
@@ -330,17 +367,21 @@
           "quantity": 4,
           "unit": "יחידה",
           "spec": "Quantity 4 follows from the 4-cylinder engine (s4); the manual pages read did not print the plug type. Shaked sells an original iridium plug set for Hyundai/Kia 1600 GDI at 253 NIS (list 400), set size not stated and no model named - not recorded as a price.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 232.14,
+          "priceMax": 232.14,
+          "priceSource": "s15",
+          "priceBasis": "Part number 18868-08095, four per engine. One seller only: the importer. Prices read December 2026: Colmobil (importer) parts price list: 196.73 before VAT as printed (232.14 with 18% VAT added by us), original, part number 18868-08095 (price per plug) [s15].",
+          "totalMin": 928.56,
+          "totalMax": 928.56,
+          "totalNote": "price per unit multiplied by 4"
         }
       ],
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
         "s12",
-        "s1"
+        "s1",
+        "s15"
       ],
       "notes": "Importer manual (s12, PDF p.479-482): 'replace every 165,000 km' (no month value; may be replaced earlier). The English edition (s1) gave 150,000 km as read earlier.",
       "cost": null,
@@ -365,27 +406,34 @@
           "quantity": 5.9,
           "unit": "ליטר",
           "spec": "Phosphate-based ethylene-glycol coolant for aluminium radiators, mixed with water. 5.9 L is the system capacity.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 158,
+          "priceMax": 158,
+          "priceSource": "s18",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). One shop only; the product is sold for hybrid cars and its page does not print the coolant chemistry. Per 5 L pack; two packs for the 5.9 L engine circuit. Prices read December 2026: Ambil: 158, VAT not stated, original or aftermarket not stated ('EHYBRID' coolant, 5 L, sale price, 198 regular) [s18].",
+          "totalMin": 316,
+          "totalMax": 316,
+          "totalNote": "price per unit multiplied by 2"
         },
         {
           "name": "נוזל קירור ממיר",
           "quantity": 2.8,
           "unit": "ליטר",
           "spec": "Same coolant type. 2.8 L is the system capacity.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 158,
+          "priceMax": 158,
+          "priceSource": "s18",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). One shop only; per 5 L pack, which covers the 2.8 L inverter circuit. Prices read December 2026: Ambil: 158, VAT not stated, original or aftermarket not stated ('EHYBRID' coolant, 5 L, sale price, 198 regular) [s18].",
+          "totalMin": 158,
+          "totalMax": 158,
+          "totalNote": "one pack or unit covers the job"
         }
       ],
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
         "s12",
-        "s1"
+        "s1",
+        "s18"
       ],
       "notes": "Importer manual (s12, PDF p.479-482): engine / inverter coolant, first replacement at 195,000 km or 120 months, then every 50,000 km or 24 months. The English edition (s1) gave 30,000 km for the repeat as read earlier.",
       "cost": null,
@@ -410,17 +458,18 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 606.48,
+          "priceMax": 606.48,
+          "priceSource": "s15",
+          "priceBasis": "Part number 25212-03HA0: the only drive belt in the hybrid engine's parts diagrams. No page calls it the HSG belt by name, so the match to this service is an estimate. One seller only: the importer. Prices read December 2026: Colmobil (importer) parts price list: 513.97 before VAT as printed (606.48 with 18% VAT added by us), original, part number 25212-03HA0 (the importer calls it 'רצועת V למנוע') [s15]."
         }
       ],
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
         "s12",
-        "s1"
+        "s1",
+        "s15"
       ],
       "notes": "Importer manual (s12, PDF p.479-482): HSG belt 'inspect every 12,000 km or 12 months and replace every 108,000 km or every 48 months'. The English edition (s1) gave 105,000 km as read earlier.",
       "cost": null,
@@ -550,5 +599,52 @@
     "Oil filter price on a page that names the hybrid (two candidates were rejected by the checker)"
   ],
   "status": "DRAFT - schedule from the importer's Hebrew owner's manual (2021 edition, read as page images, independently checked). Oil interval 12,000 km and cabin filter are recorded conflicts with the 2025 edition; not checked against a service booklet",
-  "checkedAgainstSources": "2026-12-24"
+  "checkedAgainstSources": "2026-12-24",
+  "importerPartPrices": [
+    {
+      "part": "מסנן שמן",
+      "partNumber": "26300-35505",
+      "price": 134.91,
+      "priceWithoutVat": 114.33,
+      "original": true,
+      "sourceId": "s15",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us."
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "97133-L1000",
+      "price": 359.9,
+      "priceWithoutVat": 305.0,
+      "original": true,
+      "sourceId": "s15",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us."
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "28113-BY100",
+      "price": 246.73,
+      "priceWithoutVat": 209.09,
+      "original": true,
+      "sourceId": "s15",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us."
+    },
+    {
+      "part": "מצת",
+      "partNumber": "18868-08095",
+      "price": 232.14,
+      "priceWithoutVat": 196.73,
+      "original": true,
+      "sourceId": "s15",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. price per plug"
+    },
+    {
+      "part": "רצועת HSG",
+      "partNumber": "25212-03HA0",
+      "price": 606.48,
+      "priceWithoutVat": 513.97,
+      "original": true,
+      "sourceId": "s15",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer calls it 'רצועת V למנוע'"
+    }
+  ]
 }

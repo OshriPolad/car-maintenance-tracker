@@ -149,6 +149,22 @@
       "url": "https://www.midrag.co.il/Content/PriceList/9208",
       "access": "search result text",
       "date": "2026-12-04"
+    },
+    {
+      "id": "s16",
+      "type": "Israeli parts shop (price page)",
+      "title": "Petrotech: blue concentrated radiator coolant (ethylene glycol, for aluminium radiators), 4 L; the page says taxes are included",
+      "url": "https://www.petrotech.co.il/products/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%9C%D7%A8%D7%93%D7%99%D7%90%D7%98%D7%95%D7%A8-%D7%9B%D7%97%D7%95%D7%9C-%D7%9E%D7%A8%D7%95%D7%9B%D7%96-%D7%90%D7%91",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s17",
+      "type": "importer parts price list",
+      "title": "Colmobil spare-parts price list for Hyundai (HYU.PDF, 495 pages, about 22,000 rows; the page says the list is in force from 03.01.2024). Rows give catalogue number, description, price before VAT and availability; they do not name car models, so fit to the car comes from the part number. Each row used was read twice by the lead on 2026-12-25",
+      "url": "https://prodmedia.colmobil.co.il/spare-parts/HYU.PDF",
+      "access": "opened in a browser by the lead (PDF text read by position)",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -471,17 +487,22 @@
           "quantity": 7.2,
           "unit": "ליטר",
           "spec": "Ethylene-glycol coolant for aluminium radiators mixed with distilled water; 7.2 L is the engine coolant system capacity printed in the manual (s4); inverter/battery-system coolant capacity not found for this generation",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 70.88,
+          "priceMax": 70.88,
+          "priceSource": "s16, s17",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). One shop only. A 4 L concentrate mixed 1:1 gives 8 L, which covers the 7.2 L system. Prices read December 2026: Petrotech: 70.88 incl. VAT, original or aftermarket not stated (blue concentrate, 4 L, sale price; page says taxes included) [s16]. Not in the range (importer's own coolant, per 1 L): Colmobil (importer) parts price list: 95.79 before VAT as printed (113.03 with 18% VAT added by us), original, part number 99927ADEP02 (the importer's 'נוזל קירור 1 ליטר'; the list does not say which models it is for or whether it is concentrate) [s17].",
+          "totalMin": 70.88,
+          "totalMax": 70.88,
+          "totalNote": "one pack or unit covers the job"
         }
       ],
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
         "s13",
-        "s3"
+        "s3",
+        "s16",
+        "s17"
       ],
       "notes": "European edition: first at 180,000 km / 10 years, then every 30,000 km / 24 months. Australian edition: first at 195,000 km / 120 months.",
       "cost": null,
@@ -508,5 +529,16 @@
     "Inverter coolant capacity; spark plug type"
   ],
   "status": "DRAFT - weak: oil interval solid; other items differ between the manual's European and Australian editions and no Israeli source says which applies",
-  "checkedAgainstSources": "2026-12-02"
+  "checkedAgainstSources": "2026-12-02",
+  "importerPartPrices": [
+    {
+      "part": "נוזל קירור",
+      "partNumber": "99927ADEP02",
+      "price": 113.03,
+      "priceWithoutVat": 95.79,
+      "original": true,
+      "sourceId": "s17",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's 'נוזל קירור 1 ליטר'; the list does not say which models it is for or whether it is concentrate"
+    }
+  ]
 }

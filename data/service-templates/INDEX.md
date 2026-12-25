@@ -21,8 +21,8 @@ Collected 2026-12-02. Every file is `"verified": false` until checked against a 
 | `mazda-3.json` | Mazda 3 | 2013-2018 | 15,000 km | 8/8 | 538-912 | 703-1132 | 400-975 (4) | DRAFT |
 | `mazda-cx-5.json` | Mazda CX-5 | 2017-2025 | 15,000 km | 7/7 | 467-784 | 617-984 | 499-975 (4) | DRAFT |
 | `mitsubishi-outlander.json` | Mitsubishi Outlander | 2013-2021 | 15,000 km | 7/7 | 419-902 | 539-1122 | 499-926 (5) | DRAFT |
-| `seat-ibiza.json` | Seat Ibiza | 2017-2026 | 15,000 km | 5/8 | 488-708 | 608-928 | 244-1732 (14) | USABLE WITH GAPS |
-| `skoda-octavia.json` | Skoda Octavia | 2013-2018 | 15,000 km | 6/9 | 379-765 | 499-985 | 600-708 (3) | DRAFT |
+| `seat-ibiza.json` | Seat Ibiza | 2017-2026 | 15,000 km | 5/8 | 488-726 | 608-946 | 244-1732 (14) | USABLE WITH GAPS |
+| `skoda-octavia.json` | Skoda Octavia | 2013-2018 | 15,000 km | 6/9 | 379-767 | 499-987 | 600-708 (3) | DRAFT |
 | `sym-cruisym-300.json` | SYM Cruisym 300 | 2017-2026 | 1,000 then every 5,000 km | 8/9 | - | 323-1440 (5) | DRAFT |
 | `sym-joymax-250.json` | SYM Joymax Z 250 / Joymax Z+ 250 | 2019-2026 | 1,000 then every 5,000 km | 8/11 | - | 373-1897 (10) | DRAFT |
 | `sym-joyride-125.json` | SYM Joyride S 125 | 2017-2026 | 1,000 then every 5,000 km | 9/10 | - | 196-4161 (12) | DRAFT |

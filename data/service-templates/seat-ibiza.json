@@ -189,6 +189,38 @@
       "url": "https://www.otopoint.co.il/items/1924797-%D7%A7%D7%99%D7%98-%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A1%D7%99%D7%90%D7%98-%D7%90%D7%99%D7%91%D7%99%D7%96%D7%94-",
       "access": "opened",
       "date": ""
+    },
+    {
+      "id": "s21",
+      "type": "Israeli parts shop (price page)",
+      "title": "Solo: MANN W712/95 oil filter; names Ibiza 2017-2026 999 cc and Octavia 1395 cc",
+      "url": "https://www.solomycar.co.il/item/23275/%D7%9E.%D7%A9%D7%9E%D7%9F-%D7%A4%D7%95%D7%9C%D7%A7%D7%A1%D7%95%D7%95%D7%92%D7%9F-%D7%92%D7%95%D7%9C%D7%A3-%D7%90%D7%95%D7%A7%D7%98%D7%91%D7%99%D7%94-1.4TSI-1.2TSI-%D7%9E13",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s22",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autostore: VW original oil filter 04E115561H, one unit, incl. VAT, shown out of stock",
+      "url": "https://www.autostore.co.il/product/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F-vw-04e-115-561-h/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s23",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autostore: VW original oil filter 04E115561AC, one unit, incl. VAT, shown out of stock",
+      "url": "https://www.autostore.co.il/product/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F-vw-04e-115-561-ac/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s24",
+      "type": "Israeli parts shop (price page)",
+      "title": "Harel Parts: VAG original oil filter 04E115561H",
+      "url": "https://harel-parts.co.il/shop/%D7%97%D7%9C%D7%A7%D7%99-%D7%97%D7%99%D7%9C%D7%95%D7%A3/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F-vag-04e115561h/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -221,11 +253,11 @@
           "unit": "יחידה",
           "spec": "Original VW filter for EA211 TSI engines; the shop pages name the engine family, and Seat Ibiza 1.0 TSI only in page keywords (no year list). Part numbers as shown on the shop pages: 04E115561T (49) and 04E115561AC (69).",
           "priceMin": 49,
-          "priceMax": 69,
-          "priceBasis": "unit not stated; pages name the engine family, not the Ibiza",
-          "priceSource": "s7, s8",
+          "priceMax": 86.85,
+          "priceBasis": "unit not stated; pages name the engine family, not the Ibiza. Prices read December 2026: Solo: 86.85, VAT not stated, aftermarket (MANN W712/95) [s21]; Autostore: 55 incl. VAT, original, part number 04E115561H (out of stock) [s22]; Autostore: 52 incl. VAT, original, part number 04E115561AC (out of stock) [s23]; Harel Parts: 50, VAT not stated, original, part number 04E115561H [s24].",
+          "priceSource": "s7, s8, s21, s22, s23, s24",
           "totalMin": 49,
-          "totalMax": 69
+          "totalMax": 86.85
         }
       ],
       "labourHours": {
@@ -237,17 +269,21 @@
       "sourceIds": [
         "s1",
         "s2",
-        "s3"
+        "s3",
+        "s21",
+        "s22",
+        "s23",
+        "s24"
       ],
       "notes": "KJ-specific confirmation: s1 (official Ibiza KJ manual, QI4 = 15,000 km or 1 year; QI1/QI2/QI3 = 5,000/7,500/10,000 km or 1 year; Israeli sources s2 and s3 give 15,000 km (s3 also 'every year') but both describe the 4th generation, so they are not counted in sourcesCount.",
       "cost": {
         "type": "estimated",
         "partsMin": 248,
-        "partsMax": 268,
+        "partsMax": 286,
         "independentMin": 488,
-        "independentMax": 708,
+        "independentMax": 726,
         "authorizedMin": 608,
-        "authorizedMax": 928,
+        "authorizedMax": 946,
         "ownersPaid": {
           "label": "טיפול תקופתי לסיאט איביזה",
           "average": 803,
@@ -261,7 +297,7 @@
         }
       },
       "costMin": 488,
-      "costMax": 928,
+      "costMax": 946,
       "costNote": "Full visit: parts + labour."
     },
     {

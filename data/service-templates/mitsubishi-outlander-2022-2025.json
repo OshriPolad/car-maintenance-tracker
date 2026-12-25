@@ -1,0 +1,429 @@
+{
+  "make": "Mitsubishi",
+  "model": "Outlander",
+  "registry": {
+    "makes": [
+      "מיצובישי"
+    ],
+    "models": [
+      "OUTLANDER"
+    ]
+  },
+  "vehicleType": "CAR",
+  "yearFrom": 2022,
+  "yearTo": 2025,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 2488,
+    "engineCode": "PR25",
+    "transmission": "CVT (automatic, continuously variable)",
+    "note": "4th generation, 2.5 petrol 181 hp, CVT, 7 seats, mostly front-wheel drive (4WD on some Luxury trims). Israeli evidence: spec sheets of 2024 and 2025 [s1][s2]; Carzone sales 3,018 units in 2022 and 5,171 in 2023, the listed trims all 2.5 [s3][s4]. From July 2026 a 1.5 turbo mild hybrid replaced it [s6], so the range ends at 2025; 2026 cars may be either and were not checked in the registry. No Israeli sale of a 4th-generation PHEV was found (iCar, August 2025 [s5]); PHEV not covered. Engine code PR25DD comes from foreign catalogue page titles; s7 names the engine PR25."
+  },
+  "israelInterval": {
+    "firstAtKm": 15000,
+    "km": 15000,
+    "months": 12,
+    "source": "s7",
+    "note": "15,000 km or 12 months: Australian schedule, agreeing with an Israeli garage page (Goldmobil, not engine-specific) [s9]. A SOLO article says yearly or 20,000 km without naming a source [s10]. No importer (Colmobil) document for this model's schedule was opened."
+  },
+  "collectedBy": "research agent",
+  "collectedAt": "2026-12-25",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "press (importer spec sheet hosted by auto.co.il)",
+      "title": "Outlander 7-seat brochure dated April 2024: 2.5 petrol 181 hp, CVT, 2WD/4WD",
+      "url": "https://static.auto.co.il/media/uahj5l5a/3736.pdf",
+      "access": "opened",
+      "date": "2024-04"
+    },
+    {
+      "id": "s2",
+      "type": "press (spec sheet hosted by auto.co.il)",
+      "title": "Outlander facelift spec sheet 2025: 2.5 181 hp CVT, 7 seats",
+      "url": "https://static.auto.co.il/media/znlop45n/mitsubishi-outlander-mifrat-2025-8.pdf",
+      "access": "opened",
+      "date": "2025"
+    },
+    {
+      "id": "s3",
+      "type": "press",
+      "title": "Carzone: Outlander 2022, sales by trim (3,018 units)",
+      "url": "https://www.carzone.co.il/Mitsubishi/Outlander/2022/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s4",
+      "type": "press",
+      "title": "Carzone: Outlander 2023, sales by trim (5,171 units)",
+      "url": "https://www.carzone.co.il/Mitsubishi/Outlander/2023/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s5",
+      "type": "press",
+      "title": "iCar: Outlander facelift in Israel, 2.5 181 hp CVT, no PHEV",
+      "url": "https://icar.co.il/news/by11211bkole",
+      "access": "opened",
+      "date": "2025-08-05"
+    },
+    {
+      "id": "s6",
+      "type": "press",
+      "title": "auto.co.il: 1.5 turbo mild hybrid replaces the 2.5 in Israel",
+      "url": "https://www.auto.co.il/articles/car-news/local-news/mitsubishi-outlander-mhev/",
+      "access": "opened",
+      "date": "2026-07-21"
+    },
+    {
+      "id": "s7",
+      "type": "official manufacturer schedule (Mitsubishi Motors Australia, 22MY ZM Outlander)",
+      "title": "22MY ZM Outlander service schedule",
+      "url": "https://media.adtorqueedge.com/mitsubishi-au/maintenance-schedule/pdfs/22MY-ZM-Outlander-service-schedule.pdf",
+      "access": "opened",
+      "date": "2022"
+    },
+    {
+      "id": "s8",
+      "type": "official manual (Mitsubishi Motors Canada, 2023 Outlander)",
+      "title": "2023 Outlander owner's manual: capacities and fluids",
+      "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/23_Outlander_English.pdf",
+      "access": "opened",
+      "date": "2023"
+    },
+    {
+      "id": "s9",
+      "type": "garage price list",
+      "title": "Goldmobil Jerusalem: what a Mitsubishi service includes (not engine- or year-specific)",
+      "url": "https://www.goldmobil.co.il/%D7%9E%D7%94-%D7%9B%D7%95%D7%9C%D7%9C-%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9C%D7%A8%D7%9B%D7%91-%D7%9E%D7%99%D7%A6%D7%95%D7%91%D7%99%D7%A9%D7%99-%D7%9B%D7%9A-%D7%AA%D7%93%D7%A2%D7%95-%D7%A9%D7%90%D7%AA/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s10",
+      "type": "parts shop article",
+      "title": "SOLO: Outlander periodic service (generic; its item table looks converted from miles and was not used)",
+      "url": "https://www.solomycar.co.il/article/196/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%AA%D7%A7%D7%95%D7%A4%D7%AA%D7%99-%D7%9E%D7%99%D7%A6%D7%95%D7%91%D7%99%D7%A9%D7%99-%D7%90%D7%90%D7%95%D7%98%D7%9C%D7%A0%D7%93%D7%A8",
+      "access": "opened",
+      "date": ""
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 5.1,
+          "unit": "ליטר",
+          "spec": "SP 0W-20; 5.1 L drain-and-refill with filter, 4.8 L without (Canadian 2023 manual)",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "part number not confirmed",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s7",
+        "s9",
+        "s8"
+      ],
+      "notes": "Australian Mitsubishi schedule for the 22MY ZM Outlander [s7]: 15,000 km or 12 months, severe use 7,500 km. Goldmobil gives 15,000 km for the Outlander (generation not named). s8 confirms quantity and grade only."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.4,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s7"
+      ],
+      "notes": "ESTIMATE: Mitsubishi Australia's 22MY schedule; no Israeli or importer document for this generation. | Australian Mitsubishi schedule for the 22MY ZM Outlander [s7]: the 'air purifier filter' row is marked R at every service column, more often in severe use. Reading it as the cabin filter is our interpretation; the table layout was flattened.",
+      "noteHe": "הערכה: לפי לוח התחזוקה הרשמי של היצרן לשוק האוסטרלי. לא נמצא מסמך של היבואן לדגם זה."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן אוויר מנוע"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s7",
+        "s9"
+      ],
+      "notes": "ESTIMATE: Mitsubishi Australia's 22MY schedule; no Israeli or importer document for this generation. | Australian Mitsubishi schedule for the 22MY ZM Outlander [s7]: PR25 engine 30,000 km / 24 months; inspect in between. Goldmobil lists the air filter at the Outlander 30,000 km service (km only).",
+      "noteHe": "הערכה: לפי לוח התחזוקה הרשמי של היצרן לשוק האוסטרלי. לא נמצא מסמך של היבואן לדגם זה."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "DOT 3 or DOT 4 (Canadian 2023 manual)",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s7",
+        "s8"
+      ],
+      "notes": "No interval: the Australian row's marks could not be read in three editions. Mitsubishi Canada prints every 30 months / 48,000 km for this car (another market; not used). | INTERVAL NOT READ: the Australian table has a 'Change brake fluid' row with seven R marks, but the column positions did not survive text extraction. The previous generation's figure was not carried over.",
+      "noteHe": "מועד ההחלפה לא נקרא ממסמך רשמי לשוק מתאים; מומלץ לשאול במוסך."
+    },
+    {
+      "id": "cvt-fluid",
+      "name": "החלפת שמן גיר רציף (CVT)",
+      "intervalKm": 90000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל תיבת הילוכים רציפה (CVT)"
+      ],
+      "parts": [
+        {
+          "name": "נוזל CVT",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "Mitsubishi CVTF-J4 or J4+; total capacity 7.9 L (not the drain quantity)",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.5,
+        "origin": "ESTIMATE by the project lead, no source: gearbox fluid drain and fill; wide range on purpose",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "notes": "ESTIMATE: Mitsubishi Australia's 22MY schedule; no Israeli or importer document for this generation. | Australian Mitsubishi schedule for the 22MY ZM Outlander [s7]: 90,000 km normal use, 40,000 km severe use. Goldmobil lists gearbox oil at 60,000 km for the Outlander without naming the generation; the more cautious reading may be preferred.",
+      "noteHe": "הערכה: לפי לוח התחזוקה הרשמי של היצרן לשוק האוסטרלי. לא נמצא מסמך של היבואן לדגם זה."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 90000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 4,
+          "unit": "יחידה",
+          "spec": "DXE22H11C, gap 1.1 mm (Canadian 2023 manual)",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "notes": "ESTIMATE: Mitsubishi Australia's 22MY schedule; no Israeli or importer document for this generation. | Australian Mitsubishi schedule for the 22MY ZM Outlander [s7]: platinum-tipped plugs every 90,000 km. Goldmobil says 90,000-120,000 km (generic). Quantity 4 follows from the 4-cylinder engine [s1].",
+      "noteHe": "הערכה: לפי לוח התחזוקה הרשמי של היצרן לשוק האוסטרלי. לא נמצא מסמך של היבואן לדגם זה."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור",
+      "intervalKm": 75000,
+      "intervalMonths": 48,
+      "firstAtKm": 150000,
+      "actions": [
+        "החלפת נוזל קירור מנוע"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "Mitsubishi Super Long Life Coolant Premium, 50/50; system capacity 9.4 L including 0.8 L reservoir (Canadian 2023 manual)",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        }
+      ],
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 19 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s7",
+        "s8"
+      ],
+      "notes": "ESTIMATE: Mitsubishi Australia's 22MY schedule; no Israeli or importer document for this generation. | Australian Mitsubishi schedule for the 22MY ZM Outlander [s7] (PR25 engine): first at 150,000 km or 8 years, then every 75,000 km or 4 years. firstAtKm is 150,000 km (first also at 96 months).",
+      "noteHe": "הערכה: לפי לוח התחזוקה הרשמי של היצרן לשוק האוסטרלי. לא נמצא מסמך של היבואן לדגם זה."
+    },
+    {
+      "id": "fuel-filter",
+      "name": "החלפת מסנן דלק",
+      "intervalKm": 150000,
+      "intervalMonths": 120,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן דלק"
+      ],
+      "parts": [
+        {
+          "name": "מסנן דלק",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 0.9,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 4 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s7"
+      ],
+      "notes": "The 24MY Australian schedule calls the fuel filter maintenance-free, against 150,000 km / 10 years in the 22MY. | ESTIMATE: Mitsubishi Australia's 22MY schedule; no Israeli or importer document for this generation. | Australian Mitsubishi schedule for the 22MY ZM Outlander [s7]: every 150,000 km or 10 years.",
+      "noteHe": "הערכה: לפי לוח התחזוקה הרשמי של היצרן לשוק האוסטרלי. לא נמצא מסמך של היבואן לדגם זה."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול בסיסי למיצובישי (כללי, לא לפי מנוע או שנה)",
+      "price": 600,
+      "priceMax": null,
+      "provider": "Goldmobil Jerusalem (approximate starting price; VAT not stated)",
+      "date": "2026-12-25 (date read; page undated)",
+      "sourceId": "s9"
+    },
+    {
+      "service": "טיפול גדול לדגם כמו אאוטלנדר (כללי)",
+      "price": 1200,
+      "priceMax": 1500,
+      "provider": "Goldmobil Jerusalem (VAT not stated)",
+      "date": "2026-12-25 (date read; page undated)",
+      "sourceId": "s9"
+    },
+    {
+      "service": "טיפול תקופתי אאוטלנדר, ממוצע מסקר (דור ומנוע לא צוינו)",
+      "price": 826,
+      "priceMax": null,
+      "provider": "Midrag average for Mitsubishi services as a brand (not for the Outlander), as quoted by SOLO; Survey quoted by SOLO; reported range 495-1,265",
+      "date": "2023",
+      "sourceId": "s10"
+    }
+  ],
+  "missing": [
+    "Importer's schedule or Hebrew manual",
+    "Brake fluid interval",
+    "All part prices and numbers (Colmobil's Mitsubishi price list not opened)",
+    "CVT drain quantity",
+    "Model year 2026"
+  ],
+  "status": "Schedule from Mitsubishi Australia's official schedule, labelled as estimates; no part prices; not verified.",
+  "checkedAgainstSources": "2026-12-26: independent checker (24 confirmed, 2 wrong, 1 not supported; corrected here).",
+  "notes": "REGISTRY (read 2026-12-26): OUTLANDER with engine PR25 in 2021-2026; 2021 also has the previous generation (4J11, covered by mitsubishi-outlander.json) and 2026 also has the new 1.5 turbo (4B40), so both years are left out."
+}

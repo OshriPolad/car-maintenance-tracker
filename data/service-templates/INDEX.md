@@ -6,22 +6,27 @@ Collected 2026-12-02. Every file is `"verified": false` until checked against a 
 |---|---|---|---|---|---|---|---|
 | `hyundai-elantra.json` | Hyundai Elantra (CN7) Hybrid | 2021-2026 | 12,000 km (importer's Hebrew manual, 2021 edition; 15,000 km in the 2025 edition) | 9/9 (1 is an inspection) | 401-817 | 521-1037 | 499-949 (5) | DRAFT |
 | `hyundai-i10.json` | Hyundai i10 | 2014-2019 | 15,000 then every 20,000 km | 6/6 | 360-716 | 480-936 | 433-1347 (8) | DRAFT |
-| `hyundai-i20.json` | Hyundai i20 | 2015-2018 | 15,000 km (importer's Hebrew manual; earlier '15,000 then 20,000' recorded as a conflict) | 8/8 (brake fluid is a labelled estimate; 2 are inspections) | 349-706 | 469-926 | 433-970 (8) | DRAFT |
 | `hyundai-i20-1.0-tgdi.json` | Hyundai i20 1.0 T-GDi | 2019-2020 | 15,000 km (importer's Hebrew manual) | 8/8 (brake fluid is a labelled estimate; 2 are inspections) | 449-650 (from real prices) | 539-952 | 449-1600 (4, generic i20 pages) | DRAFT |
+| `hyundai-i20.json` | Hyundai i20 | 2015-2018 | 15,000 km (importer's Hebrew manual; earlier '15,000 then 20,000' recorded as a conflict) | 8/8 (brake fluid is a labelled estimate; 2 are inspections) | 349-706 | 469-926 | 433-970 (8) | DRAFT |
 | `hyundai-i30.json` | Hyundai i30 | 2007-2012 | 20,000 km | 8/10 | 401-817 | 521-1037 | 499-1400 (10) | DRAFT |
 | `hyundai-ioniq.json` | Hyundai Ioniq (AE) Hybrid | 2016-2022 | 15,000 km | 8/9 | 422-817 | 542-1037 | 499-1194 (5) | DRAFT |
 | `hyundai-kona.json` | Hyundai Kona | 2023-2026 | 15,000 km | 8/8 | 439-757 | 559-977 | 812 avg, all Hyundai (1) | DRAFT |
 | `hyundai-tucson.json` | Hyundai Tucson | 2016-2020 | 15,000 km (importer's Hebrew manual, 2015-2017 edition) | 7/8 (brake fluid interval is an open conflict) | 422-745 | 542-965 | 450-1200 (5) | DRAFT |
+| `kia-niro-2024-2026.json` | Kia Niro (2nd generation) Hybrid | 2024-2026 | 15,000 km (Europe table of the Hebrew manual; regional table not settled) | 8/9 (0 inspections) | 408-664 | 528-884 | 600-600 (1) | DRAFT |
 | `kia-niro.json` | Kia Niro | 2017-2022 | 15,000 km | 8/9 | 408-827 | 528-1047 | 499-650 (3) | DRAFT |
 | `kia-picanto-2017-2020.json` | Kia Picanto | 2017-2020 | 15,000 km | 7/7 | 343-825 | 463-1045 | 450-1150 (10) | DRAFT |
 | `kia-picanto-2021-2024.json` | Kia Picanto | 2021-2024 | 15,000 km | 7/7 | 498-825 | 618-1045 | 450-1150 (10) | DRAFT |
+| `kia-sportage-2022-2026.json` | Kia Sportage (NQ5) 1.6 T-GDi | 2022-2026 | 15,000 km as an estimate (Europe table; non-Europe tables say 10,000 km) | 6/6 (0 inspections) | no total (a part price is missing) | - | 650-1350 (4) | DRAFT |
 | `kia-sportage.json` | Kia Sportage | 2016-2021 | 15,000 km | 7/7 | 442-725 | 562-945 | 650-1000 (3) | DRAFT |
 | `kymco-movie-125.json` | Kymco Movie S 125i (מובי S 125) | 2019-2025 | 1,000 then every 4,000 km (importer price list) | 7/9 | - | 374-1753 (21) | USABLE WITH GAPS, importer service prices 2026 |
 | `mazda-2.json` | Mazda 2 | 2015-2025 | 15,000 km | 8/8 | 405-704 | 525-864 | 500-975 (4) | DRAFT |
+| `mazda-3-2020-2025.json` | Mazda 3 (BP) 2.0 | 2020-2025 | 15,000 km (Israel table of the official manual; importer spec sheet) | 8/8 (1 inspections) | 489-777 | 609-997 | 320-1753 (4) | DRAFT |
 | `mazda-3.json` | Mazda 3 | 2013-2018 | 15,000 km | 8/8 | 538-912 | 703-1132 | 400-975 (4) | DRAFT |
 | `mazda-cx-5.json` | Mazda CX-5 | 2017-2025 | 15,000 km | 7/7 | 467-784 | 617-984 | 499-975 (4) | DRAFT |
+| `mitsubishi-outlander-2022-2025.json` | Mitsubishi Outlander (4th generation) 2.5 | 2022-2025 | 15,000 km as an estimate (Australian official schedule) | 7/8 (0 inspections) | no total (a part price is missing) | - | 600-1500 (3) | DRAFT |
 | `mitsubishi-outlander.json` | Mitsubishi Outlander | 2013-2021 | 15,000 km | 7/7 | 419-902 | 539-1122 | 499-926 (5) | DRAFT |
 | `seat-ibiza.json` | Seat Ibiza | 2017-2026 | 15,000 km | 5/8 | 488-726 | 608-946 | 244-1732 (14) | USABLE WITH GAPS |
+| `skoda-octavia-2021-2026.json` | Skoda Octavia (NX) 1.5 TSI | 2021-2026 | 15,000 km as an estimate (third-party sources) | 6/9 (0 inspections) | no total (a part price is missing) | - | 319-850 (2) | DRAFT |
 | `skoda-octavia.json` | Skoda Octavia | 2013-2018 | 15,000 km | 6/9 | 379-767 | 499-987 | 600-708 (3) | DRAFT |
 | `sym-cruisym-300.json` | SYM Cruisym 300 | 2017-2026 | 1,000 then every 5,000 km | 8/9 | - | 323-1440 (5) | DRAFT |
 | `sym-joymax-250.json` | SYM Joymax Z 250 / Joymax Z+ 250 | 2019-2026 | 1,000 then every 5,000 km | 8/11 | - | 373-1897 (10) | DRAFT |

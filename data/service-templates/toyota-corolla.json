@@ -277,7 +277,7 @@
     {
       "id": "s31",
       "type": "importer maintenance schedule (Hebrew, Union Motors)",
-      "title": "Union Motors (Toyota importer) one-page maintenance schedule 'לוח אחזקה - קורולה היברידית ZWE211' (1800cc 2ZR-FXS), dated 12.03.2019, listed for model years 2019-2023. A newer sheet is listed for 2025 and was not read. Found through the importer's manuals finder (toyota.co.il > ספרי רכב ואחזקה, app books.union-motors.co.il).",
+      "title": "Union Motors (Toyota importer) one-page maintenance schedule 'לוח אחזקה - קורולה היברידית ZWE211' (1800cc 2ZR-FXS), dated 12.03.2019, listed for model years 2019-2023. The sheet listed for 2025-2026 (file 1161) is the same ZWE211 sheet; its engine rows, brake fluid and transaxle rows were compared and are identical. Found through the importer's manuals finder (toyota.co.il > ספרי רכב ואחזקה, app books.union-motors.co.il).",
       "url": "https://books.union-motors.co.il/app/api/files/808/download",
       "access": "opened in the browser's PDF viewer by the lead and read from the page image (text layer could not be extracted on this site); read twice at two zoom levels",
       "date": "2026-12-25"
@@ -749,8 +749,7 @@
     "Drive belt and timing drive: nothing sourced for this engine; not included as services.",
     "Labour hours: no source states them.",
     "Confirmation of the non-hybrid petrol engine sold in Israel in this generation.",
-    "Oil filter part number confirmed for this car",
-    "The importer's newer schedule sheet listed for 2025 onward (not read)"
+    "Oil filter part number confirmed for this car"
   ],
   "status": "DRAFT - interval and per-item schedule from the importer's maintenance schedule (ZWE211, 2019 sheet)",
   "checkedAgainstSources": "2026-12-02",

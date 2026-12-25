@@ -209,9 +209,17 @@
     {
       "id": "s23",
       "type": "importer maintenance schedule (Hebrew, Union Motors)",
-      "title": "Union Motors (Toyota importer) one-page maintenance schedule 'לוח אחזקה - ראב 4 HV AXAH52/AXAH54' (engine A25A-FXS), listed for model years 2019-2023. Only the upper half (engine items, brake fluid) was read; the cabin filter and transaxle rows were not. A newer sheet is listed for 2024 onward and was not read. Found through the importer's manuals finder (toyota.co.il > ספרי רכב ואחזקה, app books.union-motors.co.il).",
+      "title": "Union Motors (Toyota importer) one-page maintenance schedule 'לוח אחזקה - ראב 4 HV AXAH52/AXAH54' (engine A25A-FXS), listed for model years 2019-2023. Both halves read. Found through the importer's manuals finder (toyota.co.il > ספרי רכב ואחזקה, app books.union-motors.co.il).",
       "url": "https://books.union-motors.co.il/app/api/files/709/download",
-      "access": "opened in the browser's PDF viewer by the lead and read from the page image (text layer could not be extracted on this site); upper half read once",
+      "access": "opened in the browser's PDF viewer by the lead and read from the page image (text layer could not be extracted on this site); each half read once",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s24",
+      "type": "importer maintenance schedule (Hebrew, Union Motors)",
+      "title": "Union Motors (Toyota importer) one-page maintenance schedule 'לוח אחזקה - RAV4 HV' dated July 2023 (AXAH## / AXAL##, A25A-FXS), listed for model years 2024 onward. New layout. Differs from the 2019-2023 sheet in two places: the air-conditioning filter is replaced at every service, and both coolants repeat every 75,000 km.",
+      "url": "https://books.union-motors.co.il/app/api/files/1113/download",
+      "access": "opened in the browser's PDF viewer by the lead and read from the page image; both halves read once at 150%",
       "date": "2026-12-25"
     }
   ],
@@ -258,15 +266,16 @@
         "max": 1.1,
         "origin": "see _pricing-assumptions.json"
       },
-      "sourcesCount": 4,
+      "sourcesCount": 5,
       "sourceIds": [
+        "s24",
         "s23",
         "s2",
         "s5",
         "s6",
         "s7"
       ],
-      "notes": "IMPORTER DOCUMENT [s23]: Engine oil and oil filter: R in every column. Severe use: every 7,500 km. | Earlier notes: Israeli brochure for the RAV4 Hybrid states a service every 15,000 km or one year, whichever comes first (s2); the importer's general page says the same for standard Toyota models (s1, RAV4 not named in the interval text). The Dutch importer's RAV4 MY2019 sheet (s5) and the Europe/APAC schedule summary (s6) both show oil and filter at every 15,000 km / 1 year service. The NZ generic hybrid schedule (s8) agrees but does not name the RAV4, so it is not counted. US guide (s9) is in miles (10,000 mi / 12 months) and not used.",
+      "notes": "IMPORTER DOCUMENT [s24]: July 2023 sheet: ה (replace) in every column. | Earlier notes: IMPORTER DOCUMENT [s23]: Engine oil and oil filter: R in every column. Severe use: every 7,500 km. | Earlier notes: Israeli brochure for the RAV4 Hybrid states a service every 15,000 km or one year, whichever comes first (s2); the importer's general page says the same for standard Toyota models (s1, RAV4 not named in the interval text). The Dutch importer's RAV4 MY2019 sheet (s5) and the Europe/APAC schedule summary (s6) both show oil and filter at every 15,000 km / 1 year service. The NZ generic hybrid schedule (s8) agrees but does not name the RAV4, so it is not counted. US guide (s9) is in miles (10,000 mi / 12 months) and not used.",
       "cost": {
         "type": "estimated",
         "partsMin": 275,
@@ -319,14 +328,15 @@
         "max": 0.4,
         "origin": "see _pricing-assumptions.json"
       },
-      "sourcesCount": 2,
+      "sourcesCount": 3,
       "sourceIds": [
+        "s23",
         "s5",
         "s6",
         "s13",
         "s18"
       ],
-      "notes": "s5 confirms km only (every 30,000 km). s6 gives 30,000 km / 2 years. The NZ generic schedule (s8) only inspects/cleans the cabin filter each service and has no fixed replacement interval. An Israeli garage's RAV4 page also says every 2 years or 30,000 km. Months come from one third-party source and that garage.",
+      "notes": "IMPORTER DOCUMENT [s23]: 2019-2023 sheet: air-conditioning filter C (clean) at 15,000, 45,000 ... km and R at 30,000, 60,000, 90,000, 120,000, 150,000 km. The July 2023 sheet [s24] (cars from 2024) replaces it at EVERY service (15,000 km / 12 months), regular and carbon filter alike. | Earlier notes: s5 confirms km only (every 30,000 km). s6 gives 30,000 km / 2 years. The NZ generic schedule (s8) only inspects/cleans the cabin filter each service and has no fixed replacement interval. An Israeli garage's RAV4 page also says every 2 years or 30,000 km. Months come from one third-party source and that garage.",
       "cost": {
         "type": "estimated",
         "partsMin": 49,
@@ -368,14 +378,15 @@
         "max": 0.3,
         "origin": "see _pricing-assumptions.json"
       },
-      "sourcesCount": 2,
+      "sourcesCount": 3,
       "sourceIds": [
+        "s24",
         "s23",
         "s5",
         "s18",
         "s19"
       ],
-      "notes": "IMPORTER DOCUMENT [s23]: Air filter: regular use R at 60,000 and 120,000 km. Severe use: replace every 60,000 km. | Earlier notes: SINGLE SOURCE: 60,000 km / 4 years on the Dutch importer's RAV4 sheet. A third-party summary says 45,000 km / 3 years and Toyota New Zealand's generic hybrid sheet 75,000 km.",
+      "notes": "IMPORTER DOCUMENT [s24]: July 2023 sheet: ה at 60,000 and 120,000 km. | Earlier notes: IMPORTER DOCUMENT [s23]: Air filter: regular use R at 60,000 and 120,000 km. Severe use: replace every 60,000 km. | Earlier notes: SINGLE SOURCE: 60,000 km / 4 years on the Dutch importer's RAV4 sheet. A third-party summary says 45,000 km / 3 years and Toyota New Zealand's generic hybrid sheet 75,000 km.",
       "cost": {
         "type": "estimated",
         "partsMin": 27,
@@ -418,14 +429,15 @@
         "max": 0.6,
         "origin": "see _pricing-assumptions.json"
       },
-      "sourcesCount": 4,
+      "sourcesCount": 5,
       "sourceIds": [
+        "s24",
         "s23",
         "s5",
         "s6",
         "s13"
       ],
-      "notes": "IMPORTER DOCUMENT [s23]: Brake fluid: R at 30,000, 60,000, 90,000, 120,000, 150,000 km. | Earlier notes: s5: after 30,000 km or 2 years (repeat interval not printed). s6: every 30,000 km / 2 years. NZ generic hybrid schedule (s8) also every 30,000 km / 2 years but does not name the RAV4 (not counted). The US guide (s9) has no brake-fluid replacement item.",
+      "notes": "IMPORTER DOCUMENT [s24]: July 2023 sheet: ה at 30,000, 60,000, 90,000, 120,000, 150,000 km. | Earlier notes: IMPORTER DOCUMENT [s23]: Brake fluid: R at 30,000, 60,000, 90,000, 120,000, 150,000 km. | Earlier notes: s5: after 30,000 km or 2 years (repeat interval not printed). s6: every 30,000 km / 2 years. NZ generic hybrid schedule (s8) also every 30,000 km / 2 years but does not name the RAV4 (not counted). The US guide (s9) has no brake-fluid replacement item.",
       "cost": {
         "type": "estimated",
         "partsMin": 35,
@@ -464,15 +476,16 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 3,
+      "sourcesCount": 4,
       "sourceIds": [
+        "s24",
         "s23",
         "s5",
         "s6",
         "s8",
         "s18"
       ],
-      "notes": "IMPORTER DOCUMENT [s23]: 'החלף כל 90.000 ק\"מ'. | Earlier notes: s5 confirms km only (every 90,000 km). s6 gives 90,000 km / 6 years. NZ generic hybrid schedule (s8) agrees (90,000 km / 6 years), not counted because RAV4 is not named. US guide (s9) uses 120,000 miles / 144 months - different market, not used. 90,000 km from two sources; 72 months from one.",
+      "notes": "IMPORTER DOCUMENT [s24]: July 2023 sheet: ה at 90,000 km. | Earlier notes: IMPORTER DOCUMENT [s23]: 'החלף כל 90.000 ק\"מ'. | Earlier notes: s5 confirms km only (every 90,000 km). s6 gives 90,000 km / 6 years. NZ generic hybrid schedule (s8) agrees (90,000 km / 6 years), not counted because RAV4 is not named. US guide (s9) uses 120,000 miles / 144 months - different market, not used. 90,000 km from two sources; 72 months from one.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -513,7 +526,7 @@
         "s21",
         "s22"
       ],
-      "notes": "IMPORTER DOCUMENT [s23]: 'החלפה ראשונה לאחר 150,000 ק\"מ ומאז כל 90,000 ק\"מ'. | Earlier notes: First replacement at 150,000 km is confirmed by s5 and s6 (s6 adds 10 years). The repeat interval DISAGREES: s5 prints every 90,000 km afterwards (used here), s6 prints every 75,000 km / 5 years, and the NZ generic schedule (s8) also 75,000 km. No months are given for the repeat interval in s5. First change confirmed by two sources; the 90,000 km repeat by one (another says 75,000 km). Quantity is the circuit capacity, not a stated refill amount.",
+      "notes": "July 2023 sheet [s24] (cars from 2024): first replacement at 150,000 km, then every 75,000 km (the 2019-2023 sheet says every 90,000 km). | IMPORTER DOCUMENT [s23]: 'החלפה ראשונה לאחר 150,000 ק\"מ ומאז כל 90,000 ק\"מ'. | Earlier notes: First replacement at 150,000 km is confirmed by s5 and s6 (s6 adds 10 years). The repeat interval DISAGREES: s5 prints every 90,000 km afterwards (used here), s6 prints every 75,000 km / 5 years, and the NZ generic schedule (s8) also 75,000 km. No months are given for the repeat interval in s5. First change confirmed by two sources; the 90,000 km repeat by one (another says 75,000 km). Quantity is the circuit capacity, not a stated refill amount.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -554,7 +567,7 @@
         "s21",
         "s22"
       ],
-      "notes": "IMPORTER DOCUMENT [s23]: Hybrid system coolant: 'החלפה ראשונה לאחר 240,000 ק\"מ ומאז כל 90,000 ק\"מ'. | Earlier notes: First replacement at 240,000 km confirmed by s5 and s6 (s6 adds 16 years). Repeat interval disagrees: 90,000 km in s5 (used), 75,000 km / 5 years in s6. The NZ generic hybrid schedule (s8) uses 150,000 km first, a different rule, not counted. First change confirmed by two sources; the 90,000 km repeat by one (another says 75,000 km). Quantity is the circuit capacity, not a stated refill amount.",
+      "notes": "July 2023 sheet [s24] (cars from 2024): first replacement after 240,000 km, then every 75,000 km (the 2019-2023 sheet says every 90,000 km). | IMPORTER DOCUMENT [s23]: Hybrid system coolant: 'החלפה ראשונה לאחר 240,000 ק\"מ ומאז כל 90,000 ק\"מ'. | Earlier notes: First replacement at 240,000 km confirmed by s5 and s6 (s6 adds 16 years). Repeat interval disagrees: 90,000 km in s5 (used), 75,000 km / 5 years in s6. The NZ generic hybrid schedule (s8) uses 150,000 km first, a different rule, not counted. First change confirmed by two sources; the 90,000 km repeat by one (another says 75,000 km). Quantity is the circuit capacity, not a stated refill amount.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -571,11 +584,12 @@
       ],
       "parts": [],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s23",
         "s5"
       ],
-      "notes": "Inspection only. s5 lists a gearbox-oil check every 60,000 km or 4 years and no scheduled replacement; s6 (Europe/APAC) also shows inspection only (at 3 and 6 years). The NZ generic hybrid schedule (s8) recommends replacing e-CVT fluid at 90,000 km / 6 years (and rear differential fluid on AWD), which is a different market's rule. Fluid per Japan manual: Toyota ATF WS, 3.9 L transaxle, 1.7 L rear unit on 4WD (s7). No replacement interval is recorded here.",
+      "notes": "IMPORTER DOCUMENT [s23]: Hybrid transaxle fluid: regular use I (inspect) at 60,000 and 120,000 km; severe use I at 45,000 and 135,000 km, R at 90,000 km. The July 2023 sheet [s24] inspects it every 30,000 km. | Earlier notes: Inspection only. s5 lists a gearbox-oil check every 60,000 km or 4 years and no scheduled replacement; s6 (Europe/APAC) also shows inspection only (at 3 and 6 years). The NZ generic hybrid schedule (s8) recommends replacing e-CVT fluid at 90,000 km / 6 years (and rear differential fluid on AWD), which is a different market's rule. Fluid per Japan manual: Toyota ATF WS, 3.9 L transaxle, 1.7 L rear unit on 4WD (s7). No replacement interval is recorded here.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -606,10 +620,9 @@
     "Spark plug price basis",
     "Coolant prices",
     "Hybrid battery filter: a third-party source lists cleaning every 2 years / 30,000 km (original filter 98-110 NIS); not yet a service entry",
-    "Drive belt: the Dutch sheet lists an inspection first at 105,000 km or 6 years",
-    "Lower half of the importer's schedule sheet (cabin filter, transaxle fluid) and the 2024+ sheet: not read"
+    "Drive belt: the Dutch sheet lists an inspection first at 105,000 km or 6 years"
   ],
-  "status": "DRAFT - interval from the importer's brochure; engine items and brake fluid confirmed by the importer's maintenance schedule; cabin filter and transaxle rows of that sheet not read yet",
+  "status": "DRAFT - interval and per-item schedule confirmed by the importer's two maintenance sheets (2019-2023 and July 2023)",
   "checkedAgainstSources": "2026-12-02",
   "importerPartPrices": [
     {

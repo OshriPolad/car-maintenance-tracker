@@ -183,6 +183,14 @@
       "url": "https://www.autostore.co.il/product-category/%D7%A0%D7%95%D7%96%D7%9C%D7%99%D7%9D/%D7%A0%D7%95%D7%96%D7%9C%D7%99-%D7%A9%D7%9E%D7%A0%D7%99-%D7%91%D7%9C%D7%9E%D7%99%D7%9D/",
       "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s20",
+      "type": "official manual (SYM Spain edition, Spanish)",
+      "title": "SYM Joymax Z owner's manual, Spain edition, covering the Z+125 (LW12W2-EU), Z 250 (LW25W1-EU) and Z 300 (LW30W1-EU): '12. Mantenimiento periodico', PDF page 34. This edition NAMES the 250; the chart used before came from the Z+ 300 (LW30W2-EU) German edition.",
+      "url": "https://www.sym.com.es/downloads/manual-usuario-joymax-z.pdf",
+      "access": "opened in the browser's PDF viewer by the lead; chart read from the page image, once",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -209,15 +217,16 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 5,
+      "sourcesCount": 6,
       "sourceIds": [
         "s1",
         "s2",
         "s3",
         "s4",
-        "s5"
+        "s5",
+        "s20"
       ],
-      "notes": "s1 and s2 oil pages: first change within 1,000 km, then every 5,000 km (km only). s3 and s4: Israeli service steps at 1,000 / 5,000 / 10,000 / 15,000 / 20,000 km (km only, contents of each step not printed). s5: every 5,000 km / year; the 12 months comes from s5 only. The manual chart pairs its 5,000 km column with 3 months (s2); not converted. The Z+ chart also requires an oil change at least once a year.",
+      "notes": "SECOND OFFICIAL EDITION [s20]: engine oil: initial 1,000 km, second at 6,000 km, then every 5,000 km. Agrees. | Earlier notes: s1 and s2 oil pages: first change within 1,000 km, then every 5,000 km (km only). s3 and s4: Israeli service steps at 1,000 / 5,000 / 10,000 / 15,000 / 20,000 km (km only, contents of each step not printed). s5: every 5,000 km / year; the 12 months comes from s5 only. The manual chart pairs its 5,000 km column with 3 months (s2); not converted. The Z+ chart also requires an oil change at least once a year.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -234,12 +243,13 @@
       ],
       "parts": [],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
         "s13",
-        "s2"
+        "s2",
+        "s20"
       ],
-      "notes": "Read from the official manual's chart with column positions (2026-12-02). Oil strainer: clean at 1,000 km, at every 5,000 km service and at least yearly. From the Joymax Z+ 300 manual; the importer's manuals use one chart for the 125 / 250 / 300.",
+      "notes": "SECOND OFFICIAL EDITION [s20]: mesh oil filter: 'Limpiar cada 10 000 km' (the file keeps the more cautious 5,000 km from the Z+ 300 edition). | Earlier notes: Read from the official manual's chart with column positions (2026-12-02). Oil strainer: clean at 1,000 km, at every 5,000 km service and at least yearly. From the Joymax Z+ 300 manual; the importer's manuals use one chart for the 125 / 250 / 300.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -267,13 +277,14 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
         "s13",
         "s1",
-        "s2"
+        "s2",
+        "s20"
       ],
-      "notes": "Read from the official manual's chart with column positions (2026-12-02). Replace at 1,000 km, then every 10,000 km and at least yearly. From the Joymax Z+ 300 manual; the importer's manuals use one chart for the 125 / 250 / 300.",
+      "notes": "SECOND OFFICIAL EDITION [s20]: transmission oil: first at 1,000 km, then every 10,000 km. Agrees. | Earlier notes: Read from the official manual's chart with column positions (2026-12-02). Replace at 1,000 km, then every 10,000 km and at least yearly. From the Joymax Z+ 300 manual; the importer's manuals use one chart for the 125 / 250 / 300.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -301,12 +312,13 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
         "s13",
-        "s2"
+        "s2",
+        "s20"
       ],
-      "notes": "Read from the official manual's chart with column positions (2026-12-02). Clean every 5,000 km, replace every 10,000 km. From the Joymax Z+ 300 manual; the importer's manuals use one chart for the 125 / 250 / 300.",
+      "notes": "SECOND OFFICIAL EDITION [s20]: air filter row: I at 1,000 km, L (clean) at 5,000 km, S (replace) at 10,000 km. Agrees. | Earlier notes: Read from the official manual's chart with column positions (2026-12-02). Clean every 5,000 km, replace every 10,000 km. From the Joymax Z+ 300 manual; the importer's manuals use one chart for the 125 / 250 / 300.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -327,7 +339,7 @@
       "sourceIds": [
         "s1"
       ],
-      "notes": "No row for a belt-case air filter was seen in the Joymax Z+ 300 chart read on 2026-12-02 (the Cruisym alpha chart has one: replace every 10,000 km). Left empty.",
+      "notes": "The Spain edition [s20] (PDF p. 34) also has no chart row for it. A gap-research agent reports that its page 29 describes inspecting a V-belt case air filter on the 250/300 with no interval; that page was not read by the lead. | No row for a belt-case air filter was seen in the Joymax Z+ 300 chart read on 2026-12-02 (the Cruisym alpha chart has one: replace every 10,000 km). Left empty.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -366,13 +378,14 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
         "s13",
         "s2",
-        "s14"
+        "s14",
+        "s20"
       ],
-      "notes": "Read from the official manual's chart with column positions (2026-12-02). Drive belt, rollers and variator: clean every 10,000 km, replace every 15,000 km. From the Joymax Z+ 300 manual; the importer's manuals use one chart for the 125 / 250 / 300.",
+      "notes": "SECOND OFFICIAL EDITION [s20]: drive belt / rollers / pulley: L (clean) at 10,000 km, S (replace) at 15,000 km. Agrees. | Earlier notes: Read from the official manual's chart with column positions (2026-12-02). Drive belt, rollers and variator: clean every 10,000 km, replace every 15,000 km. From the Joymax Z+ 300 manual; the importer's manuals use one chart for the 125 / 250 / 300.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -381,8 +394,8 @@
     {
       "id": "spark-plug",
       "name": "מצת",
-      "intervalKm": null,
-      "intervalMonths": null,
+      "intervalKm": 15000,
+      "intervalMonths": 12,
       "firstAtKm": null,
       "actions": [
         "בדיקה / החלפת מצת"
@@ -400,19 +413,21 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
         "s13",
         "s1",
         "s2",
         "s14",
-        "s15"
+        "s15",
+        "s20"
       ],
-      "notes": "Read from the official manual's chart with column positions (2026-12-02). Inspect at every 5,000 km service and replace when needed; the chart gives no fixed replacement step (NGK CR8E). From the Joymax Z+ 300 manual; the importer's manuals use one chart for the 125 / 250 / 300.",
+      "notes": "SECOND OFFICIAL EDITION [s20]: spark plug row: inspect at 1,000 and 5,000 km, S (replace) in the 15,000 km / 1 year column. The Z+ 300 edition gives no fixed step. ESTIMATE: nothing Israeli says which edition applies; the edition that names the 250, which is also the more cautious, is recorded. | Earlier notes: Read from the official manual's chart with column positions (2026-12-02). Inspect at every 5,000 km service and replace when needed; the chart gives no fixed replacement step (NGK CR8E). From the Joymax Z+ 300 manual; the importer's manuals use one chart for the 125 / 250 / 300.",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices.",
+      "noteHe": "הערכה: לפי ספר היצרן שמציין את דגם ה-250, החלפה כל 15,000 ק\"מ או פעם בשנה. מהדורה אחרת של הספר אינה קובעת מרווח."
     },
     {
       "id": "valve-clearance",
@@ -425,12 +440,13 @@
       ],
       "parts": [],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
         "s13",
-        "s2"
+        "s2",
+        "s20"
       ],
-      "notes": "Read from the official manual's chart with column positions (2026-12-02). Inspect at 1,000 km, then every 10,000 km. From the Joymax Z+ 300 manual; the importer's manuals use one chart for the 125 / 250 / 300.",
+      "notes": "SECOND OFFICIAL EDITION [s20]: valve clearance: I at 1,000 km and in the 10,000 km column. Agrees. | Earlier notes: Read from the official manual's chart with column positions (2026-12-02). Inspect at 1,000 km, then every 10,000 km. From the Joymax Z+ 300 manual; the importer's manuals use one chart for the 125 / 250 / 300.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -439,8 +455,8 @@
     {
       "id": "coolant",
       "name": "נוזל קירור",
-      "intervalKm": null,
-      "intervalMonths": 36,
+      "intervalKm": 15000,
+      "intervalMonths": 12,
       "firstAtKm": null,
       "actions": [
         "בדיקת מפלס",
@@ -459,17 +475,19 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
         "s13",
         "s1",
-        "s2"
+        "s2",
+        "s20"
       ],
-      "notes": "Read from the official manual's chart with column positions (2026-12-02). Inspect yearly, replace every 3 years. From the Joymax Z+ 300 manual; the importer's manuals use one chart for the 125 / 250 / 300.",
+      "notes": "SECOND OFFICIAL EDITION [s20]: coolant row: S (replace) in the 15,000 km / 1 year column. The Z+ 300 edition says every 3 years. ESTIMATE: nothing Israeli settles it; the more cautious value, from the edition that names the 250, is recorded. | Earlier notes: Read from the official manual's chart with column positions (2026-12-02). Inspect yearly, replace every 3 years. From the Joymax Z+ 300 manual; the importer's manuals use one chart for the 125 / 250 / 300.",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices.",
+      "noteHe": "הערכה: לפי ספר היצרן שמציין את דגם ה-250, החלפה כל 15,000 ק\"מ או פעם בשנה. מהדורה אחרת של הספר קובעת כל 3 שנים."
     },
     {
       "id": "brake-fluid",
@@ -493,15 +511,16 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
         "s2",
         "s16",
         "s17",
         "s18",
-        "s19"
+        "s19",
+        "s20"
       ],
-      "notes": "Chart footnote (s2): replace brake fluid every 2 years / 30,000 km; brake hose every 4 years / 60,000 km; clean and if necessary replace caliper and master-cylinder internals every 10,000 km. One source only. No Israeli price found.",
+      "notes": "SECOND OFFICIAL EDITION [s20]: brake fluid: 'Sustituir cada 30 000 km'. Agrees on km. | Earlier notes: Chart footnote (s2): replace brake fluid every 2 years / 30,000 km; brake hose every 4 years / 60,000 km; clean and if necessary replace caliper and master-cylinder internals every 10,000 km. One source only. No Israeli price found.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -651,13 +670,13 @@
     }
   ],
   "missing": [
-    "A manual edition printed for the 250 specifically (the 300's chart is used)",
     "What each Israeli service step includes; prices after 2021",
     "Original part prices",
     "Gear oil grade (the two manuals disagree as extracted)",
-    "Importer price for the engine air filter element and front brake pads: not found in the importer's parts file (only complete air-filter assemblies are listed)"
+    "Importer price for the engine air filter element and front brake pads: not found in the importer's parts file (only complete air-filter assemblies are listed)",
+    "Which manual edition Israeli garages follow for spark plug and coolant (the two official editions differ)"
   ],
-  "status": "DRAFT - schedule read from the official manual's chart (Joymax Z+ 300 edition), not yet independently checked; Israeli steps and prices from 2019 and 2021 press tables",
+  "status": "DRAFT - schedule from two official manual editions (Z+ 300 German edition and the Spain edition that names the Z 250); they differ on spark plug and coolant, shown as estimates; Israeli steps and prices from 2019 and later press",
   "checkedAgainstSources": "2026-12-02",
   "bodyType": "SCOOTER",
   "importerPartPrices": [

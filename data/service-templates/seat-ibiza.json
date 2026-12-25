@@ -499,7 +499,8 @@
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Not computed: a part price or the interval is missing.",
+      "noteHe": "לא נמצא מרווח רשמי להחלפה. מומלץ לברר במוסך מורשה."
     },
     {
       "id": "dsg-oil",
@@ -518,13 +519,14 @@
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Not computed: a part price or the interval is missing.",
+      "noteHe": "לפי המקורות שנמצאו אין החלפת שמן תקופתית בתיבה זו (DQ200)."
     },
     {
       "id": "coolant",
-      "name": "נוזל קירור",
-      "intervalKm": null,
-      "intervalMonths": null,
+      "name": "בדיקת נוזל קירור",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
       "firstAtKm": null,
       "actions": [
         "בדיקת מפלס, נזילות וריכוז נוגד קיפאון בכל טיפול"
@@ -536,11 +538,12 @@
         "s4",
         "s1"
       ],
-      "notes": "No replacement interval: s4 lists only a check at every service; the owner's manual (s1) covers checking and topping up only.",
+      "notes": "INSPECTION STEP [s4]: the schedule lists only a check of level, leaks and antifreeze concentration at every service; no replacement is scheduled. No fixed replacement interval; replaced by condition. | Earlier notes: No replacement interval: s4 lists only a check at every service; the owner's manual (s1) covers checking and topping up only.",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Not computed: a part price or the interval is missing.",
+      "noteHe": "בדיקת מפלס וריכוז בכל טיפול. היצרן אינו קובע החלפה תקופתית."
     }
   ],
   "realServicePrices": [

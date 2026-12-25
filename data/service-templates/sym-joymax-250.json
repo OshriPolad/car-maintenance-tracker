@@ -326,8 +326,8 @@
     },
     {
       "id": "v-belt-air-filter",
-      "name": "מסנן אוויר של תא הרצועה (וריאטור)",
-      "intervalKm": null,
+      "name": "בדיקת מסנן אוויר של תא הרצועה (וריאטור)",
+      "intervalKm": 5000,
       "intervalMonths": null,
       "firstAtKm": null,
       "actions": [
@@ -335,15 +335,17 @@
       ],
       "parts": [],
       "labourHours": null,
-      "sourcesCount": 0,
+      "sourcesCount": 1,
       "sourceIds": [
-        "s1"
+        "s1",
+        "s20"
       ],
-      "notes": "The Spain edition [s20] (PDF p. 34) also has no chart row for it. A gap-research agent reports that its page 29 describes inspecting a V-belt case air filter on the 250/300 with no interval; that page was not read by the lead. | No row for a belt-case air filter was seen in the Joymax Z+ 300 chart read on 2026-12-02 (the Cruisym alpha chart has one: replace every 10,000 km). Left empty.",
+      "notes": "INSPECTION STEP [s20]: PDF p. 30 'Inspeccion del filtro de aire y el filtro de aire de la correa en V', read by the lead: the 250/300 has a V-belt case air filter, inspected in the same procedure as the engine air filter and changed by the dealer when damaged or very dirty. ESTIMATE: no km is printed for it; the engine air filter's 5,000 km cleaning step is used because the manual treats the two as one inspection. No fixed replacement interval; replaced by condition. | Earlier notes: The Spain edition [s20] (PDF p. 34) also has no chart row for it. A gap-research agent reports that its page 29 describes inspecting a V-belt case air filter on the 250/300 with no interval; that page was not read by the lead. | No row for a belt-case air filter was seen in the Joymax Z+ 300 chart read on 2026-12-02 (the Cruisym alpha chart has one: replace every 10,000 km). Left empty.",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices.",
+      "noteHe": "הערכה: נבדק יחד עם מסנן האוויר, כל 5,000 ק\"מ. החלפה כשהוא פגום או מלוכלך מאוד."
     },
     {
       "id": "v-belt",
@@ -529,7 +531,7 @@
     {
       "id": "brake-pads",
       "name": "בדיקת רפידות בלם",
-      "intervalKm": null,
+      "intervalKm": 5000,
       "intervalMonths": null,
       "firstAtKm": null,
       "actions": [
@@ -559,16 +561,18 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 0,
+      "sourcesCount": 1,
       "sourceIds": [
         "s2",
-        "s14"
+        "s14",
+        "s20"
       ],
-      "notes": "Inspection row in the chart (s2); column lost in the scrambled grid. Wear item, replaced by condition.",
+      "notes": "INSPECTION STEP [s20]: chart row 26 (brake mechanism / pads), PDF p. 34: I in the 1,000 km column and in the 5,000 km column, i.e. inspected at every 5,000 km service. No fixed replacement interval; replaced by condition. | Earlier notes: Inspection row in the chart (s2); column lost in the scrambled grid. Wear item, replaced by condition.",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices.",
+      "noteHe": "בדיקה בכל טיפול (כל 5,000 ק\"מ). החלפה לפי בלאי."
     }
   ],
   "partsKits": [

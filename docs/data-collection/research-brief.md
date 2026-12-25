@@ -156,3 +156,16 @@ how many parts got a price, what is missing, and anything you are unsure about.
 - A row can contradict its own footnote (i20 drive belts: the row says replace, the footnote says inspect). Record the more cautious reading and say so.
 - Counting sources is not enough: three foreign sources pointed to 75,000 km for the i20 1.0 T-GDi spark plugs, and the importer's manual prints 160,000 km. One importer document outweighs several pages about other markets.
 
+
+## Lessons from the December 2026 price research (all vehicles)
+
+- **Start from the importer's own price list.** Hyundai and Mitsubishi: Colmobil's PDF lists (`colmobil.co.il/spareparts`, prices before VAT, rows do not name models). Kia: Talcar's lookup (`kia-israel.co.il/מחירון-חלפים`, before VAT, rows name models in shorthand). Toyota: Union Motors' parts finder (`online.toyota.co.il/toyota/parts`, before VAT, each item lists the models it fits). Mazda: Delek Motors (`mazda.co.il/spare-price-list`, including VAT). SYM and Yamaha: Metro (`metro.co.il/parts`, including VAT). Kymco: Ofer Avnir. No list was found for Champion Motors (Seat, Skoda).
+- **Part number first, price second.** Find the manufacturer part number for the exact generation and engine, have the checker confirm the fit, then read the importer's price for that number. A price without a part number or a model-and-year title is a lead, not a price.
+- **Where the importer's row names the model, that wording outranks a foreign catalogue.** Where it does not (Colmobil), the fit rests on the catalogue and the text must say so.
+- **Record VAT as printed.** Importer lists differ: some print prices before VAT, some including it. Store the printed figure, and show the with-VAT figure beside it with the words "added by us".
+- **Mark outliers, keep the range.** An unbranded filter at 30 against an importer original at 250 is normal in Israel. Flag it when the top is more than three times the bottom; do not average and do not drop either end.
+- **Generic catalogue sites can be templates.** One site showed identical items and prices on pages for three different cars, and glow plugs for petrol engines. Compare two unrelated models before trusting such a page.
+- **Fluids are priced by grade.** Only where the file's own spec text names both the viscosity and the standard, and only from pages that print a pack size. Say "by grade" in the text.
+- **The Ministry of Transport registry settles engine codes.** `degem_manoa` showed that the Israeli petrol Outlander is a 4J11 car when foreign catalogues disagreed.
+- **Sale prices, out-of-stock rows and "unit not stated" are written down**, not silently used.
+- **Read importer rows twice** (two separate lookups) before recording them.

@@ -140,6 +140,46 @@
       "url": "https://www.ksportagegl.com/repair_procedures-627.html",
       "access": "opened",
       "date": ""
+    },
+    {
+      "id": "s15",
+      "type": "importer parts price list",
+      "title": "Talcar (Kia importer) online parts price list: search by catalogue number or description; rows give number, suffix, description naming models in the importer's shorthand (פיק17 = Picanto 2017 on, נירו/19 = Niro, ספ16 = Sportage 2016 generation), price before VAT and stock",
+      "url": "https://kia-israel.co.il/מחירון-חלפים",
+      "access": "opened in a browser by the lead; each row used was read twice on 2026-12-25",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s16",
+      "type": "Israeli parts shop (price page)",
+      "title": "Otopoint: Brembo DOT 4 brake fluid, 500 ml",
+      "url": "https://www.otopoint.co.il/items/7956255-%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-DOT-4-brembo-%D7%91%D7%A8%D7%9E%D7%91%D7%95",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s17",
+      "type": "Israeli parts shop (price page)",
+      "title": "MK Motors brake-fluid page: Liqui Moly DOT4 500 ml and Motul DOT 3 & 4 500 ml",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%9E%D7%A0%D7%99%D7%9D-%D7%95%D7%AA%D7%95%D7%A1%D7%A4%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A9%D7%9E%D7%9F-%D7%91%D7%9C%D7%9E%D7%99%D7%9D",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s18",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autohitech: Brembo DOT4 brake fluid, 500 ml",
+      "url": "https://autohitech.co.il/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-dot4",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s19",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autostore brake-fluid category page: Castrol React Performance DOT4 1 L and Motul DOT 3&4 500 ml",
+      "url": "https://www.autostore.co.il/product-category/%D7%A0%D7%95%D7%96%D7%9C%D7%99%D7%9D/%D7%A0%D7%95%D7%96%D7%9C%D7%99-%D7%A9%D7%9E%D7%A0%D7%99-%D7%91%D7%9C%D7%9E%D7%99%D7%9D/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -233,11 +273,11 @@
           "unit": "יחידה",
           "spec": "97133-F2100 (תחליפי)",
           "priceMin": 30,
-          "priceMax": 50,
-          "priceSource": "s9",
-          "priceBasis": "per unit (sale 30 / regular 50)",
+          "priceMax": 263.0,
+          "priceSource": "s9, s15",
+          "priceBasis": "per unit (sale 30 / regular 50). Prices read December 2026: Talcar (Kia importer) parts price list: 222.88 before VAT as printed (263.00 with 18% VAT added by us), original, part number 97133-F2100 (importer row names the Sportage 2016 / 2019) [s15]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
           "totalMin": 30,
-          "totalMax": 50
+          "totalMax": 263.0
         }
       ],
       "labourHours": {
@@ -247,20 +287,21 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
-        "s2"
+        "s2",
+        "s15"
       ],
       "notes": "Manual general-market schedule replaces it at every 15,000 km / 12 month visit. One Israeli garage (s6) replaces it only when needed. Price is sale / regular for an aftermarket part listed for Sportage 2016+; item was shown out of stock; no original-part price found.",
       "cost": {
         "type": "estimated",
         "partsMin": 30,
-        "partsMax": 50,
+        "partsMax": 263,
         "independentMin": 120,
-        "independentMax": 210,
+        "independentMax": 423,
         "authorizedMin": 165,
-        "authorizedMax": 290
+        "authorizedMax": 503
       },
       "costMin": 120,
-      "costMax": 290,
+      "costMax": 503,
       "costNote": "Added to a periodic visit: parts + extra labour only."
     },
     {
@@ -279,15 +320,17 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": ""
+          "priceMin": 277.0,
+          "priceMax": 277.0,
+          "priceSource": "s15",
+          "priceBasis": "One seller only: the importer. Prices read December 2026: Talcar (Kia importer) parts price list: 234.75 before VAT as printed (277.00 with 18% VAT added by us), original, part number 28113-D3300 (importer row names the Sportage 2016 generation) [s15]."
         }
       ],
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
-        "s2"
+        "s2",
+        "s15"
       ],
       "notes": "Read from the same column as the 15,000 km oil interval: inspect each visit, replace at 36 and 72 months (45,000 km steps). The manual's Middle East / India / China column replaces it at every 15,000 km visit instead; which one Israeli dealers apply is not confirmed. No Israeli price found.",
       "cost": null,
@@ -310,16 +353,24 @@
           "quantity": null,
           "unit": "ליטר",
           "spec": "",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": ""
+          "priceMin": 30,
+          "priceMax": 35,
+          "priceSource": "s16, s17, s18, s19",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 500 ml bottle. The importer's Hebrew manual (2019 edition) gives DOT 3 or DOT 4, 370 cc. Prices read December 2026: Otopoint: 30, VAT not stated, original or aftermarket not stated (Brembo DOT 4, 500 ml) [s16]; MK Motors: 35, VAT not stated, original or aftermarket not stated (Liqui Moly DOT4, 500 ml) [s17]; Autohitech: 35, VAT not stated, original or aftermarket not stated (Brembo DOT4, 500 ml) [s18]. Not in the range (other pack size): Autostore: 79, VAT not stated, original or aftermarket not stated (Castrol React Performance DOT4, 1 L bottle) [s19].",
+          "totalMin": 30,
+          "totalMax": 35,
+          "totalNote": "one pack or unit covers the job"
         }
       ],
       "labourHours": null,
       "sourcesCount": 2,
       "sourceIds": [
         "s2",
-        "s6"
+        "s6",
+        "s16",
+        "s17",
+        "s18",
+        "s19"
       ],
       "notes": "Manual: inspect on odd years, replace at 24 / 48 / 72 / 96 months. An Israeli garage page for the Sportage also says every two years, billed separately. Fluid spec, quantity and price not found. Months confirmed by 2 sources, km by 1.",
       "cost": null,
@@ -342,15 +393,20 @@
           "quantity": 4,
           "unit": "יחידה",
           "spec": "",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": ""
+          "priceMin": 185.0,
+          "priceMax": 185.0,
+          "priceSource": "s15",
+          "priceBasis": "One seller only: the importer. Prices read December 2026: Talcar (Kia importer) parts price list: 156.78 before VAT as printed (185.00 with 18% VAT added by us), original, part number 18846-11070 (price per plug; importer row names the Sportage 2016 generation with the 2.0 engine) [s15].",
+          "totalMin": 740.0,
+          "totalMax": 740.0,
+          "totalNote": "price per unit multiplied by 4"
         }
       ],
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
-        "s2"
+        "s2",
+        "s15"
       ],
       "notes": "Applies to the 2.0 MPI. For comparison the Israeli garage list marks plugs at 75,000 km for the QL 1.6 turbo. Plug type and Israeli price not found.",
       "cost": null,
@@ -455,5 +511,34 @@
     "Oil grade for the 2.0 from an official Kia source"
   ],
   "status": "DRAFT - covers the 2.0 petrol only; the best-selling 1.6 petrol has no schedule yet; Israeli interval weakly sourced",
-  "checkedAgainstSources": "2026-12-02"
+  "checkedAgainstSources": "2026-12-02",
+  "importerPartPrices": [
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "28113-D3300",
+      "price": 277.0,
+      "priceWithoutVat": 234.75,
+      "original": true,
+      "sourceId": "s15",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer row names the Sportage 2016 generation"
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "97133-F2100",
+      "price": 263.0,
+      "priceWithoutVat": 222.88,
+      "original": true,
+      "sourceId": "s15",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer row names the Sportage 2016 / 2019"
+    },
+    {
+      "part": "מצת",
+      "partNumber": "18846-11070",
+      "price": 185.0,
+      "priceWithoutVat": 156.78,
+      "original": true,
+      "sourceId": "s15",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. price per plug; importer row names the Sportage 2016 generation with the 2.0 engine"
+    }
+  ]
 }

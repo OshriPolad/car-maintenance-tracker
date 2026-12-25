@@ -221,6 +221,62 @@
       "url": "https://www.metro.co.il/parts",
       "access": "opened",
       "date": "2026-12-23"
+    },
+    {
+      "id": "s10",
+      "type": "Israeli parts shop (price page)",
+      "title": "Dor Motor: IPONE semi-synthetic 10W-40 motorcycle oil, 1 L",
+      "url": "https://dormotor.co.il/product/%D7%A9%D7%9E%D7%9F-%D7%90%D7%99%D7%A4%D7%95%D7%9F-%D7%97%D7%A6%D7%99-%D7%A1%D7%99%D7%A0%D7%98%D7%98%D7%99-ipone-10w40/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s11",
+      "type": "Israeli parts shop (price page)",
+      "title": "Moto-Depot: Motul 5100 Ester 10W-40, 1 L",
+      "url": "https://www.moto-depot.co.il/product_info.php?products_id=1755",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s12",
+      "type": "Israeli parts shop (price page)",
+      "title": "Moto-Depot: Agip semi-synthetic 10W-40 motorcycle oil (API SJ), 1 L",
+      "url": "https://www.moto-depot.co.il/product_info.php?products_id=8846",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s13",
+      "type": "Israeli parts shop (price page)",
+      "title": "Otopoint: Brembo DOT 4 brake fluid, 500 ml",
+      "url": "https://www.otopoint.co.il/items/7956255-%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-DOT-4-brembo-%D7%91%D7%A8%D7%9E%D7%91%D7%95",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s14",
+      "type": "Israeli parts shop (price page)",
+      "title": "MK Motors brake-fluid page: Liqui Moly DOT4 500 ml and Motul DOT 3 & 4 500 ml",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%9E%D7%A0%D7%99%D7%9D-%D7%95%D7%AA%D7%95%D7%A1%D7%A4%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A9%D7%9E%D7%9F-%D7%91%D7%9C%D7%9E%D7%99%D7%9D",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s15",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autohitech: Brembo DOT4 brake fluid, 500 ml",
+      "url": "https://autohitech.co.il/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-dot4",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s16",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autostore brake-fluid category page: Castrol React Performance DOT4 1 L and Motul DOT 3&4 500 ml",
+      "url": "https://www.autostore.co.il/product-category/%D7%A0%D7%95%D7%96%D7%9C%D7%99%D7%9D/%D7%A0%D7%95%D7%96%D7%9C%D7%99-%D7%A9%D7%9E%D7%A0%D7%99-%D7%91%D7%9C%D7%9E%D7%99%D7%9D/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -270,17 +326,23 @@
           "quantity": 2.6,
           "unit": "ליטר",
           "spec": "SAE 10W-40, API SG or higher, JASO MA (Yamalube). 2.60 L at oil change, 2.90 L when the oil filter is also removed (manual figures).",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 50,
+          "priceMax": 80,
+          "priceSource": "s10, s11, s12",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). 10W-40 motorcycle oil, per 1 L bottle; three bottles for the 2.6 L change. Prices read December 2026: Dor Motor: 50, VAT not stated, original or aftermarket not stated (IPONE 10W-40, 1 L) [s10]; Moto-Depot: 80, VAT not stated, original or aftermarket not stated (Motul 5100 10W-40, 1 L) [s11]; Moto-Depot: 57, VAT not stated, original or aftermarket not stated (Agip 10W-40, API SJ, 1 L) [s12].",
+          "totalMin": 150,
+          "totalMax": 240,
+          "totalNote": "price per unit multiplied by 3"
         }
       ],
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
         "m1",
-        "m2"
+        "m2",
+        "s10",
+        "s11",
+        "s12"
       ],
       "notes": "The chart says: change at the initial interval and whenever the oil-change indicator comes on (m1, m2). The km figure comes from the instrument section of m1: indicator first at 1,000 km, then every 5,000 km - so only m1 confirms the 5,000 km number for the 560 (I did not read that section in m2). Consistent with Israeli 530 press tables (p1, p2) that list a paid service every 5,000 km, and with the 530 manual (m4). No month figure printed. No Israeli oil price was collected.",
       "cost": null,
@@ -376,9 +438,9 @@
           "unit": "יחידה",
           "spec": "",
           "priceMin": 228.97,
-          "priceMax": 228.97,
+          "priceMax": 250.34,
           "priceSource": "s9",
-          "priceBasis": "importer (Metro) list price incl. VAT: 228.97, original part; importer lists it for 2015-2022; price per element"
+          "priceBasis": "importer (Metro) list price incl. VAT: 228.97, original part; importer lists it for 2015-2022; price per element. Prices read December 2026: Metro (importer) parts lookup: 250.34 incl. VAT, original, part number BBW-15407-00 (importer lists it for 'T-MAX 560 22'; the parts catalogue gives this element from 2022) [s9]."
         }
       ],
       "labourHours": null,
@@ -540,10 +602,10 @@
           "quantity": null,
           "unit": "ליטר",
           "spec": "DOT 4. Quantity not printed in the manual.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 30,
+          "priceMax": 35,
+          "priceSource": "s13, s14, s15, s16",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 500 ml bottle; the fill quantity is not printed in the manual. Prices read December 2026: Otopoint: 30, VAT not stated, original or aftermarket not stated (Brembo DOT 4, 500 ml) [s13]; MK Motors: 35, VAT not stated, original or aftermarket not stated (Liqui Moly DOT4, 500 ml) [s14]; Autohitech: 35, VAT not stated, original or aftermarket not stated (Brembo DOT4, 500 ml) [s15]. Not in the range (other pack size): Autostore: 79, VAT not stated, original or aftermarket not stated (Castrol React Performance DOT4, 1 L bottle) [s16]."
         }
       ],
       "labourHours": null,
@@ -551,7 +613,11 @@
       "sourceIds": [
         "m1",
         "m2",
-        "m3"
+        "m3",
+        "s13",
+        "s14",
+        "s15",
+        "s16"
       ],
       "notes": "Manuals print 'every 2 years' (time only). They also say brake hoses are replaced every 4 years and master-cylinder / caliper seals every 2 years.",
       "cost": null,
@@ -809,6 +875,14 @@
       "original": true,
       "sourceId": "s9",
       "note": "Listed for 2015-2022"
+    },
+    {
+      "part": "מסנן אוויר בית וריאטור",
+      "partNumber": "BBW-15407-00",
+      "price": 250.34,
+      "original": true,
+      "sourceId": "s9",
+      "note": "importer lists it for 'T-MAX 560 22'; the parts catalogue gives this element from 2022"
     }
   ]
 }

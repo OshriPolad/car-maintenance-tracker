@@ -182,6 +182,62 @@
       "url": "https://www.metro.co.il/parts",
       "access": "opened",
       "date": "2026-12-23"
+    },
+    {
+      "id": "s20",
+      "type": "Israeli parts shop (price page)",
+      "title": "4Bikes: JIABIN air filter for XMAX 300 2017-2026 (B74-WE445-00), sale 29 (regular 70)",
+      "url": "https://4bikes.co.il/product/air-filter-xmax/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s21",
+      "type": "Israeli parts shop (price page)",
+      "title": "4Bikes: JIABIN belt-case filter for XMAX 300 2017-2026 (B74-E5407-00), sale 29 (regular 75)",
+      "url": "https://4bikes.co.il/product/variator-air-filter-xmax-300/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s22",
+      "type": "Israeli parts shop (price page)",
+      "title": "Zor: belt-case filter for X-MAX 300; no years or brand",
+      "url": "https://zor.co.il/product/x-max-300-7/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s23",
+      "type": "Israeli parts shop (price page)",
+      "title": "Otopoint: Brembo DOT 4 brake fluid, 500 ml",
+      "url": "https://www.otopoint.co.il/items/7956255-%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-DOT-4-brembo-%D7%91%D7%A8%D7%9E%D7%91%D7%95",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s24",
+      "type": "Israeli parts shop (price page)",
+      "title": "MK Motors brake-fluid page: Liqui Moly DOT4 500 ml and Motul DOT 3 & 4 500 ml",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%9E%D7%A0%D7%99%D7%9D-%D7%95%D7%AA%D7%95%D7%A1%D7%A4%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A9%D7%9E%D7%9F-%D7%91%D7%9C%D7%9E%D7%99%D7%9D",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s25",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autohitech: Brembo DOT4 brake fluid, 500 ml",
+      "url": "https://autohitech.co.il/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-dot4",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s26",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autostore brake-fluid category page: Castrol React Performance DOT4 1 L and Motul DOT 3&4 500 ml",
+      "url": "https://www.autostore.co.il/product-category/%D7%A0%D7%95%D7%96%D7%9C%D7%99%D7%9D/%D7%A0%D7%95%D7%96%D7%9C%D7%99-%D7%A9%D7%9E%D7%A0%D7%99-%D7%91%D7%9C%D7%9E%D7%99%D7%9D/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -309,10 +365,10 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "Oil-coated paper element, must not be blown with compressed air. Original and aftermarket are listed by the shop in s8 without a visible price.",
-          "priceMin": 135.7,
+          "priceMin": 29,
           "priceMax": 135.7,
-          "priceBasis": "importer (Metro) list price incl. VAT: 135.70, original part",
-          "priceSource": "s19"
+          "priceBasis": "importer (Metro) list price incl. VAT: 135.70, original part. Prices read December 2026: 4Bikes: 29, VAT not stated, aftermarket (JIABIN, sale price, 70 regular) [s20]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "priceSource": "s19, s20"
         },
         {
           "name": "מסנן אוויר משני",
@@ -330,7 +386,8 @@
       "sourceIds": [
         "s17",
         "s16",
-        "s19"
+        "s19",
+        "s20"
       ],
       "notes": "Read from the manual's chart with column positions (2026-12-02). Replace the air filter element and the sub element every 20,000 km; clean the pre-filter every 20,000 km (European edition chart and Thai-hosted edition text).",
       "cost": null,
@@ -354,10 +411,10 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "Replace only if necessary.",
-          "priceMin": 74.09,
+          "priceMin": 29,
           "priceMax": 74.09,
-          "priceBasis": "importer (Metro) list price incl. VAT: 74.09, original part",
-          "priceSource": "s19"
+          "priceBasis": "importer (Metro) list price incl. VAT: 74.09, original part. Prices read December 2026: 4Bikes: 29, VAT not stated, aftermarket (JIABIN, sale price, 75 regular) [s21]; Zor: 48, VAT not stated, original or aftermarket not stated (no years or brand) [s22].",
+          "priceSource": "s19, s21, s22"
         }
       ],
       "labourHours": null,
@@ -366,7 +423,9 @@
         "s17",
         "s1",
         "s2",
-        "s19"
+        "s19",
+        "s21",
+        "s22"
       ],
       "notes": "Read from the manual's chart with column positions (2026-12-02). V-belt case air filter: clean every 10,000 km and at the annual check, replace if necessary.",
       "cost": null,
@@ -461,8 +520,8 @@
           "spec": "Listed for XMAX 300; brand, piece count and years not stated; shown sold out. The manual chart does not list rollers as a scheduled replacement; included because Israeli service kits bundle them.",
           "priceMin": 239,
           "priceMax": 239,
-          "priceBasis": "per set",
-          "priceSource": "s13"
+          "priceBasis": "per set.  Not in the range (unit unclear): Metro (importer) parts lookup: 47.78 incl. VAT, original, part number B74-E7632-00 (importer's 'משקולת ווריאטור 17-23 X-MAX 300'; the catalogue quantity is 6 and the importer does not say whether the price is per weight) [s18].",
+          "priceSource": "s13, s18"
         }
       ],
       "labourHours": null,
@@ -471,7 +530,8 @@
         "s1",
         "s2",
         "s3",
-        "s19"
+        "s19",
+        "s18"
       ],
       "notes": "Manual: replace when the V-belt indicator comes on, every 20,000 km (s1, s2); the 2017-generation instrument page gives the same 20,000 km indicator (s3). Parts kits in Israel: aftermarket large-service kit 891 NIS for 2017-2022 with belt, rollers and sliders, air filter, variator filter, oil filter, spark plug (s11); original large-service kit 1,100 NIS for 2017-2023 with oil, oil filter, air filter, spark plug, brake pads 'and more', belt not confirmed, sold out (s12); kit with belt, rollers, sliders, air filter, oil filter, spark plug 1,039 NIS, years not stated (s14). These are parts-only prices, not service prices.",
       "cost": null,
@@ -528,17 +588,21 @@
           "quantity": null,
           "unit": "",
           "spec": "DOT 4; quantity not printed.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceBasis": "unknown",
-          "priceSource": ""
+          "priceMin": 30,
+          "priceMax": 35,
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 500 ml bottle; the fill quantity is not printed in the manual. Prices read December 2026: Otopoint: 30, VAT not stated, original or aftermarket not stated (Brembo DOT 4, 500 ml) [s23]; MK Motors: 35, VAT not stated, original or aftermarket not stated (Liqui Moly DOT4, 500 ml) [s24]; Autohitech: 35, VAT not stated, original or aftermarket not stated (Brembo DOT4, 500 ml) [s25]. Not in the range (other pack size): Autostore: 79, VAT not stated, original or aftermarket not stated (Castrol React Performance DOT4, 1 L bottle) [s26].",
+          "priceSource": "s23, s24, s25, s26"
         }
       ],
       "labourHours": null,
       "sourcesCount": 2,
       "sourceIds": [
         "s1",
-        "s2"
+        "s2",
+        "s23",
+        "s24",
+        "s25",
+        "s26"
       ],
       "notes": "Printed as 'every 2 years' in both manuals; no km interval. Brake hoses: replace every 4 years.",
       "cost": null,
@@ -715,6 +779,14 @@
       "price": 255.4,
       "original": true,
       "sourceId": "s19"
+    },
+    {
+      "part": "סט משקולות וריאטור",
+      "partNumber": "B74-E7632-00",
+      "price": 47.78,
+      "original": true,
+      "sourceId": "s18",
+      "note": "importer's 'משקולת ווריאטור 17-23 X-MAX 300'; the catalogue quantity is 6 and the importer does not say whether the price is per weight"
     }
   ],
   "bodyType": "SCOOTER"

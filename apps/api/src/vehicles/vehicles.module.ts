@@ -9,5 +9,7 @@ import { VehiclesService } from "./vehicles.service";
   imports: [IntegrationsModule],
   controllers: [VehiclesController, VehicleServicesController],
   providers: [VehiclesService, VehicleServicesService],
+  // The reminders job reuses the next-services calculation.
+  exports: [VehicleServicesService],
 })
 export class VehiclesModule {}

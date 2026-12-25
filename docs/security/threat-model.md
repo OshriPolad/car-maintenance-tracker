@@ -6,7 +6,7 @@ This document lists what we protect, how data moves, what can go wrong, what alr
 
 ## 1. What the system does
 
-A web app where a user registers, adds vehicles by license plate (details come from the public data.gov.il registry), tracks mileage and sees the next service. Reminders by email come in sprint 5. Garages and payments are out of scope.
+A web app where a user registers, adds vehicles by license plate (details come from the public data.gov.il registry), tracks mileage and sees the next service. A daily job emails reminders for a due service and an expiring annual test. Garages and payments are out of scope.
 
 ## 2. Data flow
 
@@ -134,7 +134,7 @@ These are known and accepted for now. Each has an owner (Oshri) and is reviewed 
 4. ~~**Sentry data scrubbing**: add a `beforeSend` filter~~ - done in sprint 3. Still to do by hand: look at the events already stored in Sentry and delete any that hold personal data.
 5. **Refresh token in an httpOnly, Secure, SameSite cookie** instead of sessionStorage, with CSRF protection (sprint 4).
 6. **Email verification and password reset**, built on the sprint 5 email integration, with single-use expiring tokens (sprint 5).
-7. **Reminder emails**: no personal data beyond what is needed; unsubscribe link; the email API key only in Render (sprint 5).
+7. **Reminder emails** (done in sprint 4, see `docs/reminders-design.md`): the internal endpoint accepts only the shared cron secret (constant-time comparison, 503 when the secret is missing or short, rate limited); logs and answers hold counts only; the email holds the owner's own plate and no token; the email API key and the cron secret live only in Render and GitHub secrets. Each user turns each kind of reminder on or off (`/settings`, linked from every email); the settings endpoint takes the user from the access token and accepts only the three switches.
 8. **Account deletion and data export** for users (privacy), before the user-testing sprint (sprint 6).
 9. **Hide or protect Swagger** in production, and a short penetration test of the main flows by the team before user testing (sprint 6).
 10. **Breached-password check** on registration (sprint 6, optional).

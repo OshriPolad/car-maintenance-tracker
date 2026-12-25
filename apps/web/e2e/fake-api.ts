@@ -161,6 +161,9 @@ export async function installFakeApi(page: Page): Promise<FakeApi> {
     return route.request().headers()["authorization"] === `Bearer ${accessToken}`;
   }
 
+  // A new user gets every reminder.
+  const reminderSettings = { service: true, test: true, updateKm: true };
+
   await page.route("**/api/**", async (route) => {
     const request = route.request();
     const method = request.method();
@@ -239,6 +242,17 @@ export async function installFakeApi(page: Page): Promise<FakeApi> {
         createdAt: "2026-12-01T10:00:00.000Z",
         updatedAt: "2026-12-01T10:00:00.000Z",
       });
+    }
+
+    // 6b. GET / PATCH /users/me/reminder-settings (auth)
+    if (path === "/users/me/reminder-settings" && (method === "GET" || method === "PATCH")) {
+      if (!isAuthorized(route)) {
+        return fulfillJson(route, 401, { message: "Unauthorized" });
+      }
+      if (method === "PATCH") {
+        Object.assign(reminderSettings, request.postDataJSON() as Partial<typeof reminderSettings>);
+      }
+      return fulfillJson(route, 200, reminderSettings);
     }
 
     // 7. GET /vehicles/lookup/1234567 (auth)

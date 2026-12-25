@@ -30,7 +30,14 @@ export class PlateLookupService {
 
   constructor(private readonly prisma: PrismaService) {}
 
-  async lookup(rawPlate: string): Promise<VehicleLookupResult> {
+  /**
+   * `maxAgeMs` asks for a result no older than that: a cached row fetched earlier is refreshed
+   * from the registry. The reminders job uses it so a renewed annual test is seen within a day.
+   */
+  async lookup(
+    rawPlate: string,
+    options: { maxAgeMs?: number } = {},
+  ): Promise<VehicleLookupResult> {
     const plate = normalizePlate(rawPlate);
 
     if (plate.length < 5 || plate.length > 9) {
@@ -47,7 +54,10 @@ export class PlateLookupService {
       cachedRow && cachedRow.schemaVersion === CACHE_SCHEMA_VERSION
         ? this.extractCachedResult(cachedRow.payload)
         : null;
-    if (cachedRow && cachedResult && cachedRow.expiresAt > now) {
+    const freshEnough =
+      options.maxAgeMs === undefined ||
+      (cachedRow !== null && now.getTime() - cachedRow.fetchedAt.getTime() <= options.maxAgeMs);
+    if (cachedRow && cachedResult && cachedRow.expiresAt > now && freshEnough) {
       // Plates are personal data: keep them out of the logs.
       this.logger.debug("Plate lookup cache hit");
       return cachedResult;

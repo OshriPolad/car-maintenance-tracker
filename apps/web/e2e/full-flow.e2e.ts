@@ -230,6 +230,10 @@ test.describe("E6: phone width, no horizontal scroll", () => {
     await expect(page.getByLabel("מספר רישוי", { exact: true })).toBeVisible();
     await expectNoHorizontalScroll(page);
 
+    await page.goto("/settings");
+    await expect(page.getByRole("checkbox", { name: "עדכון קילומטראז׳" })).toBeVisible();
+    await expectNoHorizontalScroll(page);
+
     await page.goto("/vehicles");
     await addVehicle(page);
     await expectNoHorizontalScroll(page);
@@ -239,5 +243,32 @@ test.describe("E6: phone width, no horizontal scroll", () => {
     await expectNoHorizontalScroll(page);
 
     expect(api.unexpected).toEqual([]);
+  });
+});
+
+test.describe("E7: reminder switches", () => {
+  test("E7: a user turns one reminder off and the choice is still there after a reload", async ({
+    page,
+  }) => {
+    await installFakeApi(page);
+    await register(page);
+
+    await page.getByRole("link", { name: "תזכורות", exact: true }).click();
+    await expect(page).toHaveURL(/\/settings$/);
+
+    const service = page.getByRole("checkbox", { name: "טיפול מתקרב או באיחור" });
+    const test_ = page.getByRole("checkbox", { name: "טסט שעומד לפוג" });
+    const km = page.getByRole("checkbox", { name: "עדכון קילומטראז׳" });
+    await expect(service).toBeChecked();
+    await expect(test_).toBeChecked();
+    await expect(km).toBeChecked();
+
+    await km.click();
+    await expect(km).not.toBeChecked();
+    await expect(page.getByText("נשמר", { exact: true })).toBeVisible();
+
+    await page.reload();
+    await expect(page.getByRole("checkbox", { name: "עדכון קילומטראז׳" })).not.toBeChecked();
+    await expect(page.getByRole("checkbox", { name: "טיפול מתקרב או באיחור" })).toBeChecked();
   });
 });

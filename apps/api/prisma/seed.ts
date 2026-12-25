@@ -131,6 +131,7 @@ async function main() {
         {
           vehicleId: corolla.id,
           type: ReminderType.SERVICE,
+          targetKey: "seed:sample",
           dueDate: new Date("2027-03-15T08:00:00.000Z"),
           dueKm: 45000,
           status: ReminderStatus.PENDING,
@@ -138,6 +139,7 @@ async function main() {
         {
           vehicleId: xmax.id,
           type: ReminderType.SERVICE,
+          targetKey: "seed:sample",
           dueDate: new Date("2027-06-01T09:00:00.000Z"),
           dueKm: 11000,
           status: ReminderStatus.PENDING,

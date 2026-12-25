@@ -152,6 +152,46 @@
       "url": "",
       "access": "document supplied (PDF)",
       "date": "2026-12-24"
+    },
+    {
+      "id": "s16",
+      "type": "importer parts price list",
+      "title": "Delek Motors (Mazda importer) online parts price list (data as of 01.12.2026): rows give part number, description with the importer's model shorthand, price including VAT and original / not original",
+      "url": "https://www.mazda.co.il/spare-price-list",
+      "access": "opened in a browser by the lead; each row used was read twice on 2026-12-25",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s17",
+      "type": "Israeli parts shop (price page)",
+      "title": "Solo: MANN W6018 oil filter; fit lines name Mazda 2 2014-2026 1496, Mazda 3 2013-2019 1998, CX-5 2017-2026 1998",
+      "url": "https://www.solomycar.co.il/item/23249/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F-%D7%9E%D7%96%D7%93%D7%94-CX3-5-2-3-6-%D7%9E11",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s18",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autostore: original Mazda oil filter PE01-14-302A, price incl. VAT, shown out of stock; tied by part number",
+      "url": "https://www.autostore.co.il/product/%d7%9e%d7%a1%d7%a0%d7%9f-%d7%a4%d7%99%d7%9c%d7%98%d7%a8-%d7%a9%d7%9e%d7%9f-mazda-pe01-14-302a/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s19",
+      "type": "Israeli parts shop (price page)",
+      "title": "Otopoint: original Mazda FL-22 coolant, 3.78 L",
+      "url": "https://www.otopoint.co.il/items/5340585-%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-%D7%9E%D7%90%D7%96%D7%93%D7%94-Mazda-FL-22-FL22-original-",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s20",
+      "type": "Israeli parts shop (price page)",
+      "title": "Moshe Parts: original Mazda FL22 coolant, 3.78 L",
+      "url": "https://www.mosheparts.co.il/product/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%9E%D7%96%D7%93%D7%94-fl22-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-378l",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -192,11 +232,11 @@
           "unit": "יחידה",
           "spec": "Shop item named for Mazda 3 from 2013 / Mazda 2 from 2015 / Mazda 6 from 2013 / CX-5. Brand not stated (aftermarket). No original-part price found.",
           "priceMin": 46,
-          "priceMax": 52,
-          "priceSource": "s9",
-          "priceBasis": "per unit; LOW CONFIDENCE: on the shop's category page the 52 could not be tied cleanly to the Mazda 2 item, and a 46 item also links to the Mazda 2",
+          "priceMax": 94,
+          "priceSource": "s9, s16, s17, s18",
+          "priceBasis": "per unit; LOW CONFIDENCE: on the shop's category page the 52 could not be tied cleanly to the Mazda 2 item, and a 46 item also links to the Mazda 2. Prices read December 2026: Delek Motors (Mazda importer) parts price list: 59.66 incl. VAT, original, part number PE01-14-302B (the importer's row names the Mazda 6 and CX-5; parts catalogues list this filter for the Mazda 2 DJ 1.5 too) [s16]; Solo: 94, VAT not stated, aftermarket (MANN W6018) [s17]; Autostore: 48 incl. VAT, original, part number PE01-14-302A (out of stock) [s18].",
           "totalMin": 46,
-          "totalMax": 52
+          "totalMax": 94
         }
       ],
       "labourHours": {
@@ -208,17 +248,20 @@
       "sourceIds": [
         "s1",
         "s3",
-        "s15"
+        "s15",
+        "s16",
+        "s17",
+        "s18"
       ],
       "notes": "Israel table: replace at every column (15,000 km / 12 months). s3 (importer sheet) confirms the 15,000 km / 12 months service step itself, not the oil item by name. Severe use / taxi / driving school: every 10,000 km or less. A garage (s7) also fits a sump drain-plug sealing washer at each oil change; shakedparts lists a generic Mazda drain plug + washer at 15 NIS (not model-named). Service sheet (s15): service every 15,000 km or 12 months; engine oil and oil filter at every service. Standard time for a periodic service: 0.8 h. Oil: 5W-30, ACEA A3/A5, API SL/SM.",
       "cost": {
         "type": "estimated",
         "partsMin": 165,
-        "partsMax": 342,
+        "partsMax": 384,
         "independentMin": 405,
-        "independentMax": 662,
+        "independentMax": 704,
         "authorizedMin": 525,
-        "authorizedMax": 822,
+        "authorizedMax": 864,
         "ownersPaid": {
           "label": "טיפול תקופתי לרכבי מאזדה",
           "average": 961,
@@ -232,7 +275,7 @@
         }
       },
       "costMin": 405,
-      "costMax": 822,
+      "costMax": 864,
       "costNote": "Full visit: parts + labour."
     },
     {
@@ -251,11 +294,11 @@
           "unit": "יחידה",
           "spec": "Shop item named for Mazda 2 from 2015 / CX-3; aftermarket, brand not stated. 30 NIS is the sale price, 50 NIS the regular price of the same item (not aftermarket-vs-original). Shown out of stock on 2026-12-02.",
           "priceMin": 30,
-          "priceMax": 50,
-          "priceSource": "s11",
-          "priceBasis": "per unit; 30 is the sale price and 50 the regular price of the same aftermarket item (shown out of stock)",
+          "priceMax": 213.75,
+          "priceSource": "s11, s16",
+          "priceBasis": "per unit; 30 is the sale price and 50 the regular price of the same aftermarket item (shown out of stock). Prices read December 2026: Delek Motors (Mazda importer) parts price list: 213.75 incl. VAT, original, part number DB9L-61-J6X (importer row names the Mazda 2 from 2015) [s16]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
           "totalMin": 30,
-          "totalMax": 50
+          "totalMax": 213.75
         }
       ],
       "labourHours": {
@@ -266,20 +309,21 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s15",
-        "s1"
+        "s1",
+        "s16"
       ],
       "notes": "Service sheet (s15): cabin (air-conditioning) air filter every 15,000 km or a year; standard time 0.2 h. CONFLICT, recorded: the Mazda owner's manual's Israel table replaces it at the 24-month columns (30,000 km steps), which was the earlier value in this file. The Israeli service sheet is used (owner's decision, 2026-12-24); it is also the more cautious value. Earlier note: Israel table: replace at the 24/48/72/96/120/144-month columns (30/60/90/120/150/180 thousand km). Row is marked 'if installed'.",
       "cost": {
         "type": "estimated",
         "partsMin": 30,
-        "partsMax": 50,
+        "partsMax": 214,
         "independentMin": 90,
-        "independentMax": 130,
+        "independentMax": 294,
         "authorizedMin": 120,
-        "authorizedMax": 170
+        "authorizedMax": 334
       },
       "costMin": 90,
-      "costMax": 170,
+      "costMax": 334,
       "costNote": "Added to a periodic visit: parts + extra labour only.",
       "noteHe": "כל 15,000 ק\"מ או שנה, לפי מפרט הטיפולים של מאזדה. בספר הרכב מופיעה החלפה כל שנתיים. המחיר הוא הערכה."
     },
@@ -300,11 +344,11 @@
           "unit": "יחידה",
           "spec": "Shop item named for Mazda 3 from 2013 / Mazda 2 from 2015; aftermarket, brand not stated. Price read from the category listing. No original-part price found.",
           "priceMin": 30,
-          "priceMax": 30,
-          "priceSource": "s10",
-          "priceBasis": "per unit, aftermarket only",
+          "priceMax": 186.22,
+          "priceSource": "s10, s16",
+          "priceBasis": "per unit, aftermarket only. Prices read December 2026: Delek Motors (Mazda importer) parts price list: 186.22 incl. VAT, original, part number P501-13-3A0 (the importer's row is labelled Mazda 3 BM; parts catalogues list this number for the Mazda 2 DJ 1.5) [s16]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
           "totalMin": 30,
-          "totalMax": 30
+          "totalMax": 186.22
         }
       ],
       "labourHours": {
@@ -315,20 +359,21 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s1",
-        "s15"
+        "s15",
+        "s16"
       ],
       "notes": "Israel table: clean at every other service, replace at the 48/96/144-month columns (60/120/180 thousand km). Footnote: clean or replace more often in dusty/sandy areas. Israeli garages appear to replace it sooner: s7 includes an original air filter in its 'large service' and s8 includes one in its annual service (neither states a km interval). Service sheet (s15): engine air filter every 60,000 km if not earlier; standard time 0.2 h.",
       "cost": {
         "type": "estimated",
         "partsMin": 30,
-        "partsMax": 30,
+        "partsMax": 186,
         "independentMin": 90,
-        "independentMax": 110,
+        "independentMax": 266,
         "authorizedMin": 120,
-        "authorizedMax": 150
+        "authorizedMax": 306
       },
       "costMin": 90,
-      "costMax": 150,
+      "costMax": 306,
       "costNote": "Added to a periodic visit: parts + extra labour only."
     },
     {
@@ -398,8 +443,8 @@
           "spec": "4-cylinder engine per importer sheet (s3); plug type is not in the manual pages opened. Shop set named for Mazda 3 from 2013 / Mazda 6 from 2013 / Mazda 2 from 2015 / CX-5, described as NGK iridium (Denso iridium offered as an option). 320 NIS is the sale price and 368 NIS the regular price of the same set; number of plugs in the set is not stated on the page.",
           "priceMin": 320,
           "priceMax": 368,
-          "priceSource": "s12",
-          "priceBasis": "per set (sale 320 / regular 368 for the same set); plug count and plug type (iridium or platinum) not clear on the page",
+          "priceSource": "s12, s16",
+          "priceBasis": "per set (sale 320 / regular 368 for the same set); plug count and plug type (iridium or platinum) not clear on the page.  Not in the range (the range above is for a set of four; this is the importer's single-plug price): Delek Motors (Mazda importer) parts price list: 165.68 incl. VAT, original, part number PE5R-18-110A (single plug; the importer's row names Mazda 3, CX-5 and 6, catalogues list PE5R-18-110 for the Mazda 2) [s16].",
           "totalMin": 320,
           "totalMax": 368
         }
@@ -412,7 +457,8 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s1",
-        "s15"
+        "s15",
+        "s16"
       ],
       "notes": "Israel table prints: every 120,000 km or 6 years (72 months is just 6 years restated). Service sheet (s15): spark plugs every 120,000 km or 6 years; standard time 0.4 h.",
       "cost": {
@@ -443,10 +489,10 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 609.67,
+          "priceMax": 609.67,
+          "priceSource": "s16",
+          "priceBasis": "One seller only: the importer. Whether this body is the part replaced at the service is an estimate. Prices read December 2026: Delek Motors (Mazda importer) parts price list: 609.67 incl. VAT, original, part number P53T-13-ZE0 (the importer calls it 'גוף מסנן דלק' (fuel filter body) and names the Mazda 2 from 2015) [s16]."
         }
       ],
       "labourHours": {
@@ -457,12 +503,21 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s1",
-        "s15"
+        "s15",
+        "s16"
       ],
       "notes": "Israel table prints km only (every 135,000 km), no time limit. No Israeli price found. Service sheet (s15): fuel filter every 135,000 km; standard time 0.9 h.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
+      "cost": {
+        "type": "estimated",
+        "partsMin": 610,
+        "partsMax": 610,
+        "independentMin": 880,
+        "independentMax": 970,
+        "authorizedMin": 1015,
+        "authorizedMax": 1150
+      },
+      "costMin": 880,
+      "costMax": 1150,
       "costNote": "Not computed: a part price or the interval is missing."
     },
     {
@@ -481,10 +536,13 @@
           "quantity": 5.2,
           "unit": "ליטר",
           "spec": "FL-22 type only (manual warns other coolants can damage the engine). 5.2 L is the manual's approximate system capacity for Skyactiv-G 1.5 automatic, Israel row.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 205,
+          "priceMax": 230,
+          "priceSource": "s19, s20, s16",
+          "priceBasis": "Mazda FL22 coolant, per 3.78 L container; two containers for the 5.2 L system. Prices read December 2026: Otopoint: 205, VAT not stated, original (original Mazda FL-22, 3.78 L) [s19]; Moshe Parts: 230, VAT not stated, original (original Mazda FL22, 3.78 L) [s20]. Not in the range (pack size not printed): Delek Motors (Mazda importer) parts price list: 1259.56 incl. VAT, original (the importer's FL22 row K018W0122A; '18' in the name, pack size not printed) [s16].",
+          "totalMin": 410,
+          "totalMax": 460,
+          "totalNote": "price per unit multiplied by 2"
         }
       ],
       "labourHours": {
@@ -496,12 +554,23 @@
       "sourceIds": [
         "s1",
         "s2",
-        "s15"
+        "s15",
+        "s19",
+        "s20",
+        "s16"
       ],
       "notes": "Israel table: first replacement at 195,000 km or 10 years, after that every 90,000 km or 5 years. intervalKm/intervalMonths here are the repeat interval; firstAtKm is the first change (first time limit is 10 years). No Israeli price found. Service sheet (s15): coolant at 195,000 km or 10 years, then every 90,000 km or 5 years; original green coolant, Mazda FL22; standard time 0.5 h.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
+      "cost": {
+        "type": "estimated",
+        "partsMin": 410,
+        "partsMax": 460,
+        "independentMin": 560,
+        "independentMax": 660,
+        "authorizedMin": 635,
+        "authorizedMax": 760
+      },
+      "costMin": 560,
+      "costMax": 760,
       "costNote": "Not computed: a part price or the interval is missing."
     },
     {
@@ -575,5 +644,47 @@
   ],
   "status": "DRAFT - schedule confirmed against the Mazda 2 manual's Israel table and the importer's spec sheet; needs a service-booklet check; cabin filter interval and labour times from the Mazda service sheet supplied by Daniel (2026-12-24)",
   "checkedAgainstSources": "2026-12-24",
-  "notes": "Labour times in this file are the standard times printed on the Mazda service sheet (s15), replacing the generic assumptions; costs were recomputed with the hourly rates in _pricing-assumptions.json. Other standard times on the sheet, not used by a service here: water-pump belt 0.4, alternator belt 0.3, front pads 0.4, front discs and pads 0.5, rear pads 0.5, rear discs and pads 0.8. Gearbox fluid on the sheet: blue fluid, Mazda FZ specification."
+  "notes": "Labour times in this file are the standard times printed on the Mazda service sheet (s15), replacing the generic assumptions; costs were recomputed with the hourly rates in _pricing-assumptions.json. Other standard times on the sheet, not used by a service here: water-pump belt 0.4, alternator belt 0.3, front pads 0.4, front discs and pads 0.5, rear pads 0.5, rear discs and pads 0.8. Gearbox fluid on the sheet: blue fluid, Mazda FZ specification.",
+  "importerPartPrices": [
+    {
+      "part": "מסנן שמן",
+      "partNumber": "PE01-14-302B",
+      "price": 59.66,
+      "original": true,
+      "sourceId": "s16",
+      "note": "the importer's row names the Mazda 6 and CX-5; parts catalogues list this filter for the Mazda 2 DJ 1.5 too"
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "DB9L-61-J6X",
+      "price": 213.75,
+      "original": true,
+      "sourceId": "s16",
+      "note": "importer row names the Mazda 2 from 2015"
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "P501-13-3A0",
+      "price": 186.22,
+      "original": true,
+      "sourceId": "s16",
+      "note": "the importer's row is labelled Mazda 3 BM; parts catalogues list this number for the Mazda 2 DJ 1.5"
+    },
+    {
+      "part": "מצתים",
+      "partNumber": "PE5R-18-110A",
+      "price": 165.68,
+      "original": true,
+      "sourceId": "s16",
+      "note": "single plug; the importer's row names Mazda 3, CX-5 and 6, catalogues list PE5R-18-110 for the Mazda 2"
+    },
+    {
+      "part": "מסנן דלק",
+      "partNumber": "P53T-13-ZE0",
+      "price": 609.67,
+      "original": true,
+      "sourceId": "s16",
+      "note": "the importer calls it 'גוף מסנן דלק' (fuel filter body) and names the Mazda 2 from 2015"
+    }
+  ]
 }

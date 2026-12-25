@@ -205,6 +205,54 @@
       "url": "https://abira.co.il/deals/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%99%D7%90%D7%A8%D7%99%D7%A1-%D7%A0%D7%A4%D7%97-1-3-%D7%9B%D7%9C-%D7%94%D7%A9%D7%A0%D7%99%D7%9D/",
       "access": "search result text",
       "date": "2020"
+    },
+    {
+      "id": "s23",
+      "type": "importer parts price list",
+      "title": "Union Motors (Toyota importer) online parts finder: each item gives code, description, price before VAT, stock and the list of models the importer says it fits (for example 'COROLLA 2019 SED H', 'RAV-4 2019 H', 'יאריס 2012')",
+      "url": "https://online.toyota.co.il/toyota/parts/",
+      "access": "opened in a browser by the lead; each row used was read twice on 2026-12-25",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s24",
+      "type": "Israeli parts shop (price page)",
+      "title": "Otopoint: Toyota Super Long Life 50 coolant, 5 L",
+      "url": "https://www.otopoint.co.il/items/9472574-%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%90%D7%93%D7%95%D7%9D-TOYOTA-SUPER-LONG-LIFE-50-COOLANT-5L-original-",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s25",
+      "type": "Israeli parts shop (price page)",
+      "title": "BM Group: Toyota Super Long Life coolant, 5 L, incl. VAT, sale price 190 (regular 240)",
+      "url": "https://bmgroup.co.il/product/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-super-long-life-5l/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s26",
+      "type": "Israeli parts shop (price page)",
+      "title": "Just Motor: original Toyota Super Long Life coolant, 5 L",
+      "url": "https://www.justmotor.co.il/product/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-super-long-life",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s27",
+      "type": "Israeli parts shop (price page)",
+      "title": "Ambil: original Toyota CVT-FE fluid 08886-02505, 4 L, sale price 442 (regular 552), shown out of stock",
+      "url": "https://ambil-shop.co.il/product/28449/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s28",
+      "type": "Israeli parts shop (price page)",
+      "title": "Just Motor: Toyota CVT Fluid FE, 5 L",
+      "url": "https://www.justmotor.co.il/product/%D7%A9%D7%9E%D7%9F-%D7%92%D7%99%D7%A8-toyota-cvt-fluid-fe-5l",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -239,11 +287,11 @@
           "unit": "יחידה",
           "spec": "Cartridge (insert) type. High: original, page names Yaris 1.3 2010-2020 (two listings on autohitech: 81 and 101). Low: 23 from the carpartsonline generic category for Yaris 1300 2011 (per-item fitment not stated, low confidence; other listings there 50-85).",
           "priceMin": 50,
-          "priceMax": 101,
-          "priceBasis": "per unit implied; 81 and 101 are originals on pages naming the Yaris 1.3 from 2010; 50 is from a generic catalogue (a 23 listing there was ignored as an outlier)",
-          "priceSource": "s10, s8, s9",
+          "priceMax": 135.7,
+          "priceBasis": "per unit implied; 81 and 101 are originals on pages naming the Yaris 1.3 from 2010; 50 is from a generic catalogue (a 23 listing there was ignored as an outlier). Prices read December 2026: Union Motors (Toyota importer) parts finder: 115.00 before VAT as printed (135.70 with 18% VAT added by us), original, part number 04152-YZZA7 (importer lists it for 'יאריס 2012') [s23]; Autohitech: 81, VAT not stated, original, part number 04152-YZZA7 (unit not stated) [s8].",
+          "priceSource": "s10, s8, s9, s23",
           "totalMin": 50,
-          "totalMax": 101
+          "totalMax": 135.7
         }
       ],
       "labourHours": {
@@ -256,17 +304,19 @@
         "s3",
         "s5",
         "s1",
-        "s2"
+        "s2",
+        "s23",
+        "s8"
       ],
       "notes": "s1 and s2 (importer) give 15,000 km or 1 year. s3 footnote: replace oil and filter after 12 months or 15,000 km even if the maintenance reminder has not appeared; severe use every 6 months. s5 gives 12 months / 15,000 km. The Dutch hybrid sheet (s4) also runs on 15,000 km steps but is the hybrid variant and is not counted.",
       "cost": {
         "type": "estimated",
         "partsMin": 230,
-        "partsMax": 379,
+        "partsMax": 414,
         "independentMin": 470,
-        "independentMax": 819,
+        "independentMax": 854,
         "authorizedMin": 590,
-        "authorizedMax": 1039,
+        "authorizedMax": 1074,
         "ownersPaid": {
           "label": "טיפול תקופתי לרכבי טויוטה",
           "average": 799,
@@ -280,7 +330,7 @@
         }
       },
       "costMin": 470,
-      "costMax": 1039,
+      "costMax": 1074,
       "costNote": "Full visit: parts + labour."
     },
     {
@@ -348,8 +398,8 @@
           "spec": "Low: shakedparts aftermarket filter whose title names Yaris from 2010 (regular 40, sale price 30, shown out of stock). High: 'original' listing in the carpartsonline generic Yaris 1300 2011 category (270; low confidence, other listings there 50-60).",
           "priceMin": 30,
           "priceMax": 270,
-          "priceBasis": "per unit; 30 sale / 40 regular on a page naming the Yaris from 2010 (shown out of stock); 270 is an 'original' on a generic catalogue",
-          "priceSource": "s11, s10",
+          "priceBasis": "per unit; 30 sale / 40 regular on a page naming the Yaris from 2010 (shown out of stock); 270 is an 'original' on a generic catalogue. Prices read December 2026: Union Motors (Toyota importer) parts finder: 187.00 before VAT as printed (220.66 with 18% VAT added by us), original, part number 87139-YZZ30 (the importer's 'improved' filter, listed for 'יאריס 2012') [s23]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "priceSource": "s11, s10, s23",
           "totalMin": 30,
           "totalMax": 270
         }
@@ -361,7 +411,8 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
-        "s5"
+        "s5",
+        "s23"
       ],
       "notes": "Only s5 confirms 24 months / 30,000 km for the petrol P13. The official schedule s3 lists the item but the interval cell was not legible. Hybrid sheet s4 shows 30,000 km / 2 years (hybrid variant, not counted). Needs checking against the service booklet. From one third-party site. The European schedule's text may say every 12 months; its table could not be read cleanly.",
       "cost": {
@@ -394,15 +445,17 @@
           "spec": "Prices from the carpartsonline generic Yaris 1300 2011 category (per-item fitment not stated, low confidence): replacement 45, MANN 75, Knecht 65, 'original' 290.",
           "priceMin": 45,
           "priceMax": 290,
-          "priceBasis": "per unit; generic catalogue page",
-          "priceSource": "s10",
+          "priceBasis": "per unit; generic catalogue page. Prices read December 2026: Union Motors (Toyota importer) parts finder: 156.56 before VAT as printed (184.74 with 18% VAT added by us), original, part number 17801-0Y010 (importer lists it for 'יאריס 2012') [s23]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "priceSource": "s10, s23",
           "totalMin": 45,
           "totalMax": 290
         }
       ],
       "labourHours": null,
       "sourcesCount": 0,
-      "sourceIds": [],
+      "sourceIds": [
+        "s23"
+      ],
       "notes": "NO CONFIRMED INTERVAL for the 1.3. Other figures seen: 60,000 km / 4 years (Dutch sheet, hybrid), 45,000 km / 3 years, 40,000 km, 75,000 km / 5 years. The European schedule's normal-use cell was not legible. ISRAELI EVIDENCE (s22, garage price list for the Yaris 1.3): the 'large service' replaces the engine air filter and spark plugs ('regular' plugs) in addition to oil and filter; the page gives no km for the large service, so the interval stays empty.",
       "cost": null,
       "costMin": null,
@@ -426,15 +479,16 @@
           "spec": "Owner's manual (s6) lists DENSO SC20HR11 for the 1NR-FE, iridium-tipped only, gap 1.1 mm. Number of plugs not printed in an opened source for the 1.3 (the engine is a four-cylinder as far as I know, unconfirmed). Prices from the carpartsonline generic Yaris 1300 2011 category (low confidence): replacement 74, NGK 120, Denso 125, 'original' 160, Champion 225.",
           "priceMin": 74,
           "priceMax": 225,
-          "priceBasis": "unknown",
-          "priceSource": "s10"
+          "priceBasis": "Prices read December 2026: Union Motors (Toyota importer) parts finder: 144.20 before VAT as printed (170.16 with 18% VAT added by us), original, part number 90919-01275 (price per plug; importer lists it for 'יאריס 2012') [s23]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "priceSource": "s10, s23"
         }
       ],
       "labourHours": null,
       "sourcesCount": 0,
       "sourceIds": [
         "s3",
-        "s21"
+        "s21",
+        "s23"
       ],
       "notes": "UNCONFIRMED: the European schedule reads 90,000 km (100,000 allowed) and Toyota New Zealand says 90,000 km / 6 years for iridium plugs, but the column for this engine could not be verified. Left empty; 90,000 km is the best-supported candidate. ISRAELI EVIDENCE (s22, garage price list for the Yaris 1.3): the 'large service' replaces the engine air filter and spark plugs ('regular' plugs) in addition to oil and filter; the page gives no km for the large service, so the interval stays empty.",
       "cost": null,
@@ -456,17 +510,20 @@
           "name": "נוזל קירור (Toyota Super Long Life Coolant, ורוד)",
           "quantity": null,
           "unit": "ליטר",
-          "spec": "S-LLC pink per s3. Capacity not found. No Israeli price found.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceBasis": "unknown",
-          "priceSource": ""
+          "spec": "S-LLC pink per s3. Capacity not found.",
+          "priceMin": 165,
+          "priceMax": 219,
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 5 L pack; the system capacity is not confirmed. Prices read December 2026: Otopoint: 165, VAT not stated, original or aftermarket not stated (Toyota Super Long Life 50, 5 L) [s24]; BM Group: 190 incl. VAT, original or aftermarket not stated (5 L, sale price, 240 regular) [s25]; Just Motor: 219, VAT not stated, original (original, 5 L) [s26].",
+          "priceSource": "s24, s25, s26"
         }
       ],
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
-        "s3"
+        "s3",
+        "s24",
+        "s25",
+        "s26"
       ],
       "notes": "s3 prints: first replacement at 150,000 km, then every 90,000 km (km only, no months) for S-LLC pink; the line is legible but its alignment to the 1NR-FE column was not confirmed. The hybrid sheet s4 shows the same 150,000 / 90,000 km for engine coolant (hybrid variant, not counted). s15 states 45,000 km, which conflicts and was not used.",
       "cost": null,
@@ -488,18 +545,23 @@
           "name": "נוזל CVT (Toyota Genuine CVT Fluid FE)",
           "quantity": 6.4,
           "unit": "ליטר",
-          "spec": "6.4 L is the system capacity printed in the owner's manual for the Multidrive (s6), not a service fill quantity. No Israeli price found.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceBasis": "unknown",
-          "priceSource": ""
+          "spec": "6.4 L is the system capacity printed in the owner's manual for the Multidrive (s6), not a service fill quantity.",
+          "priceMin": 442,
+          "priceMax": 705,
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per pack (4 L at the low end, 5 L at the high end); two packs for the 6.4 L capacity. Prices read December 2026: Ambil: 442, VAT not stated, original (4 L, sale price, 552 regular, out of stock) [s27]; Just Motor: 705, VAT not stated, original or aftermarket not stated (5 L) [s28].",
+          "priceSource": "s27, s28",
+          "totalMin": 884,
+          "totalMax": 1410,
+          "totalNote": "price per unit multiplied by 2"
         }
       ],
       "labourHours": null,
       "sourcesCount": 0,
       "sourceIds": [
         "s3",
-        "s6"
+        "s6",
+        "s27",
+        "s28"
       ],
       "notes": "No confirmed replacement interval. s3 contains inspection lines for transmission fluid (normal use every 48 months; severe use shorter, with a 72-month replacement), but the rows were scrambled and could not be tied to the Yaris CVT. Left null.",
       "cost": null,
@@ -564,5 +626,43 @@
     "Someone to read the European schedule PDF by eye (engine columns were scrambled in extraction)"
   ],
   "status": "DRAFT - weak: an Israeli garage price list now names the 1.3 and shows what the large service replaces, but air filter and spark plug intervals (km) are still unconfirmed",
-  "checkedAgainstSources": "2026-12-02"
+  "checkedAgainstSources": "2026-12-02",
+  "importerPartPrices": [
+    {
+      "part": "מסנן שמן",
+      "partNumber": "04152-YZZA7",
+      "price": 135.7,
+      "priceWithoutVat": 115.0,
+      "original": true,
+      "sourceId": "s23",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer lists it for 'יאריס 2012'"
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "17801-0Y010",
+      "price": 184.74,
+      "priceWithoutVat": 156.56,
+      "original": true,
+      "sourceId": "s23",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer lists it for 'יאריס 2012'"
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "87139-YZZ30",
+      "price": 220.66,
+      "priceWithoutVat": 187.0,
+      "original": true,
+      "sourceId": "s23",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's 'improved' filter, listed for 'יאריס 2012'"
+    },
+    {
+      "part": "מצת אירידיום",
+      "partNumber": "90919-01275",
+      "price": 170.16,
+      "priceWithoutVat": 144.2,
+      "original": true,
+      "sourceId": "s23",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. price per plug; importer lists it for 'יאריס 2012'"
+    }
+  ]
 }

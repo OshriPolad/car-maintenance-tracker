@@ -153,6 +153,126 @@
       "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/57492",
       "access": "opened",
       "date": "2026-12-02"
+    },
+    {
+      "id": "s16",
+      "type": "importer parts price list",
+      "title": "Union Motors (Toyota importer) online parts finder: each item gives code, description, price before VAT, stock and the list of models the importer says it fits (for example 'COROLLA 2019 SED H', 'RAV-4 2019 H', 'יאריס 2012')",
+      "url": "https://online.toyota.co.il/toyota/parts/",
+      "access": "opened in a browser by the lead; each row used was read twice on 2026-12-25",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s17",
+      "type": "Israeli parts shop (price page)",
+      "title": "Ambil: cabin filter (MYO house brand) titled 'קורולה היבריד 19'",
+      "url": "https://ambil-shop.co.il/product/12155/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s18",
+      "type": "Israeli parts shop (price page)",
+      "title": "Ambil: air filter (MYO house brand) listing 17801-0M040, 'קורולה היברידי מ-19'",
+      "url": "https://ambil-shop.co.il/product/11794/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s19",
+      "type": "Israeli parts shop (price page)",
+      "title": "Leviparts: original spark plug 90919-01298 for Corolla from 2019, price per unit",
+      "url": "https://www.leviparts.co.il/product/%D7%9E%D7%A6%D7%AA-%D7%A4%D7%9C%D7%90%D7%92-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%A7%D7%95%D7%A8%D7%95%D7%9C%D7%94-%D7%9E2019-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-9091901298",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s20",
+      "type": "Israeli parts shop (price page)",
+      "title": "Ambil: original spark plug, 'קורולה היברידי מ-18 נפח מנוע 1.8', one per carton",
+      "url": "https://ambil-shop.co.il/product/19109/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s21",
+      "type": "Israeli parts shop (price page)",
+      "title": "Otopoint: Brembo DOT 4 brake fluid, 500 ml",
+      "url": "https://www.otopoint.co.il/items/7956255-%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-DOT-4-brembo-%D7%91%D7%A8%D7%9E%D7%91%D7%95",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s22",
+      "type": "Israeli parts shop (price page)",
+      "title": "MK Motors brake-fluid page: Liqui Moly DOT4 500 ml and Motul DOT 3 & 4 500 ml",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%9E%D7%A0%D7%99%D7%9D-%D7%95%D7%AA%D7%95%D7%A1%D7%A4%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A9%D7%9E%D7%9F-%D7%91%D7%9C%D7%9E%D7%99%D7%9D",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s23",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autohitech: Brembo DOT4 brake fluid, 500 ml",
+      "url": "https://autohitech.co.il/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-dot4",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s24",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autostore brake-fluid category page: Castrol React Performance DOT4 1 L and Motul DOT 3&4 500 ml",
+      "url": "https://www.autostore.co.il/product-category/%D7%A0%D7%95%D7%96%D7%9C%D7%99%D7%9D/%D7%A0%D7%95%D7%96%D7%9C%D7%99-%D7%A9%D7%9E%D7%A0%D7%99-%D7%91%D7%9C%D7%9E%D7%99%D7%9D/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s25",
+      "type": "Israeli parts shop (price page)",
+      "title": "Otopoint: Toyota Super Long Life 50 coolant, 5 L",
+      "url": "https://www.otopoint.co.il/items/9472574-%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%90%D7%93%D7%95%D7%9D-TOYOTA-SUPER-LONG-LIFE-50-COOLANT-5L-original-",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s26",
+      "type": "Israeli parts shop (price page)",
+      "title": "BM Group: Toyota Super Long Life coolant, 5 L, incl. VAT, sale price 190 (regular 240)",
+      "url": "https://bmgroup.co.il/product/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-super-long-life-5l/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s27",
+      "type": "Israeli parts shop (price page)",
+      "title": "Just Motor: original Toyota Super Long Life coolant, 5 L",
+      "url": "https://www.justmotor.co.il/product/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-super-long-life",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s28",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autostore: Toyota ATF WS 00279-0T004, 946 ml, incl. VAT, shown out of stock",
+      "url": "https://www.autostore.co.il/product/%D7%A9%D7%9E%D7%9F-%D7%92%D7%99%D7%A8-toyota-atf-ws/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s29",
+      "type": "Israeli parts shop (price page)",
+      "title": "Topaz Parts: Toyota ATF WS, 1 L, incl. VAT",
+      "url": "https://topazparts.co.il/product/%D7%A9%D7%9E%D7%9F-%D7%92%D7%99%D7%A8-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-atf-ws-%D7%9C%D7%99%D7%98%D7%A8-1/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s30",
+      "type": "Israeli parts shop (price page)",
+      "title": "Otopoint: original Toyota ATF WS, 4 L",
+      "url": "https://www.otopoint.co.il/items/3860362-%D7%A9%D7%9E%D7%9F-%D7%92%D7%99%D7%A8-%D7%90%D7%95%D7%98%D7%95%D7%9E%D7%98-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-TOYOTA-ATF-WS-4L",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -186,12 +306,12 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "Cartridge element; part number not confirmed for this car",
-          "priceMin": 70.56,
-          "priceMax": 124.25,
-          "priceSource": "s8",
-          "priceBasis": "per unit",
-          "totalMin": 70.56,
-          "totalMax": 124.25
+          "priceMin": 135.7,
+          "priceMax": 135.7,
+          "priceSource": "s16",
+          "priceBasis": "Part number 90915-YZZM3. The earlier range (70.56-124.25) was removed: it rested on listings of 04152-YZZA6, which no opened source ties to the 2019-on hybrid. One seller only: the importer. Prices read December 2026: Union Motors (Toyota importer) parts finder: 115.00 before VAT as printed (135.70 with 18% VAT added by us), original, part number 90915-YZZM3 (importer lists it for 'COROLLA 2019 SED H' and HB) [s16].",
+          "totalMin": 135.7,
+          "totalMax": 135.7
         }
       ],
       "labourHours": {
@@ -204,17 +324,18 @@
         "s1",
         "s2",
         "s3",
-        "s6"
+        "s6",
+        "s16"
       ],
       "notes": "Interval: importer states 15,000 km or one year, whichever first (s1); same in Toyota NZ hybrid schedule (s3), Toyota Europe schedule for the same engine (s2) and an Israeli lube shop (s6). Capacity 4.2 L with filter (3.9 L without) and grades from the Corolla manual (s4), capacity also in s7. Oil price: min = one 5 L can of Castrol Magnatec 0W-16 Hybrid at 209 NIS (s9; Liqui Moly 0W-16 5 L is 229 NIS, out of stock, s15); max = 5 x 1 L Toyota genuine 0W-16 at 70 NIS each (sale price, regular 99, shown as unavailable, s10). Oil filter: s8 lists 70.56 (labelled TOY04152YZZA6) to 124.25 (Mahle OX416D1); the page does not state fitment years, so that 04152-YZZA6 is the correct element for the E210 hybrid is NOT confirmed by an opened source.",
       "cost": {
         "type": "estimated",
-        "partsMin": 280,
-        "partsMax": 474,
-        "independentMin": 520,
-        "independentMax": 914,
-        "authorizedMin": 640,
-        "authorizedMax": 1134,
+        "partsMin": 345,
+        "partsMax": 486,
+        "independentMin": 585,
+        "independentMax": 926,
+        "authorizedMin": 705,
+        "authorizedMax": 1146,
         "ownersPaid": {
           "label": "טיפול תקופתי לטויוטה קורולה",
           "average": 799,
@@ -227,8 +348,8 @@
           "note": "What customers reported paying for a periodic service; whole visit incl. VAT, not tied to this engine or model year unless the title says so. See _community-prices.json."
         }
       },
-      "costMin": 520,
-      "costMax": 1134,
+      "costMin": 585,
+      "costMax": 1146,
       "costNote": "Full visit: parts + labour."
     },
     {
@@ -246,12 +367,12 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "charcoal type, listed for Corolla from 2019",
-          "priceMin": 60,
-          "priceMax": 60,
-          "priceSource": "s14",
-          "priceBasis": "per unit, aftermarket only",
-          "totalMin": 60,
-          "totalMax": 60
+          "priceMin": 22,
+          "priceMax": 140.42,
+          "priceSource": "s14, s16, s17",
+          "priceBasis": "per unit, aftermarket only. Prices read December 2026: Union Motors (Toyota importer) parts finder: 119.00 before VAT as printed (140.42 with 18% VAT added by us), original, part number 87139-YZZ33 (importer lists it for 'COROLLA 2019 SED H') [s16]; Ambil: 22, VAT not stated, aftermarket (sale price, 27 regular) [s17]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "totalMin": 22,
+          "totalMax": 140.42
         }
       ],
       "labourHours": {
@@ -262,20 +383,22 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s5",
-        "s3"
+        "s3",
+        "s16",
+        "s17"
       ],
       "notes": "30,000 km / 2 years comes only from the Israeli garage page (s5). Toyota NZ (s3) says inspect at every service and replace when needed, with no fixed interval. No E210-specific official figure found. Price: one aftermarket listing at 60 NIS, brand not shown; no original-part price found.",
       "cost": {
         "type": "estimated",
-        "partsMin": 60,
-        "partsMax": 60,
-        "independentMin": 150,
-        "independentMax": 220,
-        "authorizedMin": 195,
-        "authorizedMax": 300
+        "partsMin": 22,
+        "partsMax": 140,
+        "independentMin": 112,
+        "independentMax": 300,
+        "authorizedMin": 157,
+        "authorizedMax": 380
       },
-      "costMin": 150,
-      "costMax": 300,
+      "costMin": 112,
+      "costMax": 380,
       "costNote": "Added to a periodic visit: parts + extra labour only."
     },
     {
@@ -294,12 +417,12 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "listed as Corolla Hybrid from 2019, in the shop's Toyota-original category",
-          "priceMin": 113,
-          "priceMax": 178,
-          "priceSource": "s12",
-          "priceBasis": "per unit (sale 113 / regular 178, one listing)",
-          "totalMin": 113,
-          "totalMax": 178
+          "priceMin": 24,
+          "priceMax": 199.42,
+          "priceSource": "s12, s16, s18",
+          "priceBasis": "per unit (sale 113 / regular 178, one listing). Prices read December 2026: Union Motors (Toyota importer) parts finder: 169.00 before VAT as printed (199.42 with 18% VAT added by us), original, part number 17801-0M040 (importer lists it for 'COROLLA 2019 SED H') [s16]; Ambil: 24, VAT not stated, aftermarket, part number 17801-0M040 (sale price, 30 regular) [s18]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "totalMin": 24,
+          "totalMax": 199.42
         }
       ],
       "labourHours": {
@@ -309,20 +432,22 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
-        "s3"
+        "s3",
+        "s16",
+        "s18"
       ],
       "notes": "Toyota's generic petrol-hybrid schedule for New Zealand: replace at 75,000 km / 5 years. Not specific to this generation. The earlier 60,000 km / 48 months figure was not supported by a source and was removed.",
       "cost": {
         "type": "estimated",
-        "partsMin": 113,
-        "partsMax": 178,
-        "independentMin": 173,
-        "independentMax": 298,
-        "authorizedMin": 203,
-        "authorizedMax": 358
+        "partsMin": 24,
+        "partsMax": 199,
+        "independentMin": 84,
+        "independentMax": 319,
+        "authorizedMin": 114,
+        "authorizedMax": 379
       },
-      "costMin": 173,
-      "costMax": 358,
+      "costMin": 84,
+      "costMax": 379,
       "costNote": "Added to a periodic visit: parts + extra labour only."
     },
     {
@@ -340,9 +465,10 @@
           "quantity": null,
           "unit": "ליטר",
           "spec": "DOT 3 or DOT 4 (SAE J1703/J1704, FMVSS 116)",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": ""
+          "priceMin": 30,
+          "priceMax": 35,
+          "priceSource": "s21, s22, s23, s24",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 500 ml bottle; the fill quantity is not sourced. Prices read December 2026: Otopoint: 30, VAT not stated, original or aftermarket not stated (Brembo DOT 4, 500 ml) [s21]; MK Motors: 35, VAT not stated, original or aftermarket not stated (Liqui Moly DOT4, 500 ml) [s22]; Autohitech: 35, VAT not stated, original or aftermarket not stated (Brembo DOT4, 500 ml) [s23]. Not in the range (other pack size): Autostore: 79, VAT not stated, original or aftermarket not stated (Castrol React Performance DOT4, 1 L bottle) [s24]."
         }
       ],
       "labourHours": null,
@@ -351,7 +477,11 @@
         "s2",
         "s3",
         "s5",
-        "s7"
+        "s7",
+        "s21",
+        "s22",
+        "s23",
+        "s24"
       ],
       "notes": "Every 2 years in the Toyota Europe schedule (s2), every 30,000 km / 2 years in Toyota NZ (s3) and at the Israeli garage (s5). Fluid spec from s7. Quantity and Israeli price not found. Months confirmed by 3 sources, km by 2.",
       "cost": null,
@@ -374,13 +504,13 @@
           "quantity": 4,
           "unit": "יחידה",
           "spec": "Denso FC16HR-CY9, Toyota 90919-01298",
-          "priceMin": 149,
-          "priceMax": 149,
-          "priceSource": "s11",
-          "priceBasis": "per plug implied; the page does not say per plug or per set",
-          "totalMin": 596,
-          "totalMax": 596,
-          "totalNote": "4 x 149; plug count inferred from a 4-cylinder engine"
+          "priceMin": 98,
+          "priceMax": 260.1,
+          "priceSource": "s11, s16, s19, s20",
+          "priceBasis": "per plug implied; the page does not say per plug or per set. Prices read December 2026: Union Motors (Toyota importer) parts finder: 220.42 before VAT as printed (260.10 with 18% VAT added by us), original, part number 90919-01298 (price per plug; importer lists it for 'COROLLA 2019 SED H') [s16]; Leviparts: 98, VAT not stated, original, part number 90919-01298 (sale price, 110 regular; per unit) [s19]; Ambil: 161, VAT not stated, original (sale price, 201 regular) [s20].",
+          "totalMin": 392,
+          "totalMax": 1040.4,
+          "totalNote": "price per unit multiplied by 4"
         }
       ],
       "labourHours": {
@@ -391,20 +521,23 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s3",
-        "s2"
+        "s2",
+        "s16",
+        "s19",
+        "s20"
       ],
       "notes": "90,000 km from Toyota NZ hybrid schedule (s3). The Toyota Europe Auris document (s2) appears to show 90,000 km too but the extracted text was unclear, so it is not counted. US-market schedules use a much longer interval and were not used. Price: single listing at 149 NIS per plug (x4 = 596), Denso brand, listed as fitting Corolla Hybrid from 2019; no second price found, so min = max.",
       "cost": {
         "type": "estimated",
-        "partsMin": 596,
-        "partsMax": 596,
-        "independentMin": 746,
-        "independentMax": 916,
-        "authorizedMin": 821,
-        "authorizedMax": 1076
+        "partsMin": 392,
+        "partsMax": 1040,
+        "independentMin": 542,
+        "independentMax": 1360,
+        "authorizedMin": 617,
+        "authorizedMax": 1520
       },
-      "costMin": 746,
-      "costMax": 1076,
+      "costMin": 542,
+      "costMax": 1520,
       "costNote": "Added to a periodic visit: parts + extra labour only."
     },
     {
@@ -422,9 +555,13 @@
           "quantity": 5.4,
           "unit": "ליטר",
           "spec": "Toyota Super Long Life Coolant (pink); 5.5 L from model year 2023",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": ""
+          "priceMin": 165,
+          "priceMax": 219,
+          "priceSource": "s25, s26, s27",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 5 L pack; two packs for the 5.4 L circuit. Prices read December 2026: Otopoint: 165, VAT not stated, original or aftermarket not stated (Toyota Super Long Life 50, 5 L) [s25]; BM Group: 190 incl. VAT, original or aftermarket not stated (5 L, sale price, 240 regular) [s26]; Just Motor: 219, VAT not stated, original (original, 5 L) [s27].",
+          "totalMin": 330,
+          "totalMax": 438,
+          "totalNote": "price per unit multiplied by 2"
         }
       ],
       "labourHours": null,
@@ -432,7 +569,10 @@
       "sourceIds": [
         "s2",
         "s3",
-        "s7"
+        "s7",
+        "s25",
+        "s26",
+        "s27"
       ],
       "notes": "First replacement at 150,000 km (2 sources; one adds 10 years). After that: 90,000 km per Toyota Europe's schedule for the previous model, 75,000 km per Toyota New Zealand. Conflict unresolved; 90,000 recorded.",
       "cost": null,
@@ -455,9 +595,13 @@
           "quantity": 1.4,
           "unit": "ליטר",
           "spec": "Toyota Super Long Life Coolant; 1.5 L from model year 2023",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": ""
+          "priceMin": 165,
+          "priceMax": 219,
+          "priceSource": "s25, s26, s27",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 5 L pack, which covers the 1.4 L circuit. Prices read December 2026: Otopoint: 165, VAT not stated, original or aftermarket not stated (Toyota Super Long Life 50, 5 L) [s25]; BM Group: 190 incl. VAT, original or aftermarket not stated (5 L, sale price, 240 regular) [s26]; Just Motor: 219, VAT not stated, original (original, 5 L) [s27].",
+          "totalMin": 165,
+          "totalMax": 219,
+          "totalNote": "one pack or unit covers the job"
         }
       ],
       "labourHours": null,
@@ -465,7 +609,10 @@
       "sourceIds": [
         "s3",
         "s2",
-        "s7"
+        "s7",
+        "s25",
+        "s26",
+        "s27"
       ],
       "notes": "Left null because sources disagree and the European text was not readable with confidence: Toyota NZ (s3) says first at 150,000 km then every 75,000 km; Toyota Europe Auris documents gave different, unclear first-replacement figures. Capacity from s7.",
       "cost": null,
@@ -489,9 +636,13 @@
           "quantity": 3.6,
           "unit": "ליטר",
           "spec": "Toyota ATF WS up to model year 2022; from 2023: 3.0 L Toyota e-Transaxle Fluid TE",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": ""
+          "priceMin": 90,
+          "priceMax": 140,
+          "priceSource": "s28, s29, s30",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). ATF WS applies up to model year 2022 only; from 2023 the car takes e-Transaxle Fluid TE, for which no Israeli price was found. Per bottle of about 1 L; four bottles for 3.6 L. Prices read December 2026: Autostore: 90 incl. VAT, original (946 ml, out of stock) [s28]; Topaz Parts: 140 incl. VAT, original or aftermarket not stated (1 L) [s29]. Not in the range (4 L pack): Otopoint: 349, VAT not stated, original (original Toyota ATF WS, 4 L pack) [s30].",
+          "totalMin": 360,
+          "totalMax": 560,
+          "totalNote": "price per unit multiplied by 4"
         }
       ],
       "labourHours": null,
@@ -499,7 +650,10 @@
       "sourceIds": [
         "s2",
         "s3",
-        "s7"
+        "s7",
+        "s28",
+        "s29",
+        "s30"
       ],
       "notes": "Toyota New Zealand lists replacement at 90,000 km / 6 years. The European document could not be read for this row. Interval left empty until an Israeli source confirms.",
       "cost": null,
@@ -581,5 +735,43 @@
     "Oil filter part number confirmed for this car"
   ],
   "status": "DRAFT - interval from the importer; per-item schedule taken from other markets, not this generation",
-  "checkedAgainstSources": "2026-12-02"
+  "checkedAgainstSources": "2026-12-02",
+  "importerPartPrices": [
+    {
+      "part": "מסנן שמן",
+      "partNumber": "90915-YZZM3",
+      "price": 135.7,
+      "priceWithoutVat": 115.0,
+      "original": true,
+      "sourceId": "s16",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer lists it for 'COROLLA 2019 SED H' and HB"
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "87139-YZZ33",
+      "price": 140.42,
+      "priceWithoutVat": 119.0,
+      "original": true,
+      "sourceId": "s16",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer lists it for 'COROLLA 2019 SED H'"
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "17801-0M040",
+      "price": 199.42,
+      "priceWithoutVat": 169.0,
+      "original": true,
+      "sourceId": "s16",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer lists it for 'COROLLA 2019 SED H'"
+    },
+    {
+      "part": "מצת אירידיום",
+      "partNumber": "90919-01298",
+      "price": 260.1,
+      "priceWithoutVat": 220.42,
+      "original": true,
+      "sourceId": "s16",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. price per plug; importer lists it for 'COROLLA 2019 SED H'"
+    }
+  ]
 }

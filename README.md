@@ -58,7 +58,7 @@ React + Vite + TypeScript + Tailwind · NestJS · PostgreSQL + Prisma · Redis +
 ## Repo structure
 ```
 apps/web            React frontend (Vite)                 → http://localhost:5173
-apps/api            NestJS API (+ reminder worker later)  → http://localhost:3000/api
+apps/api            NestJS API (+ daily reminders job)     → http://localhost:3000/api
 packages/shared     Shared types + the service engine (pure TypeScript)
 data/               Service template data (one JSON per vehicle model)
 docs/               Proposal, AI prompts, architecture

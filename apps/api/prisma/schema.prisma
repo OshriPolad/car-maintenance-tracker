@@ -44,6 +44,7 @@ enum ReminderStatus {
   PENDING
   SENT
   DONE
+  FAILED
 }
 
 // ==========================================
@@ -132,18 +133,25 @@ model ServiceRecord {
   @@index([vehicleId])
 }
 
+// One row per reminder milestone of a vehicle. The unique key (vehicleId, type, targetKey) is the
+// deduplication rule of the daily job: the same milestone never gets a second email.
+// targetKey is built by the shared engine (packages/shared/src/engine/reminders.ts).
 model Reminder {
   id        String         @id @default(uuid())
   vehicleId String
   type      ReminderType   @default(SERVICE)
+  targetKey String
   dueDate   DateTime?
   dueKm     Int?
   status    ReminderStatus @default(PENDING)
+  attempts  Int            @default(0) // send attempts so far, across daily runs
+  lastError String? // short reason of the last failed attempt; never an email address or a plate
   sentAt    DateTime?
   createdAt DateTime       @default(now())
 
   vehicle Vehicle @relation(fields: [vehicleId], references: [id], onDelete: Cascade)
 
+  @@unique([vehicleId, type, targetKey])
   @@index([status, dueDate])
   @@index([vehicleId])
 }

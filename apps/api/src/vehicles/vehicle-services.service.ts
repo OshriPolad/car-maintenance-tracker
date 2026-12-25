@@ -27,6 +27,18 @@ export class VehicleServicesService {
 
   async getNextServices(vehicleId: string, userId: string): Promise<NextServicesResponse> {
     const vehicle = await this.getOwnedVehicle(vehicleId, userId);
+    return this.getNextServicesForVehicle(vehicle);
+  }
+
+  /**
+   * The same calculation for a vehicle row that the caller already loaded.
+   * INTERNAL USE ONLY (the daily reminders job): it does NOT check who owns the vehicle, so it
+   * must never be called with a vehicle id that came from a request.
+   */
+  async getNextServicesForVehicle(
+    vehicle: Vehicle,
+    now: Date = new Date(),
+  ): Promise<NextServicesResponse> {
     const templates = await this.findTemplates(vehicle);
 
     if (templates.length === 0) {
@@ -48,7 +60,7 @@ export class VehicleServicesService {
       },
       templates.map(toTemplateItem),
       history,
-      { now: new Date() },
+      { now },
     );
 
     const first = templates[0];

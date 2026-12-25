@@ -128,7 +128,7 @@ export interface ServiceRecord {
 }
 
 export type ReminderType = "SERVICE" | "TEST" | "INSURANCE" | "UPDATE_KM";
-export type ReminderStatus = "PENDING" | "SENT" | "DONE";
+export type ReminderStatus = "PENDING" | "SENT" | "DONE" | "FAILED";
 
 export interface Reminder {
   id: string;

@@ -7,6 +7,7 @@ import { AuthModule } from "./auth/auth.module";
 import { HealthModule } from "./health/health.module";
 import { IntegrationsModule } from "./integrations/integrations.module";
 import { PrismaModule } from "./prisma/prisma.module";
+import { RemindersModule } from "./reminders/reminders.module";
 import { UsersModule } from "./users/users.module";
 import { VehiclesModule } from "./vehicles/vehicles.module";
 
@@ -26,6 +27,7 @@ export const GLOBAL_RATE_LIMIT_PER_MINUTE = 120;
     UsersModule,
     VehiclesModule,
     AuthModule,
+    RemindersModule,
   ],
   providers: [
     { provide: APP_FILTER, useClass: SentryGlobalFilter },

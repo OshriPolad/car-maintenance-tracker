@@ -175,6 +175,62 @@
       "url": "https://sandlander.com/adat/jarmu/50/fajlok/maxsym-tl-508---service-manual.pdf",
       "access": "opened",
       "date": "2026-12-24"
+    },
+    {
+      "id": "s19",
+      "type": "Israeli parts shop (price page)",
+      "title": "Dor Motor: IPONE semi-synthetic 10W-40 motorcycle oil, 1 L",
+      "url": "https://dormotor.co.il/product/%D7%A9%D7%9E%D7%9F-%D7%90%D7%99%D7%A4%D7%95%D7%9F-%D7%97%D7%A6%D7%99-%D7%A1%D7%99%D7%A0%D7%98%D7%98%D7%99-ipone-10w40/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s20",
+      "type": "Israeli parts shop (price page)",
+      "title": "Moto-Depot: Motul 5100 Ester 10W-40, 1 L",
+      "url": "https://www.moto-depot.co.il/product_info.php?products_id=1755",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s21",
+      "type": "Israeli parts shop (price page)",
+      "title": "Dor Motor: oil filter listed as original for SYM TL500/508, matching number 1540A-TL1-000; no years",
+      "url": "https://dormotor.co.il/product/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-%D7%A1%D7%90%D7%A0%D7%99%D7%90%D7%A0%D7%92-sym-tl500-508/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s22",
+      "type": "Israeli parts shop (price page)",
+      "title": "Otopoint: Brembo DOT 4 brake fluid, 500 ml",
+      "url": "https://www.otopoint.co.il/items/7956255-%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-DOT-4-brembo-%D7%91%D7%A8%D7%9E%D7%91%D7%95",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s23",
+      "type": "Israeli parts shop (price page)",
+      "title": "MK Motors brake-fluid page: Liqui Moly DOT4 500 ml and Motul DOT 3 & 4 500 ml",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%9E%D7%A0%D7%99%D7%9D-%D7%95%D7%AA%D7%95%D7%A1%D7%A4%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A9%D7%9E%D7%9F-%D7%91%D7%9C%D7%9E%D7%99%D7%9D",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s24",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autohitech: Brembo DOT4 brake fluid, 500 ml",
+      "url": "https://autohitech.co.il/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-dot4",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s25",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autostore brake-fluid category page: Castrol React Performance DOT4 1 L and Motul DOT 3&4 500 ml",
+      "url": "https://www.autostore.co.il/product-category/%D7%A0%D7%95%D7%96%D7%9C%D7%99%D7%9D/%D7%A0%D7%95%D7%96%D7%9C%D7%99-%D7%A9%D7%9E%D7%A0%D7%99-%D7%91%D7%9C%D7%9E%D7%99%D7%9D/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -194,10 +250,13 @@
           "quantity": 2.7,
           "unit": "ליטר",
           "spec": "Change quantity 2.7 L without filter cartridge, 2.9 L with cartridge, 3.5 L total (s1 p.38, p.56-57). SAE 10W-40 or higher, API SL, JASO MA (s1); SYMOIL S6800 API SM JASO MA2 recommended (s1).",
-          "priceMin": null,
-          "priceMax": null,
-          "priceBasis": "unknown",
-          "priceSource": ""
+          "priceMin": 50,
+          "priceMax": 80,
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). 10W-40 motorcycle oil, per 1 L bottle; three bottles for the 2.7 L change. Prices read December 2026: Dor Motor: 50, VAT not stated, original or aftermarket not stated (IPONE 10W-40, 1 L) [s19]; Moto-Depot: 80, VAT not stated, original or aftermarket not stated (Motul 5100 10W-40, 1 L) [s20].",
+          "priceSource": "s19, s20",
+          "totalMin": 150,
+          "totalMax": 240,
+          "totalNote": "price per unit multiplied by 3"
         }
       ],
       "labourHours": null,
@@ -208,7 +267,9 @@
         "s6",
         "s2",
         "s4",
-        "s18"
+        "s18",
+        "s19",
+        "s20"
       ],
       "notes": "s1 p.38: first change at 1,000 km, every 5,000 km from the third change; chart remark: second at 5,000 km, then every 5,000 km. 12 months comes from the chart footnote for '#' rows (annually or at the km interval, whichever first), not from a month figure in the oil row. s3 and s6 agree on 5,000 km (count of 3 = km only; s1 and s3 are the same manufacturer document family). CONFLICT: s2 (Taiwan) says first 1,000 km then every 3,000 km. s4 (465 cc) says 1,000 km then every 5,000 km. The service manual's schedule (s18 p.2-2) prints the same marks (same manufacturer, so not an extra source). Service manual (s18 p.2-3): SAE 10W-40 API SL; 3,500 c.c. total, 2,700 c.c. at change, 2,900 c.c. with the oil filter.",
       "cost": null,
@@ -253,10 +314,10 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "Cartridge; torque 1.8 kgf-m (s1 p.38)",
-          "priceMin": 175.3,
+          "priceMin": 116,
           "priceMax": 175.3,
-          "priceBasis": "per unit, original, importer price incl. VAT",
-          "priceSource": "s16"
+          "priceBasis": "per unit, original, importer price incl. VAT. Prices read December 2026: Dor Motor: 116, VAT not stated, original, part number 1540A-TL1-000 (listed as original) [s21].",
+          "priceSource": "s16, s21"
         }
       ],
       "labourHours": null,
@@ -266,7 +327,8 @@
         "s2",
         "s6",
         "s7",
-        "s18"
+        "s18",
+        "s21"
       ],
       "notes": "s1 chart (PDF pages 55-56, read as page images by column position) row 6: replace at 1,000 km and at 10,000 / 20,000 / 30,000 / 40,000 km; the annual column is blank. CONFLICT: the Taiwan manual (s2) says at 1,000 km, then every 12,000 km or 1 year. A shop kit (s7) includes it at 10,000 km. The service manual's schedule (s18 p.2-2) prints the same marks (same manufacturer, so not an extra source).",
       "cost": null,
@@ -364,8 +426,8 @@
           "unit": "יחידה",
           "spec": "Importer lists this belt for the 2025-2026 model only.",
           "priceMin": 1348.4,
-          "priceMax": 1348.4,
-          "priceBasis": "per unit, original, importer price incl. VAT",
+          "priceMax": 1363.2,
+          "priceBasis": "per unit, original, importer price incl. VAT. Prices read December 2026: Metro (importer) parts lookup: 1363.2 incl. VAT, original, part number 23100-TL1-001 (importer lists it for 'MAXSYMTL 20-24'; the earlier price is the 2025-2026 belt) [s16].",
           "priceSource": "s16"
         }
       ],
@@ -378,7 +440,8 @@
         "s10",
         "s8",
         "s9",
-        "s18"
+        "s18",
+        "s16"
       ],
       "notes": "s1 row 8 and s3: replace every 20,000 km. s2 p.30: recommended about every 20,000 km, earlier for hard use. s10 (forum) agrees. s8/s9 kits for 20,000 km contain the belt. The service manual's schedule (s18 p.2-2) prints the same marks (same manufacturer, so not an extra source). Belt width 32.2 +/- 0.6 mm, service limit 30.7 mm (s18 p.8-2).",
       "cost": null,
@@ -628,10 +691,10 @@
           "quantity": null,
           "unit": "ליטר",
           "spec": "DOT 4 (s1 p.41); quantity not stated",
-          "priceMin": null,
-          "priceMax": null,
-          "priceBasis": "unknown",
-          "priceSource": ""
+          "priceMin": 30,
+          "priceMax": 35,
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 500 ml bottle; the fill quantity is not printed in the manual. Prices read December 2026: Otopoint: 30, VAT not stated, original or aftermarket not stated (Brembo DOT 4, 500 ml) [s22]; MK Motors: 35, VAT not stated, original or aftermarket not stated (Liqui Moly DOT4, 500 ml) [s23]; Autohitech: 35, VAT not stated, original or aftermarket not stated (Brembo DOT4, 500 ml) [s24]. Not in the range (other pack size): Autostore: 79, VAT not stated, original or aftermarket not stated (Castrol React Performance DOT4, 1 L bottle) [s25].",
+          "priceSource": "s22, s23, s24, s25"
         }
       ],
       "labourHours": null,
@@ -641,7 +704,11 @@
         "s6",
         "s5",
         "s2",
-        "s18"
+        "s18",
+        "s22",
+        "s23",
+        "s24",
+        "s25"
       ],
       "notes": "s1 row 23 and s6: every 2 years or 30,000 km (s5, 465 cc, prints the same legend). CONFLICT: s2 p.30 says every 10 months or 10,000 km. The service manual's schedule (s18 p.2-2) prints the same marks (same manufacturer, so not an extra source). Fluid type DOT 4 (s18 p.2-13).",
       "cost": null,
@@ -854,6 +921,14 @@
       "price": 246.2,
       "original": true,
       "sourceId": "s16"
+    },
+    {
+      "part": "רצועת וריאטור",
+      "partNumber": "23100-TL1-001",
+      "price": 1363.2,
+      "original": true,
+      "sourceId": "s16",
+      "note": "importer lists it for 'MAXSYMTL 20-24'; the earlier price is the 2025-2026 belt"
     }
   ]
 }

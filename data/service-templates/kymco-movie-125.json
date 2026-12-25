@@ -299,10 +299,10 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "Paper element, wet type (manual). Price: original air filter listed for MOVIE S 125 at Moto-Depot (seen in the related-products block of an opened page). No separate aftermarket single-part price found.",
-          "priceMin": 85,
+          "priceMin": 70,
           "priceMax": 85,
-          "priceBasis": "per unit",
-          "priceSource": "s10"
+          "priceBasis": "per unit. Prices read December 2026: Totalos: 70, VAT not stated, aftermarket (sold out) [s19].",
+          "priceSource": "s10, s19"
         }
       ],
       "labourHours": null,
@@ -311,7 +311,8 @@
         "s1",
         "s17",
         "s18",
-        "s15"
+        "s15",
+        "s19"
       ],
       "notes": "ISRAELI BASIS: the importer sells an original kit 'for the large service' of the Movie S 125 containing rollers, belt, air filter and spark plug (s17); the Israeli price table has the large service at 8,000 and 16,000 km (s1); an owners' forum lists the same contents for a Movie 8,000 km service (s18, older generation). The 8,000 km figure combines these sources - no single document prints it. Manual chart (s15): replace every 4,000 km, inspect in between.",
       "cost": null,
@@ -371,10 +372,10 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "Original variator belt for MOVIE S at Moto-Depot (related-products block). No separate aftermarket belt price found for the S. The importer shop's 101 NIS belt is labelled 'MOVIE 125' and its page could not be opened, so it is not used.",
-          "priceMin": 395,
+          "priceMin": 230,
           "priceMax": 395,
-          "priceBasis": "per unit",
-          "priceSource": "s10"
+          "priceBasis": "per unit. Prices read December 2026: Totalos: 390, VAT not stated, original (original, sold out) [s19]; Totalos: 230, VAT not stated, aftermarket (replacement, sold out) [s19].",
+          "priceSource": "s10, s19"
         },
         {
           "name": "סט רולים",
@@ -403,7 +404,8 @@
         "s1",
         "s17",
         "s18",
-        "s15"
+        "s15",
+        "s19"
       ],
       "notes": "ISRAELI BASIS: the importer sells an original kit 'for the large service' of the Movie S 125 containing rollers, belt, air filter and spark plug (s17); the Israeli price table has the large service at 8,000 and 16,000 km (s1); an owners' forum lists the same contents for a Movie 8,000 km service (s18, older generation). The 8,000 km figure combines these sources - no single document prints it. Manual chart (s15): inspect at 7,000 km, no replacement interval; clean CVT every 2,000 km. Prices: original belt 390, aftermarket 230 NIS (s19).",
       "cost": null,

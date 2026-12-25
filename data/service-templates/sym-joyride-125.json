@@ -176,6 +176,30 @@
       "url": "https://www.metro.co.il/parts",
       "access": "opened",
       "date": "2026-12-23"
+    },
+    {
+      "id": "s19",
+      "type": "Israeli parts shop (price page)",
+      "title": "Dor Motor: IPONE semi-synthetic 10W-40 motorcycle oil, 1 L",
+      "url": "https://dormotor.co.il/product/%D7%A9%D7%9E%D7%9F-%D7%90%D7%99%D7%A4%D7%95%D7%9F-%D7%97%D7%A6%D7%99-%D7%A1%D7%99%D7%A0%D7%98%D7%98%D7%99-ipone-10w40/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s20",
+      "type": "Israeli parts shop (price page)",
+      "title": "Moto-Depot: Motul 5100 Ester 10W-40, 1 L",
+      "url": "https://www.moto-depot.co.il/product_info.php?products_id=1755",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s21",
+      "type": "Israeli parts shop (price page)",
+      "title": "Moto-Depot: Agip semi-synthetic 10W-40 motorcycle oil (API SJ), 1 L",
+      "url": "https://www.moto-depot.co.il/product_info.php?products_id=8846",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -195,10 +219,10 @@
           "quantity": 0.8,
           "unit": "ליטר",
           "spec": "SAE 10W-40, API SJ or better (manual). Capacity: 1.0 L total system, 0.8 L at oil change. Price is a generic Motul 5000 10W-40 4T 1 L bottle shown as a related product on the Joyride 125S kit page - not model-specific.",
-          "priceMin": 75,
-          "priceMax": null,
-          "priceSource": "s5",
-          "priceBasis": "per 1 L pack"
+          "priceMin": 50,
+          "priceMax": 80,
+          "priceSource": "s5, s19, s20, s21",
+          "priceBasis": "per 1 L pack. Price by fluid grade, not a listing for this car (estimate). 10W-40 motorcycle oil, per 1 L bottle (0.8 L at change). Prices read December 2026: Dor Motor: 50, VAT not stated, original or aftermarket not stated (IPONE 10W-40, 1 L) [s19]; Moto-Depot: 80, VAT not stated, original or aftermarket not stated (Motul 5100 10W-40, 1 L) [s20]; Moto-Depot: 57, VAT not stated, original or aftermarket not stated (Agip 10W-40, API SJ, 1 L) [s21]."
         }
       ],
       "labourHours": null,
@@ -206,7 +230,10 @@
       "sourceIds": [
         "s1",
         "s2",
-        "s15"
+        "s15",
+        "s19",
+        "s20",
+        "s21"
       ],
       "notes": "Manual text (s1): change after the first 1,000 km and then every 5,000 km. s2 confirms that Israeli service visits fall at 1,000 / 5,000 / 10,000 / 15,000 / 20,000 km but does not list what each visit contains, so only s1 confirms the oil interval itself (sourcesCount = 1). No month interval could be read.",
       "cost": null,

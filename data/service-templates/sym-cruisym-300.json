@@ -175,6 +175,38 @@
       "url": "https://www.metro.co.il/parts",
       "access": "opened",
       "date": "2026-12-23"
+    },
+    {
+      "id": "s19",
+      "type": "Israeli parts shop (price page)",
+      "title": "Otopoint: Brembo DOT 4 brake fluid, 500 ml",
+      "url": "https://www.otopoint.co.il/items/7956255-%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-DOT-4-brembo-%D7%91%D7%A8%D7%9E%D7%91%D7%95",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s20",
+      "type": "Israeli parts shop (price page)",
+      "title": "MK Motors brake-fluid page: Liqui Moly DOT4 500 ml and Motul DOT 3 & 4 500 ml",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%9E%D7%A0%D7%99%D7%9D-%D7%95%D7%AA%D7%95%D7%A1%D7%A4%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A9%D7%9E%D7%9F-%D7%91%D7%9C%D7%9E%D7%99%D7%9D",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s21",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autohitech: Brembo DOT4 brake fluid, 500 ml",
+      "url": "https://autohitech.co.il/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-dot4",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s22",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autostore brake-fluid category page: Castrol React Performance DOT4 1 L and Motul DOT 3&4 500 ml",
+      "url": "https://www.autostore.co.il/product-category/%D7%A0%D7%95%D7%96%D7%9C%D7%99%D7%9D/%D7%A0%D7%95%D7%96%D7%9C%D7%99-%D7%A9%D7%9E%D7%A0%D7%99-%D7%91%D7%9C%D7%9E%D7%99%D7%9D/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -287,9 +319,9 @@
           "unit": "יחידה",
           "spec": "Paper element. Priced item is aftermarket (brand JIABIN); page fitment list names Cruisym 300 / 300i / A 300 for 2018-2021 and Cruisym 250, but the same page's short description gives different years - confirm fitment. 29 is the sale price and 80 the list price of the same item; no original-part price found.",
           "priceMin": 29,
-          "priceMax": 80,
-          "priceBasis": "per unit",
-          "priceSource": "s9"
+          "priceMax": 203.0,
+          "priceBasis": "per unit. Prices read December 2026: Metro (importer) parts lookup: 203 incl. VAT, original, part number 17211-HMA-000 (importer lists it for 'JM125 23-24/CRUISYM125/300 17-24') [s18]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "priceSource": "s9, s18"
         }
       ],
       "labourHours": null,
@@ -298,7 +330,8 @@
         "s2",
         "s1",
         "s3",
-        "s4"
+        "s4",
+        "s18"
       ],
       "notes": "Read from the manual's chart with column positions (2026-12-02). Inspect at 1,000 km, clean every 5,000 km and replace when necessary (every 5,000 km in dusty use). The chart has no fixed replacement step. No compressed air.",
       "cost": null,
@@ -462,10 +495,10 @@
           "quantity": null,
           "unit": "ליטר",
           "spec": "DOT 4 (s2). Quantity not stated.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceBasis": "unknown",
-          "priceSource": ""
+          "priceMin": 30,
+          "priceMax": 35,
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 500 ml bottle; the fill quantity is not printed in the manual. Prices read December 2026: Otopoint: 30, VAT not stated, original or aftermarket not stated (Brembo DOT 4, 500 ml) [s19]; MK Motors: 35, VAT not stated, original or aftermarket not stated (Liqui Moly DOT4, 500 ml) [s20]; Autohitech: 35, VAT not stated, original or aftermarket not stated (Brembo DOT4, 500 ml) [s21]. Not in the range (other pack size): Autostore: 79, VAT not stated, original or aftermarket not stated (Castrol React Performance DOT4, 1 L bottle) [s22].",
+          "priceSource": "s19, s20, s21, s22"
         }
       ],
       "labourHours": null,
@@ -474,7 +507,11 @@
         "s1",
         "s2",
         "s3",
-        "s4"
+        "s4",
+        "s19",
+        "s20",
+        "s21",
+        "s22"
       ],
       "notes": "All four print the same footnote: replace brake fluid every 2 years or 30,000 km. Same footnote: brake hoses every 4 years or 60,000 km; caliper and master-cylinder internals cleaned (replaced if needed) every 10,000 km. Brake pads are an inspect item; no Israeli pad price found for this model.",
       "cost": null,
@@ -601,6 +638,14 @@
       "original": true,
       "sourceId": "s18",
       "note": "Listed for 2022-2026"
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "17211-HMA-000",
+      "price": 203.0,
+      "original": true,
+      "sourceId": "s18",
+      "note": "importer lists it for 'JM125 23-24/CRUISYM125/300 17-24'"
     }
   ]
 }

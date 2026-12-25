@@ -207,6 +207,14 @@
       "url": "https://www.autostore.co.il/product-category/%D7%A0%D7%95%D7%96%D7%9C%D7%99%D7%9D/%D7%A0%D7%95%D7%96%D7%9C%D7%99-%D7%A9%D7%9E%D7%A0%D7%99-%D7%91%D7%9C%D7%9E%D7%99%D7%9D/",
       "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s23",
+      "type": "official manual (SYM Spain edition, Spanish)",
+      "title": "SYM Cruisym alpha 125 / 300 owner's manual, Spain edition (LV12W2-EU / LV30W2-EU): '12. Mantenimiento periodico', PDF page 37.",
+      "url": "https://www.sym.com.es/downloads/manual-usuario-cruisym-.pdf",
+      "access": "opened in the browser's PDF viewer by the lead; chart read from the page image, once",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -258,13 +266,14 @@
       ],
       "parts": [],
       "labourHours": null,
-      "sourcesCount": 3,
+      "sourcesCount": 4,
       "sourceIds": [
         "s1",
         "s2",
-        "s3"
+        "s3",
+        "s23"
       ],
-      "notes": "This engine has a cleanable mesh strainer, not a replaceable cartridge, according to the manual; it is cleaned, not replaced. s1 page 17: clean at first 1,000 km then every 10,000 km. s2 and s3: clean every 10,000 km. Note that the Totalos kit (s11) lists an 'oil filter' among its contents, which does not match the manual; treat with caution.",
+      "notes": "SECOND OFFICIAL EDITION [s23]: mesh oil filter: 'Limpiar cada 10 000 km'. Agrees. | Earlier notes: This engine has a cleanable mesh strainer, not a replaceable cartridge, according to the manual; it is cleaned, not replaced. s1 page 17: clean at first 1,000 km then every 10,000 km. s2 and s3: clean every 10,000 km. Note that the Totalos kit (s11) lists an 'oil filter' among its contents, which does not match the manual; treat with caution.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -292,12 +301,13 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 2,
+      "sourcesCount": 3,
       "sourceIds": [
         "s2",
-        "s3"
+        "s3",
+        "s23"
       ],
-      "notes": "Interval confirmed by s2 and s3: first change at 1,000 km, then every 10,000 km (km only). s1 confirms capacity and grade but the interval text on its chart page came out scrambled. s4 shows three 'replace' marks plus a 10,000 km remark whose columns could not be read. No Israeli price found.",
+      "notes": "SECOND OFFICIAL EDITION [s23]: transmission oil: first at 1,000 km, then every 10,000 km. Agrees. | Earlier notes: Interval confirmed by s2 and s3: first change at 1,000 km, then every 10,000 km (km only). s1 confirms capacity and grade but the interval text on its chart page came out scrambled. s4 shows three 'replace' marks plus a 10,000 km remark whose columns could not be read. No Israeli price found.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -306,8 +316,8 @@
     {
       "id": "air-filter",
       "name": "מסנן אוויר",
-      "intervalKm": null,
-      "intervalMonths": null,
+      "intervalKm": 10000,
+      "intervalMonths": 6,
       "firstAtKm": null,
       "actions": [
         "בדיקה / ניקוי / החלפה של אלמנט מסנן האוויר (נייר)"
@@ -325,19 +335,21 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
         "s2",
         "s1",
         "s3",
         "s4",
-        "s18"
+        "s18",
+        "s23"
       ],
-      "notes": "Read from the manual's chart with column positions (2026-12-02). Inspect at 1,000 km, clean every 5,000 km and replace when necessary (every 5,000 km in dusty use). The chart has no fixed replacement step. No compressed air.",
+      "notes": "SECOND OFFICIAL EDITION [s23]: air filter row: I at 1,000 km, L (clean; replace if necessary) at 5,000 km, S (replace) in the 10,000 km / 6 months column; footnote: every 5,000 km in dusty use. The earlier reading ('no fixed replacement step') missed the S mark. Three other editions also carry a replacement code in this row (gap research, columns unread). | Earlier notes: Read from the manual's chart with column positions (2026-12-02). Inspect at 1,000 km, clean every 5,000 km and replace when necessary (every 5,000 km in dusty use). The chart has no fixed replacement step. No compressed air.",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices."
+      "costNote": "Not computed for two-wheelers: no Israeli hourly rate or job times found. Use realServicePrices.",
+      "noteHe": "לפי ספר היצרן: ניקוי כל 5,000 ק\"מ, החלפה כל 10,000 ק\"מ. בתנאי אבק: החלפה כל 5,000 ק\"מ."
     },
     {
       "id": "spark-plug",
@@ -362,14 +374,15 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
         "s2",
         "s3",
         "s4",
-        "s18"
+        "s18",
+        "s23"
       ],
-      "notes": "Read from the manual's chart with column positions (2026-12-02). Inspect at 1,000 km and every 5,000 km, replace every 15,000 km / 12 months. NGK CR8E.",
+      "notes": "SECOND OFFICIAL EDITION [s23]: spark plug: S in the 15,000 km / 1 year column. Agrees. | Earlier notes: Read from the manual's chart with column positions (2026-12-02). Inspect at 1,000 km and every 5,000 km, replace every 15,000 km / 12 months. NGK CR8E.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -409,15 +422,16 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
         "s2",
         "s3",
         "s4",
         "s12",
-        "s18"
+        "s18",
+        "s23"
       ],
-      "notes": "Read from the manual's chart with column positions (2026-12-02). Drive belt, rollers and variator: clean every 10,000 km, replace every 15,000 km / 12 months.",
+      "notes": "SECOND OFFICIAL EDITION [s23]: drive belt / rollers / pulley: L at 10,000 km, S at 15,000 km. Agrees. | Earlier notes: Read from the manual's chart with column positions (2026-12-02). Drive belt, rollers and variator: clean every 10,000 km, replace every 15,000 km / 12 months.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -434,12 +448,13 @@
       ],
       "parts": [],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
         "s2",
-        "s4"
+        "s4",
+        "s23"
       ],
-      "notes": "Read from the manual's chart with column positions (2026-12-02). Inspect at 1,000 km and then every 10,000 km / 6 months.",
+      "notes": "SECOND OFFICIAL EDITION [s23]: valve clearance: I at 1,000 km and in the 10,000 km column. Agrees. | Earlier notes: Read from the manual's chart with column positions (2026-12-02). Inspect at 1,000 km and then every 10,000 km / 6 months.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -468,11 +483,12 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 2,
+      "sourcesCount": 3,
       "sourceIds": [
-        "s16"
+        "s16",
+        "s23"
       ],
-      "notes": "Read from the manual's chart with column positions (2026-12-02). Replace every 15,000 km / 12 months; the manual's text also says once a year. Capacity 1.4 L printed without saying which engine size.",
+      "notes": "SECOND OFFICIAL EDITION [s23]: coolant: S in the 15,000 km / 1 year column. Agrees. | Earlier notes: Read from the manual's chart with column positions (2026-12-02). Replace every 15,000 km / 12 months; the manual's text also says once a year. Capacity 1.4 L printed without saying which engine size.",
       "cost": null,
       "costMin": null,
       "costMax": null,

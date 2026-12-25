@@ -537,7 +537,12 @@
           "priceBasis": "unknown"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 3 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 1,
       "sourceIds": [
         "s26",

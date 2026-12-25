@@ -444,7 +444,12 @@
           "totalNote": "price per unit multiplied by 4"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 5 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 4,
       "sourceIds": [
         "s20",
@@ -454,10 +459,18 @@
         "s12"
       ],
       "notes": "IMPORTER DOCUMENT [s20]: Same row in the 2019 edition [s19] and the 2020-2021 edition. | Earlier notes: IMPORTER DOCUMENT [s18]: 'החלף כל 165,000 ק\"מ', no months printed (p. 6-9). | Earlier notes: s1 gives 165,000 km with no time limit (km only). Single source.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "cost": {
+        "type": "estimated",
+        "partsMin": 296,
+        "partsMax": 929,
+        "independentMin": 386,
+        "independentMax": 1249,
+        "authorizedMin": 431,
+        "authorizedMax": 1409
+      },
+      "costMin": 386,
+      "costMax": 1409,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "hsg-belt",
@@ -481,7 +494,12 @@
           "priceBasis": "Part number 25212-03HA0: the only drive belt in the hybrid engine's parts diagrams. No page calls it the HSG belt by name, so the match to this service is an estimate. One seller only: the importer. Prices read December 2026: Colmobil (importer) parts price list: 513.97 before VAT as printed (606.48 with 18% VAT added by us), original, part number 25212-03HA0 (the importer calls it 'רצועת V למנוע') [s12]."
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.5,
+        "origin": "ESTIMATE by the project lead, no source: belt replacement; wide range on purpose",
+        "estimate": true
+      },
       "sourcesCount": 4,
       "sourceIds": [
         "s20",
@@ -491,10 +509,18 @@
         "s12"
       ],
       "notes": "IMPORTER DOCUMENT [s20]: Same row in the 2019 edition [s19] and the 2020-2021 edition. | Earlier notes: IMPORTER DOCUMENT [s18]: 'בדוק כל 15,000 ק\"מ או 12 חודשים והחלף כל 105,000 או 48 חודשים' (p. 6-9). | Earlier notes: Inspect at every service; replace every 105,000 km / 48 months (Israeli press and the manual).",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "cost": {
+        "type": "estimated",
+        "partsMin": 606,
+        "partsMax": 606,
+        "independentMin": 846,
+        "independentMax": 1206,
+        "authorizedMin": 966,
+        "authorizedMax": 1506
+      },
+      "costMin": 846,
+      "costMax": 1506,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "coolant",
@@ -517,7 +543,12 @@
           "priceBasis": "unknown"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 3 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 3,
       "sourceIds": [
         "s20",
@@ -555,7 +586,12 @@
           "totalNote": "one pack or unit covers the job"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE by the project lead, no source: same kind of job as a brake fluid change (bleeding a hydraulic circuit); wide range on purpose",
+        "estimate": true
+      },
       "sourcesCount": 3,
       "sourceIds": [
         "s20",
@@ -567,10 +603,18 @@
         "s17"
       ],
       "notes": "IMPORTER DOCUMENT [s20]: Same row in the 2019 edition [s19] and the 2020-2021 edition. | Earlier notes: IMPORTER DOCUMENT [s18]: Engine clutch actuator fluid: R at 30,000, 60,000, 90,000, 120,000 km: every 30,000 km / 24 months (p. 6-10). | Earlier notes: Manual, Europe table: replace every 30,000 km / 24 months (non-Europe table: 40,000 km / 24 months). About 100 ml of DOT 3.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "cost": {
+        "type": "estimated",
+        "partsMin": 35,
+        "partsMax": 49,
+        "independentMin": 155,
+        "independentMax": 289,
+        "authorizedMin": 215,
+        "authorizedMax": 409
+      },
+      "costMin": 155,
+      "costMax": 409,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "dct-fluid",
@@ -604,7 +648,7 @@
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing.",
+      "costNote": "Inspection done as part of the periodic visit; no separate price.",
       "noteHe": "לפי ספר הרכב של היבואן: בדיקה בלבד כל 60,000 ק\"מ או 4 שנים. אין מרווח החלפה קבוע בשימוש רגיל."
     }
   ],

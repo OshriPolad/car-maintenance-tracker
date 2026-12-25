@@ -460,7 +460,12 @@
           "priceSource": "s9, s19"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 5 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 1,
       "sourceIds": [
         "s17",
@@ -468,10 +473,18 @@
         "s19"
       ],
       "notes": "Importer manual, 2015-2017 edition (s17, PDF p.544-547): 'replace every 150,000 km on the 1.6 engine and every 165,000 on the 2.0 engine' (no month value). The general-market manual copy (s3) gave 160,000 km / 120 months.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 74,
+        "partsMax": 160,
+        "independentMin": 164,
+        "independentMax": 480,
+        "authorizedMin": 209,
+        "authorizedMax": 640
+      },
+      "costMin": 164,
+      "costMax": 640,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
       "noteHe": "החלפה כל 165,000 ק\"מ במנוע 2.0, לפי ספר הרכב של היבואן (מהדורת 2015-2017)."
     },
     {
@@ -495,7 +508,12 @@
           "priceSource": ""
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 3 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 1,
       "sourceIds": [
         "s17",
@@ -567,7 +585,7 @@
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
     }
   ],
   "realServicePrices": [

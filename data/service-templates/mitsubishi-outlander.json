@@ -392,7 +392,12 @@
           "priceSource": ""
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 13 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 2,
       "sourceIds": [
         "s18",
@@ -425,7 +430,12 @@
           "priceSource": ""
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 3 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 1,
       "sourceIds": [
         "s18",
@@ -462,7 +472,12 @@
           "totalNote": "price per unit multiplied by 4"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 5 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 1,
       "sourceIds": [
         "s18",
@@ -472,10 +487,18 @@
         "s19"
       ],
       "notes": "Official Mitsubishi table for this model (Australian market), read 2026-12-02: platinum- or iridium-tipped plugs, every 90,000 km. Valve clearance check every 60,000 km.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "cost": {
+        "type": "estimated",
+        "partsMin": 296,
+        "partsMax": 1194,
+        "independentMin": 386,
+        "independentMax": 1514,
+        "authorizedMin": 431,
+        "authorizedMax": 1674
+      },
+      "costMin": 386,
+      "costMax": 1674,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "cvt-fluid",
@@ -497,7 +520,12 @@
           "priceSource": ""
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.5,
+        "origin": "ESTIMATE by the project lead, no source: gearbox fluid drain and fill; wide range on purpose",
+        "estimate": true
+      },
       "sourcesCount": 1,
       "sourceIds": [
         "s18",

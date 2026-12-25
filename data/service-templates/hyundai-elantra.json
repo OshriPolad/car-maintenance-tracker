@@ -221,7 +221,12 @@
           "priceBasis": "Prices read December 2026: Colmobil (importer) parts price list: 114.33 before VAT as printed (134.91 with 18% VAT added by us), original, part number 26300-35505 [s15]; Autohitech: 65, VAT not stated, original, part number 26300-35505 (unit not stated) [s16]; Autostore: 32 incl. VAT, original, part number 26300-35505 [s17]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged."
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 19 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 3,
       "sourceIds": [
         "s19",
@@ -234,7 +239,7 @@
       ],
       "notes": "IMPORTER DOCUMENT [s19]: 'שמן מנוע ומסנן שמן מנוע - החלף כל 12,000 ק\"מ או כל 12 חודשים'. Severe use: 6,000 km / 6 months. | Earlier notes: Importer manual (s12, PDF p.479-482): 'replace every 12,000 km or every 12 months' (text row, not the 15,000 km column step), valid for the recommended oil; otherwise 6,000 km / 6 months as in the severe table. CONFLICT with 15,000 km in the 2025 English edition (s1) - see israelInterval.",
       "cost": {
-        "type": "no estimate; owners-paid figure only",
+        "type": "estimated",
         "ownersPaid": {
           "label": "טיפול תקופתי לרכבי יונדאי",
           "average": 976,
@@ -245,11 +250,17 @@
           "url": "https://www.midrag.co.il/Content/PriceList/290158",
           "readOn": "2026-12-14",
           "note": "What customers reported paying for a periodic service; whole visit incl. VAT, not tied to this engine or model year unless the title says so. See _community-prices.json."
-        }
+        },
+        "partsMin": 161,
+        "partsMax": 377,
+        "authorizedMin": 521,
+        "authorizedMax": 1037,
+        "independentMin": 401,
+        "independentMax": 817
       },
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing.",
+      "costMin": 401,
+      "costMax": 1037,
+      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model.",
       "noteHe": "כל 12,000 ק\"מ או שנה, לפי ספר הרכב של היבואן (מהדורת 2021). במהדורה מאוחרת יותר באנגלית מודפס 15,000 ק\"מ; נבחר הערך הזהיר יותר."
     },
     {
@@ -273,7 +284,12 @@
           "priceBasis": "Part number 97133-L1000 (US parts catalogue for the Elantra Hybrid). One seller only: the importer. Prices read December 2026: Colmobil (importer) parts price list: 305.00 before VAT as printed (359.90 with 18% VAT added by us), original, part number 97133-L1000 [s15]."
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.4,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 18 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 2,
       "sourceIds": [
         "s12",
@@ -282,10 +298,18 @@
         "s15"
       ],
       "notes": "Re-read in the 2022 edition [s19]: 'מסנן אוויר בתא הנוסעים - החלף כל 24,000 ק\"מ', no months. The earlier decision stands: the file keeps the more cautious 15,000 km / 12 months. | Importer manual (s12, PDF p.479-482): 'replace every 24,000 km' (no month value). CONFLICT: the file keeps 15,000 km / 12 months from the 2025 edition (s1) and Israeli garage pages (s11), the more cautious value. s1: R at every column. An independent Israeli garage page for the Elantra (s5) instead quotes every two years or 30,000 km and bills it separately; that page does not state generation, so it is not counted. 2023 edition: every 16,000 miles (no km printed). An Israeli garage says every 2 years or 30,000 km. Israeli evidence: a customer-reported 15,000 km service on a 2022 Elantra hybrid included a cabin filter replacement (s11).",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 360,
+        "partsMax": 360,
+        "independentMin": 420,
+        "independentMax": 520,
+        "authorizedMin": 450,
+        "authorizedMax": 600
+      },
+      "costMin": 420,
+      "costMax": 600,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
       "noteHe": "כל 15,000 ק\"מ או שנה (הערך הזהיר). בספר הרכב של היבואן מודפס 24,000 ק\"מ."
     },
     {
@@ -310,7 +334,12 @@
           "priceBasis": "Part number 28113-BY100: the only air filter in the 2022 and 2023 Elantra Hybrid parts diagrams. The earlier 46 NIS price was removed: that filter is cross-referenced to 28113-AA100, which the catalogues list for the non-hybrid engines only. One seller only: the importer. Prices read December 2026: Colmobil (importer) parts price list: 209.09 before VAT as printed (246.73 with 18% VAT added by us), original, part number 28113-BY100 [s15]."
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 15 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 2,
       "sourceIds": [
         "s19",
@@ -321,10 +350,18 @@
         "s15"
       ],
       "notes": "IMPORTER DOCUMENT [s19]: Air filter: R at 45,000 and 90,000 km, I at the other visits. | Earlier notes: Importer manual (s12, PDF p.479-482): air filter inspected at 15,000 and 30,000 km and replaced at 45,000 km, repeating: replace every 45,000 km or 36 months, inspect at every service. The earlier 15,000 km figure was the inspection step.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 247,
+        "partsMax": 247,
+        "independentMin": 307,
+        "independentMax": 367,
+        "authorizedMin": 337,
+        "authorizedMax": 427
+      },
+      "costMin": 307,
+      "costMax": 427,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
       "noteHe": "החלפה כל 45,000 ק\"מ או 3 שנים, ובדיקה בכל טיפול. לפי ספר הרכב של היבואן."
     },
     {
@@ -349,7 +386,12 @@
           "priceBasis": "per 500 ml bottle, DOT 4 LV, generic by grade"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 13 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 2,
       "sourceIds": [
         "s19",
@@ -357,10 +399,18 @@
         "s1"
       ],
       "notes": "IMPORTER DOCUMENT [s19]: Brake fluid: R at 30,000, 60,000, 90,000, 120,000 km. | Earlier notes: Importer manual (s12, PDF p.479-482): brake fluid inspected at 15,000 km and replaced at 30,000 km, alternating: replace every 30,000 km or 24 months.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 42,
+        "partsMax": 42,
+        "independentMin": 162,
+        "independentMax": 282,
+        "authorizedMin": 222,
+        "authorizedMax": 402
+      },
+      "costMin": 162,
+      "costMax": 402,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
       "noteHe": "החלפה כל 30,000 ק\"מ או שנתיים, לפי ספר הרכב של היבואן."
     },
     {
@@ -387,7 +437,12 @@
           "totalNote": "price per unit multiplied by 4"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 5 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 2,
       "sourceIds": [
         "s19",
@@ -396,10 +451,18 @@
         "s15"
       ],
       "notes": "IMPORTER DOCUMENT [s19]: 'מצתים - החלף כל 165,000 ק\"מ'. | Earlier notes: Importer manual (s12, PDF p.479-482): 'replace every 165,000 km' (no month value; may be replaced earlier). The English edition (s1) gave 150,000 km as read earlier.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 929,
+        "partsMax": 929,
+        "independentMin": 1019,
+        "independentMax": 1249,
+        "authorizedMin": 1064,
+        "authorizedMax": 1409
+      },
+      "costMin": 1019,
+      "costMax": 1409,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
       "noteHe": "החלפה כל 165,000 ק\"מ, לפי ספר הרכב של היבואן."
     },
     {
@@ -440,7 +503,12 @@
           "totalNote": "one pack or unit covers the job"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 3 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 2,
       "sourceIds": [
         "s19",
@@ -449,10 +517,18 @@
         "s18"
       ],
       "notes": "IMPORTER DOCUMENT [s19]: Engine / inverter coolant: first at 195,000 km or 120 months, then every 50,000 km or 24 months. | Earlier notes: Importer manual (s12, PDF p.479-482): engine / inverter coolant, first replacement at 195,000 km or 120 months, then every 50,000 km or 24 months. The English edition (s1) gave 30,000 km for the repeat as read earlier.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 474,
+        "partsMax": 474,
+        "independentMin": 624,
+        "independentMax": 714,
+        "authorizedMin": 699,
+        "authorizedMax": 834
+      },
+      "costMin": 624,
+      "costMax": 834,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
       "noteHe": "החלפה ראשונה ב-195,000 ק\"מ או 10 שנים, ואז כל 50,000 ק\"מ או שנתיים. לפי ספר הרכב של היבואן."
     },
     {
@@ -477,7 +553,12 @@
           "priceBasis": "Part number 25212-03HA0: the only drive belt in the hybrid engine's parts diagrams. No page calls it the HSG belt by name, so the match to this service is an estimate. One seller only: the importer. Prices read December 2026: Colmobil (importer) parts price list: 513.97 before VAT as printed (606.48 with 18% VAT added by us), original, part number 25212-03HA0 (the importer calls it 'רצועת V למנוע') [s15]."
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.5,
+        "origin": "ESTIMATE by the project lead, no source: belt replacement; wide range on purpose",
+        "estimate": true
+      },
       "sourcesCount": 2,
       "sourceIds": [
         "s19",
@@ -486,10 +567,18 @@
         "s15"
       ],
       "notes": "IMPORTER DOCUMENT [s19]: HSG belt: inspect every 12,000 km or 12 months, replace every 108,000 km or 48 months. Severe use: 54,000 km / 24 months. | Earlier notes: Importer manual (s12, PDF p.479-482): HSG belt 'inspect every 12,000 km or 12 months and replace every 108,000 km or every 48 months'. The English edition (s1) gave 105,000 km as read earlier.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 606,
+        "partsMax": 606,
+        "independentMin": 846,
+        "independentMax": 1206,
+        "authorizedMin": 966,
+        "authorizedMax": 1506
+      },
+      "costMin": 846,
+      "costMax": 1506,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
       "noteHe": "החלפה כל 108,000 ק\"מ או 4 שנים, ובדיקה בכל טיפול. לפי ספר הרכב של היבואן."
     },
     {
@@ -513,7 +602,12 @@
           "priceBasis": "per 500 ml bottle, DOT 4 LV, generic by grade"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE by the project lead, no source: same kind of job as a brake fluid change (bleeding a hydraulic circuit); wide range on purpose",
+        "estimate": true
+      },
       "sourcesCount": 2,
       "sourceIds": [
         "s19",
@@ -521,10 +615,18 @@
         "s1"
       ],
       "notes": "IMPORTER DOCUMENT [s19]: 'נוזל בוכנת מצמד - החלף כל 40,000 ק\"מ או כל 24 חודשים'. | Earlier notes: Importer manual (s12, PDF p.479-482): clutch actuator fluid 'replace every 40,000 km or every 24 months'. s1: replace every 40,000 km or 24 months. Does not fall on a 15,000 km step; in practice it would be done by the 24-month limit or at the nearest visit - which one Israeli garages use is unknown.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "cost": {
+        "type": "estimated",
+        "partsMin": 42,
+        "partsMax": 42,
+        "independentMin": 162,
+        "independentMax": 282,
+        "authorizedMin": 222,
+        "authorizedMax": 402
+      },
+      "costMin": 162,
+      "costMax": 402,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "dct-fluid",
@@ -558,7 +660,7 @@
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing.",
+      "costNote": "Inspection done as part of the periodic visit; no separate price.",
       "noteHe": "בדיקה כל 60,000 ק\"מ או 4 שנים, לפי ספר הרכב של היבואן. זו בדיקה ולא החלפה."
     }
   ],

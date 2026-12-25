@@ -431,7 +431,12 @@
           "totalNote": "one pack or unit covers the job"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 13 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 2,
       "sourceIds": [
         "s25",
@@ -440,10 +445,18 @@
         "s24"
       ],
       "notes": "IMPORTER DOCUMENT [s25]: Brake / clutch fluid: R at 30,000, 60,000, 90,000, 120,000 km and I in between, i.e. replace every 30,000 km / 24 months (p. 8-17). | Earlier notes: Europe column. Two Israeli independent garages also change Picanto brake fluid every two years.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "cost": {
+        "type": "estimated",
+        "partsMin": 38,
+        "partsMax": 42,
+        "independentMin": 158,
+        "independentMax": 282,
+        "authorizedMin": 218,
+        "authorizedMax": 402
+      },
+      "costMin": 158,
+      "costMax": 402,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "spark-plugs",
@@ -466,7 +479,12 @@
           "priceBasis": "unknown: page does not say per plug or per set"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 5 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 2,
       "sourceIds": [
         "s25",
@@ -475,10 +493,18 @@
         "s3"
       ],
       "notes": "IMPORTER DOCUMENT [s25]: Smartstream G1.2: 'החלף כל 150,000 ק\"מ', no months printed (p. 8-16). | Earlier notes: 150,000 km with unleaded fuel in both the Europe and general columns; no time limit given. Quantity 4 assumes the 1.2 is a 4-cylinder (general knowledge; the opened sources only state 3 cylinders for the 1.0).",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "cost": {
+        "type": "estimated",
+        "partsMin": 74,
+        "partsMax": 225,
+        "independentMin": 164,
+        "independentMax": 545,
+        "authorizedMin": 209,
+        "authorizedMax": 705
+      },
+      "costMin": 164,
+      "costMax": 705,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "coolant",
@@ -500,7 +526,12 @@
           "priceSource": ""
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 3 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 2,
       "sourceIds": [
         "s25",
@@ -536,7 +567,7 @@
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
     }
   ],
   "realServicePrices": [

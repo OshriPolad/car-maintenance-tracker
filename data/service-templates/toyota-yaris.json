@@ -462,17 +462,30 @@
           "totalMax": 290
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 15 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 1,
       "sourceIds": [
         "s29",
         "s23"
       ],
       "notes": "IMPORTER DOCUMENT [s29]: Air filter: regular use R at 60,000 and 120,000 km, months note '24 : I, 48 : R'. Severe use: inspect every 7,500 km, replace every 60,000 km. Changed from None km / None months, (no interval was recorded before). | Earlier notes: NO CONFIRMED INTERVAL for the 1.3. Other figures seen: 60,000 km / 4 years (Dutch sheet, hybrid), 45,000 km / 3 years, 40,000 km, 75,000 km / 5 years. The European schedule's normal-use cell was not legible. ISRAELI EVIDENCE (s22, garage price list for the Yaris 1.3): the 'large service' replaces the engine air filter and spark plugs ('regular' plugs) in addition to oil and filter; the page gives no km for the large service, so the interval stays empty.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 45,
+        "partsMax": 290,
+        "independentMin": 105,
+        "independentMax": 410,
+        "authorizedMin": 135,
+        "authorizedMax": 470
+      },
+      "costMin": 105,
+      "costMax": 470,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
       "noteHe": "לפי לוח האחזקה של היבואן: החלפה כל 60,000 ק\"מ או 4 שנים."
     },
     {
@@ -496,7 +509,12 @@
           "priceSource": "s10, s23"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 5 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 1,
       "sourceIds": [
         "s29",
@@ -505,10 +523,18 @@
         "s23"
       ],
       "notes": "IMPORTER DOCUMENT [s29]: 'החלף כל 90.000 ק\"מ'. No months printed. Changed from None km / None months, (no interval was recorded before). | Earlier notes: UNCONFIRMED: the European schedule reads 90,000 km (100,000 allowed) and Toyota New Zealand says 90,000 km / 6 years for iridium plugs, but the column for this engine could not be verified. Left empty; 90,000 km is the best-supported candidate. ISRAELI EVIDENCE (s22, garage price list for the Yaris 1.3): the 'large service' replaces the engine air filter and spark plugs ('regular' plugs) in addition to oil and filter; the page gives no km for the large service, so the interval stays empty.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 74,
+        "partsMax": 225,
+        "independentMin": 164,
+        "independentMax": 545,
+        "authorizedMin": 209,
+        "authorizedMax": 705
+      },
+      "costMin": 164,
+      "costMax": 705,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
       "noteHe": "לפי לוח האחזקה של היבואן: החלפה כל 90,000 ק\"מ."
     },
     {
@@ -532,7 +558,12 @@
           "priceSource": "s24, s25, s26"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 3 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 2,
       "sourceIds": [
         "s29",
@@ -542,10 +573,18 @@
         "s26"
       ],
       "notes": "IMPORTER DOCUMENT [s29]: 'החלפה ראשונה לאחר 150,000 ק\"מ ומאז מידי 75,000 ק\"מ'. Changed from 90000 km / None months (first at 150000 km), which came from other markets' documents. | Earlier notes: s3 prints: first replacement at 150,000 km, then every 90,000 km (km only, no months) for S-LLC pink; the line is legible but its alignment to the 1NR-FE column was not confirmed. The hybrid sheet s4 shows the same 150,000 / 90,000 km for engine coolant (hybrid variant, not counted). s15 states 45,000 km, which conflicts and was not used.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 165,
+        "partsMax": 219,
+        "independentMin": 315,
+        "independentMax": 459,
+        "authorizedMin": 390,
+        "authorizedMax": 579
+      },
+      "costMin": 315,
+      "costMax": 579,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
       "noteHe": "לפי לוח האחזקה של היבואן: החלפה ראשונה אחרי 150,000 ק\"מ, ואז כל 75,000 ק\"מ."
     },
     {
@@ -585,7 +624,7 @@
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing.",
+      "costNote": "Inspection done as part of the periodic visit; no separate price.",
       "noteHe": "לפי לוח האחזקה של היבואן: בדיקה בלבד כל 30,000 ק\"מ. בתנאים קשים: החלפה כל 60,000 ק\"מ."
     }
   ],

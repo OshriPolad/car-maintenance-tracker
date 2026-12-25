@@ -288,7 +288,12 @@
           "priceBasis": "unknown"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.4,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 18 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 1,
       "sourceIds": [
         "s13",
@@ -424,7 +429,12 @@
           "priceBasis": "unknown"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 5 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 3,
       "sourceIds": [
         "s19",
@@ -461,7 +471,12 @@
           "priceBasis": "unknown"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.5,
+        "origin": "ESTIMATE by the project lead, no source: belt replacement; wide range on purpose",
+        "estimate": true
+      },
       "sourcesCount": 3,
       "sourceIds": [
         "s19",
@@ -497,7 +512,12 @@
           "priceBasis": "unknown"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE by the project lead, no source: same kind of job as a brake fluid change (bleeding a hydraulic circuit); wide range on purpose",
+        "estimate": true
+      },
       "sourcesCount": 1,
       "sourceIds": [
         "s3"
@@ -533,7 +553,12 @@
           "totalNote": "one pack or unit covers the job"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 3 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 3,
       "sourceIds": [
         "s19",
@@ -544,10 +569,18 @@
         "s17"
       ],
       "notes": "IMPORTER DOCUMENT [s19]: Same row in the 2024 edition and the 2026 edition [s20]. | Earlier notes: IMPORTER DOCUMENT [s18]: 'החלפה ראשונה 195,000 ק\"מ ואח\"כ כל 30,000 ק\"מ או שנתיים' (p. 9-9). Changed from 30000 km / 24 months (first at 180000 km), which came from the European edition. | Earlier notes: European edition: first at 180,000 km / 10 years, then every 30,000 km / 24 months. Australian edition: first at 195,000 km / 120 months.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 71,
+        "partsMax": 71,
+        "independentMin": 221,
+        "independentMax": 311,
+        "authorizedMin": 296,
+        "authorizedMax": 431
+      },
+      "costMin": 221,
+      "costMax": 431,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
       "noteHe": "לפי ספר הרכב של היבואן: החלפה ראשונה ב-195,000 ק\"מ, ואז כל 30,000 ק\"מ או שנתיים."
     }
   ],

@@ -370,7 +370,12 @@
           "priceBasis": "Prices read December 2026: Talcar (Kia importer) parts price list: 257.63 before VAT as printed (304.00 with 18% VAT added by us), original, part number 28113-G2100 (importer row names the Niro) [s15]; Topaz Parts: 40 incl. VAT, original or aftermarket not stated (titled for Ioniq / Niro without years; fit is an estimate) [s17]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged."
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 15 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 3,
       "sourceIds": [
         "s23",
@@ -380,10 +385,18 @@
         "s17"
       ],
       "notes": "IMPORTER DOCUMENT [s23]: Air cleaner element: R at 45,000 and 90,000 km, I at the other visits, i.e. replace every 45,000 km / 36 months (p. 7-13). | Earlier notes: Both tables of the same manual (s3 Europe, s4 general) show inspect at each step and replace at 45,000 km / 36 months and 90,000 km / 72 months; counted as one source. General-market exception: China / India / Middle East replace every 15,000 km / 12 months. No Israeli source states the air-filter interval (s6 lists it as an as-needed extra). The 2nd-gen manual (s5) prints 60,000 km / 48 months for Europe.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "cost": {
+        "type": "estimated",
+        "partsMin": 40,
+        "partsMax": 304,
+        "independentMin": 100,
+        "independentMax": 424,
+        "authorizedMin": 130,
+        "authorizedMax": 484
+      },
+      "costMin": 100,
+      "costMax": 484,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "brake-fluid",
@@ -460,7 +473,12 @@
           "totalNote": "one pack or unit covers the job"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE by the project lead, no source: same kind of job as a brake fluid change (bleeding a hydraulic circuit); wide range on purpose",
+        "estimate": true
+      },
       "sourcesCount": 4,
       "sourceIds": [
         "s23",
@@ -472,10 +490,18 @@
         "s22"
       ],
       "notes": "IMPORTER DOCUMENT [s23]: Engine clutch actuator fluid: R at 30,000, 60,000, 90,000, 120,000 km and I in between, i.e. replace every 30,000 km / 24 months (p. 7-13). | Earlier notes: s3 (manual, Europe): replace at 30,000 km / 24 months. s2 (Israeli press): replaced every two services (i.e. every second 15,000 km service; months not stated). Manual general-market table (s4): 40,000 km / 24 months. The Israeli description matches the Europe column.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "cost": {
+        "type": "estimated",
+        "partsMin": 35,
+        "partsMax": 49,
+        "independentMin": 155,
+        "independentMax": 289,
+        "authorizedMin": 215,
+        "authorizedMax": 409
+      },
+      "costMin": 155,
+      "costMax": 409,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "spark-plugs",
@@ -501,7 +527,12 @@
           "totalNote": "price per unit multiplied by 4"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 5 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 4,
       "sourceIds": [
         "s23",
@@ -513,10 +544,18 @@
         "s19"
       ],
       "notes": "IMPORTER DOCUMENT [s23]: Kappa 1.6 GDI: 'החלף כל 150,000 ק\"מ או 120 חודשים' (p. 7-13). | Earlier notes: s3 and s4 (manual, both tables): every 150,000 km or 120 months. s2 (Israeli press): 150,000 km or 10 years. Note this is NOT the sister Hyundai Ioniq's 165,000 km.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "cost": {
+        "type": "estimated",
+        "partsMin": 320,
+        "partsMax": 1076,
+        "independentMin": 410,
+        "independentMax": 1396,
+        "authorizedMin": 455,
+        "authorizedMax": 1556
+      },
+      "costMin": 410,
+      "costMax": 1556,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "coolant",
@@ -539,7 +578,12 @@
           "priceBasis": "unknown"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 3 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 3,
       "sourceIds": [
         "s23",
@@ -574,7 +618,12 @@
           "priceBasis": "Part number 25212-03HA0: the only drive belt listed for the hybrid engine. No page calls it the HSG belt by name, so the match to this service is an estimate. One seller only: the importer. Prices read December 2026: Talcar (Kia importer) parts price list: 365.25 before VAT as printed (431.00 with 18% VAT added by us), original, part number 25212-03HA0 (the importer calls it 'רצועת מנוע' and names the Niro) [s15]."
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.5,
+        "origin": "ESTIMATE by the project lead, no source: belt replacement; wide range on purpose",
+        "estimate": true
+      },
       "sourcesCount": 2,
       "sourceIds": [
         "s23",
@@ -583,10 +632,18 @@
         "s15"
       ],
       "notes": "IMPORTER DOCUMENT [s23]: HSG belt: I at every visit and R (replace) in the 105,000 km / 84 months column (p. 7-13). The Israeli book therefore gives 84 months. Changed from 105000 km / None months, which came from a non-Israeli table. | Earlier notes: Earlier open point (unresolved), now settled by the importer's document: Kia manual: replace at 105,000 km; the months differ by table (84 months in the Europe table, 48 in the non-Europe one). An Israeli press review says the Niro needs no periodic replacement of this belt. Inspect at every service; ask an authorized garage.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 431,
+        "partsMax": 431,
+        "independentMin": 671,
+        "independentMax": 1031,
+        "authorizedMin": 791,
+        "authorizedMax": 1331
+      },
+      "costMin": 671,
+      "costMax": 1331,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
       "noteHe": "לפי ספר הרכב של היבואן: בדיקה בכל טיפול, החלפה ב-105,000 ק\"מ או 7 שנים."
     },
     {
@@ -610,7 +667,7 @@
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing.",
+      "costNote": "Inspection done as part of the periodic visit; no separate price.",
       "noteHe": "לפי ספר הרכב של היבואן: בדיקה בלבד כל 60,000 ק\"מ או 4 שנים. אין מרווח החלפה קבוע."
     }
   ],

@@ -165,6 +165,46 @@
       "url": "https://www.urigal.co.il/category/toyota-%D7%9E%D7%A7%D7%95%D7%A8%D7%99",
       "access": "opened by checker",
       "date": ""
+    },
+    {
+      "id": "s18",
+      "type": "importer parts price list",
+      "title": "Union Motors (Toyota importer) online parts finder: each item gives code, description, price before VAT, stock and the list of models the importer says it fits (for example 'COROLLA 2019 SED H', 'RAV-4 2019 H', 'יאריס 2012')",
+      "url": "https://online.toyota.co.il/toyota/parts/",
+      "access": "opened in a browser by the lead; each row used was read twice on 2026-12-25",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s19",
+      "type": "Israeli parts shop (price page)",
+      "title": "Solo: air filter SKU 17801-0T060/T, names RAV4 hybrid from 2019 (2487 cc)",
+      "url": "https://www.solomycar.co.il/item/46243/%D7%9E.%D7%90%D7%95%D7%99%D7%A8-%D7%A7%D7%95%D7%A8%D7%95%D7%9C%D7%94-%D7%9ECH-R-19_-%D7%A8%D7%90%D7%914-%D7%94%D7%99%D7%91%D7%A8%D7%99%D7%93-%D7%9E19",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s20",
+      "type": "Israeli parts shop (price page)",
+      "title": "Otopoint: Toyota Super Long Life 50 coolant, 5 L",
+      "url": "https://www.otopoint.co.il/items/9472574-%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%90%D7%93%D7%95%D7%9D-TOYOTA-SUPER-LONG-LIFE-50-COOLANT-5L-original-",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s21",
+      "type": "Israeli parts shop (price page)",
+      "title": "BM Group: Toyota Super Long Life coolant, 5 L, incl. VAT, sale price 190 (regular 240)",
+      "url": "https://bmgroup.co.il/product/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-super-long-life-5l/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s22",
+      "type": "Israeli parts shop (price page)",
+      "title": "Just Motor: original Toyota Super Long Life coolant, 5 L",
+      "url": "https://www.justmotor.co.il/product/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-super-long-life",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -258,11 +298,11 @@
           "unit": "יחידה",
           "spec": "",
           "priceMin": 49,
-          "priceMax": 60,
-          "priceSource": "s14, s16",
-          "priceBasis": "per unit; 60 is listed for Corolla and RAV4 from 2019 (shown sold out), 49 is a generic Toyota listing",
+          "priceMax": 560.5,
+          "priceSource": "s14, s16, s18",
+          "priceBasis": "per unit; 60 is listed for Corolla and RAV4 from 2019 (shown sold out), 49 is a generic Toyota listing. Prices read December 2026: Union Motors (Toyota importer) parts finder: 281.19 before VAT as printed (331.80 with 18% VAT added by us), original, part number 87139-F4020 (importer lists it for 'RAV-4 2019 H') [s18]; Union Motors (Toyota importer) parts finder: 475.00 before VAT as printed (560.50 with 18% VAT added by us), original, part number 87139-58010 (the importer's 'improved' filter, also listed for 'RAV-4 2019 H') [s18]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
           "totalMin": 49,
-          "totalMax": 60
+          "totalMax": 560.5
         }
       ],
       "labourHours": {
@@ -274,20 +314,21 @@
       "sourceIds": [
         "s5",
         "s6",
-        "s13"
+        "s13",
+        "s18"
       ],
       "notes": "s5 confirms km only (every 30,000 km). s6 gives 30,000 km / 2 years. The NZ generic schedule (s8) only inspects/cleans the cabin filter each service and has no fixed replacement interval. An Israeli garage's RAV4 page also says every 2 years or 30,000 km. Months come from one third-party source and that garage.",
       "cost": {
         "type": "estimated",
         "partsMin": 49,
-        "partsMax": 60,
+        "partsMax": 560,
         "independentMin": 139,
-        "independentMax": 220,
+        "independentMax": 720,
         "authorizedMin": 184,
-        "authorizedMax": 300
+        "authorizedMax": 800
       },
       "costMin": 139,
-      "costMax": 300,
+      "costMax": 800,
       "costNote": "Added to a periodic visit: parts + extra labour only."
     },
     {
@@ -305,12 +346,12 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "",
-          "priceMin": 49,
-          "priceMax": 231,
-          "priceSource": "s14, s17",
-          "priceBasis": "per unit; 231 is Toyota original listed for RAV4 from 2018 (hybrid not stated), 49 is a generic Toyota listing",
-          "totalMin": 49,
-          "totalMax": 231
+          "priceMin": 27,
+          "priceMax": 330.4,
+          "priceSource": "s14, s17, s18, s19",
+          "priceBasis": "per unit; 231 is Toyota original listed for RAV4 from 2018 (hybrid not stated), 49 is a generic Toyota listing. Prices read December 2026: Union Motors (Toyota importer) parts finder: 255.44 before VAT as printed (301.42 with 18% VAT added by us), original, part number 17801-0T060 (importer lists it for 'RAV-4 2019 H') [s18]; Union Motors (Toyota importer) parts finder: 280.00 before VAT as printed (330.40 with 18% VAT added by us), original, part number 17801-77050 (the importer lists this second number for 'RAV-4 2019 H' too; which one a given car takes is not stated) [s18]; Solo: 27, VAT not stated, original or aftermarket not stated (SKU 17801-0T060/T) [s19]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "totalMin": 27,
+          "totalMax": 330.4
         }
       ],
       "labourHours": {
@@ -320,20 +361,22 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
-        "s5"
+        "s5",
+        "s18",
+        "s19"
       ],
       "notes": "SINGLE SOURCE: 60,000 km / 4 years on the Dutch importer's RAV4 sheet. A third-party summary says 45,000 km / 3 years and Toyota New Zealand's generic hybrid sheet 75,000 km.",
       "cost": {
         "type": "estimated",
-        "partsMin": 49,
-        "partsMax": 231,
-        "independentMin": 109,
-        "independentMax": 351,
-        "authorizedMin": 139,
-        "authorizedMax": 411
+        "partsMin": 27,
+        "partsMax": 330,
+        "independentMin": 87,
+        "independentMax": 450,
+        "authorizedMin": 117,
+        "authorizedMax": 510
       },
-      "costMin": 109,
-      "costMax": 411,
+      "costMin": 87,
+      "costMax": 510,
       "costNote": "Added to a periodic visit: parts + extra labour only."
     },
     {
@@ -401,9 +444,12 @@
           "unit": "יחידה",
           "spec": "4-cylinder engine (s2). Plug type for the hybrid engine not confirmed by an opened source.",
           "priceMin": 149,
-          "priceMax": 149,
-          "priceSource": "s14",
-          "priceBasis": "unknown: page names RAV4 Hybrid from 2019 but does not say per plug or per set (a Denso set is listed elsewhere at 399)"
+          "priceMax": 250.37,
+          "priceSource": "s14, s18",
+          "priceBasis": "unknown: page names RAV4 Hybrid from 2019 but does not say per plug or per set (a Denso set is listed elsewhere at 399). Prices read December 2026: Union Motors (Toyota importer) parts finder: 212.18 before VAT as printed (250.37 with 18% VAT added by us), original, part number 90919-01289 (price per plug; importer lists it for 'RAV-4 2019 H') [s18].",
+          "totalMin": 596,
+          "totalMax": 1001.48,
+          "totalNote": "price per unit multiplied by 4"
         }
       ],
       "labourHours": null,
@@ -411,7 +457,8 @@
       "sourceIds": [
         "s5",
         "s6",
-        "s8"
+        "s8",
+        "s18"
       ],
       "notes": "s5 confirms km only (every 90,000 km). s6 gives 90,000 km / 6 years. NZ generic hybrid schedule (s8) agrees (90,000 km / 6 years), not counted because RAV4 is not named. US guide (s9) uses 120,000 miles / 144 months - different market, not used. 90,000 km from two sources; 72 months from one.",
       "cost": null,
@@ -434,10 +481,13 @@
           "quantity": 6.0,
           "unit": "ליטר",
           "spec": "Engine cooling circuit capacity 6.0 L, reference value from the Japan-market manual (s7)",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 165,
+          "priceMax": 219,
+          "priceSource": "s20, s21, s22",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 5 L pack; two packs for the 6.0 L circuit. Prices read December 2026: Otopoint: 165, VAT not stated, original or aftermarket not stated (Toyota Super Long Life 50, 5 L) [s20]; BM Group: 190 incl. VAT, original or aftermarket not stated (5 L, sale price, 240 regular) [s21]; Just Motor: 219, VAT not stated, original (original, 5 L) [s22].",
+          "totalMin": 330,
+          "totalMax": 438,
+          "totalNote": "price per unit multiplied by 2"
         }
       ],
       "labourHours": null,
@@ -445,7 +495,10 @@
       "sourceIds": [
         "s5",
         "s6",
-        "s7"
+        "s7",
+        "s20",
+        "s21",
+        "s22"
       ],
       "notes": "First replacement at 150,000 km is confirmed by s5 and s6 (s6 adds 10 years). The repeat interval DISAGREES: s5 prints every 90,000 km afterwards (used here), s6 prints every 75,000 km / 5 years, and the NZ generic schedule (s8) also 75,000 km. No months are given for the repeat interval in s5. First change confirmed by two sources; the 90,000 km repeat by one (another says 75,000 km). Quantity is the circuit capacity, not a stated refill amount.",
       "cost": null,
@@ -468,10 +521,13 @@
           "quantity": 1.6,
           "unit": "ליטר",
           "spec": "Power control unit circuit capacity 1.6 L, reference value from the Japan-market manual (s7)",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 165,
+          "priceMax": 219,
+          "priceSource": "s20, s21, s22",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 5 L pack, which covers the 1.6 L circuit. Prices read December 2026: Otopoint: 165, VAT not stated, original or aftermarket not stated (Toyota Super Long Life 50, 5 L) [s20]; BM Group: 190 incl. VAT, original or aftermarket not stated (5 L, sale price, 240 regular) [s21]; Just Motor: 219, VAT not stated, original (original, 5 L) [s22].",
+          "totalMin": 165,
+          "totalMax": 219,
+          "totalNote": "one pack or unit covers the job"
         }
       ],
       "labourHours": null,
@@ -479,7 +535,10 @@
       "sourceIds": [
         "s5",
         "s6",
-        "s7"
+        "s7",
+        "s20",
+        "s21",
+        "s22"
       ],
       "notes": "First replacement at 240,000 km confirmed by s5 and s6 (s6 adds 16 years). Repeat interval disagrees: 90,000 km in s5 (used), 75,000 km / 5 years in s6. The NZ generic hybrid schedule (s8) uses 150,000 km first, a different rule, not counted. First change confirmed by two sources; the 90,000 km repeat by one (another says 75,000 km). Quantity is the circuit capacity, not a stated refill amount.",
       "cost": null,
@@ -537,5 +596,52 @@
     "Drive belt: the Dutch sheet lists an inspection first at 105,000 km or 6 years"
   ],
   "status": "DRAFT - interval from the importer's brochure; per-item schedule from the Dutch Toyota importer's RAV4 sheet",
-  "checkedAgainstSources": "2026-12-02"
+  "checkedAgainstSources": "2026-12-02",
+  "importerPartPrices": [
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "17801-0T060",
+      "price": 301.42,
+      "priceWithoutVat": 255.44,
+      "original": true,
+      "sourceId": "s18",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer lists it for 'RAV-4 2019 H'"
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "17801-77050",
+      "price": 330.4,
+      "priceWithoutVat": 280.0,
+      "original": true,
+      "sourceId": "s18",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer lists this second number for 'RAV-4 2019 H' too; which one a given car takes is not stated"
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "87139-F4020",
+      "price": 331.8,
+      "priceWithoutVat": 281.19,
+      "original": true,
+      "sourceId": "s18",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer lists it for 'RAV-4 2019 H'"
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "87139-58010",
+      "price": 560.5,
+      "priceWithoutVat": 475.0,
+      "original": true,
+      "sourceId": "s18",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's 'improved' filter, also listed for 'RAV-4 2019 H'"
+    },
+    {
+      "part": "מצת",
+      "partNumber": "90919-01289",
+      "price": 250.37,
+      "priceWithoutVat": 212.18,
+      "original": true,
+      "sourceId": "s18",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. price per plug; importer lists it for 'RAV-4 2019 H'"
+    }
+  ]
 }

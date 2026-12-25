@@ -22,7 +22,8 @@
   "israelInterval": {
     "km": 15000,
     "months": 12,
-    "source": "s5"
+    "source": "s5",
+    "note": "Also in the importer's Hebrew owner's manual: oil and filter every 15,000 km or 12 months."
   },
   "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
   "collectedAt": "2026-12-02",
@@ -253,6 +254,14 @@
       "url": "https://www.autostore.co.il/product-category/%D7%A0%D7%95%D7%96%D7%9C%D7%99%D7%9D/%D7%A0%D7%95%D7%96%D7%9C%D7%99-%D7%A9%D7%9E%D7%A0%D7%99-%D7%91%D7%9C%D7%9E%D7%99%D7%9D/",
       "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s29",
+      "type": "importer owner's manual (Hebrew, Talcar)",
+      "title": "Talcar (Kia importer) Hebrew owner's manual for the Picanto 2017-2020 (530 pages): 'תכנית תחזוקה רגילה - עבור רכב עם מנוע בנזין', printed pages 8-13 to 8-15. One schedule table for Israel",
+      "url": "https://cdnmedia.kia-israel.co.il/www/cars-book/Picanto-2017-2020.pdf",
+      "access": "opened in a browser by the lead; schedule read by text position and checked against the page image",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -298,8 +307,9 @@
         "max": 1.1,
         "origin": "see _pricing-assumptions.json"
       },
-      "sourcesCount": 2,
+      "sourcesCount": 3,
       "sourceIds": [
+        "s29",
         "s1",
         "s2",
         "s3",
@@ -310,7 +320,7 @@
         "s20",
         "s21"
       ],
-      "notes": "Same 15,000 km / 12 months in the Europe column and in the general (Except Europe) column, so no conflict. The manual's Middle East sub-row (10,000 km / 12 months) is not what Israeli authorized centres use. Severe-use schedule: 7,500 km / 6 months. s1-s3 are one manufacturer manual and are counted once; the other confirmations are the authorized Modiin centre, the Tel Aviv Kia centre's 15,000-step list for the JA, and 2016 press quoting importer prices for the previous generation. Oil capacity 3.5 L is drain-and-refill for the 1.2 MPI (s4).",
+      "notes": "IMPORTER DOCUMENT [s29]: All three engines: 'החלפה כל 15,000 ק\"מ או 12 חודשים' (p. 8-13). | Earlier notes: Same 15,000 km / 12 months in the Europe column and in the general (Except Europe) column, so no conflict. The manual's Middle East sub-row (10,000 km / 12 months) is not what Israeli authorized centres use. Severe-use schedule: 7,500 km / 6 months. s1-s3 are one manufacturer manual and are counted once; the other confirmations are the authorized Modiin centre, the Tel Aviv Kia centre's 15,000-step list for the JA, and 2016 press quoting importer prices for the previous generation. Oil capacity 3.5 L is drain-and-refill for the 1.2 MPI (s4).",
       "cost": {
         "type": "estimated",
         "partsMin": 103,
@@ -338,8 +348,8 @@
     {
       "id": "cabin-filter",
       "name": "החלפת מסנן מזגן (מסנן תא נוסעים)",
-      "intervalKm": 15000,
-      "intervalMonths": 12,
+      "intervalKm": 30000,
+      "intervalMonths": 24,
       "firstAtKm": null,
       "actions": [
         "החלפת מסנן מזגן"
@@ -363,14 +373,15 @@
         "max": 0.4,
         "origin": "see _pricing-assumptions.json"
       },
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s29",
         "s1",
         "s2",
         "s19",
         "s22"
       ],
-      "notes": "General column: every service. Europe column: 30,000 km / 24 months. An authorized Kia centre says the ventilation filter is replaced only at some services. Unresolved; every service recorded.",
+      "notes": "IMPORTER DOCUMENT [s29]: Climate-control air filter: R at 30,000, 60,000, 90,000, 120,000 km, i.e. every 30,000 km / 24 months (p. 8-14). Changed from 15000 km / 12 months, which came from a non-Israeli table. | Earlier notes: General column: every service. Europe column: 30,000 km / 24 months. An authorized Kia centre says the ventilation filter is replaced only at some services. Unresolved; every service recorded.",
       "cost": {
         "type": "estimated",
         "partsMin": 30,
@@ -382,13 +393,14 @@
       },
       "costMin": 120,
       "costMax": 510,
-      "costNote": "Added to a periodic visit: parts + extra labour only."
+      "costNote": "Added to a periodic visit: parts + extra labour only.",
+      "noteHe": "לפי ספר הרכב של היבואן: החלפה כל 30,000 ק\"מ או שנתיים."
     },
     {
       "id": "air-filter",
       "name": "החלפת מסנן אוויר",
-      "intervalKm": 45000,
-      "intervalMonths": 36,
+      "intervalKm": 60000,
+      "intervalMonths": 48,
       "firstAtKm": null,
       "actions": [
         "החלפת מסנן אוויר",
@@ -413,8 +425,9 @@
         "max": 0.3,
         "origin": "see _pricing-assumptions.json"
       },
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s29",
         "s1",
         "s2",
         "s6",
@@ -422,7 +435,7 @@
         "s23",
         "s24"
       ],
-      "notes": "General column: inspect each service, replace every 45,000 km / 36 months. Europe column (s3): replace every 60,000 km / 48 months. The 2016 importer list for the previous generation (s6) replaced it at 45,000 and 90,000 km, which matches the general column.",
+      "notes": "IMPORTER DOCUMENT [s29]: Air cleaner element: I at 30,000 and 90,000 km, R at 60,000 and 120,000 km, i.e. replace every 60,000 km / 48 months (p. 8-14). Changed from 45000 km / 36 months, which came from a non-Israeli table. | Earlier notes: General column: inspect each service, replace every 45,000 km / 36 months. Europe column (s3): replace every 60,000 km / 48 months. The 2016 importer list for the previous generation (s6) replaced it at 45,000 and 90,000 km, which matches the general column.",
       "cost": {
         "type": "estimated",
         "partsMin": 40,
@@ -434,7 +447,8 @@
       },
       "costMin": 100,
       "costMax": 470,
-      "costNote": "Added to a periodic visit: parts + extra labour only."
+      "costNote": "Added to a periodic visit: parts + extra labour only.",
+      "noteHe": "לפי ספר הרכב של היבואן: בדיקה ב-30,000 ק\"מ, החלפה כל 60,000 ק\"מ או 4 שנים."
     },
     {
       "id": "brake-fluid",
@@ -462,8 +476,9 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 2,
+      "sourcesCount": 3,
       "sourceIds": [
+        "s29",
         "s3",
         "s6",
         "s17",
@@ -473,7 +488,7 @@
         "s27",
         "s28"
       ],
-      "notes": "WORKING VALUE. The manual's general column says 45,000 km / 36 months; its Europe column says 30,000 km / 24 months. Israeli evidence leans to the shorter one: the importer's 2016 list changed it at 30/60/90 thousand km and two independent garages change it every two years. No authorized Kia document settles it.",
+      "notes": "IMPORTER DOCUMENT [s29]: Brake / clutch fluid: R at 30,000, 60,000, 90,000, 120,000 km and I in between, i.e. replace every 30,000 km / 24 months (p. 8-14). This confirms the value the file already used. | Earlier notes: Earlier open point (working value), now settled by the importer's document: The manual's general column says 45,000 km / 36 months; its Europe column says 30,000 km / 24 months. Israeli evidence leans to the shorter one: the importer's 2016 list changed it at 30/60/90 thousand km and two independent garages change it every two years. No authorized Kia document settles it.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -501,13 +516,14 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s29",
         "s1",
         "s2",
         "s3"
       ],
-      "notes": "150,000 km with unleaded fuel in both the Europe and general columns; no time limit given. Quantity 4 assumes the 1.2 is a 4-cylinder (general knowledge; the opened sources only state 3 cylinders for the 1.0).",
+      "notes": "IMPORTER DOCUMENT [s29]: Kappa 1.2 MPI: 'החלפה כל 150,000 ק\"מ', no months printed (p. 8-13). | Earlier notes: 150,000 km with unleaded fuel in both the Europe and general columns; no time limit given. Quantity 4 assumes the 1.2 is a 4-cylinder (general knowledge; the opened sources only state 3 cylinders for the 1.0).",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -534,13 +550,14 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s29",
         "s2",
         "s3",
         "s1"
       ],
-      "notes": "First replacement at 210,000 km or 120 months, then every 30,000 km / 24 months (2022 and 2023 editions, both columns). The 2024 en_GB edition gives 180,000 km / 120 months for the first replacement. No Israeli coolant price found.",
+      "notes": "IMPORTER DOCUMENT [s29]: First replacement after 210,000 km or 120 months, then every 30,000 km or 24 months (p. 8-13). | Earlier notes: First replacement at 210,000 km or 120 months, then every 30,000 km / 24 months (2022 and 2023 editions, both columns). The 2024 en_GB edition gives 180,000 km / 120 months for the first replacement. No Israeli coolant price found.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -558,12 +575,13 @@
       ],
       "parts": [],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s29",
         "s2",
         "s3"
       ],
-      "notes": "Inspection only: first at 90,000 km / 72 months, then every 30,000 km / 24 months (2022 general and 2023 Europe editions). The 2024 edition lists inspection every 30,000 km / 24 months from the start. No scheduled replacement.",
+      "notes": "IMPORTER DOCUMENT [s29]: Drive belts: first at 90,000 km or 72 months, then every 30,000 km or 24 months (p. 8-13). This Hebrew edition prints the word 'החלפה' (replacement) in the row; the 2021 Hebrew edition and the English editions print the same numbers as an inspection, so it is kept as an inspection. | Earlier notes: Inspection only: first at 90,000 km / 72 months, then every 30,000 km / 24 months (2022 general and 2023 Europe editions). The 2024 edition lists inspection every 30,000 km / 24 months from the start. No scheduled replacement.",
       "cost": null,
       "costMin": null,
       "costMax": null,

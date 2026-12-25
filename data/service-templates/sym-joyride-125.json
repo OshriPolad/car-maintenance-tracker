@@ -320,15 +320,16 @@
           "unit": "יחידה",
           "spec": "NGK CPR8EA-9, gap 0.8-0.9 mm (manual). Prices are generic listings for this plug type; neither page names the Joyride or says per-unit explicitly.",
           "priceMin": 50,
-          "priceMax": 59,
-          "priceSource": "s13, s14",
-          "priceBasis": "unknown"
+          "priceMax": 136.47,
+          "priceSource": "s13, s14, s18",
+          "priceBasis": "importer (Metro) list price incl. VAT: 136.47, original part"
         }
       ],
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
-        "s1"
+        "s1",
+        "s18"
       ],
       "notes": "Read from the manual's chart with column positions (2026-12-02). Inspect at 1,000 and 5,000 km steps, replace every 15,000 km / 12 months. NGK CPR8EA-9.",
       "cost": null,
@@ -355,8 +356,8 @@
           "spec": "Low: reinforced replacement belt on 4BIKES (sale 155, list 250) - page names 'Joyride 125, all years' together with Joymax/GTS/Cruisym 125 but does NOT name the S explicitly, so fitment is unconfirmed. High: genuine SYM belt for Joyride 125S on Totalos (572; shown as sold out).",
           "priceMin": 155,
           "priceMax": 572,
-          "priceSource": "s12, s7",
-          "priceBasis": "per unit"
+          "priceSource": "s12, s7, s18",
+          "priceBasis": "per unit; importer (Metro) list price incl. VAT: 489.90, original part; OUTLIER: the highest price is more than three times the lowest (aftermarket against original), kept as a range and not averaged"
         },
         {
           "name": "ערכת טיפול חליפית (רצועה, רולרים, משולשים, פלאג, מסנן אוויר)",
@@ -372,7 +373,8 @@
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
-        "s1"
+        "s1",
+        "s18"
       ],
       "notes": "Read from the manual's chart with column positions (2026-12-02). Drive belt, rollers and variator: clean every 10,000 km, replace every 15,000 km / 12 months.",
       "cost": null,
@@ -485,15 +487,16 @@
           "unit": "סט",
           "spec": "Listed for Joyride 125 S on Totalos (shown as sold out). Brand not stated. Front pad price not found.",
           "priceMin": 65,
-          "priceMax": null,
-          "priceSource": "s7",
-          "priceBasis": "per set"
+          "priceMax": 247.0,
+          "priceSource": "s7, s18",
+          "priceBasis": "per set; importer (Metro) list price incl. VAT: 247.00, original part; importer lists it for 2022-2026; OUTLIER: the highest price is more than three times the lowest (aftermarket against original), kept as a range and not averaged"
         }
       ],
       "labourHours": null,
       "sourcesCount": 0,
       "sourceIds": [
-        "s1"
+        "s1",
+        "s18"
       ],
       "notes": "Inspection item in the chart (two steps, columns unreadable); replacement is by wear, no fixed interval.",
       "cost": null,

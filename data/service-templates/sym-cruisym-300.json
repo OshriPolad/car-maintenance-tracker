@@ -324,8 +324,8 @@
           "spec": "NGK CR8E, gap 0.7-0.8 mm (s2; s3 confirms CR8E for the alpha 300). Single-cylinder engine = 1 plug. Price is a generic NGK CR8E listing shown as a related product (not model-specific); 32 is the sale price and 80 the list price of the same item.",
           "priceMin": 32,
           "priceMax": 80,
-          "priceBasis": "per unit",
-          "priceSource": "s9"
+          "priceBasis": "per unit; importer (Metro) list price incl. VAT: 78.10, original part",
+          "priceSource": "s9, s18"
         }
       ],
       "labourHours": null,
@@ -333,7 +333,8 @@
       "sourceIds": [
         "s2",
         "s3",
-        "s4"
+        "s4",
+        "s18"
       ],
       "notes": "Read from the manual's chart with column positions (2026-12-02). Inspect at 1,000 km and every 5,000 km, replace every 15,000 km / 12 months. NGK CR8E.",
       "cost": null,
@@ -359,19 +360,19 @@
           "unit": "יחידה",
           "spec": "Aftermarket belt; page fitment list names Cruisym 300 all years (2017-2026) plus Joymax 300 / GTS 300i. 155 is the sale price and 280 the list price of the same item; no original-part price found.",
           "priceMin": 155,
-          "priceMax": 280,
-          "priceBasis": "per unit",
-          "priceSource": "s8"
+          "priceMax": 1087.2,
+          "priceBasis": "per unit; importer (Metro) list price incl. VAT: 1087.20, original part; OUTLIER: the highest price is more than three times the lowest (aftermarket against original), kept as a range and not averaged",
+          "priceSource": "s8, s18"
         },
         {
           "name": "סט משקולות וריאטור",
           "quantity": 1,
           "unit": "סט",
           "spec": "No standalone Israeli price found for this model; rollers are included in the kits listed under partKits.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceBasis": "unknown",
-          "priceSource": ""
+          "priceMin": 231.4,
+          "priceMax": 231.4,
+          "priceBasis": "importer (Metro) list price incl. VAT: 231.40, original part; importer lists it for 2022-2024",
+          "priceSource": "s18"
         }
       ],
       "labourHours": null,
@@ -380,7 +381,8 @@
         "s2",
         "s3",
         "s4",
-        "s12"
+        "s12",
+        "s18"
       ],
       "notes": "Read from the manual's chart with column positions (2026-12-02). Drive belt, rollers and variator: clean every 10,000 km, replace every 15,000 km / 12 months.",
       "cost": null,

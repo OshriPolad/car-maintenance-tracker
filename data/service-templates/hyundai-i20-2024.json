@@ -1,0 +1,571 @@
+{
+  "make": "Hyundai",
+  "model": "i20 1.0 T-GDi",
+  "registry": {
+    "makes": [
+      "יונדאי"
+    ],
+    "models": [
+      "I20"
+    ]
+  },
+  "vehicleType": "CAR",
+  "yearFrom": 2024,
+  "yearTo": 2024,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 998,
+    "engineCode": "G3LE",
+    "transmission": "7-speed dual-clutch automatic (7DCT)",
+    "note": "3rd generation (BC3), launched in Israel April 2021 with a 1.0 T-GDi Smartstream, 100 hp, 7DCT (s2); all 2021 versions are this drivetrain, best seller Prime Plus, about 5,500 units (s3). Unchanged after the facelift (s4) and in 2026 (s5). No Israeli source opened mentions a 48V mild hybrid; a May 2023 icar article describes 48V and a 6-speed automated manual for the European facelift, not for Israel. Absence of mention is not proof. Engine code from the registry as quoted in the project's GB file (s6): 2022+ is G3LE only; 2021 also has G3LC, presumably leftover 2nd-generation cars (inference), so 2021 owners should check the generation."
+  },
+  "israelInterval": {
+    "firstAtKm": null,
+    "km": 15000,
+    "months": 12,
+    "source": "s14",
+    "note": "Importer's 2024 manual: schedule columns every 15,000 km / 12 months [s14]."
+  },
+  "collectedBy": "research agent",
+  "collectedAt": "2026-12-25",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "official manual",
+      "title": "Hyundai i20 (BC3) Finnish owner's manual 2021, normal maintenance schedule, petrol, Europe (pp. 9-10 to 9-14) and fluids table. Finland, not Israel. Read as extracted text summarised by the fetch tool, NOT as page images",
+      "url": "https://www.hyundai.fi/wp-content/uploads/bc3-finnish-lr-2021.pdf",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s2",
+      "type": "press",
+      "title": "cartube.co.il, 6 Apr 2021: 3rd-generation i20 launch in Israel; 1.0 T-GDi Smartstream 100 hp, 7DCT; importer Colmobil",
+      "url": "https://www.cartube.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA-%D7%A8%D7%9B%D7%91/%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i20-%D7%94%D7%97%D7%93%D7%A9%D7%94-2021-%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%9E%D7%97%D7%99%D7%A8-99900-%D7%A9%D7%A7%D7%9C",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s3",
+      "type": "press",
+      "title": "auto.co.il: i20 2021 versions (all 1.0 turbo 100 hp 7DCT) and sales by version",
+      "url": "https://www.auto.co.il/cars/hyundai/i20/2021/",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s4",
+      "type": "press",
+      "title": "cartube.co.il, 20 Nov 2023: facelifted i20 (model 2024) in Israel, 1.0 turbo 100 hp, 7DCT",
+      "url": "https://www.cartube.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA-%D7%A8%D7%9B%D7%91/%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i20-%D7%94%D7%97%D7%93%D7%A9%D7%94-2024-%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%9E%D7%97%D7%99%D7%A8-120900-%D7%A9%D7%A7%D7%9C",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s5",
+      "type": "press",
+      "title": "icar.co.il: i20 2026 1.0 Intense, 998 cc turbo, 100 hp, 7-speed dual clutch",
+      "url": "https://www.icar.co.il/%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99/%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99_i20/%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99_i20_%D7%97%D7%93%D7%A9/version21536/",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s6",
+      "type": "government registry",
+      "title": "Ministry of Transport registry engine codes for I20 (2021: G3LC and G3LE; 2022-2024: G3LE only). Taken from source s13 of hyundai-i20-1.0-tgdi.json (query of 2026-12-13); not re-queried in this run",
+      "url": "https://data.gov.il/dataset/private-and-commercial-vehicles/resource/053cea08-09bc-40ec-8f7a-156f0677aff3",
+      "access": "not opened in this run (quoted from project file)",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "s7",
+      "type": "Israeli garage",
+      "title": "ad-raanana.co.il: i20 periodic service; 600 NIS for 2021 and newer, 650 NIS otherwise, incl. VAT and labour",
+      "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i20/",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s8",
+      "type": "Israeli garage",
+      "title": "samarly.co.il (Hyundai service centre): i20 service once a year or 15,000 km; generic, no generation named",
+      "url": "https://samarly.co.il/%D7%9B%D7%9C-%D7%9B%D7%9E%D7%94-%D7%96%D7%9E%D7%9F-%D7%A6%D7%A8%D7%99%D7%9A-%D7%9C%D7%91%D7%A6%D7%A2-%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%91%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i20/",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s9",
+      "type": "parts shop",
+      "title": "Autostore: Motul Hybrid 0W-20 4 L, API SP / ILSAC GF-6A, 129 NIS incl. VAT, out of stock",
+      "url": "https://www.autostore.co.il/product/%D7%A9%D7%9E%D7%9F-motul-hybrid-0w20-4l/",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s10",
+      "type": "parts shop",
+      "title": "alexsander.co.il: Prestone 0W-20 SP / GF-6A, 4.73 L, 89 NIS incl. VAT, out of stock",
+      "url": "https://alexsander.co.il/products/%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2-prestone-0w-20-sp-gf-6a-acea-c6-%D7%AA%D7%9B%D7%95%D7%9C%D7%94-4-73-%D7%9C%D7%99%D7%98%D7%A8",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s11",
+      "type": "parts catalogue",
+      "title": "autodoc.parts: oil filters for i20 III 1.0 T-GDi list OE 26300-02503 (page is for the 120 hp G3LC entry)",
+      "url": "https://www.autodoc.parts/car-parts/oil-filter-10359/hyundai/i20/i20-iii-bc3-bi3/142448-1-0-t-gdi",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s12",
+      "type": "parts catalogue",
+      "title": "autodoc.co.uk: cabin filters for i20 III list OE 97133-2H001 among several numbers",
+      "url": "https://www.autodoc.co.uk/car-parts/air-filter-passenger-compartment-10363/hyundai/i20/i20-iii-bc3-bi3",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "p1",
+      "type": "importer parts price list",
+      "title": "Colmobil spare-parts price list for Hyundai (HYU.PDF, 495 pages, about 22,000 rows; the page says the list is in force from 03.01.2024). Rows give catalogue number, description, price before VAT and availability; they do not name car models, so fit to the car comes from the part number. Each row used was read twice by the lead on 2026-12-25 [taken from hyundai-i20-1.0-tgdi.json; not re-opened in this run]",
+      "url": "https://prodmedia.colmobil.co.il/spare-parts/HYU.PDF",
+      "access": "not opened in this run; earlier: opened in a browser by the lead (PDF text read by position)",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "p2",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autostore: original Hyundai/Kia oil filter 26300-02503, one unit, price incl. VAT (stored copy of 2026-12-06); tied by part number [taken from hyundai-i20-1.0-tgdi.json; not re-opened in this run]",
+      "url": "https://www.autostore.co.il/product/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F-hyundai-kia-26300-02503/",
+      "access": "not opened in this run; earlier: opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "p3",
+      "type": "Israeli parts shop (price page)",
+      "title": "Just Motor: original Hyundai cabin filter 97133-2H001, tied by part number [taken from hyundai-i20-1.0-tgdi.json; not re-opened in this run]",
+      "url": "https://www.justmotor.co.il/product/cu-24-013-1",
+      "access": "not opened in this run; earlier: opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "p4",
+      "type": "Israeli parts shop (price page)",
+      "title": "Otopoint: Brembo DOT 4 brake fluid, 500 ml [taken from hyundai-i20-1.0-tgdi.json; not re-opened in this run]",
+      "url": "https://www.otopoint.co.il/items/7956255-%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-DOT-4-brembo-%D7%91%D7%A8%D7%9E%D7%91%D7%95",
+      "access": "not opened in this run; earlier: opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "p5",
+      "type": "Israeli parts shop (price page)",
+      "title": "MK Motors brake-fluid page: Liqui Moly DOT4 500 ml and Motul DOT 3 & 4 500 ml [taken from hyundai-i20-1.0-tgdi.json; not re-opened in this run]",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%9E%D7%A0%D7%99%D7%9D-%D7%95%D7%AA%D7%95%D7%A1%D7%A4%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A9%D7%9E%D7%9F-%D7%91%D7%9C%D7%9E%D7%99%D7%9D",
+      "access": "not opened in this run; earlier: opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "p6",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autohitech: Brembo DOT4 brake fluid, 500 ml [taken from hyundai-i20-1.0-tgdi.json; not re-opened in this run]",
+      "url": "https://autohitech.co.il/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-dot4",
+      "access": "not opened in this run; earlier: opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "p7",
+      "type": "Israeli parts shop (price page)",
+      "title": "Petrotech: blue concentrated radiator coolant (ethylene glycol, for aluminium radiators), 4 L; the page says taxes are included [taken from hyundai-i20-1.0-tgdi.json; not re-opened in this run]",
+      "url": "https://www.petrotech.co.il/products/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%9C%D7%A8%D7%93%D7%99%D7%90%D7%98%D7%95%D7%A8-%D7%9B%D7%97%D7%95%D7%9C-%D7%9E%D7%A8%D7%95%D7%9B%D7%96-%D7%90%D7%91",
+      "access": "not opened in this run; earlier: opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s13",
+      "type": "garage price list",
+      "title": "AD Raanana (independent garage): Hyundai i20 service page; says cabin filter and brake fluid every 2 years or 30,000 km",
+      "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i20/",
+      "access": "opened by a research agent and an independent checker (2026-12-25)",
+      "date": "no date; read 2026-12"
+    },
+    {
+      "id": "s14",
+      "type": "importer document",
+      "title": "Colmobil (Hyundai importer) Hebrew owner's manual: i20 2024 (518 pages), regular maintenance schedule for petrol engines, section 9 pages 9-7 to 9-12 (PDF p436-441)",
+      "url": "https://www.hyundaimotors.co.il/maintenance/",
+      "access": "PDF opened in the browser from the importer's manuals page; schedule pages read by text position with pdf.js by the project lead (2026-12-25/26), column headers 15-120 thousand km / 12-96 months confirmed; no second reader",
+      "date": "2024 edition"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 3.6,
+          "unit": "ליטר",
+          "spec": "3.6 L drain and refill; SAE 0W-20, API SN PLUS/SP or ILSAC GF-6 (Finnish manual s1). The Israeli importer manual for this generation was not opened and may name another viscosity.",
+          "priceMin": 89,
+          "priceMax": 129,
+          "priceSource": "s9, s10",
+          "priceBasis": "per N L pack. By fluid grade, not a listing for this car. 129 per 4 L incl. VAT (Motul, out of stock, s9); 89 per 4.73 L incl. VAT (Prestone, out of stock, s10)."
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "OE 26300-02503; fit for this car rests on a catalogue page listed under the 120 hp G3LC variant (s11), not on an Israeli or importer source",
+          "priceMin": 33,
+          "priceMax": 137.34,
+          "priceSource": "p1, p2",
+          "priceBasis": "per unit. Importer 116.39 before VAT (137.34 with 18% VAT added by us); Autostore 30 incl. VAT. OUTLIER: top more than three times bottom. Checker: Autostore now shows 33 incl. VAT; fit of 26300-02503 to G3LE is shown through a filter maker's cross-reference, not a Hyundai document."
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 22 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s14",
+        "s1",
+        "s8",
+        "s7",
+        "s9",
+        "s10",
+        "s11",
+        "p1",
+        "p2"
+      ],
+      "notes": "IMPORTER DOCUMENT [s14]: Engine oil and oil filter: R in every column. | Earlier notes: Interval: s1 (engine row names Smartstream G1.0 T-GDI and the 48V version): 15,000 km or 12 months. s8 (Israeli, generic i20) agrees. Severe-use intervals are shorter.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 122,
+        "partsMax": 266,
+        "independentMin": 362,
+        "independentMax": 706,
+        "authorizedMin": 482,
+        "authorizedMax": 926
+      },
+      "costMin": 362,
+      "costMax": 926,
+      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "OE 97133-2H001 appears among several numbers for BC3 (s12); confirm the exact number",
+          "priceMin": 55,
+          "priceMax": 245.44,
+          "priceSource": "p1, p3",
+          "priceBasis": "per unit. Importer 208.00 before VAT (245.44 with 18% VAT added by us); Just Motor 200 (p3). The 55 NIS low end is Topaz Parts, titled for i20 from 2015, no part number (source s21 of the GB file). OUTLIER: top more than three times bottom. Checker: fit of 97133-2H001 to this generation is not shown."
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.4,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s14",
+        "s1",
+        "s12",
+        "s7",
+        "p1",
+        "p3"
+      ],
+      "notes": "IMPORTER DOCUMENT [s14]: Cabin air filter: R in every column. Changed from 30000 km / 24 months / first None in the research draft. | Earlier notes: Finnish (Europe) manual only; text extraction, not checked against page images; no Israeli confirmation. R in every column; columns are 30,000 km / 24 months. s7 (Israeli garage, generic) also says every 2 years or 30,000 km. The GB importer manual uses 15,000 km, so verify.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 55,
+        "partsMax": 245,
+        "independentMin": 115,
+        "independentMax": 405,
+        "authorizedMin": 145,
+        "authorizedMax": 485
+      },
+      "costMin": 115,
+      "costMax": 485,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקה והחלפה של מסנן אוויר מנוע"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "BC3 part number not established",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s14",
+        "s1"
+      ],
+      "notes": "IMPORTER DOCUMENT [s14]: Air filter: R in every column. Changed from 60000 km / 48 months / first None in the research draft. | Earlier notes: Finnish (Europe) manual only; text extraction, not checked against page images; no Israeli confirmation. LOW CONFIDENCE: columns every 30,000 km / 24 months alternate inspect and replace, so replacement at 60,000 km / 48 months is derived from a garbled row. Outside-Europe table of the same manual replaces at 36 and 72 months (15,000 km columns).",
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 45000,
+      "intervalMonths": 36,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": 0.8,
+          "unit": "ליטר",
+          "spec": "FMVSS116 DOT-4, 0.7-0.8 L (s1)",
+          "priceMin": 30,
+          "priceMax": 35,
+          "priceSource": "p4, p5, p6",
+          "priceBasis": "per N L pack: 500 ml bottle, two needed (60-70 NIS). By grade, not a listing for this car."
+        }
+      ],
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s14",
+        "s1",
+        "s7",
+        "p4",
+        "p5",
+        "p6"
+      ],
+      "notes": "IMPORTER DOCUMENT [s14]: Brake/clutch fluid: I I R I I R I I (replace at 45 and 90). Changed from 30000 km / None months / first 15000 in the research draft. | Earlier notes: Finnish (Europe) manual only; text extraction, not checked against page images; no Israeli confirmation. First at 15,000 km, then every 30,000 km; no months printed in the extracted row. s7 (generic Israeli) says 2 years / 30,000 km. Outside-Europe table replaces at 36 and 72 months.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 30,
+        "partsMax": 35,
+        "independentMin": 150,
+        "independentMax": 275,
+        "authorizedMin": 210,
+        "authorizedMax": 395
+      },
+      "costMin": 150,
+      "costMax": 395,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 150000,
+      "intervalMonths": 120,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 3,
+          "unit": "יחידה",
+          "spec": "Plug type and number not established for this engine; quantity follows 3 cylinders",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s14",
+        "s1"
+      ],
+      "notes": "IMPORTER DOCUMENT [s14]: Spark plugs: replace every 150,000 km or 120 months. The row carries no engine label in the reading; the checker notes that in a Finnish book this figure belongs to non-turbo engines. Estimate until the page is read by a second reader. Changed from 75000 km / 60 months / first None in the research draft. | Earlier notes: Finnish (Europe) manual only; text extraction, not checked against page images; no Israeli confirmation. LOW CONFIDENCE: the extracted row label reads 'T-GDI (48V MHEV)' (75,000 km / 60 months); the only other row is for 1.2/1.4. Applicability to the non-hybrid 1.0 is inferred. The GB importer manual prints 160,000 km for the older engine; do not carry it over.",
+      "noteHe": "הערכה: לפי ספר הרכב של היבואן (2024). השורה נקראה פעם אחת ולא אומתה לגרסת הטורבו."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 200000,
+      "actions": [
+        "החלפת נוזל קירור"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": 6.37,
+          "unit": "ליטר",
+          "spec": "6.37 L system capacity; ethylene glycol based, for aluminium radiator (s1)",
+          "priceMin": 70.88,
+          "priceMax": 70.88,
+          "priceSource": "p7",
+          "priceBasis": "per N L pack: 4 L concentrate, sale price, one shop. By grade."
+        }
+      ],
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 19 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s14",
+        "s1",
+        "p7"
+      ],
+      "notes": "IMPORTER DOCUMENT [s14]: Engine coolant: first replacement at 200,000 km or 120 months, then every 30,000 km or 24 months. Changed from 30000 km / 24 months / first 210000 in the research draft. | Earlier notes: Finnish (Europe) manual only; text extraction, not checked against page images; no Israeli confirmation. First replacement at 210,000 km or 120 months, then every 30,000 km / 24 months.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 71,
+        "partsMax": 71,
+        "independentMin": 221,
+        "independentMax": 311,
+        "authorizedMin": 296,
+        "authorizedMax": 431
+      },
+      "costMin": 221,
+      "costMax": 431,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "dct-fluid",
+      "name": "בדיקת נוזל תיבת הילוכים כפולת מצמדים",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת נוזל תיבת הילוכים כפולת מצמדים"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s14",
+        "s1"
+      ],
+      "notes": "IMPORTER DOCUMENT [s14]: Dual-clutch gearbox fluid: I at 60 and 120. Inspection only. | Earlier notes: Finnish (Europe) manual only; text extraction, not checked against page images; no Israeli confirmation. Inspection only in the normal schedule; the columns could not be assigned. Severe use: replace every 120,000 km. Capacity 1.6-1.7 L, API GL-4 SAE 70W DCTF.",
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    },
+    {
+      "id": "drive-belt",
+      "name": "בדיקת רצועות הינע",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 90000,
+      "actions": [
+        "בדיקת רצועות הינע"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s14",
+        "s1"
+      ],
+      "notes": "IMPORTER DOCUMENT [s14]: Drive belts: first inspection at 90,000 km or 72 months, then every 30,000 km or 24 months. Inspection only. | Earlier notes: Finnish (Europe) manual only; text extraction, not checked against page images; no Israeli confirmation. Inspect first at 90,000 km or 72 months, then every 30,000 km / 24 months. A 48V car would also have an MHEV belt (inspect 15,000 km / 12 months, replace 105,000 km / 84 months); not listed as a service.",
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    },
+    {
+      "id": "fuel-filter",
+      "name": "החלפת מסנן דלק",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן דלק"
+      ],
+      "parts": [
+        {
+          "name": "מסנן דלק",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": null,
+          "priceMin": null,
+          "priceMax": null
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 0.9,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 4 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s14"
+      ],
+      "notes": "IMPORTER DOCUMENT [s14]: Fuel filter: I at 30, R at 60, I at 90, R at 120.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול תקופתי ליונדאי i20 משנת 2021 ומעלה (שמן ומסנן שמן ובדיקות), כולל עבודה ומע\"מ",
+      "price": 600,
+      "priceMax": null,
+      "provider": "ad-raanana.co.il",
+      "date": "2026",
+      "sourceId": "s7"
+    }
+  ],
+  "missing": [
+    "A second reader for the importer manual (spark plug row above all)",
+    "Prices for air filter, spark plugs, fuel filter; importer part prices",
+    "Authorized-garage prices per service step",
+    "2025-2026 cars (different engine code in the registry)"
+  ],
+  "notes": "REGISTRY (read 2026-12-26): I20 with engine G3LE in 2021-2024. 2026 cars appear as 'HYUNDAI I20' with engine G3LK and are not covered; no 2025 rows.",
+  "status": "Schedule from the importer's Hebrew manual (read by the lead by text position); prices are shop estimates; not verified by a booklet or invoice.",
+  "checkedAgainstSources": "2026-12-25: independent checker went over the research draft; importer manual read by the lead only."
+}

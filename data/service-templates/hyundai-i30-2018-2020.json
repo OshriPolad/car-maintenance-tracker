@@ -1,0 +1,499 @@
+{
+  "make": "Hyundai",
+  "model": "i30 1.4 T-GDi",
+  "registry": {
+    "makes": [
+      "יונדאי"
+    ],
+    "models": [
+      "I30"
+    ]
+  },
+  "vehicleType": "CAR",
+  "yearFrom": 2018,
+  "yearTo": 2020,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 1353,
+    "engineCode": "G4LD",
+    "transmission": "7-speed dual-clutch automatic (7DCT)",
+    "note": "3rd generation (PD) 5-door hatchback, sold in Israel from 12 Nov 2017 with one engine, 1.4 T-GDi 140 hp, 7DCT (s3, s9). Registrations: 2018 444 (442 1.4, 2 N), 2019 410 (402 1.4, 8 N), 2020 113 (110 1.4, 3 N) (s4-s6); 2017 PD count not obtained. Regular i30 not sold as a facelift (s7); since 2023 only N (s8), so 2021+ is excluded. A Dec 2020 review still quoted 1.4 prices, so late 2020 is the end at the earliest; any 2021 registrations were not checked. Wagon and Fastback were announced (s3) but the sales tables read show only the hatchback for the 1.4. Engine code G4LD is from a parts catalogue (s13), NOT the Israeli registry. Displacement 1,353 cc per s6 (another auto.co.il page says 1,368). Checker: model year 2017 is the previous generation only (314 cars, all 1.6); the 1.4 T-GDi 7DCT is 97-99.5% of 2018-2020; no regular i30 in 2021-2022; from 2023 only the N."
+  },
+  "israelInterval": {
+    "firstAtKm": null,
+    "km": 15000,
+    "months": 12,
+    "source": "s2",
+    "confidence": "medium-low",
+    "note": "s2 shows the first service of a 2018 Israeli car at 15,000 km (km only). The 12 months comes from the Finnish manual's 1.4 T-GDI oil row (s1). One generic garage page says 20,000 km / year (s11). The importer's i30 manual was not found or opened. Other items in s1 sit on 30,000 km columns."
+  },
+  "collectedBy": "research agent",
+  "collectedAt": "2026-12-25",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "official manual",
+      "title": "Hyundai Finland: i30 / i30 N / wagon owner's manual 2017-2020 (Finnish). Chapter 7 petrol schedule for Europe and outside Europe; chapter 8 capacities. Read only through page-text extracts, not page images; table layout may be distorted.",
+      "url": "https://www.hyundai.fi/wp-content/uploads/i30-i30n-wagon_2017-2020_fi.pdf",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s2",
+      "type": "press",
+      "title": "icar.co.il long-term test of a 2018 i30 Luxury: 15,000 km service at Hyundai's central garage in Petah Tikva, 734 NIS, engine oil and filter, 330 NIS/h, standard time 0.9 h",
+      "url": "https://www.icar.co.il/%D7%9E%D7%91%D7%97%D7%A0%D7%99_%D7%A8%D7%9B%D7%91/Live_Blog:_%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99_i30_%D7%91%D7%9E%D7%91%D7%97%D7%9F_%D7%90%D7%A8%D7%95%D7%9A_%D7%98%D7%95%D7%95%D7%97/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s3",
+      "type": "press",
+      "title": "cartube.co.il: 3rd generation i30 on sale in Israel from 12 Nov 2017, 1.4 T-GDi 140 hp, 7-speed DCT only; wagon, Fastback and N announced",
+      "url": "https://www.cartube.co.il/חדשות-רכב/יונדאי-i30-החדשה-2017-בישראל-מחיר-129900-שקל",
+      "access": "opened",
+      "date": "2017-11"
+    },
+    {
+      "id": "s4",
+      "type": "sales table",
+      "title": "carzone.co.il i30 2018: 444 registrations (Luxury 1.4: 306, Premium 1.4: 136, i30 N: 2)",
+      "url": "https://www.carzone.co.il/Hyundai/i30/2018/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s5",
+      "type": "sales table",
+      "title": "carzone.co.il i30 2019: 410 (Luxury 263, Premium 139, i30 N hatch 5, N Fastback 3)",
+      "url": "https://www.carzone.co.il/Hyundai/i30/2019/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s6",
+      "type": "sales table",
+      "title": "carzone.co.il i30 2020: 113 (Luxury 82, Premium 28, i30 N 3); 1,353 cc",
+      "url": "https://www.carzone.co.il/Hyundai/i30/2020/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s7",
+      "type": "press",
+      "title": "icar.co.il: the facelifted i30 will not come to Israel; the model had already not been sold there for some time (undated in the extract)",
+      "url": "https://www.icar.co.il/news/b1tmsgk1c/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s8",
+      "type": "press",
+      "title": "auto.co.il i30 model page: since 2023 only the N version is offered; no 2021-2022 model years listed",
+      "url": "https://www.auto.co.il/cars/hyundai/i30/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s9",
+      "type": "brochure",
+      "title": "i30 Israel brochure, June 2018 (hosted on automag.co.il): 1.4 T-GDi Kappa, 140 hp, 7DCT, Premium and Luxury",
+      "url": "https://www.automag.co.il/wp-content/uploads/2018/10/i30_Catalogue_june-2018-min-1.pdf",
+      "access": "opened",
+      "date": "2018-06"
+    },
+    {
+      "id": "s10",
+      "type": "Israeli garage",
+      "title": "ad-raanana.co.il i30 service: 650 NIS incl. labour and VAT (600 for 2021+); brake fluid every 2 years, billed separately; engine not named",
+      "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i30/",
+      "access": "opened",
+      "date": "2026"
+    },
+    {
+      "id": "s11",
+      "type": "Israeli garage",
+      "title": "eyalm.co.il i30: says service every 20,000 km or a year; 600-800 NIS and 1,400-1,600 NIS. Generic page, no generation or engine",
+      "url": "https://eyalm.co.il/%D7%9E%D7%92%D7%96%D7%99%D7%9F-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%9E%D7%95%D7%A1%D7%9A/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9C%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i30/",
+      "access": "opened",
+      "date": "2020-11"
+    },
+    {
+      "id": "s12",
+      "type": "parts catalogue",
+      "title": "auto-abc.eu i30 1.4 140 hp: oil 15,000 km / 1 year, plugs 75,000 km, air filter 45,000 km, coolant 120,000 km / 8 years",
+      "url": "https://www.auto-abc.eu/Hyundai-i30/v16591-2017/service",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s13",
+      "type": "parts catalogue",
+      "title": "autodoc oil filter for i30 PD 1.4 T-GDI G4LD: OE 26300-35505 among listed numbers",
+      "url": "https://www.autodoc.co.uk/car-parts/oil-filter-10359/hyundai/i30/i30-pde/124836-1-4-t-gdi",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s14",
+      "type": "parts catalogue",
+      "title": "autodoc air filter, same car: OE 28113-F2000 (also C7000, C8000, Q5000 listed)",
+      "url": "https://www.autodoc.parts/car-parts/air-filter-10360/hyundai/i30/i30-pde/124836-1-4-t-gdi",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s15",
+      "type": "parts catalogue",
+      "title": "autodoc cabin filter, same car: OE 97133-F2000 / F2100 (and others)",
+      "url": "https://www.autodoc.parts/car-parts/air-filter-passenger-compartment-10363/hyundai/i30/i30-pde/124836-1-4-t-gdi",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s16",
+      "type": "parts catalogue",
+      "title": "autodoc spark plug, same car: OE 18868-08115 (also 18849-08080); 4 plugs",
+      "url": "https://www.autodoc.co.uk/car-parts/spark-plug-10251/hyundai/i30/i30-pde/124836-1-4-t-gdi",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s17",
+      "type": "Israeli parts shop",
+      "title": "Autostore: original Hyundai/Kia oil filter 26300-35505, 32 NIS incl. VAT; page names no model",
+      "url": "https://www.autostore.co.il/product/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F-hyundai-kia-26300-35505/",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s18",
+      "type": "Israeli parts shop",
+      "title": "MK Motors: original Hyundai/Kia 5W-30 oil, 4 L, ACEA A5/B5, 129 NIS, VAT not stated",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/0510000410",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s19",
+      "type": "Israeli parts shop",
+      "title": "Autohitech: service kit for i30 1400 2018-2023 (4 L 5W-30 C2 oil, oil, air and cabin filters): 293 NIS sale, 394 list, VAT not stated",
+      "url": "https://autohitech.co.il/catalog.asp?page=newshowprod.asp&prodid=2490704",
+      "access": "opened",
+      "date": "2026-12-25"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 4.2,
+          "unit": "ליטר",
+          "spec": "4.2 L, ACEA A5/B5 (A3/B3 or A3/B4 only if A5/B5 unavailable) (s1). The 4.2 L comes from the manual's capacity table.",
+          "priceMin": 129,
+          "priceMax": 129,
+          "priceSource": "s18",
+          "priceBasis": "per 4 L pack (by grade, not a listing for this car); the 4 L pack is 0.2 L short of 4.2 L"
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "OE 26300-35505 (s13). Importer price not read.",
+          "priceMin": 32,
+          "priceMax": 32,
+          "priceSource": "s17",
+          "priceBasis": "per unit; original; incl. VAT; fit rests on part number (s13)"
+        }
+      ],
+      "labourHours": {
+        "min": 0.9,
+        "max": 0.9,
+        "origin": "one Israeli long-term test report: standard time billed at an authorized garage for the 15,000 km service (see sources)"
+      },
+      "sourcesCount": 3,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s12",
+        "s13",
+        "s17",
+        "s18"
+      ],
+      "notes": "1.4 T-GDI: every 15,000 km or 12 months in the Europe table (s1); s12 agrees. s2 confirms an Israeli 15,000 km service with oil and filter, standard time 0.9 h (the whole service). The outside-Europe table says 10,000 km / 6 months for T-GDI (s1); Israeli evidence (s2) fits the Europe figure.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 161,
+        "partsMax": 161,
+        "independentMin": 431,
+        "independentMax": 521,
+        "authorizedMin": 566,
+        "authorizedMax": 701
+      },
+      "costMin": 431,
+      "costMax": 701,
+      "costNote": "Full visit: parts + labour. Labour time from one Israeli long-term test (0.9 h). A real 15,000 km service at an authorized garage cost 734 NIS in that test."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן",
+      "intervalKm": 30000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "OE 97133-F2000 / F2100 (s15). No Israeli price found for this car.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.4,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s15"
+      ],
+      "notes": "ESTIMATE: Europe table of the manufacturer's manual; sibling importer books suggest the Israeli table may differ for this row. | Read from the Finnish manual (s1) as text extracts, not page images. Europe table columns read as 30,000 km steps; the month header is uncertain (s1 extract shows 12..96, the English i30 2018 manual page extract shows 24..192). Replaced in every column. The outside-Europe table replaces it in every 15,000 km column. Low confidence; the importer may apply 15,000 km.",
+      "noteHe": "הערכה: לפי לוח התחזוקה האירופי של היצרן. ספר הרכב של היבואן לדגם זה לא נקרא, וייתכן שהמרווח בישראל שונה."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר",
+      "intervalKm": 60000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת מסנן אוויר",
+        "החלפת מסנן אוויר"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "OE 28113-F2000 (s14; the catalogue lists other numbers too). No Israeli price confirmed for this car.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s14"
+      ],
+      "notes": "ESTIMATE: Europe table of the manufacturer's manual; sibling importer books suggest the Israeli table may differ for this row. | Read from the Finnish manual (s1) as text extracts, not page images. Europe table columns read as 30,000 km steps; the month header is uncertain (s1 extract shows 12..96, the English i30 2018 manual page extract shows 24..192). Alternates inspect / replace, so replaced every 60,000 km. Conflicts: s12 says 45,000 km. Low confidence.",
+      "noteHe": "הערכה: לפי לוח התחזוקה האירופי של היצרן. ספר הרכב של היבואן לדגם זה לא נקרא, וייתכן שהמרווח בישראל שונה."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "DOT-3 or DOT-4, 0.7-0.8 L system (s1) | System capacity 0.8 L (not the change quantity)",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        }
+      ],
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s10"
+      ],
+      "notes": "ESTIMATE: Europe table of the manufacturer's manual; sibling importer books suggest the Israeli table may differ for this row. | Read from the Finnish manual (s1) as text extracts, not page images. Europe table columns read as 30,000 km steps; the month header is uncertain (s1 extract shows 12..96, the English i30 2018 manual page extract shows 24..192). Replaced in every column (30,000 km). The 24 months is from an Israeli garage page for the i30 (s10, months only).",
+      "noteHe": "הערכה: לפי לוח התחזוקה האירופי של היצרן. ספר הרכב של היבואן לדגם זה לא נקרא, וייתכן שהמרווח בישראל שונה."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 75000,
+      "intervalMonths": 60,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 4,
+          "unit": "יחידה",
+          "spec": "OE 18868-08115 (s16). Price not read in this run.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s12",
+        "s16"
+      ],
+      "notes": "T-GDI: 75,000 km or 60 months (s1); s12 agrees on km. WARNING: for the i20 1.0 T-GDi the Israeli importer's manual printed 160,000 km against 75,000 in foreign sources; check the importer's i30 manual."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 210000,
+      "actions": [
+        "החלפת נוזל קירור מנוע"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "System capacity 6.1 L; ethylene-glycol based, with distilled water (s1) | System capacity 6.1 L (not the change quantity)",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        }
+      ],
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 19 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "ESTIMATE: Europe table of the manufacturer's manual; sibling importer books suggest the Israeli table may differ for this row. | Europe: first at 210,000 km or 10 years, then every 30,000 km / 24 months. Outside Europe: first 200,000 km / 120 months, then 40,000 km / 24 months. s12 says 120,000 km / 8 years.",
+      "noteHe": "הערכה: לפי לוח התחזוקה האירופי של היצרן. ספר הרכב של היבואן לדגם זה לא נקרא, וייתכן שהמרווח בישראל שונה."
+    },
+    {
+      "id": "dct-fluid",
+      "name": "בדיקת שמן תיבת הילוכים דו-מצמדית (7DCT)",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת שמן התיבה"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "No interval: four inspect marks exist in the Europe table but their columns could not be read (checker). | Inspection only (four I marks over eight 30,000 km columns); replace if the gearbox was submerged. A DCT capacity of 1.9-2.0 L appears in s1 but the row does not name the 1.4 engine.",
+      "noteHe": "המועד לבדיקה לא נקרא מהטבלה; נבדק במסגרת הטיפול התקופתי."
+    },
+    {
+      "id": "drive-belt",
+      "name": "בדיקת רצועת הנעה",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 90000,
+      "actions": [
+        "בדיקת רצועת אביזרים"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "ESTIMATE: Europe table of the manufacturer's manual; sibling importer books suggest the Israeli table may differ for this row. | First inspection 90,000 km or 72 months, then every 30,000 km or 24 months.",
+      "noteHe": "הערכה: לפי לוח התחזוקה האירופי של היצרן. ספר הרכב של היבואן לדגם זה לא נקרא, וייתכן שהמרווח בישראל שונה.",
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול 15,000 ק\"מ, i30 2018 (שמן ומסנן שמן). מע\"מ לא צוין בתמצית",
+      "price": 734,
+      "priceMax": null,
+      "provider": "מוסך מרכזי יונדאי, פתח תקווה (icar)",
+      "date": "2018",
+      "sourceId": "s2"
+    },
+    {
+      "service": "טיפול ליונדאי i30 כולל עבודה ומע\"מ (שמן ומסנן שמן). לא מציין מנוע",
+      "price": 650,
+      "priceMax": null,
+      "provider": "ad-raanana.co.il",
+      "date": "2026",
+      "sourceId": "s10"
+    },
+    {
+      "service": "טיפול 20,000 ק\"מ / שנה - ממוצע. דף כללי",
+      "price": 600,
+      "priceMax": 800,
+      "provider": "eyalm.co.il",
+      "date": "2020-11",
+      "sourceId": "s11"
+    },
+    {
+      "service": "טיפול 40,000 ק\"מ - ממוצע. דף כללי",
+      "price": 1400,
+      "priceMax": 1600,
+      "provider": "eyalm.co.il",
+      "date": "2020-11",
+      "sourceId": "s11"
+    }
+  ],
+  "missing": [
+    "Importer's Hebrew manual for this generation (none on the importer's page)",
+    "Prices for air filter, cabin filter, spark plugs, brake fluid, coolant",
+    "Months for cabin filter and air filter; DCT inspection interval",
+    "Model year 2017 (previous generation, 1.6) has no file"
+  ],
+  "status": "Schedule from the manufacturer's Europe table, labelled as estimates: no importer document for this car was read; not verified by a booklet or invoice.",
+  "notes": "REGISTRY (read 2026-12-26): I30 with engine G4LD, petrol, in 2018-2020; 2017 rows are G4FD (previous generation).",
+  "checkedAgainstSources": "2026-12-25: independent checker (45 confirmed, 1 wrong, 2 not supported; corrected here). No importer document read."
+}

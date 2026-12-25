@@ -1,0 +1,561 @@
+{
+  "make": "Hyundai",
+  "model": "Kona",
+  "registry": {
+    "makes": [
+      "יונדאי"
+    ],
+    "models": [
+      "KONA"
+    ]
+  },
+  "vehicleType": "CAR",
+  "yearFrom": 2021,
+  "yearTo": 2022,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 1600,
+    "engineCode": "G4FP",
+    "transmission": "7-speed dual-clutch (7DCT)",
+    "note": "1st generation (OS) 1.6 T-GDi. The task's guess of 1.0 T-GDi is wrong: auto.co.il says the 1.0 T-GDi is not sold in Israel [s5]. 2018-2020: 177 hp, launched with AWD [s6]; a 4x2 was added and AWD dropped in 2020 [s21]. 2021-2022 facelift: Smartstream 1.6 T-GDi 198 hp, FWD [s5][s7][s2]. Sales [s8]: 2018 1,652 (all 1.6 4X4 trims); 2019 about 2,300; 2020 3,074, of which hybrid Premium 977; 2021 hybrid Premium 1,133, other trims not split by engine (Prestige 631, Premium 409, Prime 371, others 1,076); 2022 4,375, of which electric 837. Turbo is clearly the best seller 2018-2020; for 2021-2022 the engine split was not found, so 'best seller 2018-2022' is an inference. OTHER variant, not covered: 1.6 hybrid 141 hp, 6DCT, from mid-2020 (and Kona Electric). The years do not split cleanly: turbo and hybrid were sold side by side 2020-2022. registry model name and displacement 1600 (nominal) not verified against the Ministry registry."
+  },
+  "israelInterval": {
+    "firstAtKm": null,
+    "km": 15000,
+    "months": 12,
+    "source": "s22",
+    "note": "Importer's manual for the Kona turbo 2021: schedule columns every 15,000 km / 12 months [s22]. No importer book for 2022 turbo cars was read."
+  },
+  "collectedBy": "research agent",
+  "collectedAt": "2026-12-25",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "official manual",
+      "title": "Hyundai Kona (OS) owner's manual, Euro edition 2019 (1.6 T-GDi): Europe and except-Europe schedules, capacities. Hosted on hyundai.com (Bahrain path). Read through WebFetch text extraction, not as page images",
+      "url": "https://www.hyundai.com/content/dam/hyundai/bh/en/data/marketing/manual/kona/2019/Kona-OS-Euro-2019.pdf",
+      "access": "opened",
+      "date": "2019"
+    },
+    {
+      "id": "s2",
+      "type": "official manual",
+      "title": "Hyundai Kona (OS) facelift owner's manual (Smartstream G1.6 T-GDi): Europe and except-Europe schedules, capacities. Edition/model year not visible in the parts read; text extraction only",
+      "url": "https://dmassets.hyundai.com/is/content/hyundaiautoever/Kona+OSpdf",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s3",
+      "type": "garage price list",
+      "title": "eyalm.co.il - Kona service page (1.6 turbo 177 hp DCT and 1.6 hybrid): 15,000 km or a year; no prices",
+      "url": "https://eyalm.co.il/%D7%9E%D7%92%D7%96%D7%99%D7%9F-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%9E%D7%95%D7%A1%D7%9A/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9C%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%A7%D7%95%D7%A0%D7%94-kona/",
+      "access": "opened",
+      "date": "2026-12"
+    },
+    {
+      "id": "s4",
+      "type": "garage price list",
+      "title": "mkmotors.co.il - annual service for Hyundai Kona, 499 NIS (engine and years not stated)",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99%D7%A7%D7%95%D7%A0%D7%94",
+      "access": "opened",
+      "date": "2026-12"
+    },
+    {
+      "id": "s5",
+      "type": "press",
+      "title": "auto.co.il - Kona 2021 facelift: 1.0 T-GDi not sold in Israel; new 1.6 T-GDi 198 hp; hybrid unchanged",
+      "url": "https://www.auto.co.il/articles/car-news/industry/134196/",
+      "access": "opened",
+      "date": "2026-12"
+    },
+    {
+      "id": "s6",
+      "type": "press",
+      "title": "auto.co.il - Kona 2018 Israeli launch: 1.6 T-GDi 177 hp, 7-speed DCT, AWD",
+      "url": "https://www.auto.co.il/articles/car-news/local-news/129624/",
+      "access": "opened",
+      "date": "2018-01-14"
+    },
+    {
+      "id": "s7",
+      "type": "press",
+      "title": "auto.co.il - Kona 2021 trim list: hybrid 141 hp 6-DCT; turbo 198 hp 7-DCT FWD",
+      "url": "https://www.auto.co.il/cars/hyundai/kona/2021/",
+      "access": "opened",
+      "date": "2026-12"
+    },
+    {
+      "id": "s8",
+      "type": "market average",
+      "title": "carzone.co.il - Kona deliveries by trim 2018, 2020, 2021, 2022 (year pages .../Kona/<year>/compare/)",
+      "url": "https://www.carzone.co.il/Hyundai/Kona/2021/compare/",
+      "access": "opened",
+      "date": "2026-12"
+    },
+    {
+      "id": "s9",
+      "type": "parts catalogue (US)",
+      "title": "hyundaipartsdeal.com - 2019 Kona oil filters 26300-35505 / 26300-35504 (MPI and TCI/GDI)",
+      "url": "https://www.hyundaipartsdeal.com/oem-2019-hyundai-kona-oil_filter.html",
+      "access": "opened",
+      "date": "2026-12"
+    },
+    {
+      "id": "s10",
+      "type": "parts shop",
+      "title": "Ambil Shop - cabin filter 'Hyundai Kona, Tucson from 2015', replaces 97133-D1000, 22 NIS",
+      "url": "https://ambil-shop.co.il/product/12287/",
+      "access": "opened",
+      "date": "2026-12"
+    },
+    {
+      "id": "s11",
+      "type": "parts shop",
+      "title": "shakedparts.com - Hyundai air filter category (item named for Elantra and Kona)",
+      "url": "https://www.shakedparts.com/c/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%90%D7%95%D7%99%D7%A8-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99",
+      "access": "taken from a finished repository file, NOT reopened in this run",
+      "date": "2026-12"
+    },
+    {
+      "id": "s12",
+      "type": "importer parts price list",
+      "title": "Colmobil spare-parts price list for Hyundai (HYU.PDF, 495 pages, about 22,000 rows; the page says the list is in force from 03.01.2024). Rows give catalogue number, description, price before VAT and availability; they do not name car models, so fit to the car comes from the part number. Each row used was read twice by the lead on 2026-12-25",
+      "url": "https://prodmedia.colmobil.co.il/spare-parts/HYU.PDF",
+      "access": "taken from a finished repository file, NOT reopened in this run",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s13",
+      "type": "parts shop",
+      "title": "autohitech.co.il - original Hyundai external oil filter (fitment list names Tucson 2017-2020 2.0)",
+      "url": "https://autohitech.co.il/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-%D7%9B%D7%9C%D7%9C%D7%99-%D7%97%D7%99%D7%A6%D7%95%D7%A0%D7%99",
+      "access": "taken from a finished repository file, NOT reopened in this run",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s14",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autostore: original Hyundai/Kia oil filter 26300-35505, one unit, price incl. VAT (stored copy of 2026-12-02); no fit list, tied by part number",
+      "url": "https://www.autostore.co.il/product/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F-hyundai-kia-26300-35505/",
+      "access": "taken from a finished repository file, NOT reopened in this run",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s15",
+      "type": "parts shop",
+      "title": "otopoint.co.il - Hyundai Xteer 5W30 4L engine oil (listed as original Hyundai)",
+      "url": "https://www.otopoint.co.il/items/7589830-%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-Hyundai-Xteer-5W30-4L-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-original-",
+      "access": "taken from a finished repository file, NOT reopened in this run",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s16",
+      "type": "Israeli parts shop (price page)",
+      "title": "Petrotech: blue concentrated radiator coolant (ethylene glycol, for aluminium radiators), 4 L; the page says taxes are included",
+      "url": "https://www.petrotech.co.il/products/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%9C%D7%A8%D7%93%D7%99%D7%90%D7%98%D7%95%D7%A8-%D7%9B%D7%97%D7%95%D7%9C-%D7%9E%D7%A8%D7%95%D7%9B%D7%96-%D7%90%D7%91",
+      "access": "taken from a finished repository file, NOT reopened in this run",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s17",
+      "type": "parts shop",
+      "title": "Otopoint and SOLO - Motul DOT 4 LV brake fluid, 500 ml bottle: 42 and 42.33 NIS. Generic by grade, not model-specific. Confirmed by an independent checker",
+      "url": "https://www.otopoint.co.il/",
+      "access": "taken from a finished repository file, NOT reopened in this run",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "s18",
+      "type": "parts shop",
+      "title": "Ambil Shop - aftermarket air filter for the Elantra hybrid from 2022 (cross number 28113-AA100), 46 NIS; original Hyundai DCT fluid 70W, 1 L (04300-KX1B0), 229 NIS, page names the Ioniq. Confirmed by an independent checker",
+      "url": "https://www.ambil-shop.co.il/",
+      "access": "taken from a finished repository file, NOT reopened in this run",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "s19",
+      "type": "garage price list",
+      "title": "samarly.co.il - Hyundai service prices (15,000 km from 555 NIS; Kona not named)",
+      "url": "https://samarly.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9C%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%9E%D7%97%D7%99%D7%A8/",
+      "access": "opened",
+      "date": "2023-10-18"
+    },
+    {
+      "id": "s20",
+      "type": "price index",
+      "title": "Midrag - average price of a 15,000 km service for Hyundai (all models): 811.56 NIS; lowest 585.2, highest 1,276",
+      "url": "https://www.midrag.co.il/Content/PriceList/9208",
+      "access": "taken from a finished repository file, NOT reopened in this run",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "s21",
+      "type": "press",
+      "title": "auto.co.il 2022 facelift article: AWD dropped in 2020, turbo 198 hp, hybrid offered",
+      "url": "https://www.auto.co.il/articles/car-news/industry/134892/",
+      "access": "opened",
+      "date": "2026-12"
+    },
+    {
+      "id": "s22",
+      "type": "importer document",
+      "title": "Colmobil (Hyundai importer) Hebrew owner's manual: Kona turbo 2021 (576 pages), regular maintenance schedule for petrol engines, PDF p494-499",
+      "url": "https://www.hyundaimotors.co.il/maintenance/",
+      "access": "PDF opened in the browser from the importer's manuals page; schedule pages read by text position with pdf.js by the project lead (2026-12-25/26), column headers 15-120 thousand km / 12-96 months confirmed; no second reader",
+      "date": "2021 edition"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 4.5,
+          "unit": "ליטר",
+          "spec": "2018-2020 (177 hp): 4.5 L drain and refill, SAE 0W-30 Europe / 5W-30 outside Europe [s1]. 2021-2022 (198 hp Smartstream): 5.1 US qt (printed unit) drain and refill, SAE 0W-20 (API SN PLUS/SP, GF-6) except Middle East, 5W-30 ACEA A5/B5 Middle East [s2]. A 4 L pack is NOT enough.",
+          "priceMin": 150,
+          "priceMax": 170,
+          "priceSource": "s15",
+          "priceBasis": "per 4 L pack (Hyundai Xteer 5W30, as recorded in hyundai-tucson.json); ACEA/API class of the listing not checked"
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Original 26300-35505, listed for 2019 Kona TCI/GDI (and MPI) by a US catalogue, which also lists 26300-35504 [s9]. NOT confirmed for the 2021-2022 Smartstream engine. Outlier: top is more than 3x bottom.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "s14, s13, s12",
+          "priceBasis": "Price removed: 26300-35505 is not shown to fit the 2021-2022 engine (a US catalogue lists other numbers for it)."
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 22 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s22",
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "notes": "IMPORTER DOCUMENT [s22]: Engine oil and oil filter: R in every column. Severe use: 5,000 km / 6 months. | Earlier notes: Europe table, both manuals: every 15,000 km / 12 months; severe 7,500 km / 6 months. Except-Europe: s1 extraction gives 10,000 km / 12 months for 1.6 T-GDi; s2 gives 15,000 km (Middle East 10,000 km); severe 5,000 km / 6 months. s3 and s4 confirm 15,000 km or a year in Israel. Importer's turbo manual not read. "
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Aftermarket, title names Kona and Tucson from 2015, cross number 97133-D1000 [s10]; engine not stated, number not confirmed in a catalogue for Kona OS",
+          "priceMin": 22,
+          "priceMax": 22,
+          "priceSource": "s10",
+          "priceBasis": "unit not stated; VAT not stated; current price (was 27)"
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.4,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s22",
+        "s1",
+        "s2"
+      ],
+      "notes": "IMPORTER DOCUMENT [s22]: Cabin air filter: R in every column. Changed from 30000 km / 24 months / first None in the research draft. | Earlier notes: Europe: replace in every 30,000 km column. Except-Europe: s1 every service column (15,000 km / 12 months); s2 every interval. The importer's HYBRID manual (other variant) uses 45,000 km. Importer's turbo manual not read. ",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 22,
+        "partsMax": 22,
+        "independentMin": 82,
+        "independentMax": 182,
+        "authorizedMin": 112,
+        "authorizedMax": 262
+      },
+      "costMin": 82,
+      "costMax": 262,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר מנוע",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת מסנן אוויר",
+        "החלפת מסנן אוויר"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "US catalogue gives 28113-F2000 for the 2018 Kona TCI/GDI; no Israeli price searched out by that number. Price is from a shop item named 'Elantra and Kona', no years or engine: low confidence",
+          "priceMin": 30,
+          "priceMax": 30,
+          "priceSource": "s11",
+          "priceBasis": "unit not stated"
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s22",
+        "s1",
+        "s2"
+      ],
+      "notes": "IMPORTER DOCUMENT [s22]: Air filter: R in every column. Changed from 60000 km / 48 months / first None in the research draft. | Earlier notes: Europe: inspect at 30,000, replace at 60,000 km / 48 months, both manuals. Except-Europe: replace at 45,000 km / 36 months (Middle East: every interval per s2). The importer's hybrid manual replaces every 15,000 km, so the turbo importer table may differ from Europe.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 30,
+        "partsMax": 30,
+        "independentMin": 90,
+        "independentMax": 150,
+        "authorizedMin": 120,
+        "authorizedMax": 210
+      },
+      "costMin": 90,
+      "costMax": 210,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 45000,
+      "intervalMonths": 36,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "DOT-3 or DOT-4, system 0.7-0.8 L [s1]. Price is DOT 4 LV generic by grade",
+          "priceMin": 42,
+          "priceMax": 42.33,
+          "priceSource": "s17",
+          "priceBasis": "per 500 ml bottle"
+        }
+      ],
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s22",
+        "s1",
+        "s2"
+      ],
+      "notes": "IMPORTER DOCUMENT [s22]: Brake/clutch fluid: I I R I I R I I (replace at 45 and 90). Changed from 30000 km / 24 months / first None in the research draft. | Earlier notes: Europe: replace every 30,000 km / 24 months (both). Except-Europe differs: s1 extraction shows inspect only; s2 replace at 36 and 72 months (45,000 km). Importer hybrid manual: 45,000 km. UNRESOLVED for Israel.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 42,
+        "partsMax": 42,
+        "independentMin": 162,
+        "independentMax": 282,
+        "authorizedMin": 222,
+        "authorizedMax": 402
+      },
+      "costMin": 162,
+      "costMax": 402,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 75000,
+      "intervalMonths": 60,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 4,
+          "unit": "יחידה",
+          "spec": "US catalogue lists 18849-08080 for Kona 2018-2021 TCI/GDI and 18875-08085 for 2022-2026 TCI/GDI (engine size not named). No Israeli price found. Quantity 4 is from that catalogue's set-of-4 note",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s22",
+        "s1",
+        "s2"
+      ],
+      "notes": "IMPORTER DOCUMENT [s22]: Spark plugs: replace every 75,000 km or 60 months. | Earlier notes: 75,000 km / 60 months in both manuals, Europe and except-Europe."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור מנוע",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 200000,
+      "actions": [
+        "בדיקת מערכת הקירור",
+        "החלפת נוזל קירור"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": 7.1,
+          "unit": "ליטר",
+          "spec": "System capacity: 7.1 L (2018-2020) [s1]; 7.3 US qt (2021-2022) [s2]. Ethylene glycol, phosphate-based, for aluminium radiators",
+          "priceMin": 70.88,
+          "priceMax": 70.88,
+          "priceSource": "s16",
+          "priceBasis": "per 4 L concentrate, sale price, incl. VAT; generic by grade Checker: the product's chemistry (phosphate-free) does not match the manual's coolant; price by product, fit not shown."
+        }
+      ],
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 19 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s22",
+        "s1",
+        "s2",
+        "s16"
+      ],
+      "notes": "IMPORTER DOCUMENT [s22]: Engine coolant: first replacement at 200,000 km or 120 months, then every 30,000 km or 24 months. Changed from 30000 km / 24 months / first 210000 in the research draft. | Earlier notes: Europe: first at 210,000 km / 120 months, then every 30,000 km / 24 months. Except-Europe: first at 200,000 km / 120 months, then every 40,000 km / 24 months.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 71,
+        "partsMax": 71,
+        "independentMin": 221,
+        "independentMax": 311,
+        "authorizedMin": 296,
+        "authorizedMax": 431
+      },
+      "costMin": 221,
+      "costMax": 431,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "dct-fluid",
+      "name": "בדיקת נוזל תיבת הילוכים כפולת מצמדים",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת נוזל תיבת הילוכים כפולת מצמדים"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s22",
+        "s1",
+        "s2"
+      ],
+      "notes": "IMPORTER DOCUMENT [s22]: Dual-clutch gearbox fluid: I at 60 and 120. Inspection only. | Earlier notes: Normal schedule: inspect only, no replacement interval (columns not readable). Severe use, except-Europe table [s1]: replace every 120,000 km. Also AWD 2018-2020: transfer case and rear differential 0.47-0.52 L each, GL-5 75W-90, inspect only, severe 120,000 km.",
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    },
+    {
+      "id": "drive-belt",
+      "name": "בדיקת רצועות הינע",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת רצועות הינע"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s22",
+        "s1",
+        "s2"
+      ],
+      "notes": "IMPORTER DOCUMENT [s22]: Drive belts: I at 30, 60, 90, 120. Inspection only. Changed from 30000 km / 24 months / first 90000 in the research draft. | Earlier notes: Inspection: first at 90,000 km / 72 months, then every 30,000 km / 24 months. s2 extraction words the later steps as 'replace'; the more cautious reading (inspect) is recorded.",
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול שנתי ליונדאי קונה (שמן, מסנן שמן, מסנן אוויר, בדיקות); מנוע לא צוין; לרכב מחוץ לאחריות",
+      "price": 499,
+      "priceMax": null,
+      "provider": "M.K. Motors, Holon",
+      "date": "2026-12 (read date)",
+      "sourceId": "s4"
+    },
+    {
+      "service": "טיפול 15,000 ליונדאי (קונה לא צוינה), החל מ",
+      "price": 555,
+      "priceMax": null,
+      "provider": "samarly.co.il",
+      "date": "2023-10-18",
+      "sourceId": "s19"
+    },
+    {
+      "service": "טיפול 15,000 ליונדאי (כל הדגמים, ממוצע דיווחי לקוחות); taken from hyundai-kona.json, not reopened",
+      "price": 811.56,
+      "priceMax": 1276,
+      "provider": "Midrag",
+      "date": "2026-12-04",
+      "sourceId": "s20"
+    }
+  ],
+  "missing": [
+    "A second reader for the importer manual; a 2022 edition",
+    "Oil filter number and price for this engine; spark plug price",
+    "Authorized-garage prices per service step",
+    "Kona Hybrid 2020-2022 has no file"
+  ],
+  "notes": "REGISTRY (read 2026-12-26): KONA with engine G4FP, petrol, in 2021-2022; 2021 also has G4FJ cars (the earlier 177 hp engine), which this file would match too.",
+  "status": "Schedule from the importer's Hebrew manual (read by the lead by text position); prices are shop estimates; not verified by a booklet or invoice.",
+  "checkedAgainstSources": "2026-12-25: independent checker went over the research draft; importer manual read by the lead only."
+}

@@ -164,6 +164,38 @@
       "url": "https://media.adtorqueedge.com/mitsubishi-au/maintenance-schedule/pdfs/OUTLANDER-MY18_Maintenance-Schedule.pdf",
       "access": "opened by checker",
       "date": "2018"
+    },
+    {
+      "id": "s19",
+      "type": "importer parts price list",
+      "title": "Colmobil spare-parts price list for Mitsubishi (MIT.PDF, 164 pages, about 7,400 rows; the page says the list is in force from 03.01.2024). Rows give catalogue number, description, price before VAT and availability; they do not name car models. Each row used was read twice by the lead on 2026-12-25",
+      "url": "https://prodmedia.colmobil.co.il/spare-parts/MIT.PDF",
+      "access": "opened in a browser by the lead (PDF text read by position)",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s20",
+      "type": "Israeli parts shop (price page)",
+      "title": "Just Motor: original Mitsubishi oil filter MD360935 (sale price), tied by part number",
+      "url": "https://www.justmotor.co.il/product/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-%D7%9E%D7%99%D7%A6%D7%95%D7%91%D7%99%D7%A9%D7%99",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s21",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autohitech: original Mitsubishi oil filter MD360935, tied by part number",
+      "url": "https://autohitech.co.il/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F-%D7%9E%D7%99%D7%A6%D7%95%D7%91%D7%99%D7%A9%D7%99-%D7%9E%D7%A7%D7%98-%D7%97%D7%91%D7%A8%D7%94-%D7%9E%D7%A7%D7%95%D7%A8%D7%99",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s22",
+      "type": "Israeli parts shop (price page)",
+      "title": "Solo: EUROMASTER cabin filter (7803A004/T); names Outlander 2012-2026 1998",
+      "url": "https://www.solomycar.co.il/item/14360/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%9E%D7%96%D7%92%D7%9F-%D7%9E%D7%99%D7%A6%D7%95%D7%91%D7%99%D7%A9%D7%99-%D7%9C%D7%A0%D7%A1%D7%A8-%D7%90%D7%90%D7%95%D7%98%D7%9C%D7%A0%D7%93%D7%A8-%D7%9E08",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -196,11 +228,11 @@
           "unit": "יחידה",
           "spec": "",
           "priceMin": 50,
-          "priceMax": 85,
-          "priceSource": "s14",
-          "priceBasis": "per unit; catalogue page, fitment not stated per listing",
+          "priceMax": 131.19,
+          "priceSource": "s14, s19, s20, s21",
+          "priceBasis": "per unit; catalogue page, fitment not stated per listing. Prices read December 2026: Colmobil (importer) parts price list: 111.18 before VAT as printed (131.19 with 18% VAT added by us), original, part number MD360935 [s19]; Just Motor: 80, VAT not stated, original, part number MD360935 (sale price) [s20]; Autohitech: 116, VAT not stated, original, part number MD360935 [s21].",
           "totalMin": 50,
-          "totalMax": 85
+          "totalMax": 131.19
         }
       ],
       "labourHours": {
@@ -212,17 +244,20 @@
       "sourceIds": [
         "s18",
         "s3",
-        "s5"
+        "s5",
+        "s19",
+        "s20",
+        "s21"
       ],
       "notes": "Official Mitsubishi table for this model (Australian market), read 2026-12-02: engine oil and oil filter every 15,000 km or 12 months (severe use 7,500 km). 4.3 L per change from a third-party page.",
       "cost": {
         "type": "estimated",
         "partsMin": 179,
-        "partsMax": 416,
+        "partsMax": 462,
         "independentMin": 419,
-        "independentMax": 856,
+        "independentMax": 902,
         "authorizedMin": 539,
-        "authorizedMax": 1076,
+        "authorizedMax": 1122,
         "ownersPaid": {
           "label": "טיפול תקופתי לרכבי מיצובישי",
           "average": 1083,
@@ -236,7 +271,7 @@
         }
       },
       "costMin": 419,
-      "costMax": 1076,
+      "costMax": 1122,
       "costNote": "Full visit: parts + labour."
     },
     {
@@ -254,11 +289,11 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "",
-          "priceMin": 57,
+          "priceMin": 21,
           "priceMax": 270,
-          "priceSource": "s14",
-          "priceBasis": "per unit; catalogue page",
-          "totalMin": 57,
+          "priceSource": "s14, s19, s22",
+          "priceBasis": "per unit; catalogue page. Prices read December 2026: Colmobil (importer) parts price list: 215.22 before VAT as printed (253.96 with 18% VAT added by us), original, part number 7803A109 [s19]; Solo: 21, VAT not stated, aftermarket (EUROMASTER) [s22]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "totalMin": 21,
           "totalMax": 270
         }
       ],
@@ -271,19 +306,21 @@
       "sourceIds": [
         "s18",
         "s7",
-        "s16"
+        "s16",
+        "s19",
+        "s22"
       ],
       "notes": "Official Mitsubishi table for this model (Australian market), read 2026-12-02: cabin (air purifier) filter every 15,000 km / 12 months. An Israeli garage says every two years or 30,000 km.",
       "cost": {
         "type": "estimated",
-        "partsMin": 57,
+        "partsMin": 21,
         "partsMax": 270,
-        "independentMin": 147,
+        "independentMin": 111,
         "independentMax": 430,
-        "authorizedMin": 192,
+        "authorizedMin": 156,
         "authorizedMax": 510
       },
-      "costMin": 147,
+      "costMin": 111,
       "costMax": 510,
       "costNote": "Added to a periodic visit: parts + extra labour only."
     },
@@ -303,11 +340,11 @@
           "unit": "יחידה",
           "spec": "",
           "priceMin": 45,
-          "priceMax": 290,
-          "priceSource": "s14",
-          "priceBasis": "per unit; catalogue page",
+          "priceMax": 459.78,
+          "priceSource": "s14, s19",
+          "priceBasis": "per unit; catalogue page. Prices read December 2026: Colmobil (importer) parts price list: 389.64 before VAT as printed (459.78 with 18% VAT added by us), original, part number MR968274 [s19]; Colmobil (importer) parts price list: 149.94 before VAT as printed (176.93 with 18% VAT added by us), aftermarket, part number MMR968274 (the importer's own 'תואם מקור' (matching-quality) filter) [s19]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
           "totalMin": 45,
-          "totalMax": 290
+          "totalMax": 459.78
         }
       ],
       "labourHours": {
@@ -318,20 +355,21 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s18",
-        "s3"
+        "s3",
+        "s19"
       ],
       "notes": "Official Mitsubishi table for this model (Australian market), read 2026-12-02: inspect at every service, replace every 45,000 km / 36 months (more often in severe use).",
       "cost": {
         "type": "estimated",
         "partsMin": 45,
-        "partsMax": 290,
+        "partsMax": 460,
         "independentMin": 105,
-        "independentMax": 410,
+        "independentMax": 580,
         "authorizedMin": 135,
-        "authorizedMax": 470
+        "authorizedMax": 640
       },
       "costMin": 105,
-      "costMax": 470,
+      "costMax": 640,
       "costNote": "Added to a periodic visit: parts + extra labour only."
     },
     {
@@ -416,9 +454,12 @@
           "unit": "יחידה",
           "spec": "",
           "priceMin": 74,
-          "priceMax": 225,
-          "priceSource": "s14",
-          "priceBasis": "unknown: page does not say per plug or per set"
+          "priceMax": 298.49,
+          "priceSource": "s14, s19",
+          "priceBasis": "unknown: page does not say per plug or per set. Prices read December 2026: Colmobil (importer) parts price list: 252.96 before VAT as printed (298.49 with 18% VAT added by us), original, part number 1822A088 (price per plug; this number is tied to the 4J11 engine, which the Ministry of Transport registry shows on the Israeli petrol Outlander of 2013-2021) [s19]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "totalMin": 296,
+          "totalMax": 1193.96,
+          "totalNote": "price per unit multiplied by 4"
         }
       ],
       "labourHours": null,
@@ -427,7 +468,8 @@
         "s18",
         "s3",
         "s4",
-        "s7"
+        "s7",
+        "s19"
       ],
       "notes": "Official Mitsubishi table for this model (Australian market), read 2026-12-02: platinum- or iridium-tipped plugs, every 90,000 km. Valve clearance check every 60,000 km.",
       "cost": null,
@@ -520,5 +562,52 @@
     "Oil price specific to this model; spark plug price basis"
   ],
   "status": "DRAFT - good: full schedule from Mitsubishi's official table for this model (Australian market); Israeli interval not confirmed by the importer",
-  "checkedAgainstSources": "2026-12-02"
+  "checkedAgainstSources": "2026-12-02",
+  "importerPartPrices": [
+    {
+      "part": "מסנן שמן",
+      "partNumber": "MD360935",
+      "price": 131.19,
+      "priceWithoutVat": 111.18,
+      "original": true,
+      "sourceId": "s19",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us."
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "7803A109",
+      "price": 253.96,
+      "priceWithoutVat": 215.22,
+      "original": true,
+      "sourceId": "s19",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us."
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "MR968274",
+      "price": 459.78,
+      "priceWithoutVat": 389.64,
+      "original": true,
+      "sourceId": "s19",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us."
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "MMR968274",
+      "price": 176.93,
+      "priceWithoutVat": 149.94,
+      "original": false,
+      "sourceId": "s19",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's own 'תואם מקור' (matching-quality) filter"
+    },
+    {
+      "part": "מצת",
+      "partNumber": "1822A088",
+      "price": 298.49,
+      "priceWithoutVat": 252.96,
+      "original": true,
+      "sourceId": "s19",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. price per plug; this number is tied to the 4J11 engine, which the Ministry of Transport registry shows on the Israeli petrol Outlander of 2013-2021"
+    }
+  ]
 }

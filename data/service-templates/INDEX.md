@@ -17,10 +17,10 @@ Collected 2026-12-02. Every file is `"verified": false` until checked against a 
 | `kia-picanto-2021-2024.json` | Kia Picanto | 2021-2024 | 15,000 km | 7/7 | 520-755 | 640-975 | 450-1150 (10) | DRAFT |
 | `kia-sportage.json` | Kia Sportage | 2016-2021 | 15,000 km | 7/7 | 442-725 | 562-945 | 650-1000 (3) | DRAFT |
 | `kymco-movie-125.json` | Kymco Movie S 125i (מובי S 125) | 2019-2025 | 1,000 then every 4,000 km (importer price list) | 7/9 | - | 374-1753 (21) | USABLE WITH GAPS, importer service prices 2026 |
-| `mazda-2.json` | Mazda 2 | 2015-2025 | 15,000 km | 8/8 | 405-662 | 525-822 | 500-975 (4) | DRAFT |
-| `mazda-3.json` | Mazda 3 | 2013-2018 | 15,000 km | 8/8 | 542-870 | 707-1090 | 400-975 (4) | DRAFT |
-| `mazda-cx-5.json` | Mazda CX-5 | 2017-2025 | 15,000 km | 7/7 | 471-742 | 621-942 | 499-975 (4) | DRAFT |
-| `mitsubishi-outlander.json` | Mitsubishi Outlander | 2013-2021 | 15,000 km | 7/7 | 419-856 | 539-1076 | 499-926 (5) | DRAFT |
+| `mazda-2.json` | Mazda 2 | 2015-2025 | 15,000 km | 8/8 | 405-704 | 525-864 | 500-975 (4) | DRAFT |
+| `mazda-3.json` | Mazda 3 | 2013-2018 | 15,000 km | 8/8 | 538-912 | 703-1132 | 400-975 (4) | DRAFT |
+| `mazda-cx-5.json` | Mazda CX-5 | 2017-2025 | 15,000 km | 7/7 | 467-784 | 617-984 | 499-975 (4) | DRAFT |
+| `mitsubishi-outlander.json` | Mitsubishi Outlander | 2013-2021 | 15,000 km | 7/7 | 419-902 | 539-1122 | 499-926 (5) | DRAFT |
 | `seat-ibiza.json` | Seat Ibiza | 2017-2026 | 15,000 km | 5/8 | 488-708 | 608-928 | 244-1732 (14) | USABLE WITH GAPS |
 | `skoda-octavia.json` | Skoda Octavia | 2013-2018 | 15,000 km | 6/9 | 379-765 | 499-985 | 600-708 (3) | DRAFT |
 | `sym-cruisym-300.json` | SYM Cruisym 300 | 2017-2026 | 1,000 then every 5,000 km | 8/9 | - | 323-1440 (5) | DRAFT |

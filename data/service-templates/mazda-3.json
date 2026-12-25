@@ -165,6 +165,38 @@
       "url": "",
       "access": "document supplied (PDF)",
       "date": "2026-12-24"
+    },
+    {
+      "id": "s18",
+      "type": "importer parts price list",
+      "title": "Delek Motors (Mazda importer) online parts price list (data as of 01.12.2026): rows give part number, description with the importer's model shorthand, price including VAT and original / not original",
+      "url": "https://www.mazda.co.il/spare-price-list",
+      "access": "opened in a browser by the lead; each row used was read twice on 2026-12-25",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s19",
+      "type": "Israeli parts shop (price page)",
+      "title": "Solo: MANN W6018 oil filter; fit lines name Mazda 2 2014-2026 1496, Mazda 3 2013-2019 1998, CX-5 2017-2026 1998",
+      "url": "https://www.solomycar.co.il/item/23249/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F-%D7%9E%D7%96%D7%93%D7%94-CX3-5-2-3-6-%D7%9E11",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s20",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autostore: original Mazda oil filter PE01-14-302A, price incl. VAT, shown out of stock; tied by part number",
+      "url": "https://www.autostore.co.il/product/%d7%9e%d7%a1%d7%a0%d7%9f-%d7%a4%d7%99%d7%9c%d7%98%d7%a8-%d7%a9%d7%9e%d7%9f-mazda-pe01-14-302a/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s21",
+      "type": "Israeli parts shop (price page)",
+      "title": "Solo: EUROMASTER cabin filter; fit lines name Mazda 3 2013-2019 1998 and CX-5 2017-2026 1998",
+      "url": "https://www.solomycar.co.il/item/19609/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%9E%D7%96%D7%92%D7%9F-%D7%9E%D7%96%D7%93%D7%94-3-CX5-%D7%9E14-%D7%9E%D7%96%D7%93%D7%94-6-%D7%9E13",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -198,12 +230,12 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "Listing titled for Mazda 3 from 2013; part number not confirmed for this engine",
-          "priceMin": 52,
-          "priceMax": 52,
-          "priceSource": "s7",
-          "priceBasis": "per unit",
-          "totalMin": 52,
-          "totalMax": 52
+          "priceMin": 48,
+          "priceMax": 94,
+          "priceSource": "s7, s18, s19, s20",
+          "priceBasis": "per unit. Prices read December 2026: Delek Motors (Mazda importer) parts price list: 59.66 incl. VAT, original, part number PE01-14-302B (the importer's row names the Mazda 6 and CX-5; parts catalogues list this filter for the Mazda 3 BM 2.0 too) [s18]; Solo: 94, VAT not stated, aftermarket (MANN W6018) [s19]; Autostore: 48 incl. VAT, original, part number PE01-14-302A (out of stock) [s20].",
+          "totalMin": 48,
+          "totalMax": 94
         }
       ],
       "labourHours": {
@@ -217,17 +249,20 @@
         "s3",
         "s4",
         "s5",
-        "s17"
+        "s17",
+        "s18",
+        "s19",
+        "s20"
       ],
       "notes": "Interval confirmed by the manual's Israel table (s1) and Israeli press (s3); s2 shows the same interval for the current generation. Severe use (dust, short trips, long idling, taxi/driving school): every 10,000 km or sooner. Capacity 4.2 L with filter (s4), grade from s5. Oil prices are PER LITRE of 0W-20: low = Motul 8100 Eco-lite 5 L at 190 NIS divided by 5; high = Mobil 1 in a 1 L bottle. Oil filter: 52 = shop listing for Mazda 3 from 2013 (brand not stated), 55 = listing described as original (fitment list not explicit on that page). An oil-pan drain washer is usually replaced too; no interval/price recorded. Service sheet (s17): service every 15,000 km or 12 months; engine oil and oil filter at every service. Standard time for a periodic service: 1.1 h (1.4 h at the 45,000 / 90,000 / 135,000 / 180,000 km services). Oil: 5W-30, ACEA A3/A5, API SL/SM.",
       "cost": {
         "type": "estimated",
-        "partsMin": 212,
-        "partsMax": 430,
-        "independentMin": 542,
-        "independentMax": 870,
-        "authorizedMin": 707,
-        "authorizedMax": 1090,
+        "partsMin": 208,
+        "partsMax": 472,
+        "independentMin": 538,
+        "independentMax": 912,
+        "authorizedMin": 703,
+        "authorizedMax": 1132,
         "ownersPaid": {
           "label": "טיפול תקופתי לרכבי מאזדה",
           "average": 961,
@@ -240,8 +275,8 @@
           "note": "What customers reported paying for a periodic service; whole visit incl. VAT, not tied to this engine or model year unless the title says so. See _community-prices.json."
         }
       },
-      "costMin": 542,
-      "costMax": 1090,
+      "costMin": 538,
+      "costMax": 1132,
       "costNote": "Full visit: parts + labour."
     },
     {
@@ -259,12 +294,12 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "Mazda 3 from 2013 / Mazda 6 / CX-5",
-          "priceMin": 30,
-          "priceMax": 30,
-          "priceSource": "s7",
-          "priceBasis": "per unit, aftermarket only",
-          "totalMin": 30,
-          "totalMax": 30
+          "priceMin": 25,
+          "priceMax": 218.63,
+          "priceSource": "s7, s18, s21",
+          "priceBasis": "per unit, aftermarket only. Prices read December 2026: Delek Motors (Mazda importer) parts price list: 218.63 incl. VAT, original, part number KD45-61-J6X (importer row names the Mazda 3 and CX-5) [s18]; Solo: 25, VAT not stated, aftermarket (EUROMASTER) [s21]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "totalMin": 25,
+          "totalMax": 218.63
         }
       ],
       "labourHours": {
@@ -275,20 +310,22 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s17",
-        "s1"
+        "s1",
+        "s18",
+        "s21"
       ],
       "notes": "Service sheet (s17): cabin (air-conditioning) air filter every 15,000 km or a year; standard time 0.2 h. CONFLICT, recorded: the Mazda owner's manual's Israel table replaces it at the 24-month columns (30,000 km steps), which was the earlier value in this file. The Israeli service sheet is used (owner's decision, 2026-12-24); it is also the more cautious value. Earlier note: Only one Israeli price found (aftermarket, brand not stated); no genuine-part price found.",
       "cost": {
         "type": "estimated",
-        "partsMin": 30,
-        "partsMax": 30,
-        "independentMin": 90,
-        "independentMax": 110,
-        "authorizedMin": 120,
-        "authorizedMax": 150
+        "partsMin": 25,
+        "partsMax": 219,
+        "independentMin": 85,
+        "independentMax": 299,
+        "authorizedMin": 115,
+        "authorizedMax": 339
       },
-      "costMin": 90,
-      "costMax": 150,
+      "costMin": 85,
+      "costMax": 339,
       "costNote": "Added to a periodic visit: parts + extra labour only.",
       "noteHe": "כל 15,000 ק\"מ או שנה, לפי מפרט הטיפולים של מאזדה. בספר הרכב מופיעה החלפה כל שנתיים. המחיר הוא הערכה."
     },
@@ -309,11 +346,11 @@
           "unit": "יחידה",
           "spec": "Mazda 3 from 2013 (Skyactiv-G)",
           "priceMin": 30,
-          "priceMax": 30,
-          "priceSource": "s7",
-          "priceBasis": "per unit, aftermarket only",
+          "priceMax": 186.22,
+          "priceSource": "s7, s18",
+          "priceBasis": "per unit, aftermarket only. Prices read December 2026: Delek Motors (Mazda importer) parts price list: 186.22 incl. VAT, original, part number PE07-13-3A0A (the importer's row names the Mazda 6 and CX-5; parts catalogues list this number for the Mazda 3 BM 2.0) [s18]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
           "totalMin": 30,
-          "totalMax": 30
+          "totalMax": 186.22
         }
       ],
       "labourHours": {
@@ -324,20 +361,21 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s1",
-        "s17"
+        "s17",
+        "s18"
       ],
       "notes": "Israel table: clean at the other annual services, replace at 48/96/144 months (60k/120k/180k km); more often in dusty or sandy conditions. The shop lists two different Mazda 3 2013+ air filters at the same price (one shared with Mazda 6/CX-5, one with Mazda 2), likely 2.0 vs 1.5 - not confirmed. No genuine-part price found. Service sheet (s17): engine air filter every 60,000 km if not earlier; standard time 0.2 h.",
       "cost": {
         "type": "estimated",
         "partsMin": 30,
-        "partsMax": 30,
+        "partsMax": 186,
         "independentMin": 90,
-        "independentMax": 110,
+        "independentMax": 266,
         "authorizedMin": 120,
-        "authorizedMax": 150
+        "authorizedMax": 306
       },
       "costMin": 90,
-      "costMax": 150,
+      "costMax": 306,
       "costNote": "Added to a periodic visit: parts + extra labour only."
     },
     {
@@ -408,8 +446,8 @@
           "spec": "NGK ILKAR7L11 / Denso IXEH22TT",
           "priceMin": 320,
           "priceMax": 368,
-          "priceSource": "s8",
-          "priceBasis": "per set (plug count not stated on the page)",
+          "priceSource": "s8, s18",
+          "priceBasis": "per set (plug count not stated on the page).  Not in the range (the range above is for a set of four; this is the importer's single-plug price): Delek Motors (Mazda importer) parts price list: 165.68 incl. VAT, original, part number PE5R-18-110A (price for a single plug) [s18].",
           "totalMin": 320,
           "totalMax": 368
         }
@@ -423,7 +461,8 @@
       "sourceIds": [
         "s1",
         "s3",
-        "s17"
+        "s17",
+        "s18"
       ],
       "notes": "120,000 km or 6 years in both the manual's Israel table and Israeli press. Price is for the whole set from one shop: 320 sale price, 368 regular price of the same NGK iridium set (the page does not state the plug count explicitly; a 4-cylinder engine needs 4). No Israeli price found for the genuine Mazda plug. Service sheet (s17): spark plugs every 120,000 km or 6 years; standard time 0.4 h.",
       "cost": {
@@ -599,5 +638,39 @@
   ],
   "status": "DRAFT - schedule confirmed against the official manual's Israel table; needs a service-booklet check; cabin filter interval and labour times from the Mazda service sheet supplied by Daniel (2026-12-24)",
   "checkedAgainstSources": "2026-12-24",
-  "notes": "Labour times in this file are the standard times printed on the Mazda service sheet (s17), replacing the generic assumptions; costs were recomputed with the hourly rates in _pricing-assumptions.json. Other standard times on the sheet, not used by a service here: water-pump belt 0.4, alternator belt 0.3, front pads 0.4, front discs and pads 0.5, rear pads 0.5, rear discs and pads 0.8. Gearbox fluid on the sheet: blue fluid, Mazda FZ specification."
+  "notes": "Labour times in this file are the standard times printed on the Mazda service sheet (s17), replacing the generic assumptions; costs were recomputed with the hourly rates in _pricing-assumptions.json. Other standard times on the sheet, not used by a service here: water-pump belt 0.4, alternator belt 0.3, front pads 0.4, front discs and pads 0.5, rear pads 0.5, rear discs and pads 0.8. Gearbox fluid on the sheet: blue fluid, Mazda FZ specification.",
+  "importerPartPrices": [
+    {
+      "part": "מסנן שמן",
+      "partNumber": "PE01-14-302B",
+      "price": 59.66,
+      "original": true,
+      "sourceId": "s18",
+      "note": "the importer's row names the Mazda 6 and CX-5; parts catalogues list this filter for the Mazda 3 BM 2.0 too"
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "KD45-61-J6X",
+      "price": 218.63,
+      "original": true,
+      "sourceId": "s18",
+      "note": "importer row names the Mazda 3 and CX-5"
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "PE07-13-3A0A",
+      "price": 186.22,
+      "original": true,
+      "sourceId": "s18",
+      "note": "the importer's row names the Mazda 6 and CX-5; parts catalogues list this number for the Mazda 3 BM 2.0"
+    },
+    {
+      "part": "סט מצתים אירידיום",
+      "partNumber": "PE5R-18-110A",
+      "price": 165.68,
+      "original": true,
+      "sourceId": "s18",
+      "note": "price for a single plug"
+    }
+  ]
 }

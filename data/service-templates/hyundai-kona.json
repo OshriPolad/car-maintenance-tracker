@@ -165,6 +165,30 @@
       "url": "https://prodmedia.colmobil.co.il/spare-parts/HYU.PDF",
       "access": "opened in a browser by the lead (PDF text read by position)",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s18",
+      "type": "importer owner's manual (Hebrew, Colmobil)",
+      "title": "Colmobil (Hyundai importer) Hebrew owner's manual for the Kona hybrid, 2023 edition (606 pages): 'לוח תחזוקה רגילה', printed page 9-9. The table is the importer's own image (no text layer) and differs from the European and Australian editions. Listed on the importer's manuals page https://www.hyundaimotors.co.il/maintenance/.",
+      "url": "https://res.cloudinary.com/colmobil/images/v1795957597/KONA-hybrid-2023-WEB-LOW29.11.2026/KONA-hybrid-2023-WEB-LOW29.11.2026.pdf",
+      "access": "opened in a browser by the lead; the table is an image, read from the page image at two zoom levels",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s19",
+      "type": "importer owner's manual (Hebrew, Colmobil)",
+      "title": "Colmobil Hebrew owner's manual for the Kona hybrid, 2024 edition (606 pages): maintenance table on PDF page 544, the same table image as in the 2023 edition. Listed on the importer's manuals page https://www.hyundaimotors.co.il/maintenance/.",
+      "url": "https://res.cloudinary.com/colmobil/images/v1716190832/ספר-רכב-יונדאי-קונה-היברידית-2024/ספר-רכב-יונדאי-קונה-היברידית-2024.pdf",
+      "access": "opened in a browser by the lead; table is an image, compared row by row with the 2023 table",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s20",
+      "type": "importer owner's manual (Hebrew, Colmobil)",
+      "title": "Colmobil Hebrew owner's manual for the Kona hybrid, 2026 edition (624 pages): maintenance table on PDF page 553, the same table image as in the 2023 edition (rows down to the battery compared). Listed on the importer's manuals page https://www.hyundaimotors.co.il/maintenance/.",
+      "url": "https://res.cloudinary.com/colmobil/images/v1795957588/KONA-hybrid-2026-heb_WEB-LOW-NEW-2/KONA-hybrid-2026-heb_WEB-LOW-NEW-2.pdf",
+      "access": "opened in a browser by the lead; table is an image, upper rows compared with the 2023 table",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -210,13 +234,15 @@
         "max": 1.1,
         "origin": "see _pricing-assumptions.json"
       },
-      "sourcesCount": 3,
+      "sourcesCount": 5,
       "sourceIds": [
+        "s19",
+        "s18",
         "s3",
         "s13",
         "s14"
       ],
-      "notes": "SX2 HEV manual (Australian edition): replace at every column, 15,000 km / 12 months. Severe usage in the same manual: every 7,500 km or 6 months. Not counted in sourcesCount but consistent: 1st-gen hybrid manual Europe table (s5) also replaces at every 15,000 km / 12 months, while its except-Europe table has a Middle East / Central & South America row of 10,000 km or 12 months (Israel is not listed there); Israeli garage page for the 1st-gen Kona (s6) and a generic Israeli Hyundai guide (s7) say 15,000 km or one year. The Australian table also lists a fuel additive every 15,000 km / 12 months; no Israeli evidence that this is applied. Israeli confirmation: s14 states services every 15,000 km or a year for the Kona hybrid.",
+      "notes": "IMPORTER DOCUMENT [s19]: Same row in the 2024 edition and the 2026 edition [s20]. | Earlier notes: IMPORTER DOCUMENT [s18]: Engine oil + oil filter: R in every column: every 15,000 km / 12 months (p. 9-9). | Earlier notes: SX2 HEV manual (Australian edition): replace at every column, 15,000 km / 12 months. Severe usage in the same manual: every 7,500 km or 6 months. Not counted in sourcesCount but consistent: 1st-gen hybrid manual Europe table (s5) also replaces at every 15,000 km / 12 months, while its except-Europe table has a Middle East / Central & South America row of 10,000 km or 12 months (Israel is not listed there); Israeli garage page for the 1st-gen Kona (s6) and a generic Israeli Hyundai guide (s7) say 15,000 km or one year. The Australian table also lists a fuel additive every 15,000 km / 12 months; no Israeli evidence that this is applied. Israeli confirmation: s14 states services every 15,000 km or a year for the Kona hybrid.",
       "cost": {
         "type": "estimated",
         "partsMin": 199,
@@ -268,7 +294,7 @@
         "s13",
         "s3"
       ],
-      "notes": "European edition: 30,000 km / 24 months. Australian edition: every 15,000 km / 12 months. A generic Israeli Hyundai guide also puts it at 30,000 km / 2 years.",
+      "notes": "The importer's Hebrew table (2023 edition, p. 9-9) does not list this item; the interval below still comes from the foreign editions. | European edition: 30,000 km / 24 months. Australian edition: every 15,000 km / 12 months. A generic Israeli Hyundai guide also puts it at 30,000 km / 2 years.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -277,8 +303,8 @@
     {
       "id": "air-filter",
       "name": "החלפת מסנן אוויר מנוע",
-      "intervalKm": 60000,
-      "intervalMonths": 48,
+      "intervalKm": 15000,
+      "intervalMonths": 12,
       "firstAtKm": null,
       "actions": [
         "בדיקת מסנן אוויר בכל טיפול",
@@ -303,12 +329,14 @@
         "max": 0.3,
         "origin": "see _pricing-assumptions.json"
       },
-      "sourcesCount": 1,
+      "sourcesCount": 3,
       "sourceIds": [
+        "s19",
+        "s18",
         "s13",
         "s3"
       ],
-      "notes": "European edition: 60,000 km / 48 months. Australian edition: 45,000 km / 36 months. A generic Israeli Hyundai guide puts it at 30,000 km / 2 years. UNRESOLVED.",
+      "notes": "IMPORTER DOCUMENT [s19]: Same row in the 2024 edition and the 2026 edition [s20]. | Earlier notes: IMPORTER DOCUMENT [s18]: Air filter: R in EVERY column: replaced every 15,000 km / 12 months (p. 9-9). The European edition gave 60,000 km / 48 months and the Australian 45,000 km / 36 months. Changed from 60000 km / 48 months, which came from the European edition. | Earlier notes: European edition: 60,000 km / 48 months. Australian edition: 45,000 km / 36 months. A generic Israeli Hyundai guide puts it at 30,000 km / 2 years. UNRESOLVED.",
       "cost": {
         "type": "estimated",
         "partsMin": 30,
@@ -320,13 +348,14 @@
       },
       "costMin": 90,
       "costMax": 210,
-      "costNote": "Added to a periodic visit: parts + extra labour only."
+      "costNote": "Added to a periodic visit: parts + extra labour only.",
+      "noteHe": "לפי ספר הרכב של היבואן: החלפה בכל טיפול (כל 15,000 ק\"מ או פעם בשנה)."
     },
     {
       "id": "brake-fluid",
       "name": "החלפת נוזל בלמים",
-      "intervalKm": 30000,
-      "intervalMonths": 24,
+      "intervalKm": 45000,
+      "intervalMonths": 36,
       "firstAtKm": null,
       "actions": [
         "בדיקת נוזל בלמים כל 15,000 ק\"מ",
@@ -352,12 +381,14 @@
         "max": 0.6,
         "origin": "see _pricing-assumptions.json"
       },
-      "sourcesCount": 2,
+      "sourcesCount": 4,
       "sourceIds": [
+        "s19",
+        "s18",
         "s13",
         "s3"
       ],
-      "notes": "European edition: 30,000 km / 24 months. Australian edition: 30,000 km, no months. A generic Israeli Hyundai guide says 60,000 km / 4 years.",
+      "notes": "IMPORTER DOCUMENT [s19]: Same row in the 2024 edition (R at 45,000 and 90,000 km). | Earlier notes: IMPORTER DOCUMENT [s18]: Brake fluid: I in every column except R at 45,000 and 90,000 km: replace every 45,000 km / 36 months (p. 9-9). The European edition gave 30,000 km / 24 months; the importer's Israeli table is the higher-ranked source. Changed from 30000 km / 24 months, which came from the European edition. | Earlier notes: European edition: 30,000 km / 24 months. Australian edition: 30,000 km, no months. A generic Israeli Hyundai guide says 60,000 km / 4 years.",
       "cost": {
         "type": "estimated",
         "partsMin": 35,
@@ -369,12 +400,13 @@
       },
       "costMin": 215,
       "costMax": 450,
-      "costNote": "Added to a periodic visit: parts + extra labour only."
+      "costNote": "Added to a periodic visit: parts + extra labour only.",
+      "noteHe": "לפי ספר הרכב של היבואן: החלפה כל 45,000 ק\"מ או 3 שנים."
     },
     {
       "id": "spark-plugs",
       "name": "החלפת מצתים",
-      "intervalKm": 160000,
+      "intervalKm": 150000,
       "intervalMonths": null,
       "firstAtKm": null,
       "actions": [
@@ -393,16 +425,19 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 3,
       "sourceIds": [
+        "s19",
+        "s18",
         "s13",
         "s3"
       ],
-      "notes": "European edition: 160,000 km. Australian edition: 75,000 km (which is the turbo engine's figure elsewhere in this generation). UNRESOLVED; the older Kona hybrid printed 165,000 km.",
+      "notes": "IMPORTER DOCUMENT [s19]: Same row in the 2024 edition and the 2026 edition [s20]. | Earlier notes: IMPORTER DOCUMENT [s18]: 'החלפה כל 150 אלף ק\"מ', no months printed (p. 9-9). Changed from 160000 km / None months, which came from the European edition. | Earlier notes: European edition: 160,000 km. Australian edition: 75,000 km (which is the turbo engine's figure elsewhere in this generation). Earlier open point (unresolved), now settled by the importer's document: ; the older Kona hybrid printed 165,000 km.",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Not computed: a part price or the interval is missing.",
+      "noteHe": "לפי ספר הרכב של היבואן: החלפה כל 150,000 ק\"מ."
     },
     {
       "id": "hsg-belt",
@@ -427,12 +462,14 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 3,
       "sourceIds": [
+        "s19",
+        "s18",
         "s13",
         "s3"
       ],
-      "notes": "European edition: replace 105,000 km / 48 months. Australian edition: 90,000 km / 48 months. Inspect at every service.",
+      "notes": "IMPORTER DOCUMENT [s19]: Same row in the 2024 edition and the 2026 edition [s20]. | Earlier notes: IMPORTER DOCUMENT [s18]: HSG belt, labelled '(48 חוד' או 105 אלף ק\"מ)': I at every visit, R in the 60,000 km / 48 months column and again at 120,000 km / 96 months: replace every 48 months or 105,000 km (p. 9-9). | Earlier notes: European edition: replace 105,000 km / 48 months. Australian edition: 90,000 km / 48 months. Inspect at every service.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -465,7 +502,7 @@
       "sourceIds": [
         "s3"
       ],
-      "notes": "SX2 HEV manual (Australian edition): replace every 30,000 km or 24 months; the same row prints an inspection every 10,000 km or 12 months (as printed, although the table columns are 15,000 km). 1st-gen hybrid (s5): Europe table replaces at every second column, except-Europe table says 40,000 km or 24 months. From the Australian edition only; no row was found in the European edition pages read.",
+      "notes": "The importer's Hebrew table (2023 edition, p. 9-9) does not list this item; the interval below still comes from the foreign editions. | SX2 HEV manual (Australian edition): replace every 30,000 km or 24 months; the same row prints an inspection every 10,000 km or 12 months (as printed, although the table columns are 15,000 km). 1st-gen hybrid (s5): Europe table replaces at every second column, except-Europe table says 40,000 km or 24 months. From the Australian edition only; no row was found in the European edition pages read.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -476,7 +513,7 @@
       "name": "החלפת נוזל קירור מנוע / ממיר (אינוורטר)",
       "intervalKm": 30000,
       "intervalMonths": 24,
-      "firstAtKm": 180000,
+      "firstAtKm": 195000,
       "actions": [
         "בדיקת מערכת הקירור",
         "החלפת נוזל קירור מנוע וממיר"
@@ -497,18 +534,21 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 3,
       "sourceIds": [
+        "s19",
+        "s18",
         "s13",
         "s3",
         "s16",
         "s17"
       ],
-      "notes": "European edition: first at 180,000 km / 10 years, then every 30,000 km / 24 months. Australian edition: first at 195,000 km / 120 months.",
+      "notes": "IMPORTER DOCUMENT [s19]: Same row in the 2024 edition and the 2026 edition [s20]. | Earlier notes: IMPORTER DOCUMENT [s18]: 'החלפה ראשונה 195,000 ק\"מ ואח\"כ כל 30,000 ק\"מ או שנתיים' (p. 9-9). Changed from 30000 km / 24 months (first at 180000 km), which came from the European edition. | Earlier notes: European edition: first at 180,000 km / 10 years, then every 30,000 km / 24 months. Australian edition: first at 195,000 km / 120 months.",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Not computed: a part price or the interval is missing.",
+      "noteHe": "לפי ספר הרכב של היבואן: החלפה ראשונה ב-195,000 ק\"מ, ואז כל 30,000 ק\"מ או שנתיים."
     }
   ],
   "realServicePrices": [
@@ -523,12 +563,12 @@
     }
   ],
   "missing": [
-    "Any Israeli source for this generation: interval, what each service includes, service prices",
-    "Which manual edition Israeli garages follow (spark plugs 160,000 vs 75,000 km; air filter; cabin filter)",
     "Part prices on pages naming the 2023+ hybrid (cabin filter, spark plugs, oil)",
-    "Inverter coolant capacity; spark plug type"
+    "Inverter coolant capacity; spark plug type",
+    "Israeli service prices and what each service includes",
+    "Cabin filter and engine clutch actuator fluid intervals: not in the importer's table"
   ],
-  "status": "DRAFT - weak: oil interval solid; other items differ between the manual's European and Australian editions and no Israeli source says which applies",
+  "status": "DRAFT - oil, air filter, brake fluid, spark plugs, HSG belt and coolant follow the importer's Hebrew owner's manual (2023 edition); cabin filter and actuator fluid still from foreign editions",
   "checkedAgainstSources": "2026-12-02",
   "importerPartPrices": [
     {

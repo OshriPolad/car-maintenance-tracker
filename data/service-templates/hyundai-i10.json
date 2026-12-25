@@ -229,6 +229,14 @@
       "url": "https://ambil-shop.co.il/product/11793/",
       "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s26",
+      "type": "importer owner's manual (Hebrew, Colmobil)",
+      "title": "Colmobil (Hyundai importer) Hebrew owner's manual for the i10 2014-2019 (424 pages): 'לוח זמנים לתחזוקה מתוכננת רגילה - מנוע בנזין', printed pages 7-9 to 7-13. One schedule table: first service at 15,000 km, then every 20,000 km, or every 12 months. Listed on the importer's manuals page https://www.hyundaimotors.co.il/maintenance/.",
+      "url": "https://res.cloudinary.com/colmobil/images/v1716388497/ספר-רכב-יונדאי-i10-2014-2019_53335bdc4/ספר-רכב-יונדאי-i10-2014-2019_53335bdc4.pdf",
+      "access": "opened in a browser by the lead; the pages are rotated, so the table was read from the page images and matched to the text layer",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -275,14 +283,15 @@
         "max": 1.1,
         "origin": "see _pricing-assumptions.json"
       },
-      "sourcesCount": 2,
+      "sourcesCount": 3,
       "sourceIds": [
+        "s26",
         "s1",
         "s2",
         "s21",
         "s22"
       ],
-      "notes": "First at 15,000 km, then every 20,000 km, or once a year (manual Europe table + importer table 2016). A press car's first service at a Hyundai centre was at about 15,000 km. New drain plug washer at each change.",
+      "notes": "IMPORTER DOCUMENT [s26]: Engine oil and filter: R in every column (15,000, 35,000, 55,000 ... km; 12, 24, 36 ... months), p. 7-9. | Earlier notes: First at 15,000 km, then every 20,000 km, or once a year (manual Europe table + importer table 2016). A press car's first service at a Hyundai centre was at about 15,000 km. New drain plug washer at each change.",
       "cost": {
         "type": "estimated",
         "partsMin": 120,
@@ -336,12 +345,13 @@
         "max": 0.6,
         "origin": "see _pricing-assumptions.json"
       },
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s26",
         "s2",
         "s4"
       ],
-      "notes": "Importer table (2016): replaced at the 35,000 and 75,000 km services, i.e. every 40,000 km or two years. An independent garage says every two years or 30,000 km.",
+      "notes": "IMPORTER DOCUMENT [s26]: Brake / clutch fluid: I at 15,000 km, R at 35,000 km, then alternating: replace at 35,000 km and every 40,000 km / 24 months after it (p. 7-11). | Earlier notes: Importer table (2016): replaced at the 35,000 and 75,000 km services, i.e. every 40,000 km or two years. An independent garage says every two years or 30,000 km.",
       "cost": {
         "type": "estimated",
         "partsMin": 35,
@@ -358,9 +368,9 @@
     {
       "id": "cabin-filter",
       "name": "החלפת מסנן מזגן (מסנן אבקנים)",
-      "intervalKm": 40000,
-      "intervalMonths": 24,
-      "firstAtKm": 35000,
+      "intervalKm": 20000,
+      "intervalMonths": 12,
+      "firstAtKm": 15000,
       "actions": [
         "החלפת מסנן מזגן"
       ],
@@ -383,15 +393,16 @@
         "max": 0.4,
         "origin": "see _pricing-assumptions.json"
       },
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s26",
         "s2",
         "s4",
         "s21",
         "s23",
         "s24"
       ],
-      "notes": "Importer table (2016): replaced at the 35,000 and 75,000 km services, i.e. every 40,000 km or two years. An independent garage says every two years or 30,000 km.",
+      "notes": "IMPORTER DOCUMENT [s26]: Climate-control air filter (if fitted): R in EVERY column, i.e. replaced at every service (15,000 km, then every 20,000 km, or 12 months), p. 7-12. Recorded difference: the importer's 2016 service table, as reported by the press, replaced it only at the 35,000 and 75,000 km services; the owner's manual is the importer's own document and is the more cautious of the two, so it is used. Changed from 40000 km / 24 months (first at 35000 km), which came from the importer's 2016 service table as reported by the press. | Earlier notes: Importer table (2016): replaced at the 35,000 and 75,000 km services, i.e. every 40,000 km or two years. An independent garage says every two years or 30,000 km.",
       "cost": {
         "type": "estimated",
         "partsMin": 23,
@@ -403,7 +414,8 @@
       },
       "costMin": 113,
       "costMax": 510,
-      "costNote": "Added to a periodic visit: parts + extra labour only."
+      "costNote": "Added to a periodic visit: parts + extra labour only.",
+      "noteHe": "לפי ספר הרכב של היבואן: החלפה בכל טיפול (15,000 ק\"מ ואז כל 20,000 ק\"מ, או פעם בשנה)."
     },
     {
       "id": "air-filter",
@@ -433,14 +445,15 @@
         "max": 0.3,
         "origin": "see _pricing-assumptions.json"
       },
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s26",
         "s2",
         "s4",
         "s21",
         "s25"
       ],
-      "notes": "Importer table (2016): replaced at the 35,000 and 75,000 km services, i.e. every 40,000 km or two years. The manual's mark counts are consistent with this but could not be read cleanly.",
+      "notes": "IMPORTER DOCUMENT [s26]: Air cleaner filter: I at 15,000 km, R at 35,000 km, then alternating: replace at 35,000 km and every 40,000 km / 24 months after it (p. 7-9). | Earlier notes: Importer table (2016): replaced at the 35,000 and 75,000 km services, i.e. every 40,000 km or two years. The manual's mark counts are consistent with this but could not be read cleanly.",
       "cost": {
         "type": "estimated",
         "partsMin": 31,
@@ -482,13 +495,14 @@
         "max": 0.8,
         "origin": "see _pricing-assumptions.json"
       },
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s26",
         "s1",
         "s21",
         "s15"
       ],
-      "notes": "Manual, Europe table: replace every 160,000 km (100,000 miles); no months figure printed (s1). The 'except Europe' value was not readable. Third-party auto-abc gives 45,000 km (s19) and Haynes a generic 30,000-60,000 km (s10) - both conflict with the manual and were not used. Does not fall inside a normal ownership horizon for most cars; garages may replace earlier. A single original plug is listed at 65 without saying per plug or per set.",
+      "notes": "IMPORTER DOCUMENT [s26]: 'החלפה כל 160,000 ק\"מ', no months printed (p. 7-9). | Earlier notes: Manual, Europe table: replace every 160,000 km (100,000 miles); no months figure printed (s1). The 'except Europe' value was not readable. Third-party auto-abc gives 45,000 km (s19) and Haynes a generic 30,000-60,000 km (s10) - both conflict with the manual and were not used. Does not fall inside a normal ownership horizon for most cars; garages may replace earlier. A single original plug is listed at 65 without saying per plug or per set.",
       "cost": {
         "type": "estimated",
         "partsMin": 282,
@@ -524,11 +538,12 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 0,
+      "sourcesCount": 1,
       "sourceIds": [
+        "s26",
         "s1"
       ],
-      "notes": "UNVERIFIED: the manual pages with the coolant row could not be opened by the checker. The values (first at 210,000 km / 120 months, then 40,000 km / 24 months) are the first researcher's reading. 5.2 L for the automatic (official manual).",
+      "notes": "IMPORTER DOCUMENT [s26]: 'החלפה ראשונה - 210,000 ק\"מ או 120 חודשים, לאחר מכן החלף כל 40,000 ק\"מ או 24 חודשים' (p. 7-11). | Earlier notes: Earlier marked unverified because the checker could not open the manual pages; now read in the importer's Hebrew book. the manual pages with the coolant row could not be opened by the checker. The values (first at 210,000 km / 120 months, then 40,000 km / 24 months) are the first researcher's reading. 5.2 L for the automatic (official manual).",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -603,13 +618,10 @@
     }
   ],
   "missing": [
-    "Coolant interval (manual pages not readable)",
-    "Manual rows for brake fluid and cabin filter (importer table used instead)",
-    "The manual's 'except Europe' table",
     "Current authorized-centre prices",
     "Coolant price"
   ],
-  "status": "DRAFT - service pattern confirmed by the manual's Europe table and the importer's 2016 table; coolant interval unverified",
+  "status": "DRAFT - service pattern and item intervals confirmed by the importer's Hebrew owner's manual (2014-2019)",
   "visitPattern": [
     {
       "atKm": [

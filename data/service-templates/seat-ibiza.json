@@ -370,7 +370,12 @@
           "priceSource": ""
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 15 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 1,
       "sourceIds": [
         "s2",
@@ -403,7 +408,12 @@
           "priceSource": "s9"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 5 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 1,
       "sourceIds": [
         "s2",
@@ -411,10 +421,18 @@
         "s3"
       ],
       "notes": "ISRAELI BASIS: importer (Champion Motors) service table published by auto.co.il with Engie, 16.09.2016 (s2): 15,000 km oil + oil filter; 30,000 km adds air filter and cabin filter; 60,000 km adds spark plugs; by km or once a year. The table is for the PREVIOUS generation Ibiza (same 1.0 TSI engine family from 2015); not confirmed for 2017+. Earlier value from the sister model (Arona, third-party schedule): 60,000 km / 48 months (agrees).",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "cost": {
+        "type": "estimated",
+        "partsMin": 99,
+        "partsMax": 99,
+        "independentMin": 189,
+        "independentMax": 419,
+        "authorizedMin": 234,
+        "authorizedMax": 579
+      },
+      "costMin": 189,
+      "costMax": 579,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "brake-fluid",

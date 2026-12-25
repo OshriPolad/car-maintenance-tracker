@@ -459,7 +459,12 @@
           "totalNote": "price per unit multiplied by 4"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 5 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 2,
       "sourceIds": [
         "s28",
@@ -467,10 +472,18 @@
         "s12"
       ],
       "notes": "IMPORTER DOCUMENT [s28]: Spark plugs: R at 35,000, 75,000, 115,000, 155,000 km: replace at 35,000 km and every 40,000 km / 24 months after it (p. 7-9). Changed from 40000 km / 24 months, which came from the Finnish (Europe-market) manual. | Earlier notes: Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: replace every 40,000 km / 24 months.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 104,
+        "partsMax": 900,
+        "independentMin": 194,
+        "independentMax": 1220,
+        "authorizedMin": 239,
+        "authorizedMax": 1380
+      },
+      "costMin": 194,
+      "costMax": 1380,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
       "noteHe": "לפי ספר הרכב של היבואן: החלפה ב-35,000 ק\"מ ואז כל 40,000 ק\"מ או שנתיים."
     },
     {
@@ -498,7 +511,12 @@
           "totalNote": "price per unit multiplied by 2"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 13 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 2,
       "sourceIds": [
         "s28",
@@ -509,10 +527,18 @@
         "s22"
       ],
       "notes": "IMPORTER DOCUMENT [s28]: Brake / clutch fluid: I at 15,000 km, R at 35,000 km, then alternating: replace at 35,000 km and every 40,000 km / 24 months after it (p. 7-11). Changed from None km / None months, (no interval was recorded before). | Earlier notes: Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: no scheduled replacement; the water content of the brake and clutch fluid is checked every 40,000 km / 24 months and the fluid is replaced if needed. An Israeli garage says every 2 years or 30,000 km.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 60,
+        "partsMax": 70,
+        "independentMin": 180,
+        "independentMax": 310,
+        "authorizedMin": 240,
+        "authorizedMax": 430
+      },
+      "costMin": 180,
+      "costMax": 430,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
       "noteHe": "לפי ספר הרכב של היבואן: החלפה ב-35,000 ק\"מ ואז כל 40,000 ק\"מ או שנתיים."
     },
     {
@@ -540,7 +566,12 @@
           "totalNote": "one pack or unit covers the job"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 3 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 3,
       "sourceIds": [
         "s28",
@@ -549,10 +580,18 @@
         "s12"
       ],
       "notes": "IMPORTER DOCUMENT [s28]: 'החלפה ראשונה - 95,000 ק\"מ או 60 חודשים, לאחר מכן החלף כל 40,000 ק\"מ' (p. 7-11). The footnote after the km figure was not read, so the months of the repeat stay from the earlier source. Changed from 40000 km / 24 months (first at 100000 km), which came from the Finnish (Europe-market) manual. | Earlier notes: Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: first at 100,000 km / 60 months, then every 40,000 km / 24 months (an English edition of the manual says the same). 6.0 L system capacity.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 71,
+        "partsMax": 71,
+        "independentMin": 221,
+        "independentMax": 311,
+        "authorizedMin": 296,
+        "authorizedMax": 431
+      },
+      "costMin": 221,
+      "costMax": 431,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
       "noteHe": "לפי ספר הרכב של היבואן: החלפה ראשונה ב-95,000 ק\"מ או 5 שנים, ואז כל 40,000 ק\"מ."
     },
     {
@@ -580,7 +619,12 @@
           "totalNote": "price per unit multiplied by 7"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.5,
+        "origin": "ESTIMATE by the project lead, no source: gearbox fluid drain and fill; wide range on purpose",
+        "estimate": true
+      },
       "sourcesCount": 2,
       "sourceIds": [
         "s28",
@@ -592,10 +636,18 @@
         "s12"
       ],
       "notes": "IMPORTER DOCUMENT [s28]: Automatic transmission fluid: I at 15,000 and 35,000 km, R at 55,000 km, then I / R alternating (R at 55,000, 95,000, 135,000 km): replace at 55,000 km and every 40,000 km / 24 months after it (p. 7-12). Severe use: every 40,000 km. Changed from 60000 km / 36 months, which came from the Finnish (Europe-market) manual. | Earlier notes: Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: automatic transmission fluid: inspect at each service, replace every 60,000 km / 36 months. Severe use: 40,000 km.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 385,
+        "partsMax": 1268,
+        "independentMin": 625,
+        "independentMax": 1868,
+        "authorizedMin": 745,
+        "authorizedMax": 2168
+      },
+      "costMin": 625,
+      "costMax": 2168,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
       "noteHe": "לפי ספר הרכב של היבואן: החלפה ב-55,000 ק\"מ ואז כל 40,000 ק\"מ או שנתיים."
     },
     {
@@ -618,7 +670,7 @@
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
     },
     {
       "id": "fuel-filter",
@@ -641,7 +693,12 @@
           "priceBasis": "Prices read December 2026: Colmobil (importer) parts price list: 245.14 before VAT as printed (289.27 with 18% VAT added by us), original, part number 31910-2H000 (fit by a cross-reference row naming the FD 1.6) [s12]; Just Motor: 202, VAT not stated, original, part number 31910-2H000 (unit not stated) [s18]."
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.8,
+        "max": 0.9,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 3 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 2,
       "sourceIds": [
         "s28",
@@ -650,10 +707,18 @@
         "s18"
       ],
       "notes": "IMPORTER DOCUMENT [s28]: Fuel filter: R at 55,000 and 115,000 km: every 60,000 km / 36 months, first at 55,000 km (p. 7-10). Changed from 120000 km / None months, which came from the Finnish (Europe-market) manual. | Earlier notes: Official manual chart for petrol engines (Europe-market edition), read with column positions on 2026-12-02: replace at 60,000 and 120,000 km; a footnote says every 120,000 km when the filter is inside the tank, which is the case here.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 202,
+        "partsMax": 289,
+        "independentMin": 442,
+        "independentMax": 649,
+        "authorizedMin": 562,
+        "authorizedMax": 829
+      },
+      "costMin": 442,
+      "costMax": 829,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
       "noteHe": "לפי ספר הרכב של היבואן: החלפה ב-55,000 ק\"מ ואז כל 60,000 ק\"מ או 3 שנים."
     },
     {

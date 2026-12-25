@@ -475,7 +475,12 @@
           "totalNote": "price per unit multiplied by 4"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 5 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 4,
       "sourceIds": [
         "s24",
@@ -486,10 +491,18 @@
         "s18"
       ],
       "notes": "IMPORTER DOCUMENT [s24]: July 2023 sheet: ה at 90,000 km. | Earlier notes: IMPORTER DOCUMENT [s23]: 'החלף כל 90.000 ק\"מ'. | Earlier notes: s5 confirms km only (every 90,000 km). s6 gives 90,000 km / 6 years. NZ generic hybrid schedule (s8) agrees (90,000 km / 6 years), not counted because RAV4 is not named. US guide (s9) uses 120,000 miles / 144 months - different market, not used. 90,000 km from two sources; 72 months from one.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "cost": {
+        "type": "estimated",
+        "partsMin": 596,
+        "partsMax": 1001,
+        "independentMin": 686,
+        "independentMax": 1321,
+        "authorizedMin": 731,
+        "authorizedMax": 1481
+      },
+      "costMin": 686,
+      "costMax": 1481,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "engine-coolant",
@@ -515,7 +528,12 @@
           "totalNote": "price per unit multiplied by 2"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 3 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 3,
       "sourceIds": [
         "s23",
@@ -527,10 +545,18 @@
         "s22"
       ],
       "notes": "July 2023 sheet [s24] (cars from 2024): first replacement at 150,000 km, then every 75,000 km (the 2019-2023 sheet says every 90,000 km). | IMPORTER DOCUMENT [s23]: 'החלפה ראשונה לאחר 150,000 ק\"מ ומאז כל 90,000 ק\"מ'. | Earlier notes: First replacement at 150,000 km is confirmed by s5 and s6 (s6 adds 10 years). The repeat interval DISAGREES: s5 prints every 90,000 km afterwards (used here), s6 prints every 75,000 km / 5 years, and the NZ generic schedule (s8) also 75,000 km. No months are given for the repeat interval in s5. First change confirmed by two sources; the 90,000 km repeat by one (another says 75,000 km). Quantity is the circuit capacity, not a stated refill amount.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "cost": {
+        "type": "estimated",
+        "partsMin": 330,
+        "partsMax": 438,
+        "independentMin": 480,
+        "independentMax": 678,
+        "authorizedMin": 555,
+        "authorizedMax": 798
+      },
+      "costMin": 480,
+      "costMax": 798,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "inverter-coolant",
@@ -593,7 +619,7 @@
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
     }
   ],
   "realServicePrices": [

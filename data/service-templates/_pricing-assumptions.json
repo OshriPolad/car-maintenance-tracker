@@ -127,5 +127,23 @@
     "Any labour times for scooters",
     "VAT status of most press figures"
   ],
-  "method": "Full visit (oil change): parts + 0.8-1.1 h. Other items are add-ons to a visit: parts + their own extra time. costMin = independent minimum, costMax = authorized maximum; cost.independent* and cost.authorized* give the two ranges separately."
+  "method": "Full visit (oil change): parts + 0.8-1.1 h. Other items are add-ons to a visit: parts + their own extra time. costMin = independent minimum, costMax = authorized maximum; cost.independent* and cost.authorized* give the two ranges separately.",
+  "labourTimeEstimates": {
+    "addedAt": "2026-12-25",
+    "rule": "Where a car service has no sourced labour time, an estimate is used and marked labourHours.estimate = true. Reference jobs take the range of labour times sourced for the same job on other car models in this data set. Jobs with no reference in the data set carry the project lead's own estimate with a wide range. Inspection-only rows get no separate price.",
+    "reference": {
+      "oil-change": "0.8-1.1 h (19 sourced)",
+      "cabin-filter": "0.2-0.4 h (18)",
+      "air-filter": "0.2-0.3 h (15)",
+      "brake-fluid": "0.4-0.6 h (13)",
+      "spark-plugs": "0.3-0.8 h (5)",
+      "coolant": "0.5-0.6 h (3)",
+      "fuel-filter": "0.8-0.9 h (3)"
+    },
+    "leadEstimatesNoSource": {
+      "clutch actuator fluid": "0.4-0.6 h",
+      "HSG belt replacement": "0.8-1.5 h",
+      "gearbox fluid drain and fill": "0.8-1.5 h"
+    }
+  }
 }

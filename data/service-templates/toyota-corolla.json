@@ -483,7 +483,12 @@
           "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 500 ml bottle; the fill quantity is not sourced. Prices read December 2026: Otopoint: 30, VAT not stated, original or aftermarket not stated (Brembo DOT 4, 500 ml) [s21]; MK Motors: 35, VAT not stated, original or aftermarket not stated (Liqui Moly DOT4, 500 ml) [s22]; Autohitech: 35, VAT not stated, original or aftermarket not stated (Brembo DOT4, 500 ml) [s23]. Not in the range (other pack size): Autostore: 79, VAT not stated, original or aftermarket not stated (Castrol React Performance DOT4, 1 L bottle) [s24]."
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 13 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 4,
       "sourceIds": [
         "s31",
@@ -497,10 +502,18 @@
         "s24"
       ],
       "notes": "IMPORTER DOCUMENT [s31]: Brake fluid: R at 30,000, 60,000, 90,000, 120,000, 150,000 km, months note '24 : R'. | Earlier notes: Every 2 years in the Toyota Europe schedule (s2), every 30,000 km / 2 years in Toyota NZ (s3) and at the Israeli garage (s5). Fluid spec from s7. Quantity and Israeli price not found. Months confirmed by 3 sources, km by 2.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "cost": {
+        "type": "estimated",
+        "partsMin": 30,
+        "partsMax": 35,
+        "independentMin": 150,
+        "independentMax": 275,
+        "authorizedMin": 210,
+        "authorizedMax": 395
+      },
+      "costMin": 150,
+      "costMax": 395,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "spark-plugs",
@@ -578,7 +591,12 @@
           "totalNote": "price per unit multiplied by 2"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 3 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 2,
       "sourceIds": [
         "s31",
@@ -590,10 +608,18 @@
         "s27"
       ],
       "notes": "IMPORTER DOCUMENT [s31]: 'החלפה ראשונה ב 150,000 ק\"מ ומאז כל 90,000 ק\"מ'; inspected every 30,000 km. | Earlier notes: First replacement at 150,000 km (2 sources; one adds 10 years). After that: 90,000 km per Toyota Europe's schedule for the previous model, 75,000 km per Toyota New Zealand. Conflict unresolved; 90,000 recorded.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "cost": {
+        "type": "estimated",
+        "partsMin": 330,
+        "partsMax": 438,
+        "independentMin": 480,
+        "independentMax": 678,
+        "authorizedMin": 555,
+        "authorizedMax": 798
+      },
+      "costMin": 480,
+      "costMax": 798,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "inverter-coolant",
@@ -662,7 +688,12 @@
           "totalNote": "price per unit multiplied by 4"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.5,
+        "origin": "ESTIMATE by the project lead, no source: gearbox fluid drain and fill; wide range on purpose",
+        "estimate": true
+      },
       "sourcesCount": 1,
       "sourceIds": [
         "s31",
@@ -674,10 +705,18 @@
         "s30"
       ],
       "notes": "IMPORTER DOCUMENT [s31]: Hybrid transaxle fluid (with differential): regular use I (inspect) at 60,000 and 120,000 km, months note '48 : I'; no replacement in regular use. Severe use: inspect at 45,000 and 135,000 km, replace at 90,000 km ('36 : I, 72 : R'). Changed from None km / None months, (no interval was recorded before). | Earlier notes: Toyota New Zealand lists replacement at 90,000 km / 6 years. The European document could not be read for this row. Interval left empty until an Israeli source confirms.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 360,
+        "partsMax": 560,
+        "independentMin": 600,
+        "independentMax": 1160,
+        "authorizedMin": 720,
+        "authorizedMax": 1460
+      },
+      "costMin": 600,
+      "costMax": 1460,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
       "noteHe": "לפי לוח האחזקה של היבואן: בדיקה בלבד כל 60,000 ק\"מ או 4 שנים. בתנאים קשים: החלפה ב-90,000 ק\"מ."
     },
     {
@@ -704,7 +743,12 @@
           "totalMax": 66
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "ESTIMATE by the project lead, no source: filter cleaning; wide range on purpose",
+        "estimate": true
+      },
       "sourcesCount": 2,
       "sourceIds": [
         "s31",
@@ -712,10 +756,18 @@
         "s2"
       ],
       "notes": "IMPORTER DOCUMENT [s31]: Hybrid battery air filter: C (clean) in every column, i.e. cleaned at every service (15,000 km). Changed from 30000 km / 24 months, which came from other markets' documents. | Earlier notes: This is a clean/inspect item, not a scheduled replacement: Toyota NZ (s3) says inspect every 15,000 km and clean every 30,000 km; Toyota Europe (s2) lists cleaning every 15,000 km for severe use only. The part is only needed if damaged. Prices: 55 NIS incl. VAT (s13, regular 60) and 66 NIS sale / 120 regular (s12); s12 also lists an original filter for 2023+ at 109 NIS.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 55,
+        "partsMax": 66,
+        "independentMin": 115,
+        "independentMax": 186,
+        "authorizedMin": 145,
+        "authorizedMax": 246
+      },
+      "costMin": 115,
+      "costMax": 246,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
       "noteHe": "לפי לוח האחזקה של היבואן: ניקוי בכל טיפול (כל 15,000 ק\"מ)."
     }
   ],

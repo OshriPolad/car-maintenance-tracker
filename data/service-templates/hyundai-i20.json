@@ -539,7 +539,12 @@
           "priceBasis": "unknown"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 5 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 1,
       "sourceIds": [
         "s21",
@@ -550,10 +555,18 @@
         "s5"
       ],
       "notes": "Importer manual (s21, PDF p.391-394): spark plugs 'replace every 160,000 km' (no month value). One foreign site gave the same figure. The previous generation's importer table changed plugs at 35,000 km; that is a different car.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: labour for this job is not established.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 74,
+        "partsMax": 225,
+        "independentMin": 164,
+        "independentMax": 545,
+        "authorizedMin": 209,
+        "authorizedMax": 705
+      },
+      "costMin": 164,
+      "costMax": 705,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
       "noteHe": "החלפה כל 160,000 ק\"מ, לפי ספר הרכב של היבואן."
     },
     {
@@ -589,7 +602,7 @@
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing.",
+      "costNote": "Inspection done as part of the periodic visit; no separate price.",
       "noteHe": "בדיקה ראשונה ב-90,000 ק\"מ או 6 שנים, ואז כל 30,000 ק\"מ או שנתיים. לפי ספר הרכב של היבואן."
     },
     {
@@ -616,7 +629,12 @@
           "totalNote": "one pack or unit covers the job"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 3 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 1,
       "sourceIds": [
         "s21",
@@ -625,10 +643,18 @@
         "s23"
       ],
       "notes": "Importer manual (s21, PDF p.391-394): engine coolant, first replacement at 200,000 km or 120 months, then every 40,000 km or 24 months. Capacity 4.3 L for the 1.25 / 1.4 engines (PDF p.482). The earlier 210,000 km figure came from one foreign site.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 71,
+        "partsMax": 71,
+        "independentMin": 221,
+        "independentMax": 311,
+        "authorizedMin": 296,
+        "authorizedMax": 431
+      },
+      "costMin": 221,
+      "costMax": 431,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
       "noteHe": "החלפה ראשונה ב-200,000 ק\"מ או 10 שנים, ואז כל 40,000 ק\"מ או שנתיים. לפי ספר הרכב של היבואן."
     },
     {
@@ -670,7 +696,7 @@
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing.",
+      "costNote": "Inspection done as part of the periodic visit; no separate price.",
       "noteHe": "בדיקה כל 60,000 ק\"מ או 4 שנים, לפי ספר הרכב של היבואן. זו בדיקה ולא החלפה."
     }
   ],

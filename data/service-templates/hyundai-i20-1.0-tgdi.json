@@ -308,7 +308,12 @@
           "priceBasis": "Part number 26300-02503: a Hyundai dealer page names this engine and these years (checker). Prices read December 2026: Colmobil (importer) parts price list: 116.39 before VAT as printed (137.34 with 18% VAT added by us), original, part number 26300-02503 [s18]; Autostore: 30 incl. VAT, original, part number 26300-02503 [s19]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged."
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 19 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 4,
       "sourceIds": [
         "s30",
@@ -326,12 +331,12 @@
       "notes": "IMPORTER DOCUMENT [s30]: Engine oil and filter: R in every column (15,000 km / 12 months), p. 6-12. | Earlier notes: Importer manual (s17, PDF p.391): engine oil and oil filter are replaced in every column, every 15,000 km or 12 months. Capacity 3.6 L drain and refill for the 1.0 petrol engine; classification API latest, ILSAC latest or ACEA A5/B5 (s17, PDF p.482). Viscosities allowed for the Kappa 1.0 T-GDI: 20W-50, 15W-40, 10W-30, 0W-30, 5W-30, 5W-40; the manual recommends 5W-40 and names Shell Helix Ultra A3/B4 5W-40 for the turbo petrol engine (s17, PDF p.483). Earlier sources: 15,000 km / 12 months for this engine: s2/s3 (German site, manual-gearbox rows), the 1.0L T-GDI oil row of the European manual (s1, scrambled text) and a Greek survey (s14). Turkey (s4/s5) prices 15,000 km steps. No importer confirmation for Israel.",
       "cost": {
         "type": "estimated from real Israeli prices",
-        "partsMin": null,
-        "partsMax": null,
+        "partsMin": 179,
+        "partsMax": 292,
         "independentMin": 449,
         "independentMax": 650,
-        "authorizedMin": null,
-        "authorizedMax": null,
+        "authorizedMin": 539,
+        "authorizedMax": 952,
         "ownersPaid": {
           "label": "טיפול תקופתי ליונדאי i20",
           "average": 927,
@@ -345,8 +350,8 @@
         }
       },
       "costMin": 449,
-      "costMax": 650,
-      "costNote": "Not computed from parts (no part prices for this engine). The independent range is two real Israeli garage prices for an i20 oil-and-filter service (s11: 449, s12: 650 incl. labour and VAT); both pages are generic i20 pages that do not name the engine. No authorized-garage price for this car was found.",
+      "costMax": 952,
+      "costNote": "Not computed from parts (no part prices for this engine). The independent range is two real Israeli garage prices for an i20 oil-and-filter service (s11: 449, s12: 650 incl. labour and VAT); both pages are generic i20 pages that do not name the engine. No authorized-garage price for this car was found. Authorized-garage range added as parts + estimated labour.",
       "noteHe": "כל 15,000 ק\"מ או שנה, לפי ספר הרכב של היבואן. המחיר הוא הערכה."
     },
     {
@@ -370,7 +375,12 @@
           "priceBasis": "Part number 97133-2H001 (dealer page names this engine and years). Prices read December 2026: Colmobil (importer) parts price list: 208.00 before VAT as printed (245.44 with 18% VAT added by us), original, part number 97133-2H001 [s18]; Just Motor: 200, VAT not stated, original, part number 97133-2H001 (unit not stated) [s20]; Topaz Parts: 55 incl. VAT, original or aftermarket not stated (titled for i20 from 2015) [s21]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged."
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.4,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 18 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 3,
       "sourceIds": [
         "s30",
@@ -381,10 +391,18 @@
         "s21"
       ],
       "notes": "IMPORTER DOCUMENT [s30]: Climate-control air filter: R in every column (15,000 km / 12 months), p. 6-15. | Earlier notes: Importer manual (s17, PDF p.394): the climate-control air filter is replaced in every column, every 15,000 km or 12 months. Weak: s2 only says the cabin filter is replaced as part of each inspection (15,000 km / 12 months) for the 1.0 T-GDi; it gives the filter no interval of its own. A generic Israeli i20 garage page replaces it every 2 years or 30,000 km (s12). Recorded as the more cautious value.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: no part price.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 55,
+        "partsMax": 245,
+        "independentMin": 115,
+        "independentMax": 405,
+        "authorizedMin": 145,
+        "authorizedMax": 485
+      },
+      "costMin": 115,
+      "costMax": 485,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
       "noteHe": "מוחלף בכל טיפול (15,000 ק\"מ או שנה), לפי ספר הרכב של היבואן."
     },
     {
@@ -408,7 +426,12 @@
           "priceBasis": "Part number 28113-C8000 (dealer page names this engine and years). One seller only: the importer. Prices read December 2026: Colmobil (importer) parts price list: 238.96 before VAT as printed (281.97 with 18% VAT added by us), original, part number 28113-C8000 [s18]."
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 15 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 2,
       "sourceIds": [
         "s30",
@@ -418,10 +441,18 @@
         "s18"
       ],
       "notes": "IMPORTER DOCUMENT [s30]: Air cleaner filter: I at 15,000 km, R at 30,000 km, then alternating: every 30,000 km / 24 months (p. 6-12). | Earlier notes: Importer manual (s17, PDF p.391): air cleaner filter is inspected at 15,000 km and replaced at 30,000, 60,000, 90,000 and 120,000 km, so every 30,000 km or 24 months. Earlier: s2 says the air filter is only cleaned at the standard service for this engine; s1's row was scrambled.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 282,
+        "partsMax": 282,
+        "independentMin": 342,
+        "independentMax": 402,
+        "authorizedMin": 372,
+        "authorizedMax": 462
+      },
+      "costMin": 342,
+      "costMax": 462,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
       "noteHe": "החלפה כל 30,000 ק\"מ או שנתיים, ובדיקה בכל טיפול. לפי ספר הרכב של היבואן."
     },
     {
@@ -448,7 +479,12 @@
           "totalNote": "price per unit multiplied by 2"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 13 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 1,
       "sourceIds": [
         "s17",
@@ -460,10 +496,18 @@
         "s28"
       ],
       "notes": "The importer's Hebrew manual [s30] (p. 6-14) marks brake/clutch fluid I (inspect) in EVERY column and prints no replacement interval; the interval below comes from the other sources. | ESTIMATE kept: every 2 years or 30,000 km, from one generic Israeli i20 garage page (s12). The importer manual (s17, PDF p.393) only INSPECTS the brake/clutch fluid in every column of the regular schedule and prints no replacement interval, so there is still no manufacturer or importer replacement figure for this car. Fluid: FMVSS116 DOT-4, 0.7-0.8 L (s17, PDF p.483). s2 does not list brake fluid in the service scope for this engine.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 60,
+        "partsMax": 70,
+        "independentMin": 180,
+        "independentMax": 310,
+        "authorizedMin": 240,
+        "authorizedMax": 430
+      },
+      "costMin": 180,
+      "costMax": 430,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
       "noteHe": "הערכה: כל שנתיים או 30,000 ק\"מ, לפי נוהג של מוסכים בישראל ל-i20. בספר הרכב של היבואן הנוזל רק נבדק בכל טיפול, ולא מודפס מועד להחלפה."
     },
     {
@@ -490,7 +534,12 @@
           "totalNote": "price per unit multiplied by 3"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 5 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 3,
       "sourceIds": [
         "s30",
@@ -501,10 +550,18 @@
         "s22"
       ],
       "notes": "IMPORTER DOCUMENT [s30]: 'החלף כל 160,000 ק\"מ' (p. 6-12). | Earlier notes: Importer manual (s17, PDF p.391): spark plugs 'replace every 160,000 km' for the petrol engines of this manual, which covers the 1.0 T-GDI; no month limit is printed. This settles the earlier 75,000 vs 160,000 km conflict in favour of 160,000 km: s2 also says 160,000 km for this engine. The 75,000 km figure came from the scrambled text of the European manual (s1), where the row it belonged to could not be read, and from the expensive 75,000 km step in the Turkish price lists (s4, s5), which do not state their contents. Plug type and number are still not read from an opened source.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 267,
+        "partsMax": 642,
+        "independentMin": 357,
+        "independentMax": 962,
+        "authorizedMin": 402,
+        "authorizedMax": 1122
+      },
+      "costMin": 357,
+      "costMax": 1122,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
       "noteHe": "החלפה כל 160,000 ק\"מ, לפי ספר הרכב של היבואן."
     },
     {
@@ -531,7 +588,12 @@
           "totalNote": "one pack or unit covers the job"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 3 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 2,
       "sourceIds": [
         "s30",
@@ -541,10 +603,18 @@
         "s18"
       ],
       "notes": "IMPORTER DOCUMENT [s30]: First replacement 200,000 km or 120 months, then every 40,000 km or 24 months (p. 6-14). | Earlier notes: Importer manual (s17, PDF p.392-393): first replacement at 200,000 km or 120 months, then every 40,000 km or 24 months. The 120-month first limit cannot be stored in firstAtKm. System capacity 6.4 L for the 1.0 petrol engine; antifreeze mixed with water, ethylene based coolant for an aluminium radiator (s17, PDF p.483). Earlier single source s2 (German site) said first at 210,000 km or 10 years; the importer manual's 200,000 km is recorded.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 71,
+        "partsMax": 71,
+        "independentMin": 221,
+        "independentMax": 311,
+        "authorizedMin": 296,
+        "authorizedMax": 431
+      },
+      "costMin": 221,
+      "costMax": 431,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
       "noteHe": "החלפה ראשונה ב-200,000 ק\"מ או 10 שנים, ואז כל 40,000 ק\"מ או שנתיים. לפי ספר הרכב של היבואן."
     },
     {
@@ -569,7 +639,7 @@
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed.",
+      "costNote": "Inspection done as part of the periodic visit; no separate price.",
       "noteHe": "בדיקה כל 60,000 ק\"מ או 4 שנים, לפי ספר הרכב של היבואן. זו בדיקה ולא החלפה."
     },
     {
@@ -594,7 +664,7 @@
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed.",
+      "costNote": "Inspection done as part of the periodic visit; no separate price.",
       "noteHe": "בדיקה ראשונה ב-90,000 ק\"מ או 6 שנים, ואז כל 30,000 ק\"מ או שנתיים. לפי ספר הרכב של היבואן."
     }
   ],

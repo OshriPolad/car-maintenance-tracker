@@ -109,6 +109,9 @@ export default function NextServiceCard({
               <PriceRow label="עבודה (משוער) · מוסך מורשה" value={labour.authorized} />
             )}
           </dl>
+          {!hasPrices && item.parts.length > 0 && (
+            <p className="text-xs text-slate-500">המחיר לחלקים בלבד. עלות העבודה אינה כלולה.</p>
+          )}
           {hasPrices && (
             <dl className="space-y-1 border-t border-slate-200 pt-2 font-medium">
               {prices.independent && (

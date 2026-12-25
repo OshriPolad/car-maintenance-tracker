@@ -323,6 +323,23 @@ describe("VehiclePage", () => {
       expect(screen.queryByText(/עבודה \(משוער\)/)).toBeNull();
     });
 
+    it("says the price is for parts only when the data has no garage total", async () => {
+      const partsOnly: ScheduledService = { ...OIL, item: { ...OIL.item, cost: null } };
+      mocks.getNextServices.mockResolvedValue(nextServices({ scheduled: [partsOnly] }));
+      renderPage();
+
+      expect(await screen.findByText("המחיר לחלקים בלבד. עלות העבודה אינה כלולה.")).toBeTruthy();
+      expect(screen.queryByText("סה״כ במוסך עצמאי")).toBeNull();
+    });
+
+    it("does not say parts only when a garage total is shown", async () => {
+      mocks.getNextServices.mockResolvedValue(nextServices({ scheduled: [OIL] }));
+      renderPage();
+
+      await screen.findByText("סה״כ במוסך עצמאי");
+      expect(screen.queryByText(/לחלקים בלבד/)).toBeNull();
+    });
+
     it("marks a service that was calculated by assuming the vehicle was serviced on schedule", async () => {
       mocks.getNextServices.mockResolvedValue(
         nextServices({ scheduled: [{ ...OIL, assumed: true }, AIR] }),

@@ -362,7 +362,7 @@
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
     },
     {
       "id": "brake-fluid",
@@ -482,7 +482,12 @@
           "priceSource": "s23, s24, s25"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 5 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 2,
       "sourceIds": [
         "s4",
@@ -492,10 +497,18 @@
         "s25"
       ],
       "notes": "Skoda brochure: every 4 years (60,000 km) (s4). CompleteCar: 60,000 km / 48 months (s5). ERWIN data quoted on Briskoda for the Mk3 1.4 TSI is 37k miles / 4 years (s7, miles, consistent, not counted). Matches the 'larger service at 60,000 km' reported by Walla (s1).",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "cost": {
+        "type": "estimated",
+        "partsMin": 99,
+        "partsMax": 149,
+        "independentMin": 189,
+        "independentMax": 469,
+        "authorizedMin": 234,
+        "authorizedMax": 629
+      },
+      "costMin": 189,
+      "costMax": 629,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "air-filter",

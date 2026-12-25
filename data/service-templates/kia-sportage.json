@@ -337,7 +337,12 @@
           "priceBasis": "One seller only: the importer. Prices read December 2026: Talcar (Kia importer) parts price list: 234.75 before VAT as printed (277.00 with 18% VAT added by us), original, part number 28113-D3300 (importer row names the Sportage 2016 generation) [s15]."
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 15 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 2,
       "sourceIds": [
         "s20",
@@ -345,10 +350,18 @@
         "s15"
       ],
       "notes": "IMPORTER DOCUMENT [s20]: Air cleaner element: I (inspect) at 30,000, 90,000, 150,000, 210,000 km and R (replace) at 60,000, 120,000, 180,000, 240,000 km; that is, replace every 60,000 km / 48 months (p. 8-17). Changed from 45000 km / 36 months, which came from a non-Israeli table. | Earlier notes: Read from the same column as the 15,000 km oil interval: inspect each visit, replace at 36 and 72 months (45,000 km steps). The manual's Middle East / India / China column replaces it at every 15,000 km visit instead; which one Israeli dealers apply is not confirmed. No Israeli price found.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 277,
+        "partsMax": 277,
+        "independentMin": 337,
+        "independentMax": 397,
+        "authorizedMin": 367,
+        "authorizedMax": 457
+      },
+      "costMin": 337,
+      "costMax": 457,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
       "noteHe": "לפי ספר הרכב של היבואן: בדיקה כל 30,000 ק\"מ, החלפה כל 60,000 ק\"מ או 4 שנים."
     },
     {
@@ -375,7 +388,12 @@
           "totalNote": "one pack or unit covers the job"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 13 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 3,
       "sourceIds": [
         "s20",
@@ -387,10 +405,18 @@
         "s19"
       ],
       "notes": "IMPORTER DOCUMENT [s20]: Brake / clutch fluid: R in every column, i.e. every 30,000 km / 24 months (p. 8-18). | Earlier notes: Manual: inspect on odd years, replace at 24 / 48 / 72 / 96 months. An Israeli garage page for the Sportage also says every two years, billed separately. Fluid spec, quantity and price not found. Months confirmed by 2 sources, km by 1.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "cost": {
+        "type": "estimated",
+        "partsMin": 30,
+        "partsMax": 35,
+        "independentMin": 150,
+        "independentMax": 275,
+        "authorizedMin": 210,
+        "authorizedMax": 395
+      },
+      "costMin": 150,
+      "costMax": 395,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "spark-plugs",
@@ -416,7 +442,12 @@
           "totalNote": "price per unit multiplied by 4"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 5 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 2,
       "sourceIds": [
         "s20",
@@ -424,10 +455,18 @@
         "s15"
       ],
       "notes": "IMPORTER DOCUMENT [s20]: Nu 2.0 MPI: 'החלף כל 150,000 ק\"מ או 120 חודשים' (p. 8-16). | Earlier notes: Applies to the 2.0 MPI. For comparison the Israeli garage list marks plugs at 75,000 km for the QL 1.6 turbo. Plug type and Israeli price not found.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "cost": {
+        "type": "estimated",
+        "partsMin": 740,
+        "partsMax": 740,
+        "independentMin": 830,
+        "independentMax": 1060,
+        "authorizedMin": 875,
+        "authorizedMax": 1220
+      },
+      "costMin": 830,
+      "costMax": 1220,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "coolant",
@@ -449,7 +488,12 @@
           "priceSource": ""
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 3 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 2,
       "sourceIds": [
         "s20",
@@ -481,7 +525,7 @@
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
     }
   ],
   "realServicePrices": [

@@ -632,7 +632,8 @@
   "missing": [
     "Importer (Colmobil) confirmation of the 15,000 km interval (one Israeli site says 20,000 km)",
     "Petrol fuel filter: the official table says every 150,000 km or 10 years (not yet a service entry)",
-    "Oil price specific to this model; spark plug price basis"
+    "Oil price specific to this model; spark plug price basis",
+    "CVT fluid spec for the 2.0 engine from an official document, and its full volume; brake fluid quantity"
   ],
   "status": "DRAFT - good: full schedule from Mitsubishi's official table for this model (Australian market); Israeli interval not confirmed by the importer",
   "checkedAgainstSources": "2026-12-02",

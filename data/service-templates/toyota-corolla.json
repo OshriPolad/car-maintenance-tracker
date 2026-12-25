@@ -281,6 +281,14 @@
       "url": "https://books.union-motors.co.il/app/api/files/808/download",
       "access": "opened in the browser's PDF viewer by the lead and read from the page image (text layer could not be extracted on this site); read twice at two zoom levels",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s32",
+      "type": "press",
+      "title": "ynet car supplement (08.04.2020): service cost comparison; figures attributed to the importer's service department",
+      "url": "https://www.ynet.co.il/articles/0,7340,L-5705749,00.html",
+      "access": "opened by a research agent and re-opened by an independent checker (2026-12-25)",
+      "date": "2020-04-08"
     }
   ],
   "services": [
@@ -787,6 +795,30 @@
       "provider": "MK Motors",
       "date": "2026-12-02",
       "sourceId": "s6"
+    },
+    {
+      "service": "טיפול תקופתי בסיסי: שמן מנוע, מסנן שמן, בדיקות (מוסך עצמאי)",
+      "price": 650,
+      "priceMax": null,
+      "provider": "AD Raanana; incl. labour and VAT; years and engine not named; filters, brake fluid and plugs are extra",
+      "date": "2026-12",
+      "sourceId": "s5"
+    },
+    {
+      "service": "טיפול שנתי: שמן מנוע, מסנן שמן, מסנן אוויר (מוסך עצמאי)",
+      "price": 499,
+      "priceMax": null,
+      "provider": "MK Motors; VAT not stated; names 'Corolla' without hybrid, years or engine",
+      "date": "2026-12",
+      "sourceId": "s6"
+    },
+    {
+      "service": "סך כל הטיפולים עד 120,000 ק\"מ, קורולה היברידית (מוסך מורשה)",
+      "price": 7402,
+      "priceMax": null,
+      "provider": "Cumulative total printed by ynet, attributed to the importer's service department; VAT not stated; not to be divided per visit",
+      "date": "2020-04-08",
+      "sourceId": "s32"
     }
   ],
   "missing": [

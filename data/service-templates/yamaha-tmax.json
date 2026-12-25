@@ -277,6 +277,14 @@
       "url": "https://www.autostore.co.il/product-category/%D7%A0%D7%95%D7%96%D7%9C%D7%99%D7%9D/%D7%A0%D7%95%D7%96%D7%9C%D7%99-%D7%A9%D7%9E%D7%A0%D7%99-%D7%91%D7%9C%D7%9E%D7%99%D7%9D/",
       "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s17",
+      "type": "parts shop",
+      "title": "Dor Motor: original Yamaha service kit for the T-MAX 560 (3 air filters, 2 spark plugs, V-belt, oil filter, drain washer, variator weights and sliders)",
+      "url": "https://dormotor.co.il/product/%D7%A7%D7%99%D7%98-%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-yamaha-t-max560-20-23/",
+      "access": "opened by a research agent and re-opened by an independent checker (2026-12-25)",
+      "date": "no date; read 2026-12"
     }
   ],
   "services": [
@@ -808,6 +816,14 @@
       "provider": "Moto Magazine table",
       "date": "2017-04-22",
       "sourceId": "p2"
+    },
+    {
+      "service": "קיט חלקים מקוריים לטיפול גדול (חלקים בלבד, ללא עבודה)",
+      "price": 2522,
+      "priceMax": null,
+      "provider": "Dor Motor; parts only; VAT not stated; the page gives the fitment as 2020-2021 in one place and 20-23 in another",
+      "date": "2026-12",
+      "sourceId": "s17"
     }
   ],
   "missing": [

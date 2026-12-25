@@ -639,6 +639,14 @@
       "date": "2026-12-02",
       "sourceId": "s14",
       "note": "Hybrid, years and labour not stated"
+    },
+    {
+      "service": "טיפול תקופתי בסיסי: שמן מנוע, מסנן שמן, בדיקות (מוסך עצמאי)",
+      "price": 650,
+      "priceMax": null,
+      "provider": "AD Raanana; incl. labour and VAT; years and engine not named; filters, brake fluid and plugs are extra",
+      "date": "2026-12",
+      "sourceId": "s13"
     }
   ],
   "missing": [

@@ -220,6 +220,14 @@
       "url": "https://kia-israel.co.il/wp-content/uploads/2020/11/ספר-רכב-Kia_Niro_Facelift.pdf",
       "access": "opened in a browser by the lead; schedule read by text position and checked against the page image",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s24",
+      "type": "Israeli forum (copy of an authorized dealer's list)",
+      "title": "CarsForum thread on Ioniq / Niro service costs: a member posted an authorized Kia dealer's price list for the Niro 1.6 hybrid, VAT included (second-hand copy, may be out of date)",
+      "url": "https://carsforum.co.il/topic/653440-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%90%D7%99%D7%95%D7%A0%D7%99%D7%A7-%D7%A7%D7%99%D7%94-%D7%A0%D7%99%D7%A8%D7%95-%D7%A2%D7%9C%D7%95%D7%AA-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%9E%D7%9E%D7%95%D7%A6%D7%A2%D7%AA/",
+      "access": "opened by a research agent and re-opened by an independent checker (2026-12-25)",
+      "date": "2019-01-21"
     }
   ],
   "services": [
@@ -698,6 +706,70 @@
       "date": "accessed 2026-12-02",
       "sourceId": "s9",
       "note": "Page does not state year, generation or hybrid/EV; labour not mentioned explicitly."
+    },
+    {
+      "service": "טיפול 15,000 ק\"מ (מוסך מורשה)",
+      "price": 462,
+      "priceMax": null,
+      "provider": "Authorized Kia dealer's list as copied by a forum member; whole visit, incl. VAT; 2019 or earlier",
+      "date": "2019-01-21",
+      "sourceId": "s24"
+    },
+    {
+      "service": "טיפול 30,000 ק\"מ (מוסך מורשה)",
+      "price": 781,
+      "priceMax": null,
+      "provider": "Authorized Kia dealer's list as copied by a forum member; whole visit, incl. VAT; 2019 or earlier",
+      "date": "2019-01-21",
+      "sourceId": "s24"
+    },
+    {
+      "service": "טיפול 45,000 ק\"מ (מוסך מורשה)",
+      "price": 600,
+      "priceMax": null,
+      "provider": "Authorized Kia dealer's list as copied by a forum member; whole visit, incl. VAT; 2019 or earlier",
+      "date": "2019-01-21",
+      "sourceId": "s24"
+    },
+    {
+      "service": "טיפול 60,000 ק\"מ (מוסך מורשה)",
+      "price": 806,
+      "priceMax": null,
+      "provider": "Authorized Kia dealer's list as copied by a forum member; whole visit, incl. VAT; 2019 or earlier",
+      "date": "2019-01-21",
+      "sourceId": "s24"
+    },
+    {
+      "service": "טיפול 75,000 ק\"מ (מוסך מורשה)",
+      "price": 462,
+      "priceMax": null,
+      "provider": "Authorized Kia dealer's list as copied by a forum member; whole visit, incl. VAT; 2019 or earlier",
+      "date": "2019-01-21",
+      "sourceId": "s24"
+    },
+    {
+      "service": "טיפול 90,000 ק\"מ (מוסך מורשה)",
+      "price": 881,
+      "priceMax": null,
+      "provider": "Authorized Kia dealer's list as copied by a forum member; whole visit, incl. VAT; 2019 or earlier",
+      "date": "2019-01-21",
+      "sourceId": "s24"
+    },
+    {
+      "service": "טיפול 105,000 ק\"מ (מוסך מורשה)",
+      "price": 462,
+      "priceMax": null,
+      "provider": "Authorized Kia dealer's list as copied by a forum member; whole visit, incl. VAT; 2019 or earlier",
+      "date": "2019-01-21",
+      "sourceId": "s24"
+    },
+    {
+      "service": "טיפול 120,000 ק\"מ (מוסך מורשה)",
+      "price": 806,
+      "priceMax": null,
+      "provider": "Authorized Kia dealer's list as copied by a forum member; whole visit, incl. VAT; 2019 or earlier",
+      "date": "2019-01-21",
+      "sourceId": "s24"
     }
   ],
   "missing": [

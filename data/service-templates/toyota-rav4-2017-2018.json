@@ -1,0 +1,530 @@
+{
+  "make": "Toyota",
+  "model": "RAV4",
+  "vehicleType": "CAR",
+  "yearFrom": 2017,
+  "yearTo": 2018,
+  "engine": {
+    "fuelType": "HYBRID",
+    "displacementCc": 2494,
+    "engineCode": "2AR-FXE",
+    "transmission": "e-CVT (hybrid continuously variable), front-wheel drive",
+    "note": "4th generation (facelift). The 2.5 hybrid was the most sold version in both years (carzone.co.il sales by version): 2017: 1,225 of 2,198 (about 56%; Premium 819, Limited 406), 2.0 petrol 4x4 973 (about 44%) [s2]; 2018: 1,405 of 2,046 (about 69%; Premium 779, Limited 626), 2.0 petrol 4x4 639 (about 31%) [s3]. auto.co.il 2017 lists the hybrid as 200 hp combined, FWD, CVT, and the 2.0 as 152 hp AWD CVT [s4]. NOT COVERED: the 2.0 petrol 4x4 CVT (3ZR-FAE). Displacement 2494 cc from carzone and icar (2016 model year) [s2, s5]. Engine code 2AR-FXE is the hybrid engine named in the Toyota Europe schedule that covers AVA42/AVA44 [s6]; the Ministry of Transport registry was not checked. Engine code 2AR-FXE is printed on the importer sheet [s15]."
+  },
+  "israelInterval": {
+    "firstAtKm": null,
+    "km": 15000,
+    "months": 12,
+    "source": "s15",
+    "note": "Importer maintenance sheet for the RAV4 2X4 Hybrid (2AR-FXE): every column is 15,000 km / 12 months [s15]."
+  },
+  "collectedBy": "research agent",
+  "collectedAt": "2026-12-25",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "importer",
+      "title": "Toyota Israel - service booking page (general interval for Toyota models)",
+      "url": "https://www.toyota.co.il/servicebooking",
+      "access": "opened",
+      "date": "stored copy of 2026-12-02"
+    },
+    {
+      "id": "s2",
+      "type": "press",
+      "title": "carzone.co.il - Toyota RAV4 2017, sales by version",
+      "url": "https://www.carzone.co.il/Toyota/RAV4/2017",
+      "access": "opened",
+      "date": "2017 model year"
+    },
+    {
+      "id": "s3",
+      "type": "press",
+      "title": "carzone.co.il - Toyota RAV4 2018, sales by version",
+      "url": "https://www.carzone.co.il/Toyota/RAV4/2018/",
+      "access": "opened",
+      "date": "2018 model year"
+    },
+    {
+      "id": "s4",
+      "type": "press",
+      "title": "auto.co.il - Toyota RAV4 2017 versions",
+      "url": "https://www.auto.co.il/cars/toyota/rav4/2017/",
+      "access": "opened",
+      "date": "2017 model year"
+    },
+    {
+      "id": "s5",
+      "type": "press",
+      "title": "icar.co.il - Toyota RAV4 hybrid 4th generation, 2016 version specs",
+      "url": "https://www.icar.co.il/טויוטה/טויוטה_ראב_4_היברידית/טויוטה_ראב_4_היברידית_יד_שניה_ד10/version16411/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s6",
+      "type": "official manual",
+      "title": "Toyota Europe maintenance schedule - RAV4 4th gen (3ZR-FAE, 2AR-FXE, diesels; AVA42/AVA44), 15,000 km. Table layout came out scrambled in text extraction",
+      "url": "https://www.toyota-tech.eu/MS/PDFS/8e20b669c21e4dfeab90dfca2c2230e5.pdf",
+      "access": "opened",
+      "date": "2017-08-21"
+    },
+    {
+      "id": "s7",
+      "type": "official manual",
+      "title": "Toyota USA owner's manual, RAV4 Hybrid OM42B03U (US market; model year not stated in the part read). Capacities and specs only, no intervals",
+      "url": "https://assets.sia.toyota.com/publications/en/om-s/OM42B03U/pdf/OM42B03U.pdf",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s8",
+      "type": "garage price list",
+      "title": "AD Raanana - Toyota RAV4 petrol/hybrid service (model years not stated)",
+      "url": "https://ad-raanana.co.il/%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%A8%D7%90%D7%91-4-%D7%91%D7%A0%D7%96%D7%99%D7%9F-%D7%94%D7%99%D7%91%D7%A8%D7%99%D7%93%D7%99/",
+      "access": "opened",
+      "date": "undated page, read 2026-12-25"
+    },
+    {
+      "id": "s9",
+      "type": "parts shop",
+      "title": "Otopoint - Toyota original 0W-20 engine oil, 946 ml",
+      "url": "https://www.otopoint.co.il/items/8579643-%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-TOYOTA-0W20-946ML-original-",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s10",
+      "type": "parts shop",
+      "title": "Otopoint - Toyota Super Long Life 50 coolant, 5 L",
+      "url": "https://www.otopoint.co.il/items/9472574-%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%90%D7%93%D7%95%D7%9D-TOYOTA-SUPER-LONG-LIFE-50-COOLANT-5L-original-",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s11",
+      "type": "parts shop",
+      "title": "BM Group - Toyota Super Long Life coolant, 5 L",
+      "url": "https://bmgroup.co.il/product/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-super-long-life-5l/",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s12",
+      "type": "parts shop",
+      "title": "Just Motor - original Toyota Super Long Life coolant, 5 L",
+      "url": "https://www.justmotor.co.il/product/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-super-long-life",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s13",
+      "type": "parts shop",
+      "title": "Uri Gal - Toyota original filters",
+      "url": "https://www.urigal.co.il/category/toyota-%D7%9E%D7%A7%D7%95%D7%A8%D7%99",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s14",
+      "type": "parts shop",
+      "title": "Shaked Parts - Toyota air filters",
+      "url": "https://shakedparts.com/c/%d7%a4%d7%99%d7%9c%d7%98%d7%a8-%d7%90%d7%95%d7%99%d7%a8-%d7%98%d7%95%d7%99%d7%95%d7%98%d7%94/",
+      "access": "opened",
+      "date": "stored copy of 2026-12-02"
+    },
+    {
+      "id": "s15",
+      "type": "importer document",
+      "title": "Union Motors (Toyota importer) maintenance sheet 'RAV4 2X4 Hybrid', engine 2AR-FXE, dated 20.03.2016; listed in the importer's books app for model years 2017 and 2018",
+      "url": "https://books.union-motors.co.il/app/api/files/395/download",
+      "access": "image-only PDF opened in the browser and read by the project lead from the page image (2026-12-25); read once, small print; no second reader",
+      "date": "2016-03-20"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 4.4,
+          "unit": "ליטר",
+          "spec": "0W-20, ILSAC GF-5; 4.4 L drain and refill with filter, 4.0 L without (US-market owner's manual, not an Israeli or European edition) [s7]. Priced by grade; the page does not name the RAV4 and says only that the oil meets current API/ILSAC standards. | importer sheet: API SL/SM/SN, 4.4 L (08880-83389)",
+          "priceMin": 70,
+          "priceMax": 70,
+          "priceSource": "s9",
+          "priceBasis": "per 946 ml bottle, Toyota original 0W-20; VAT not stated",
+          "totalMin": 350,
+          "totalMax": 350,
+          "totalNote": "five 946 ml bottles to cover 4.4 L"
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "No listing for this car was opened",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s15",
+        "s6",
+        "s1",
+        "s7",
+        "s9"
+      ],
+      "notes": "IMPORTER DOCUMENT [s15]: Engine oil and oil filter: R in every column (12 : R). Severe use: every 7,500 km / 6 months. | Earlier notes: Toyota Europe schedule: oil and filter at 15,000 km or 12 months at the latest; severe use every 6 months [s6]. The importer page confirms 15,000 km / 1 year for Toyota models in general, without naming the RAV4 [s1]."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "DOT3 or DOT4 per the Europe schedule [s6]; the US manual names DOT 3 [s7]. No price page opened.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s15",
+        "s6",
+        "s8",
+        "s7"
+      ],
+      "notes": "IMPORTER DOCUMENT [s15]: Brake fluid: R at 30/60/90/120/150 (12 : I, 24 : R). Changed from None km / 24 months / first None in the research draft. | Earlier notes: 24 months from the Toyota Europe schedule [s6]; its km columns were unreadable. An Israeli garage's generic RAV4 page (years and generation not stated) says every 2 years or 30,000 km [s8]; the 30,000 km is left out of intervalKm."
+    },
+    {
+      "id": "engine-coolant",
+      "name": "החלפת נוזל קירור מנוע",
+      "intervalKm": 75000,
+      "intervalMonths": null,
+      "firstAtKm": 150000,
+      "actions": [
+        "החלפת נוזל קירור מנוע"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור (Toyota Super Long Life Coolant)",
+          "quantity": 6.9,
+          "unit": "ליטר",
+          "spec": "Engine circuit capacity 7.5 L (US-market manual) [s7]; system capacity, not a stated refill amount.; 6.9 L engine loop per the importer sheet's fluids table",
+          "priceMin": 165,
+          "priceMax": 219,
+          "priceSource": "s10, s11, s12",
+          "priceBasis": "per 5 L pack; priced by fluid type, no page names the car. Otopoint 165 (VAT not stated); BM Group 190 incl. VAT (sale price, regular 240); Just Motor 219 original (VAT not stated)",
+          "totalMin": 330,
+          "totalMax": 438,
+          "totalNote": "two 5 L packs"
+        }
+      ],
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 19 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s15",
+        "s6",
+        "s7",
+        "s10",
+        "s11",
+        "s12"
+      ],
+      "notes": "IMPORTER DOCUMENT [s15]: Engine coolant: first replacement after 150,000 km, then every 75,000 km. The draft's 90,000 could not be tied to the hybrid column of the Europe schedule. Changed from 90000 km / None months / first 150000 in the research draft. | Earlier notes: SINGLE SOURCE: Toyota Europe schedule, Super Long Life coolant: first replacement at 150,000 km, then every 90,000 km [s6].",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 330,
+        "partsMax": 438,
+        "independentMin": 480,
+        "independentMax": 678,
+        "authorizedMin": 555,
+        "authorizedMax": 798
+      },
+      "costMin": 480,
+      "costMax": 798,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "inverter-coolant",
+      "name": "החלפת נוזל קירור ממיר (מערכת היברידית)",
+      "intervalKm": 75000,
+      "intervalMonths": null,
+      "firstAtKm": 240000,
+      "actions": [
+        "החלפת נוזל קירור של הממיר"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור (Toyota Super Long Life Coolant)",
+          "quantity": 1.5,
+          "unit": "ליטר",
+          "spec": "Power control unit circuit 1.5 L (US-market manual) [s7]",
+          "priceMin": 165,
+          "priceMax": 219,
+          "priceSource": "s10, s11, s12",
+          "priceBasis": "per 5 L pack; same listings as engine coolant",
+          "totalMin": 165,
+          "totalMax": 219,
+          "totalNote": "one pack covers the circuit"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s15",
+        "s6",
+        "s7"
+      ],
+      "notes": "IMPORTER DOCUMENT [s15]: Hybrid system coolant: first replacement after 240,000 km, then every 75,000 km. | Earlier notes: Interval left empty: the Toyota Europe schedule appears to show first replacement at 240,000 km and then every 90,000 km, but the row alignment in the extracted text was unclear [s6]. Read the PDF page as an image to confirm."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 90000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 4,
+          "unit": "יחידה",
+          "spec": "US-market manual: DENSO FK16HR-A8 iridium, gap 0.8 mm [s7]; not confirmed for the Israeli car.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s15",
+        "s6",
+        "s7"
+      ],
+      "notes": "IMPORTER DOCUMENT [s15]: Spark plugs: replace every 90,000 km. | Earlier notes: Interval unreadable in the Toyota Europe schedule [s6]. No value taken from other generations or markets."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן (מסנן תא נוסעים)",
+      "intervalKm": 30000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "No listing for this generation was opened",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.4,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s15",
+        "s6",
+        "s8"
+      ],
+      "notes": "IMPORTER DOCUMENT [s15]: Air-conditioning filter: C (clean) at 15/45/75..., R at 30/60/90/120/150. | Earlier notes: Interval unreadable in the Europe schedule [s6]. A generic Israeli garage RAV4 page offers it every 2 years or 30,000 km (generation not stated), so it is not recorded as this car's interval [s8]."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן אוויר מנוע"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Leads only, fit to the 2.5 hybrid NOT confirmed (neither names the engine): Uri Gal original filter listed for Corolla/Avensis/Verso/RAV4 2013-2018/Auris/Yaris, 151 regular, 76 on sale [s13]; Shaked Parts filter for Prius 2009 / Auris 2011 / RAV4 2014, 30 [s14]. Both group the RAV4 with smaller-engined models.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s15",
+        "s6",
+        "s13",
+        "s14"
+      ],
+      "notes": "IMPORTER DOCUMENT [s15]: Air filter: R at 60 and 120 (24 : I, 48 : R). Severe use: inspect every 7,500 km. | Earlier notes: Interval unreadable in the Europe schedule [s6]."
+    },
+    {
+      "id": "fuel-filter",
+      "name": "החלפת מסנן דלק",
+      "intervalKm": 120000,
+      "intervalMonths": 144,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן דלק"
+      ],
+      "parts": [
+        {
+          "name": "מסנן דלק",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": null,
+          "priceMin": null,
+          "priceMax": null
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 0.9,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 4 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s15"
+      ],
+      "notes": "IMPORTER DOCUMENT [s15]: Fuel filter: replace every 120,000 km (144 : R).",
+      "cost": null,
+      "costMin": null,
+      "costMax": null
+    },
+    {
+      "id": "drive-belt",
+      "name": "בדיקת רצועת הינע",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": 105000,
+      "actions": [
+        "בדיקת רצועת הינע"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s15"
+      ],
+      "notes": "IMPORTER DOCUMENT [s15]: Drive belt: first inspection at 105,000 km (or 72 months), then every 15,000 km (or 12 months). Inspection only.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    },
+    {
+      "id": "transaxle-fluid-inspection",
+      "name": "בדיקת נוזל תיבת הילוכים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת נוזל תיבת הילוכים"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s15"
+      ],
+      "notes": "IMPORTER DOCUMENT [s15]: Gearbox (transaxle, front differential) fluid: regular use inspect (24 : I); severe use inspect every 30,000 km and replace every 60,000 km.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול לראב 4 בנזין/היברידי: שמן מנוע, מסנן שמן מקורי ובדיקות, כולל עבודה ומע\"מ (עמוד כללי, ללא שנתון)",
+      "price": 650,
+      "priceMax": null,
+      "provider": "AD Raanana",
+      "date": "read 2026-12-25 (page undated)",
+      "sourceId": "s8"
+    }
+  ],
+  "missing": [
+    "Hebrew owner's manual; a second reader for the importer sheet",
+    "Prices for oil filter, cabin filter, air filter, spark plugs, brake fluid, fuel filter",
+    "Hybrid battery filter: no row seen on the sheet",
+    "Real service prices per km step"
+  ],
+  "status": "Schedule from the importer's own maintenance sheet (read once by the lead); most part prices missing; not verified by a booklet or invoice.",
+  "notes": "Schedule replaced by the importer's own sheet after the research draft found no Israeli document. totalMin/totalMax on parts are computed by us (quantity x shop price), not read from a page. | REGISTRY (read 2026-12-26): 'RAV 4 HYBRID' with engine 2AR in 2016-2019; 2019 also has the new A25A engine and belongs to toyota-rav4.json.",
+  "registry": {
+    "makes": [
+      "טויוטה"
+    ],
+    "models": [
+      "RAV 4 HYBRID"
+    ]
+  },
+  "checkedAgainstSources": "2026-12-25: independent checker opened all 14 sources (26 confirmed, 2 not supported, corrected here); importer sheet read by the lead only."
+}

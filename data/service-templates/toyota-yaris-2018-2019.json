@@ -1,0 +1,507 @@
+{
+  "make": "Toyota",
+  "model": "Yaris",
+  "registry": {
+    "makes": [
+      "טויוטה"
+    ],
+    "models": [
+      "YARIS"
+    ]
+  },
+  "vehicleType": "CAR",
+  "yearFrom": 2018,
+  "yearTo": 2019,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 1496,
+    "engineCode": "2NR-FKE",
+    "transmission": "CVT automatic",
+    "note": "3rd generation second facelift, 1.5 petrol 111-112 hp. auto.co.il (04.05.2017): 1.5 petrol replaced the 1.3 [s7]. Deliveries: 2018 total 4,965, named petrol trims 2,235 (45%), named hybrid trims 1,784 (36%), other trims 946 not broken down [s4]. 2019 total 5,775, named petrol trims 3,867 (67%), Style Hybrid 916 (16%), other 992 not broken down (includes further hybrid trims possible) [s5]. Over both years: petrol at least 57%, hybrid at least 25%. All 2019 versions listed are CVT [s6]; the 2017 launch article also mentions a manual. 1.5 hybrid NOT covered. Engine code from a parts catalogue [s8], not an Israeli source. Gearbox per version is not shown by the 2019 sales page; the Sol trim came as manual or automatic (checker)."
+  },
+  "israelInterval": {
+    "firstAtKm": null,
+    "km": 15000,
+    "months": 12,
+    "source": "s16",
+    "note": "Importer maintenance sheet for the Yaris 1.5 (2NR-FKE): every column is 15,000 km / 12 months [s16]."
+  },
+  "collectedBy": "research agent",
+  "collectedAt": "2026-12-25",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "importer",
+      "title": "Toyota Israel service booking page (15,000 km or one year)",
+      "url": "https://www.toyota.co.il/servicebooking",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s2",
+      "type": "importer",
+      "title": "Union Motors Yaris brochure 05.2017 (1.5 petrol and hybrid), hosted by automag",
+      "url": "https://www.automag.co.il/wp-content/uploads/2017/05/Yaris_May_2017_2.pdf",
+      "access": "not reopened in this run; carried over from data/service-templates/toyota-yaris.json",
+      "date": "2017-05"
+    },
+    {
+      "id": "s3",
+      "type": "official manual",
+      "title": "Toyota Maintenance Schedule Europe, Yaris incl. 2NR-FKE (NSP131), 15,000 km edition",
+      "url": "https://www.toyota-tech.eu/MS/PDFS/0987cdaa5d81412da314c963e3b45482.pdf",
+      "access": "opened (table columns scrambled)",
+      "date": "2017-08-22"
+    },
+    {
+      "id": "s4",
+      "type": "press",
+      "title": "carzone.co.il - Yaris 2018 deliveries by version",
+      "url": "https://www.carzone.co.il/Toyota/Yaris/2018/compare/",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s5",
+      "type": "press",
+      "title": "carzone.co.il - Yaris 2019 deliveries by version",
+      "url": "https://www.carzone.co.il/Toyota/Yaris/2019/",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s6",
+      "type": "press",
+      "title": "carzone.co.il - Yaris 2019 version comparison (1,496 cc petrol and 1,497 cc hybrid, all CVT)",
+      "url": "https://www.carzone.co.il/Toyota/Yaris/2019/compare/",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s7",
+      "type": "press",
+      "title": "auto.co.il 04.05.2017 - facelifted Yaris in Israel, 1.5 petrol replaces 1.3",
+      "url": "https://www.auto.co.il/articles/car-news/local-news/129077/",
+      "access": "opened",
+      "date": "2017-05-04"
+    },
+    {
+      "id": "s8",
+      "type": "parts catalogue",
+      "title": "autodoc.parts - Yaris XP13 1.5 (NSP131) 2NR-FKE 2017-2020",
+      "url": "https://www.autodoc.parts/spares/toyota/yaris/yaris-nhp13-nsp13-ncp13-ksp13-nlp13/126889-1-5-nsp131",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s9",
+      "type": "technical data (third party)",
+      "title": "Toyota-Club.Net - fluids and capacities, Yaris (2011-2020) EU",
+      "url": "https://toyota-club.net/files/techdata/ttx/yaris_130e.htm",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s10",
+      "type": "garage price list",
+      "title": "MK Motors - Toyota items (Yaris annual service 499)",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/.b/%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s11",
+      "type": "Israeli parts shop",
+      "title": "Otopoint: Toyota Super Long Life 50 coolant, 5 L",
+      "url": "https://www.otopoint.co.il/items/9472574-%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%90%D7%93%D7%95%D7%9D-TOYOTA-SUPER-LONG-LIFE-50-COOLANT-5L-original-",
+      "access": "not reopened in this run; carried over from data/service-templates/toyota-yaris.json",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s12",
+      "type": "Israeli parts shop",
+      "title": "Just Motor: original Toyota Super Long Life coolant, 5 L",
+      "url": "https://www.justmotor.co.il/product/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-super-long-life",
+      "access": "not reopened in this run; carried over from data/service-templates/toyota-yaris.json",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s13",
+      "type": "Israeli parts shop",
+      "title": "Ambil: Toyota CVT-FE fluid, 4 L",
+      "url": "https://ambil-shop.co.il/product/28449/",
+      "access": "not reopened in this run; carried over from data/service-templates/toyota-yaris.json",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s14",
+      "type": "Israeli parts shop",
+      "title": "Just Motor: Toyota CVT Fluid FE, 5 L",
+      "url": "https://www.justmotor.co.il/product/%D7%A9%D7%9E%D7%9F-%D7%92%D7%99%D7%A8-toyota-cvt-fluid-fe-5l",
+      "access": "not reopened in this run; carried over from data/service-templates/toyota-yaris.json",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s15",
+      "type": "Israeli parts shop",
+      "title": "shakedparts - brake fluid category",
+      "url": "https://www.shakedparts.com/c/%D7%A9%D7%9E%D7%9F-%D7%91%D7%9C%D7%9E%D7%99%D7%9D",
+      "access": "not reopened in this run; carried over from data/service-templates/toyota-yaris.json",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s16",
+      "type": "importer document",
+      "title": "Union Motors (Toyota importer) maintenance sheet 'Yaris petrol 1500 2017-', engine 2NR-FKE, dated 5/4/2017; listed in the importer's books app for model years 2018 and 2019",
+      "url": "https://books.union-motors.co.il/app/api/files/462/download",
+      "access": "image-only PDF opened in the browser and read by the project lead from the page image (2026-12-25); read once, small print; no second reader",
+      "date": "2017-04-05"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 3.1,
+          "unit": "ליטר",
+          "spec": "3.6 L, API SL-SN / ILSAC [s9], third-party technical data, not the manual; another site (auto-abc.eu) gives 3.4 L and 5W-30. Viscosity not confirmed, so no price. | importer sheet fluids table: API SL/SM/SN, 3.1 L (08880-83389)",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "No price with confirmed fitment for the 1.5 2NR-FKE. autostore.co.il lists Toyota 90915-YZZN2 at 32 incl. VAT without naming models; the fit to this engine in 2018-2019 is unconfirmed (one foreign shop lists it for Yaris 1.5 from 2020). The carpartsonline 'Yaris 1500 2018' page shows the same figures as its 1300 2011 page for air filter and spark plugs , so it looks like a template and was not used.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 3,
+      "sourceIds": [
+        "s16",
+        "s1",
+        "s2",
+        "s3",
+        "s9"
+      ],
+      "notes": "IMPORTER DOCUMENT [s16]: Oil and oil filter: R in every column (12 : R). Severe use: every 7,500 km. Changed from 15000 km / 12 months / first 15000 in the research draft. | Earlier notes: s1 gives the importer's 15,000 km / 1 year rule (not model-specific), s2 the same for the 1.5 Yaris (carried over, not reopened), s3 footnote: replace after 12 months even without the reminder."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "DOT3 / DOT4 [s3]. Quantity not found. Price by grade: generic DOT4 500 ml bottle.",
+          "priceMin": 30,
+          "priceMax": 30,
+          "priceBasis": "per N L pack: 500 ml",
+          "priceSource": "s15"
+        }
+      ],
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s16",
+        "s3",
+        "s15"
+      ],
+      "notes": "IMPORTER DOCUMENT [s16]: Brake fluid: R at 30/60/90/120/150 (12 : I, 24 : R). Changed from None km / 24 months / first None in the research draft. | Earlier notes: s3 prints 'every 24 months'; no km figure read for this engine. The importer's sheet for the earlier 1.3 (2011-2017) shows replacement at 30,000 km steps; different engine, not used.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 30,
+        "partsMax": 30,
+        "independentMin": 150,
+        "independentMax": 270,
+        "authorizedMin": 210,
+        "authorizedMax": 390
+      },
+      "costMin": 150,
+      "costMax": 390,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור",
+      "intervalKm": 75000,
+      "intervalMonths": null,
+      "firstAtKm": 150000,
+      "actions": [
+        "החלפת נוזל קירור מנוע"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור (Toyota Super Long Life Coolant)",
+          "quantity": 4.8,
+          "unit": "ליטר",
+          "spec": "S-LLC pink [s3]. 5.7 L is the CVT system capacity from third-party data [s9]. Price by grade, not a listing for this car.",
+          "priceMin": 165,
+          "priceMax": 219,
+          "priceBasis": "per N L pack: 5 L (two packs would be needed for 5.7 L)",
+          "priceSource": "s11, s12"
+        }
+      ],
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 19 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s16",
+        "s3",
+        "s9",
+        "s11",
+        "s12"
+      ],
+      "notes": "IMPORTER DOCUMENT [s16]: Engine coolant: first replacement after 150,000 km, then every 75,000 km. The draft's 90,000 could not be tied to this engine's column of the Europe schedule. Changed from 90000 km / None months / first 150000 in the research draft. | Earlier notes: s3: first at 150,000 km, then every 90,000 km, km only; column alignment to 2NR-FKE not confirmed because the table text is scrambled. The importer's sheet for the 1.3 (2011-2017) says 150,000 then 75,000 km; check the importer's sheet for the 1.5.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 165,
+        "partsMax": 219,
+        "independentMin": 315,
+        "independentMax": 459,
+        "authorizedMin": 390,
+        "authorizedMax": 579
+      },
+      "costMin": 315,
+      "costMax": 579,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 90000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": null,
+          "unit": "יחידה",
+          "spec": "s3 says platinum or iridium tipped. Part number and count not sourced. No price with confirmed fitment for the 1.5 2NR-FKE.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s16",
+        "s3"
+      ],
+      "notes": "IMPORTER DOCUMENT [s16]: Spark plugs: replace every 90,000 km. | Earlier notes: No interval readable for 2NR-FKE."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן אוויר"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "No price with confirmed fitment for the 1.5 2NR-FKE.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s16",
+        "s3"
+      ],
+      "notes": "IMPORTER DOCUMENT [s16]: Air filter: R at 60 and 120 (24 : I, 48 : R). Severe use: inspect every 7,500 km. | Earlier notes: s3 shows 90,000 km (100,000 allowed) on an air cleaner row but it cannot be tied to this engine. The importer's 1.3 sheet says 60,000 km / 48 months; different engine."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן (מסנן אבקנים)",
+      "intervalKm": 30000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "No price with confirmed fitment for the 1.5 2NR-FKE.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.4,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s16",
+        "s3"
+      ],
+      "notes": "IMPORTER DOCUMENT [s16]: Air-conditioning filter: C (clean) at 15/45/75..., R at 30/60/90/120/150. | Earlier notes: Rows unreadable in s3. The importer's 1.3 sheet says replace every 30,000 km; different engine."
+    },
+    {
+      "id": "cvt-fluid-inspection",
+      "name": "בדיקת נוזל תיבת הילוכים רציפה (CVT)",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת נוזל תיבת הילוכים"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s16",
+        "s3",
+        "s9",
+        "s13",
+        "s14"
+      ],
+      "notes": "IMPORTER DOCUMENT [s16]: CVT fluid (and front differential): regular use inspect (24 : I); severe use inspect every 30,000 km and replace every 60,000 km. Inspection only in regular use. Fluids table names Toyota Genuine CVT fluid TC (08886-81150), not FE. | Earlier notes: s3 text suggests inspect every 48 months in normal use (severe: inspect 36, replace 72 months) but the NSP131 column is not clear, so the interval is left empty.",
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    },
+    {
+      "id": "fuel-filter",
+      "name": "החלפת מסנן דלק",
+      "intervalKm": 120000,
+      "intervalMonths": 144,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן דלק"
+      ],
+      "parts": [
+        {
+          "name": "מסנן דלק",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": null,
+          "priceMin": null,
+          "priceMax": null
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 0.9,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 4 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s16"
+      ],
+      "notes": "IMPORTER DOCUMENT [s16]: Fuel filter: R at 120 (144 : R).",
+      "cost": null,
+      "costMin": null,
+      "costMax": null
+    },
+    {
+      "id": "drive-belt",
+      "name": "בדיקת רצועת הינע",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": 105000,
+      "actions": [
+        "בדיקת רצועת הינע"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s16"
+      ],
+      "notes": "IMPORTER DOCUMENT [s16]: Drive belt: first inspection after 105,000 km (72 months), then every 15,000 km (12 months). Inspection only.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול שנתי לטויוטה יאריס",
+      "price": 499,
+      "priceMax": null,
+      "provider": "MK Motors",
+      "date": "2026-12-25",
+      "sourceId": "s10",
+      "note": "Date is the read date. Contents, engine and years not stated; generic."
+    }
+  ],
+  "missing": [
+    "Hebrew owner's manual; a second reader for the importer sheet",
+    "Prices for engine oil, oil filter, spark plugs, air filter, cabin filter, fuel filter",
+    "Real service prices per km step",
+    "2020 cars of this generation (the new generation arrived 20.08.2020) are not covered by this file's years"
+  ],
+  "status": "Schedule from the importer's own maintenance sheet (read once by the lead); most part prices missing; not verified by a booklet or invoice.",
+  "checkedAgainstSources": "2026-12-25: independent checker (26 confirmed, 2 not supported, 2 could not open; corrected here); importer sheet read by the lead only.",
+  "notes": "REGISTRY (read 2026-12-26): 'YARIS' with engine 2NR in 2017-2020. 2017 is covered by toyota-yaris.json. In 2020 the same name also carries the new-generation M15A petrol, so 2020 is left out."
+}

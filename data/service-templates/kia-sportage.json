@@ -22,8 +22,8 @@
   "israelInterval": {
     "km": 15000,
     "months": 12,
-    "source": "s2",
-    "note": "From the manual's general-market column (not Middle East, which says 10,000 km). A Kia service centre in Tel Aviv lists services in 15,000 steps for this engine without stating units. No importer statement found."
+    "source": "s20",
+    "note": "Importer's Hebrew owner's manual (2019 edition): oil and filter every 15,000 km or 12 months for the Nu 2.0 MPI. Earlier note: From the manual's general-market column (not Middle East, which says 10,000 km). A Kia service centre in Tel Aviv lists services in 15,000 steps for this engine without stating units. No importer statement found."
   },
   "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
   "collectedAt": "2026-12-02",
@@ -180,6 +180,14 @@
       "url": "https://www.autostore.co.il/product-category/%D7%A0%D7%95%D7%96%D7%9C%D7%99%D7%9D/%D7%A0%D7%95%D7%96%D7%9C%D7%99-%D7%A9%D7%9E%D7%A0%D7%99-%D7%91%D7%9C%D7%9E%D7%99%D7%9D/",
       "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s20",
+      "type": "importer owner's manual (Hebrew, Talcar)",
+      "title": "Talcar (Kia importer) Hebrew owner's manual for the Sportage, 2019 edition (688 pages): 'תכנית תחזוקה רגילה', printed pages 8-13 to 8-19. One schedule table for Israel (no separate Europe / general tables). The pages do not print model years; the file covers 2016-2021",
+      "url": "https://kia-israel.co.il/wp-content/uploads/2020/11/ספר-רכב-Sportage_PE_OM_4-3-2019_OPT.pdf",
+      "access": "opened in a browser by the lead; schedule read by text position and checked against the page image",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -226,13 +234,14 @@
         "max": 1.1,
         "origin": "see _pricing-assumptions.json"
       },
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s20",
         "s2",
         "s3",
         "s14"
       ],
-      "notes": "Manual (general market) gives 15,000 km / 12 months for the Nu 2.0 MPI, with a shorter 10,000 km figure for the Middle East column. The Israeli garage list shows the QL 2.0 serviced in 15,000 km steps, which matches the 15,000 column; the garage list states no month figure for the 2.0, so the 12 months comes from the manual. Oil price is per litre derived from a 5 L Motul pack (151.92 sale / listed 44.90 per litre); that oil is ACEA C2 and was not checked against the Sportage manual spec. Oil filter price is sale / regular price of one original part; the shop page says Hyundai/Kia petrol engines without naming the Sportage, and no aftermarket price was found.",
+      "notes": "IMPORTER DOCUMENT [s20]: Nu 2.0 MPI: 'החלף כל 15,000 ק\"מ או 12 חודשים' (p. 8-15). Severe conditions: every 7,500 km or 6 months (p. 8-19). | Earlier notes: Manual (general market) gives 15,000 km / 12 months for the Nu 2.0 MPI, with a shorter 10,000 km figure for the Middle East column. The Israeli garage list shows the QL 2.0 serviced in 15,000 km steps, which matches the 15,000 column; the garage list states no month figure for the 2.0, so the 12 months comes from the manual. Oil price is per litre derived from a 5 L Motul pack (151.92 sale / listed 44.90 per litre); that oil is ACEA C2 and was not checked against the Sportage manual spec. Oil filter price is sale / regular price of one original part; the shop page says Hyundai/Kia petrol engines without naming the Sportage, and no aftermarket price was found.",
       "cost": {
         "type": "estimated",
         "partsMin": 202,
@@ -260,8 +269,8 @@
     {
       "id": "cabin-filter",
       "name": "החלפת מסנן מזגן (תא נוסעים)",
-      "intervalKm": 15000,
-      "intervalMonths": 12,
+      "intervalKm": 30000,
+      "intervalMonths": 24,
       "firstAtKm": null,
       "actions": [
         "החלפת מסנן תא נוסעים"
@@ -285,12 +294,13 @@
         "max": 0.4,
         "origin": "see _pricing-assumptions.json"
       },
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s20",
         "s2",
         "s15"
       ],
-      "notes": "Manual general-market schedule replaces it at every 15,000 km / 12 month visit. One Israeli garage (s6) replaces it only when needed. Price is sale / regular for an aftermarket part listed for Sportage 2016+; item was shown out of stock; no original-part price found.",
+      "notes": "IMPORTER DOCUMENT [s20]: Climate-control air filter: R (replace) in every column of the table, whose columns are 30,000 km / 24 months apart (p. 8-18). Changed from 15000 km / 12 months, which came from a non-Israeli table. | Earlier notes: Manual general-market schedule replaces it at every 15,000 km / 12 month visit. One Israeli garage (s6) replaces it only when needed. Price is sale / regular for an aftermarket part listed for Sportage 2016+; item was shown out of stock; no original-part price found.",
       "cost": {
         "type": "estimated",
         "partsMin": 30,
@@ -302,13 +312,14 @@
       },
       "costMin": 120,
       "costMax": 503,
-      "costNote": "Added to a periodic visit: parts + extra labour only."
+      "costNote": "Added to a periodic visit: parts + extra labour only.",
+      "noteHe": "לפי ספר הרכב של היבואן: החלפה כל 30,000 ק\"מ או שנתיים."
     },
     {
       "id": "air-filter",
       "name": "החלפת מסנן אוויר",
-      "intervalKm": 45000,
-      "intervalMonths": 36,
+      "intervalKm": 60000,
+      "intervalMonths": 48,
       "firstAtKm": null,
       "actions": [
         "בדיקת מסנן אוויר בכל טיפול",
@@ -327,16 +338,18 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s20",
         "s2",
         "s15"
       ],
-      "notes": "Read from the same column as the 15,000 km oil interval: inspect each visit, replace at 36 and 72 months (45,000 km steps). The manual's Middle East / India / China column replaces it at every 15,000 km visit instead; which one Israeli dealers apply is not confirmed. No Israeli price found.",
+      "notes": "IMPORTER DOCUMENT [s20]: Air cleaner element: I (inspect) at 30,000, 90,000, 150,000, 210,000 km and R (replace) at 60,000, 120,000, 180,000, 240,000 km; that is, replace every 60,000 km / 48 months (p. 8-17). Changed from 45000 km / 36 months, which came from a non-Israeli table. | Earlier notes: Read from the same column as the 15,000 km oil interval: inspect each visit, replace at 36 and 72 months (45,000 km steps). The manual's Middle East / India / China column replaces it at every 15,000 km visit instead; which one Israeli dealers apply is not confirmed. No Israeli price found.",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "costNote": "Not computed: a part price or the interval is missing.",
+      "noteHe": "לפי ספר הרכב של היבואן: בדיקה כל 30,000 ק\"מ, החלפה כל 60,000 ק\"מ או 4 שנים."
     },
     {
       "id": "brake-fluid",
@@ -363,8 +376,9 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 2,
+      "sourcesCount": 3,
       "sourceIds": [
+        "s20",
         "s2",
         "s6",
         "s16",
@@ -372,7 +386,7 @@
         "s18",
         "s19"
       ],
-      "notes": "Manual: inspect on odd years, replace at 24 / 48 / 72 / 96 months. An Israeli garage page for the Sportage also says every two years, billed separately. Fluid spec, quantity and price not found. Months confirmed by 2 sources, km by 1.",
+      "notes": "IMPORTER DOCUMENT [s20]: Brake / clutch fluid: R in every column, i.e. every 30,000 km / 24 months (p. 8-18). | Earlier notes: Manual: inspect on odd years, replace at 24 / 48 / 72 / 96 months. An Israeli garage page for the Sportage also says every two years, billed separately. Fluid spec, quantity and price not found. Months confirmed by 2 sources, km by 1.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -403,12 +417,13 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s20",
         "s2",
         "s15"
       ],
-      "notes": "Applies to the 2.0 MPI. For comparison the Israeli garage list marks plugs at 75,000 km for the QL 1.6 turbo. Plug type and Israeli price not found.",
+      "notes": "IMPORTER DOCUMENT [s20]: Nu 2.0 MPI: 'החלף כל 150,000 ק\"מ או 120 חודשים' (p. 8-16). | Earlier notes: Applies to the 2.0 MPI. For comparison the Israeli garage list marks plugs at 75,000 km for the QL 1.6 turbo. Plug type and Israeli price not found.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -435,11 +450,12 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s20",
         "s2"
       ],
-      "notes": "First replacement at 210,000 km or 120 months, then every 30,000 km or 24 months. Capacity and price not found.",
+      "notes": "IMPORTER DOCUMENT [s20]: First replacement after 210,000 km or 120 months, then every 30,000 km or 24 months (p. 8-15). | Earlier notes: First replacement at 210,000 km or 120 months, then every 30,000 km or 24 months. Capacity and price not found.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -456,11 +472,12 @@
       ],
       "parts": [],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s20",
         "s2"
       ],
-      "notes": "Inspection only; no fixed replacement interval in the schedule.",
+      "notes": "IMPORTER DOCUMENT [s20]: Drive belts, petrol: I in every column, i.e. inspect every 30,000 km / 24 months; no replacement interval (p. 8-15). | Earlier notes: Inspection only; no fixed replacement interval in the schedule.",
       "cost": null,
       "costMin": null,
       "costMax": null,

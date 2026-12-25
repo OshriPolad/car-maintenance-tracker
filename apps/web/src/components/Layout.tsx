@@ -25,12 +25,17 @@ export default function Layout() {
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900">
       <header className="bg-slate-900 text-white">
-        <div className="mx-auto flex max-w-4xl items-center justify-between gap-1 px-3 py-2 sm:gap-2 sm:px-4">
+        {/* Phone: the title and the user share the first row and the navigation gets its own row
+            below, so the header never becomes wider than the screen. From `sm` up: one row. */}
+        <div className="mx-auto flex max-w-4xl flex-wrap items-center justify-between gap-1 px-3 py-2 sm:flex-nowrap sm:gap-2 sm:px-4">
           <Link to="/" className="shrink-0 text-base font-bold sm:text-lg">
             🚗 מעקב טיפולים
           </Link>
 
-          <nav aria-label="ניווט ראשי" className="flex items-center gap-1 text-sm">
+          <nav
+            aria-label="ניווט ראשי"
+            className="order-last flex w-full items-center gap-1 text-sm sm:order-none sm:w-auto"
+          >
             {status === "authenticated" && (
               <>
                 <NavLink to="/vehicles" className={navClasses}>

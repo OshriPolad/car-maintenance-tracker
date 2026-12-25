@@ -173,6 +173,22 @@
       "url": "https://res.cloudinary.com/colmobil/images/v1738680462/IONIQ_2016-2018_heb/IONIQ_2016-2018_heb.pdf",
       "access": "opened in a browser by the lead; schedule read by text position (upright pages, clean text layer); page image not checked",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s19",
+      "type": "importer owner's manual (Hebrew, Colmobil)",
+      "title": "Colmobil Hebrew owner's manual for the IONIQ hybrid, 2019 edition (420 pages): schedule on PDF pages 319-322, identical to the 2016-2018 edition on every row. Listed on the importer's manuals page https://www.hyundaimotors.co.il/maintenance/.",
+      "url": "https://res.cloudinary.com/colmobil/images/v1738680477/IONIQ_2019-heb/IONIQ_2019-heb.pdf",
+      "access": "opened in a browser by the lead; read by text position",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s20",
+      "type": "importer owner's manual (Hebrew, Colmobil)",
+      "title": "Colmobil Hebrew owner's manual for the IONIQ hybrid, 2020-2021 edition (564 pages): schedule on printed pages 7-8 to 7-11. Same as the earlier editions except the brake fluid row, which shows inspection only. Listed on the importer's manuals page https://www.hyundaimotors.co.il/maintenance/.",
+      "url": "https://res.cloudinary.com/colmobil/images/v1738680487/IONIQ_2020-2021-_heb/IONIQ_2020-2021-_heb.pdf",
+      "access": "opened in a browser by the lead; pages are rotated, read from the page images",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -219,8 +235,9 @@
         "max": 1.1,
         "origin": "see _pricing-assumptions.json"
       },
-      "sourcesCount": 5,
+      "sourcesCount": 6,
       "sourceIds": [
+        "s20",
         "s18",
         "s1",
         "s3",
@@ -230,7 +247,7 @@
         "s13",
         "s14"
       ],
-      "notes": "IMPORTER DOCUMENT [s18]: R in every column: every 15,000 km / 12 months (p. 6-8). | Earlier notes: s1 and s3 state 15,000 km or one year for the routine service; s4 says this is the usual interval (its page tags also mention 10,000 km, so it is the weakest of the three). s3 shows steps at 15,000, 30,000 and 45,000 km, so no 20,000 km stepping. The manual's own Europe / general tables could not be opened (see missing).",
+      "notes": "IMPORTER DOCUMENT [s20]: Same row in the 2019 edition [s19] and the 2020-2021 edition. | Earlier notes: IMPORTER DOCUMENT [s18]: R in every column: every 15,000 km / 12 months (p. 6-8). | Earlier notes: s1 and s3 state 15,000 km or one year for the routine service; s4 says this is the usual interval (its page tags also mention 10,000 km, so it is the weakest of the three). s3 shows steps at 15,000, 30,000 and 45,000 km, so no 20,000 km stepping. The manual's own Europe / general tables could not be opened (see missing).",
       "cost": {
         "type": "estimated",
         "partsMin": 182,
@@ -283,14 +300,15 @@
         "max": 0.4,
         "origin": "see _pricing-assumptions.json"
       },
-      "sourcesCount": 3,
+      "sourcesCount": 4,
       "sourceIds": [
+        "s20",
         "s18",
         "s5",
         "s11",
         "s12"
       ],
-      "notes": "IMPORTER DOCUMENT [s18]: Climate-control filter: R at 30,000, 60,000, 90,000, 120,000 km: every 30,000 km / 24 months (p. 6-11). | Earlier notes: An Israeli garage says every 2 years or 30,000 km; the manual's Europe table appears to agree. The manual's non-Europe table says every 15,000 km / 12 months.",
+      "notes": "IMPORTER DOCUMENT [s20]: Same row in the 2019 edition [s19] and the 2020-2021 edition. | Earlier notes: IMPORTER DOCUMENT [s18]: Climate-control filter: R at 30,000, 60,000, 90,000, 120,000 km: every 30,000 km / 24 months (p. 6-11). | Earlier notes: An Israeli garage says every 2 years or 30,000 km; the manual's Europe table appears to agree. The manual's non-Europe table says every 15,000 km / 12 months.",
       "cost": {
         "type": "estimated",
         "partsMin": 60,
@@ -339,7 +357,7 @@
         "s5",
         "s11"
       ],
-      "notes": "IMPORTER DOCUMENT [s18]: Brake fluid: R at 30,000, 60,000, 90,000, 120,000 km: every 30,000 km / 24 months (p. 6-10). | Earlier notes: Manual (both tables): replace every 30,000 km / 24 months. An Israeli garage says the same.",
+      "notes": "The 2019 edition [s19] repeats R every 30,000 km / 24 months. The 2020-2021 edition [s20] marks brake fluid I (inspect) in every column and prints no replacement; the 2016-2019 interval is kept. | IMPORTER DOCUMENT [s18]: Brake fluid: R at 30,000, 60,000, 90,000, 120,000 km: every 30,000 km / 24 months (p. 6-10). | Earlier notes: Manual (both tables): replace every 30,000 km / 24 months. An Israeli garage says the same.",
       "cost": {
         "type": "estimated",
         "partsMin": 35,
@@ -381,13 +399,14 @@
         "max": 0.3,
         "origin": "see _pricing-assumptions.json"
       },
-      "sourcesCount": 2,
+      "sourcesCount": 3,
       "sourceIds": [
+        "s20",
         "s18",
         "s11",
         "s12"
       ],
-      "notes": "IMPORTER DOCUMENT [s18]: Air filter: R at 45,000 and 90,000 km, I at the other visits: replace every 45,000 km / 36 months (p. 6-8). | Earlier notes: Manual (both tables): inspect at each service, replace every 45,000 km / 36 months. A Middle East row (which does not list Israel) says every service.",
+      "notes": "IMPORTER DOCUMENT [s20]: Same row in the 2019 edition [s19] and the 2020-2021 edition. | Earlier notes: IMPORTER DOCUMENT [s18]: Air filter: R at 45,000 and 90,000 km, I at the other visits: replace every 45,000 km / 36 months (p. 6-8). | Earlier notes: Manual (both tables): inspect at each service, replace every 45,000 km / 36 months. A Middle East row (which does not list Israel) says every service.",
       "cost": {
         "type": "estimated",
         "partsMin": 45,
@@ -426,14 +445,15 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 3,
+      "sourcesCount": 4,
       "sourceIds": [
+        "s20",
         "s18",
         "s1",
         "s11",
         "s12"
       ],
-      "notes": "IMPORTER DOCUMENT [s18]: 'החלף כל 165,000 ק\"מ', no months printed (p. 6-9). | Earlier notes: s1 gives 165,000 km with no time limit (km only). Single source.",
+      "notes": "IMPORTER DOCUMENT [s20]: Same row in the 2019 edition [s19] and the 2020-2021 edition. | Earlier notes: IMPORTER DOCUMENT [s18]: 'החלף כל 165,000 ק\"מ', no months printed (p. 6-9). | Earlier notes: s1 gives 165,000 km with no time limit (km only). Single source.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -462,14 +482,15 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 3,
+      "sourcesCount": 4,
       "sourceIds": [
+        "s20",
         "s18",
         "s1",
         "s11",
         "s12"
       ],
-      "notes": "IMPORTER DOCUMENT [s18]: 'בדוק כל 15,000 ק\"מ או 12 חודשים והחלף כל 105,000 או 48 חודשים' (p. 6-9). | Earlier notes: Inspect at every service; replace every 105,000 km / 48 months (Israeli press and the manual).",
+      "notes": "IMPORTER DOCUMENT [s20]: Same row in the 2019 edition [s19] and the 2020-2021 edition. | Earlier notes: IMPORTER DOCUMENT [s18]: 'בדוק כל 15,000 ק\"מ או 12 חודשים והחלף כל 105,000 או 48 חודשים' (p. 6-9). | Earlier notes: Inspect at every service; replace every 105,000 km / 48 months (Israeli press and the manual).",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -497,13 +518,14 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 2,
+      "sourcesCount": 3,
       "sourceIds": [
+        "s20",
         "s18",
         "s1",
         "s11"
       ],
-      "notes": "IMPORTER DOCUMENT [s18]: Engine / inverter coolant: first at 210,000 km or 120 months, then every 30,000 km or 24 months (p. 6-10). | Earlier notes: First at 210,000 km / 120 months (2 sources), then every 30,000 km / 24 months (manual). System capacities: engine 6.7 L, inverter 3.2 L.",
+      "notes": "IMPORTER DOCUMENT [s20]: Same row in the 2019 edition [s19] and the 2020-2021 edition. | Earlier notes: IMPORTER DOCUMENT [s18]: Engine / inverter coolant: first at 210,000 km or 120 months, then every 30,000 km or 24 months (p. 6-10). | Earlier notes: First at 210,000 km / 120 months (2 sources), then every 30,000 km / 24 months (manual). System capacities: engine 6.7 L, inverter 3.2 L.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -534,8 +556,9 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 2,
+      "sourcesCount": 3,
       "sourceIds": [
+        "s20",
         "s18",
         "s1",
         "s11",
@@ -543,7 +566,7 @@
         "s16",
         "s17"
       ],
-      "notes": "IMPORTER DOCUMENT [s18]: Engine clutch actuator fluid: R at 30,000, 60,000, 90,000, 120,000 km: every 30,000 km / 24 months (p. 6-10). | Earlier notes: Manual, Europe table: replace every 30,000 km / 24 months (non-Europe table: 40,000 km / 24 months). About 100 ml of DOT 3.",
+      "notes": "IMPORTER DOCUMENT [s20]: Same row in the 2019 edition [s19] and the 2020-2021 edition. | Earlier notes: IMPORTER DOCUMENT [s18]: Engine clutch actuator fluid: R at 30,000, 60,000, 90,000, 120,000 km: every 30,000 km / 24 months (p. 6-10). | Earlier notes: Manual, Europe table: replace every 30,000 km / 24 months (non-Europe table: 40,000 km / 24 months). About 100 ml of DOT 3.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -571,12 +594,13 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 2,
+      "sourcesCount": 3,
       "sourceIds": [
+        "s20",
         "s18",
         "s11"
       ],
-      "notes": "IMPORTER DOCUMENT [s18]: Dual-clutch transmission fluid: I (inspect) at 60,000 and 120,000 km: inspection every 60,000 km / 48 months; no replacement interval under normal use. Severe use: replace every 120,000 km. Replace whenever the gearbox was submerged in water (p. 6-10, 6-12). Changed from None km / None months, (no interval was recorded before). | Earlier notes: No scheduled change under normal use: the manual says inspect only (severe use: replace every 120,000 km). 1.6-1.7 L.",
+      "notes": "IMPORTER DOCUMENT [s20]: Same row in the 2019 edition [s19] and the 2020-2021 edition. | Earlier notes: IMPORTER DOCUMENT [s18]: Dual-clutch transmission fluid: I (inspect) at 60,000 and 120,000 km: inspection every 60,000 km / 48 months; no replacement interval under normal use. Severe use: replace every 120,000 km. Replace whenever the gearbox was submerged in water (p. 6-10, 6-12). Changed from None km / None months, (no interval was recorded before). | Earlier notes: No scheduled change under normal use: the manual says inspect only (severe use: replace every 120,000 km). 1.6-1.7 L.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -632,10 +656,9 @@
   "missing": [
     "What the Israeli 30,000 and 45,000 km services include",
     "Model-specific part prices; spark plug price basis",
-    "Prices for the starter-generator belt, coolant and gearbox fluid",
-    "The importer's 2019 and 2020-2021 Hebrew manuals (not read; file covers 2016-2022)"
+    "Prices for the starter-generator belt, coolant and gearbox fluid"
   ],
-  "status": "DRAFT - Israeli interval confirmed by three Israeli sources; item intervals confirmed by the importer's Hebrew owner's manual (2016-2018 edition)",
+  "status": "DRAFT - Israeli interval confirmed by three Israeli sources; item intervals confirmed by the importer's Hebrew owner's manuals (2016-2018, 2019 and 2020-2021 editions)",
   "checkedAgainstSources": "2026-12-02",
   "importerPartPrices": [
     {

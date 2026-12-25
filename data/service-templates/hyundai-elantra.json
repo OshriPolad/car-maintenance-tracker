@@ -175,6 +175,14 @@
       "url": "https://ambil-shop.co.il/product/28298/",
       "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s19",
+      "type": "importer owner's manual (Hebrew, Colmobil)",
+      "title": "Colmobil (Hyundai importer) Hebrew owner's manual for the Elantra hybrid, 2022 edition (551 pages): 'שגרת טיפולים', PDF pages 479-483. Later editions listed on the same page were not read. Listed on the importer's manuals page https://www.hyundaimotors.co.il/maintenance/.",
+      "url": "https://res.cloudinary.com/colmobil/images/v1716388115/ספר-רכב-יונדאי-אלנטרה-היברידית-2022_5601621a5/ספר-רכב-יונדאי-אלנטרה-היברידית-2022_5601621a5.pdf",
+      "access": "opened in a browser by the lead; schedule read by text position (upright pages, clean text layer); page image not checked",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -214,8 +222,9 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 2,
+      "sourcesCount": 3,
       "sourceIds": [
+        "s19",
         "s12",
         "s1",
         "s2",
@@ -223,7 +232,7 @@
         "s16",
         "s17"
       ],
-      "notes": "Importer manual (s12, PDF p.479-482): 'replace every 12,000 km or every 12 months' (text row, not the 15,000 km column step), valid for the recommended oil; otherwise 6,000 km / 6 months as in the severe table. CONFLICT with 15,000 km in the 2025 English edition (s1) - see israelInterval.",
+      "notes": "IMPORTER DOCUMENT [s19]: 'שמן מנוע ומסנן שמן מנוע - החלף כל 12,000 ק\"מ או כל 12 חודשים'. Severe use: 6,000 km / 6 months. | Earlier notes: Importer manual (s12, PDF p.479-482): 'replace every 12,000 km or every 12 months' (text row, not the 15,000 km column step), valid for the recommended oil; otherwise 6,000 km / 6 months as in the severe table. CONFLICT with 15,000 km in the 2025 English edition (s1) - see israelInterval.",
       "cost": {
         "type": "no estimate; owners-paid figure only",
         "ownersPaid": {
@@ -272,7 +281,7 @@
         "s11",
         "s15"
       ],
-      "notes": "Importer manual (s12, PDF p.479-482): 'replace every 24,000 km' (no month value). CONFLICT: the file keeps 15,000 km / 12 months from the 2025 edition (s1) and Israeli garage pages (s11), the more cautious value. s1: R at every column. An independent Israeli garage page for the Elantra (s5) instead quotes every two years or 30,000 km and bills it separately; that page does not state generation, so it is not counted. 2023 edition: every 16,000 miles (no km printed). An Israeli garage says every 2 years or 30,000 km. Israeli evidence: a customer-reported 15,000 km service on a 2022 Elantra hybrid included a cabin filter replacement (s11).",
+      "notes": "Re-read in the 2022 edition [s19]: 'מסנן אוויר בתא הנוסעים - החלף כל 24,000 ק\"מ', no months. The earlier decision stands: the file keeps the more cautious 15,000 km / 12 months. | Importer manual (s12, PDF p.479-482): 'replace every 24,000 km' (no month value). CONFLICT: the file keeps 15,000 km / 12 months from the 2025 edition (s1) and Israeli garage pages (s11), the more cautious value. s1: R at every column. An independent Israeli garage page for the Elantra (s5) instead quotes every two years or 30,000 km and bills it separately; that page does not state generation, so it is not counted. 2023 edition: every 16,000 miles (no km printed). An Israeli garage says every 2 years or 30,000 km. Israeli evidence: a customer-reported 15,000 km service on a 2022 Elantra hybrid included a cabin filter replacement (s11).",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -302,15 +311,16 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s19",
         "s12",
         "s10",
         "s2",
         "s1",
         "s15"
       ],
-      "notes": "Importer manual (s12, PDF p.479-482): air filter inspected at 15,000 and 30,000 km and replaced at 45,000 km, repeating: replace every 45,000 km or 36 months, inspect at every service. The earlier 15,000 km figure was the inspection step.",
+      "notes": "IMPORTER DOCUMENT [s19]: Air filter: R at 45,000 and 90,000 km, I at the other visits. | Earlier notes: Importer manual (s12, PDF p.479-482): air filter inspected at 15,000 and 30,000 km and replaced at 45,000 km, repeating: replace every 45,000 km or 36 months, inspect at every service. The earlier 15,000 km figure was the inspection step.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -340,12 +350,13 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s19",
         "s12",
         "s1"
       ],
-      "notes": "Importer manual (s12, PDF p.479-482): brake fluid inspected at 15,000 km and replaced at 30,000 km, alternating: replace every 30,000 km or 24 months.",
+      "notes": "IMPORTER DOCUMENT [s19]: Brake fluid: R at 30,000, 60,000, 90,000, 120,000 km. | Earlier notes: Importer manual (s12, PDF p.479-482): brake fluid inspected at 15,000 km and replaced at 30,000 km, alternating: replace every 30,000 km or 24 months.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -377,13 +388,14 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s19",
         "s12",
         "s1",
         "s15"
       ],
-      "notes": "Importer manual (s12, PDF p.479-482): 'replace every 165,000 km' (no month value; may be replaced earlier). The English edition (s1) gave 150,000 km as read earlier.",
+      "notes": "IMPORTER DOCUMENT [s19]: 'מצתים - החלף כל 165,000 ק\"מ'. | Earlier notes: Importer manual (s12, PDF p.479-482): 'replace every 165,000 km' (no month value; may be replaced earlier). The English edition (s1) gave 150,000 km as read earlier.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -429,13 +441,14 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s19",
         "s12",
         "s1",
         "s18"
       ],
-      "notes": "Importer manual (s12, PDF p.479-482): engine / inverter coolant, first replacement at 195,000 km or 120 months, then every 50,000 km or 24 months. The English edition (s1) gave 30,000 km for the repeat as read earlier.",
+      "notes": "IMPORTER DOCUMENT [s19]: Engine / inverter coolant: first at 195,000 km or 120 months, then every 50,000 km or 24 months. | Earlier notes: Importer manual (s12, PDF p.479-482): engine / inverter coolant, first replacement at 195,000 km or 120 months, then every 50,000 km or 24 months. The English edition (s1) gave 30,000 km for the repeat as read earlier.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -465,13 +478,14 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s19",
         "s12",
         "s1",
         "s15"
       ],
-      "notes": "Importer manual (s12, PDF p.479-482): HSG belt 'inspect every 12,000 km or 12 months and replace every 108,000 km or every 48 months'. The English edition (s1) gave 105,000 km as read earlier.",
+      "notes": "IMPORTER DOCUMENT [s19]: HSG belt: inspect every 12,000 km or 12 months, replace every 108,000 km or 48 months. Severe use: 54,000 km / 24 months. | Earlier notes: Importer manual (s12, PDF p.479-482): HSG belt 'inspect every 12,000 km or 12 months and replace every 108,000 km or every 48 months'. The English edition (s1) gave 105,000 km as read earlier.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -500,12 +514,13 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s19",
         "s12",
         "s1"
       ],
-      "notes": "Importer manual (s12, PDF p.479-482): clutch actuator fluid 'replace every 40,000 km or every 24 months'. s1: replace every 40,000 km or 24 months. Does not fall on a 15,000 km step; in practice it would be done by the 24-month limit or at the nearest visit - which one Israeli garages use is unknown.",
+      "notes": "IMPORTER DOCUMENT [s19]: 'נוזל בוכנת מצמד - החלף כל 40,000 ק\"מ או כל 24 חודשים'. | Earlier notes: Importer manual (s12, PDF p.479-482): clutch actuator fluid 'replace every 40,000 km or every 24 months'. s1: replace every 40,000 km or 24 months. Does not fall on a 15,000 km step; in practice it would be done by the 24-month limit or at the nearest visit - which one Israeli garages use is unknown.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -533,12 +548,13 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s19",
         "s12",
         "s1"
       ],
-      "notes": "Importer manual (s12, PDF p.479-482): dual-clutch transmission fluid inspected at 60,000 and 120,000 km (every 60,000 km / 48 months); replace only if it was submerged in water. Inspection, not a replacement.",
+      "notes": "IMPORTER DOCUMENT [s19]: Dual-clutch gearbox fluid: I (inspect) at 60,000 and 120,000 km. Severe use: replace every 120,000 km. | Earlier notes: Importer manual (s12, PDF p.479-482): dual-clutch transmission fluid inspected at 60,000 and 120,000 km (every 60,000 km / 48 months); replace only if it was submerged in water. Inspection, not a replacement.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -598,7 +614,7 @@
     "Capacity pages and the full severe-conditions table of the importer manual (not read)",
     "Oil filter price on a page that names the hybrid (two candidates were rejected by the checker)"
   ],
-  "status": "DRAFT - schedule from the importer's Hebrew owner's manual (2021 edition, read as page images, independently checked). Oil interval 12,000 km and cabin filter are recorded conflicts with the 2025 edition; not checked against a service booklet",
+  "status": "DRAFT - item intervals confirmed by the importer's Hebrew owner's manual (2022 edition), except the cabin filter, kept at the more cautious 15,000 km",
   "checkedAgainstSources": "2026-12-24",
   "importerPartPrices": [
     {

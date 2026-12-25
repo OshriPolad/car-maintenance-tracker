@@ -262,6 +262,14 @@
       "url": "https://www.petrotech.co.il/products/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%9C%D7%A8%D7%93%D7%99%D7%90%D7%98%D7%95%D7%A8-%D7%9B%D7%97%D7%95%D7%9C-%D7%9E%D7%A8%D7%95%D7%9B%D7%96-%D7%90%D7%91",
       "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s30",
+      "type": "importer owner's manual (Hebrew, Colmobil)",
+      "title": "Colmobil (Hyundai importer) Hebrew owner's manual for the i20 2018-2021 (498 pages): 'לוח תחזוקה רגילה (מנועי בנזין)', printed pages 6-12 to 6-15. One table for the petrol engines. Listed on the importer's manuals page https://www.hyundaimotors.co.il/maintenance/.",
+      "url": "https://res.cloudinary.com/colmobil/images/v1716388440/ספר-רכב-יונדאי-i20-2018-2021_5400bf557/ספר-רכב-יונדאי-i20-2018-2021_5400bf557.pdf",
+      "access": "opened in a browser by the lead; pages are rotated, so the table was read from the page images, once",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -301,8 +309,9 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 3,
+      "sourcesCount": 4,
       "sourceIds": [
+        "s30",
         "s17",
         "s2",
         "s3",
@@ -314,7 +323,7 @@
         "s23",
         "s24"
       ],
-      "notes": "Importer manual (s17, PDF p.391): engine oil and oil filter are replaced in every column, every 15,000 km or 12 months. Capacity 3.6 L drain and refill for the 1.0 petrol engine; classification API latest, ILSAC latest or ACEA A5/B5 (s17, PDF p.482). Viscosities allowed for the Kappa 1.0 T-GDI: 20W-50, 15W-40, 10W-30, 0W-30, 5W-30, 5W-40; the manual recommends 5W-40 and names Shell Helix Ultra A3/B4 5W-40 for the turbo petrol engine (s17, PDF p.483). Earlier sources: 15,000 km / 12 months for this engine: s2/s3 (German site, manual-gearbox rows), the 1.0L T-GDI oil row of the European manual (s1, scrambled text) and a Greek survey (s14). Turkey (s4/s5) prices 15,000 km steps. No importer confirmation for Israel.",
+      "notes": "IMPORTER DOCUMENT [s30]: Engine oil and filter: R in every column (15,000 km / 12 months), p. 6-12. | Earlier notes: Importer manual (s17, PDF p.391): engine oil and oil filter are replaced in every column, every 15,000 km or 12 months. Capacity 3.6 L drain and refill for the 1.0 petrol engine; classification API latest, ILSAC latest or ACEA A5/B5 (s17, PDF p.482). Viscosities allowed for the Kappa 1.0 T-GDI: 20W-50, 15W-40, 10W-30, 0W-30, 5W-30, 5W-40; the manual recommends 5W-40 and names Shell Helix Ultra A3/B4 5W-40 for the turbo petrol engine (s17, PDF p.483). Earlier sources: 15,000 km / 12 months for this engine: s2/s3 (German site, manual-gearbox rows), the 1.0L T-GDI oil row of the European manual (s1, scrambled text) and a Greek survey (s14). Turkey (s4/s5) prices 15,000 km steps. No importer confirmation for Israel.",
       "cost": {
         "type": "estimated from real Israeli prices",
         "partsMin": null,
@@ -362,15 +371,16 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 2,
+      "sourcesCount": 3,
       "sourceIds": [
+        "s30",
         "s17",
         "s2",
         "s18",
         "s20",
         "s21"
       ],
-      "notes": "Importer manual (s17, PDF p.394): the climate-control air filter is replaced in every column, every 15,000 km or 12 months. Weak: s2 only says the cabin filter is replaced as part of each inspection (15,000 km / 12 months) for the 1.0 T-GDi; it gives the filter no interval of its own. A generic Israeli i20 garage page replaces it every 2 years or 30,000 km (s12). Recorded as the more cautious value.",
+      "notes": "IMPORTER DOCUMENT [s30]: Climate-control air filter: R in every column (15,000 km / 12 months), p. 6-15. | Earlier notes: Importer manual (s17, PDF p.394): the climate-control air filter is replaced in every column, every 15,000 km or 12 months. Weak: s2 only says the cabin filter is replaced as part of each inspection (15,000 km / 12 months) for the 1.0 T-GDi; it gives the filter no interval of its own. A generic Israeli i20 garage page replaces it every 2 years or 30,000 km (s12). Recorded as the more cautious value.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -399,14 +409,15 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s30",
         "s17",
         "s1",
         "s2",
         "s18"
       ],
-      "notes": "Importer manual (s17, PDF p.391): air cleaner filter is inspected at 15,000 km and replaced at 30,000, 60,000, 90,000 and 120,000 km, so every 30,000 km or 24 months. Earlier: s2 says the air filter is only cleaned at the standard service for this engine; s1's row was scrambled.",
+      "notes": "IMPORTER DOCUMENT [s30]: Air cleaner filter: I at 15,000 km, R at 30,000 km, then alternating: every 30,000 km / 24 months (p. 6-12). | Earlier notes: Importer manual (s17, PDF p.391): air cleaner filter is inspected at 15,000 km and replaced at 30,000, 60,000, 90,000 and 120,000 km, so every 30,000 km or 24 months. Earlier: s2 says the air filter is only cleaned at the standard service for this engine; s1's row was scrambled.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -448,7 +459,7 @@
         "s27",
         "s28"
       ],
-      "notes": "ESTIMATE kept: every 2 years or 30,000 km, from one generic Israeli i20 garage page (s12). The importer manual (s17, PDF p.393) only INSPECTS the brake/clutch fluid in every column of the regular schedule and prints no replacement interval, so there is still no manufacturer or importer replacement figure for this car. Fluid: FMVSS116 DOT-4, 0.7-0.8 L (s17, PDF p.483). s2 does not list brake fluid in the service scope for this engine.",
+      "notes": "The importer's Hebrew manual [s30] (p. 6-14) marks brake/clutch fluid I (inspect) in EVERY column and prints no replacement interval; the interval below comes from the other sources. | ESTIMATE kept: every 2 years or 30,000 km, from one generic Israeli i20 garage page (s12). The importer manual (s17, PDF p.393) only INSPECTS the brake/clutch fluid in every column of the regular schedule and prints no replacement interval, so there is still no manufacturer or importer replacement figure for this car. Fluid: FMVSS116 DOT-4, 0.7-0.8 L (s17, PDF p.483). s2 does not list brake fluid in the service scope for this engine.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -480,15 +491,16 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 2,
+      "sourcesCount": 3,
       "sourceIds": [
+        "s30",
         "s17",
         "s1",
         "s2",
         "s18",
         "s22"
       ],
-      "notes": "Importer manual (s17, PDF p.391): spark plugs 'replace every 160,000 km' for the petrol engines of this manual, which covers the 1.0 T-GDI; no month limit is printed. This settles the earlier 75,000 vs 160,000 km conflict in favour of 160,000 km: s2 also says 160,000 km for this engine. The 75,000 km figure came from the scrambled text of the European manual (s1), where the row it belonged to could not be read, and from the expensive 75,000 km step in the Turkish price lists (s4, s5), which do not state their contents. Plug type and number are still not read from an opened source.",
+      "notes": "IMPORTER DOCUMENT [s30]: 'החלף כל 160,000 ק\"מ' (p. 6-12). | Earlier notes: Importer manual (s17, PDF p.391): spark plugs 'replace every 160,000 km' for the petrol engines of this manual, which covers the 1.0 T-GDI; no month limit is printed. This settles the earlier 75,000 vs 160,000 km conflict in favour of 160,000 km: s2 also says 160,000 km for this engine. The 75,000 km figure came from the scrambled text of the European manual (s1), where the row it belonged to could not be read, and from the expensive 75,000 km step in the Turkish price lists (s4, s5), which do not state their contents. Plug type and number are still not read from an opened source.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -520,14 +532,15 @@
         }
       ],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s30",
         "s17",
         "s2",
         "s29",
         "s18"
       ],
-      "notes": "Importer manual (s17, PDF p.392-393): first replacement at 200,000 km or 120 months, then every 40,000 km or 24 months. The 120-month first limit cannot be stored in firstAtKm. System capacity 6.4 L for the 1.0 petrol engine; antifreeze mixed with water, ethylene based coolant for an aluminium radiator (s17, PDF p.483). Earlier single source s2 (German site) said first at 210,000 km or 10 years; the importer manual's 200,000 km is recorded.",
+      "notes": "IMPORTER DOCUMENT [s30]: First replacement 200,000 km or 120 months, then every 40,000 km or 24 months (p. 6-14). | Earlier notes: Importer manual (s17, PDF p.392-393): first replacement at 200,000 km or 120 months, then every 40,000 km or 24 months. The 120-month first limit cannot be stored in firstAtKm. System capacity 6.4 L for the 1.0 petrol engine; antifreeze mixed with water, ethylene based coolant for an aluminium radiator (s17, PDF p.483). Earlier single source s2 (German site) said first at 210,000 km or 10 years; the importer manual's 200,000 km is recorded.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -545,13 +558,14 @@
       ],
       "parts": [],
       "labourHours": null,
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
+        "s30",
         "s17",
         "s2",
         "s4"
       ],
-      "notes": "Importer manual (s17, PDF p.394): dual-clutch transmission fluid 'inspect every 60,000 km or every 48 months'. This is an inspection, not a replacement; a footnote says to replace the fluid whenever the gearbox was submerged in water. Fluid for a replacement: 1.8-1.9 L, SAE 70W API GL-4 DCT fluid (HK SYN DCTF 70W, SPIRAX S6 GHME 70W DCTF, GS DCTF HD 70W) per s17, PDF p.482. No part is listed here because the scheduled item is an inspection. Earlier: s2 lists only a manual gearbox for this engine; s4/s5 do not name the DCT.",
+      "notes": "IMPORTER DOCUMENT [s30]: Dual-clutch gearbox fluid: inspect every 60,000 km or 48 months (p. 6-15). | Earlier notes: Importer manual (s17, PDF p.394): dual-clutch transmission fluid 'inspect every 60,000 km or every 48 months'. This is an inspection, not a replacement; a footnote says to replace the fluid whenever the gearbox was submerged in water. Fluid for a replacement: 1.8-1.9 L, SAE 70W API GL-4 DCT fluid (HK SYN DCTF 70W, SPIRAX S6 GHME 70W DCTF, GS DCTF HD 70W) per s17, PDF p.482. No part is listed here because the scheduled item is an inspection. Earlier: s2 lists only a manual gearbox for this engine; s4/s5 do not name the DCT.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -569,13 +583,14 @@
       ],
       "parts": [],
       "labourHours": null,
-      "sourcesCount": 2,
+      "sourcesCount": 3,
       "sourceIds": [
+        "s30",
         "s17",
         "s1",
         "s2"
       ],
-      "notes": "Importer manual (s17, PDF p.391): drive belts, first at 90,000 km or 72 months, then every 30,000 km or 24 months. The Hebrew row uses the word for replacement, but its own footnote says to inspect and, if needed, repair or replace, and the European manual's phrase (s1) says inspect; recorded as an INSPECTION. The 72-month first limit cannot be stored. s2 lists no belt item for the 1.0 T-GDI.",
+      "notes": "IMPORTER DOCUMENT [s30]: Drive belt: first at 90,000 km or 72 months, then every 30,000 km or 24 months (p. 6-12). The verb in this row is garbled in the rendered page, so the file's reading (inspection) is kept. | Earlier notes: Importer manual (s17, PDF p.391): drive belts, first at 90,000 km or 72 months, then every 30,000 km or 24 months. The Hebrew row uses the word for replacement, but its own footnote says to inspect and, if needed, repair or replace, and the European manual's phrase (s1) says inspect; recorded as an INSPECTION. The 72-month first limit cannot be stored. s2 lists no belt item for the 1.0 T-GDI.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -627,7 +642,7 @@
     "Labour hours from a source",
     "Real Israeli service prices naming the 2019-2020 turbo car (importer and authorized garages); the oil-service price range is from two generic i20 garage pages"
   ],
-  "status": "DRAFT - schedule from the importer's Hebrew owner's manual, read as page images and independently checked: 15,000 km / 12 month steps; oil, cabin filter, air filter, spark plugs, coolant, DCT fluid inspection and drive belt inspection now rest on it. Brake fluid replacement is still an estimate (the manual only inspects it). No Israeli part prices; the only price is the basic service, from two generic Israeli i20 garage pages. Not checked against a service booklet",
+  "status": "DRAFT - item intervals confirmed by the importer's Hebrew owner's manual (i20 2018-2021), except brake fluid, which that manual only inspects",
   "sourcesCount": 17,
   "checkedAgainstSources": "2026-12-13",
   "importerPartPrices": [

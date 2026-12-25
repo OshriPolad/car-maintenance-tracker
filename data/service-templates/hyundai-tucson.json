@@ -184,6 +184,30 @@
       "url": "https://www.autohitech.co.il/",
       "access": "opened",
       "date": "2026-12-23"
+    },
+    {
+      "id": "s19",
+      "type": "importer parts price list",
+      "title": "Colmobil spare-parts price list for Hyundai (HYU.PDF, 495 pages, about 22,000 rows; the page says the list is in force from 03.01.2024). Rows give catalogue number, description, price before VAT and availability; they do not name car models, so fit to the car comes from the part number. Each row used was read twice by the lead on 2026-12-25",
+      "url": "https://prodmedia.colmobil.co.il/spare-parts/HYU.PDF",
+      "access": "opened in a browser by the lead (PDF text read by position)",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s20",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autostore: original Hyundai/Kia oil filter 26300-35505, one unit, price incl. VAT (stored copy of 2026-12-02); no fit list, tied by part number",
+      "url": "https://www.autostore.co.il/product/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F-hyundai-kia-26300-35505/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s21",
+      "type": "Israeli parts shop (price page)",
+      "title": "Topaz Parts: Hyundai ATF SP4, 1 L, incl. VAT",
+      "url": "https://topazparts.co.il/product/%D7%A9%D7%9E%D7%9F-%D7%92%D7%99%D7%A8-hyundai-atf-sp4-1l/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -216,12 +240,12 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "Low = generic aftermarket on carpartsonline Tucson 2000 2018 page (generic catalogue; other aftermarket brands there 65-85). Original: 65 at autohitech (fitment list names Tucson 2017-2020 2.0) and 78 on carpartsonline.",
-          "priceMin": 50,
-          "priceMax": 78,
-          "priceBasis": "unit not stated on the pages; 65 is the original part on a page naming Tucson 2017-2020 2.0",
-          "priceSource": "s9, s8",
-          "totalMin": 50,
-          "totalMax": 78
+          "priceMin": 32,
+          "priceMax": 134.91,
+          "priceBasis": "unit not stated on the pages; 65 is the original part on a page naming Tucson 2017-2020 2.0. Prices read December 2026: Colmobil (importer) parts price list: 114.33 before VAT as printed (134.91 with 18% VAT added by us), original, part number 26300-35505 [s19]; Autohitech: 65, VAT not stated, original, part number 26300-35505 (unit not stated) [s8]; Autostore: 32 incl. VAT, original, part number 26300-35505 [s20]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "priceSource": "s9, s8, s19, s20",
+          "totalMin": 32,
+          "totalMax": 134.91
         }
       ],
       "labourHours": {
@@ -234,17 +258,20 @@
         "s17",
         "s3",
         "s6",
-        "s14"
+        "s14",
+        "s19",
+        "s8",
+        "s20"
       ],
       "notes": "Importer manual, 2015-2017 edition (s17, PDF p.544-547): 2.0 MPI row, 'replace every 15,000 km or 12 months'. Manual (s3), petrol 2.0 MPI: replace every 15,000 km or 12 months in the Europe schedule and in the 'except Europe' schedule for countries outside Middle East/Morocco/Egypt; the Middle East/Morocco/Egypt row is every 10,000 km or 12 months. s6 (Israeli lube shop, Tucson page without year) states 15,000 km or one year. s7 gives the same figure for Hyundai in general (not counted, not Tucson-specific). No importer (Colmobil) document was found, so it is not proven which manual row Israeli authorized garages apply; the two Israeli sources point to 15,000 km / 12 months.",
       "cost": {
         "type": "estimated",
-        "partsMin": 200,
-        "partsMax": 248,
-        "independentMin": 440,
-        "independentMax": 688,
-        "authorizedMin": 560,
-        "authorizedMax": 908,
+        "partsMin": 182,
+        "partsMax": 305,
+        "independentMin": 422,
+        "independentMax": 745,
+        "authorizedMin": 542,
+        "authorizedMax": 965,
         "ownersPaid": {
           "label": "טיפול תקופתי ליונדאי טוסון",
           "average": 813,
@@ -257,8 +284,8 @@
           "note": "What customers reported paying for a periodic service; whole visit incl. VAT, not tied to this engine or model year unless the title says so. See _community-prices.json."
         }
       },
-      "costMin": 440,
-      "costMax": 908,
+      "costMin": 422,
+      "costMax": 965,
       "costNote": "Full visit: parts + labour."
     },
     {
@@ -279,8 +306,8 @@
           "spec": "carpartsonline Tucson 2000 2018 page (generic catalogue, low confidence): generic 45, aftermarket brands 62-75, original 290.",
           "priceMin": 45,
           "priceMax": 290,
-          "priceBasis": "unit not stated; generic catalogue page",
-          "priceSource": "s9",
+          "priceBasis": "unit not stated; generic catalogue page.  Not in the range (fit to this exact version not confirmed): Colmobil (importer) parts price list: 164.80 before VAT as printed (194.46 with 18% VAT added by us), original, part number 28113-D3300 (likely number for the TL 2.0; catalogues do not print 'MPI') [s19]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "priceSource": "s9, s19",
           "totalMin": 45,
           "totalMax": 290
         }
@@ -293,7 +320,8 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s17",
-        "s13"
+        "s13",
+        "s19"
       ],
       "notes": "Importer manual, 2015-2017 edition (s17, PDF p.544-547): air filter inspected at 15,000 km and replaced at 30,000 km, alternating: replace every 30,000 km or 24 months. The earlier 45,000 km figure came from one garage page (s13).",
       "cost": {
@@ -425,18 +453,19 @@
           "name": "מצת",
           "quantity": 4,
           "unit": "יחידה",
-          "spec": "4-cylinder engine (s2). carpartsonline Tucson 2000 2018 page (generic catalogue, low confidence): generic 74, branded aftermarket 78-225, original 160. Page does not say whether the price is per plug or per set. No Israeli listing naming Tucson 2.0 MPI plugs was found on shakedparts or mkmotors.",
+          "spec": "4-cylinder engine (s2). carpartsonline Tucson 2000 2018 page (generic catalogue, low confidence): generic 74, branded aftermarket 78-225, original 160. Page does not say whether the price is per plug or per set.0 MPI plugs was found on shakedparts or mkmotors.",
           "priceMin": 74,
           "priceMax": 160,
-          "priceBasis": "unknown",
-          "priceSource": "s9"
+          "priceBasis": "Not in the range (fit to this exact version not confirmed): Colmobil (importer) parts price list: 130.81 before VAT as printed (154.36 with 18% VAT added by us), original, part number 18846-11070 (price per plug; best-supported number for the 2.0 MPI, but no page prints 'MPI') [s19].",
+          "priceSource": "s9, s19"
         }
       ],
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
         "s17",
-        "s3"
+        "s3",
+        "s19"
       ],
       "notes": "Importer manual, 2015-2017 edition (s17, PDF p.544-547): 'replace every 150,000 km on the 1.6 engine and every 165,000 on the 2.0 engine' (no month value). The general-market manual copy (s3) gave 160,000 km / 120 months.",
       "cost": null,
@@ -494,11 +523,11 @@
           "name": "שמן תיבת הילוכים אוטומטית",
           "quantity": null,
           "unit": "ליטר",
-          "spec": "Manual (s4): ATF SP-IV. Capacity table lists 6.7 L for the 2.0 MPI / 2.4 column, but the engine assignment was unclear in the extracted text, so quantity is left empty. No Israeli price collected.",
-          "priceMin": 90,
+          "spec": "Manual (s4): ATF SP-IV. Capacity table lists 6.7 L for the 2.0 MPI / 2.4 column, but the engine assignment was unclear in the extracted text, so quantity is left empty.",
+          "priceMin": 83,
           "priceMax": 90,
-          "priceBasis": "per 1 L, original SP-IV",
-          "priceSource": "s18"
+          "priceBasis": "per 1 L, original SP-IV. SP-IV fluid, per 1 L bottle. Prices read December 2026: Topaz Parts: 83 incl. VAT, original or aftermarket not stated (Hyundai ATF SP4, 1 L) [s21]. Not in the range (pack size not printed): Colmobil (importer) parts price list: 167.00 before VAT as printed (197.06 with 18% VAT added by us), original, part number 04500-00115 (the importer's SP-IV; pack size not printed) [s19].",
+          "priceSource": "s18, s21, s19"
         }
       ],
       "labourHours": null,
@@ -507,7 +536,9 @@
         "s17",
         "s3",
         "s4",
-        "s18"
+        "s18",
+        "s21",
+        "s19"
       ],
       "notes": "Importer manual, 2015-2017 edition (s17, PDF p.544-547): automatic transmission fluid, 'no inspection or service required'. No interval is recorded. Israeli price of the original SP-IV fluid: 90 NIS per 1 L (s18). 'Except Europe' schedule (s3): automatic transaxle fluid is marked as needing no check and no service under normal use. The severe-usage table mentions replacement around 120,000 km, but that table was scrambled and is not recorded as an interval.",
       "cost": null,
@@ -592,5 +623,43 @@
     "A service booklet or invoice"
   ],
   "status": "DRAFT - 15,000 km steps and most items now from the importer's Hebrew owner's manual (2015-2017 edition, read as page images, independently checked); brake fluid interval is an open conflict; later edition not read",
-  "checkedAgainstSources": "2026-12-24"
+  "checkedAgainstSources": "2026-12-24",
+  "importerPartPrices": [
+    {
+      "part": "מסנן שמן",
+      "partNumber": "26300-35505",
+      "price": 134.91,
+      "priceWithoutVat": 114.33,
+      "original": true,
+      "sourceId": "s19",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us."
+    },
+    {
+      "part": "מצת",
+      "partNumber": "18846-11070",
+      "price": 154.36,
+      "priceWithoutVat": 130.81,
+      "original": true,
+      "sourceId": "s19",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. price per plug; best-supported number for the 2.0 MPI, but no page prints 'MPI'"
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "28113-D3300",
+      "price": 194.46,
+      "priceWithoutVat": 164.8,
+      "original": true,
+      "sourceId": "s19",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. likely number for the TL 2.0; catalogues do not print 'MPI'"
+    },
+    {
+      "part": "שמן תיבת הילוכים אוטומטית",
+      "partNumber": "04500-00115",
+      "price": 197.06,
+      "priceWithoutVat": 167.0,
+      "original": true,
+      "sourceId": "s19",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's SP-IV; pack size not printed"
+    }
+  ]
 }

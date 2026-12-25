@@ -206,6 +206,78 @@
       "url": "https://www.autohitech.co.il/",
       "access": "opened",
       "date": "2026-12-23"
+    },
+    {
+      "id": "s23",
+      "type": "importer parts price list",
+      "title": "Colmobil spare-parts price list for Hyundai (HYU.PDF, 495 pages, about 22,000 rows; the page says the list is in force from 03.01.2024). Rows give catalogue number, description, price before VAT and availability; they do not name car models, so fit to the car comes from the part number. Each row used was read twice by the lead on 2026-12-25",
+      "url": "https://prodmedia.colmobil.co.il/spare-parts/HYU.PDF",
+      "access": "opened in a browser by the lead (PDF text read by position)",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s24",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autostore: original Hyundai/Kia oil filter 26300-02503, one unit, price incl. VAT (stored copy of 2026-12-06); tied by part number",
+      "url": "https://www.autostore.co.il/product/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F-hyundai-kia-26300-02503/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s25",
+      "type": "Israeli parts shop (price page)",
+      "title": "Just Motor: original Hyundai cabin filter 97133-2H001, tied by part number",
+      "url": "https://www.justmotor.co.il/product/cu-24-013-1",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s26",
+      "type": "Israeli parts shop (price page)",
+      "title": "Topaz Parts: cabin filter for Hyundai i20 from 2015, price incl. VAT; no brand or part number",
+      "url": "https://topazparts.co.il/product/%D7%A4-%D7%9E%D7%96%D7%92%D7%9F-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i35-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i20-%D7%9E-2015/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s27",
+      "type": "Israeli parts shop (price page)",
+      "title": "Petrotech: blue concentrated radiator coolant (ethylene glycol, for aluminium radiators), 4 L; the page says taxes are included",
+      "url": "https://www.petrotech.co.il/products/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%9C%D7%A8%D7%93%D7%99%D7%90%D7%98%D7%95%D7%A8-%D7%9B%D7%97%D7%95%D7%9C-%D7%9E%D7%A8%D7%95%D7%9B%D7%96-%D7%90%D7%91",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s28",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autostore: Hyundai/Kia ATF SP-III, 1 L, incl. VAT, shown out of stock",
+      "url": "https://www.autostore.co.il/product/%D7%A9%D7%9E%D7%9F-hyundai-kia-atf-sp-iii/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s29",
+      "type": "Israeli parts shop (price page)",
+      "title": "Topaz Parts: Hyundai ATF SP-III, 1 L, incl. VAT, shown out of stock",
+      "url": "https://topazparts.co.il/product/%D7%A9%D7%9E%D7%9F-%D7%92%D7%99%D7%A8-hyundai-atf-sp-iii-1l/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s30",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autohitech: Hyundai SP3 automatic gearbox fluid 04500-00100, 1 L",
+      "url": "https://autohitech.co.il/%D7%A0%D7%95%D7%96%D7%9C-%D7%92%D7%99%D7%A8-%D7%90%D7%95%D7%98-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-1l-sp3",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s31",
+      "type": "Israeli parts shop (price page)",
+      "title": "Motorstore: Hyundai SP III automatic gearbox fluid 04500-00100, 1 L",
+      "url": "https://www.motorstore.co.il/items/2650767-%D7%A9%D7%9E%D7%9F-%D7%92%D7%99%D7%A8-%D7%90%D7%95%D7%98%D7%95%D7%9E%D7%98-HYUNDAI-SP-III-1L-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -239,12 +311,12 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "Catalogue page for 'i20 1400 2016' (generic catalogue, low confidence). Generic replacement 50, MANN 65, original 78, Knecht 85.",
-          "priceMin": 50,
-          "priceMax": 85,
-          "priceSource": "s15",
-          "priceBasis": "unit not stated; catalogue page names i20 1400 2016",
-          "totalMin": 50,
-          "totalMax": 85
+          "priceMin": 30,
+          "priceMax": 137.34,
+          "priceSource": "s15, s23, s24",
+          "priceBasis": "unit not stated; catalogue page names i20 1400 2016. Prices read December 2026: Colmobil (importer) parts price list: 116.39 before VAT as printed (137.34 with 18% VAT added by us), original, part number 26300-02503 (fit rests on cross-reference catalogues only, lower confidence) [s23]; Autostore: 30 incl. VAT, original, part number 26300-02503 [s24]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "totalMin": 30,
+          "totalMax": 137.34
         }
       ],
       "labourHours": {
@@ -258,17 +330,19 @@
         "s20",
         "s5",
         "s11",
-        "s1"
+        "s1",
+        "s23",
+        "s24"
       ],
       "notes": "Importer manual (s21, PDF p.391-394): engine oil and oil filter replaced in every column, i.e. every 15,000 km or 12 months. Capacity 3.5 L drain and refill (PDF p.482); 5W-20 or 5W-30 recommended for the MPI engine. Earlier evidence for 'then every 20,000 km' (s20) is kept as a recorded conflict, see israelInterval.",
       "cost": {
         "type": "estimated",
-        "partsMin": 129,
-        "partsMax": 214,
-        "independentMin": 369,
-        "independentMax": 654,
-        "authorizedMin": 489,
-        "authorizedMax": 874,
+        "partsMin": 109,
+        "partsMax": 266,
+        "independentMin": 349,
+        "independentMax": 706,
+        "authorizedMin": 469,
+        "authorizedMax": 926,
         "ownersPaid": {
           "label": "טיפול תקופתי ליונדאי i20",
           "average": 927,
@@ -281,8 +355,8 @@
           "note": "What customers reported paying for a periodic service; whole visit incl. VAT, not tied to this engine or model year unless the title says so. See _community-prices.json."
         }
       },
-      "costMin": 369,
-      "costMax": 874,
+      "costMin": 349,
+      "costMax": 926,
       "costNote": "Full visit: parts + labour.",
       "noteHe": "כל 15,000 ק\"מ או שנה, לפי ספר הרכב של היבואן. המחיר הוא הערכה."
     },
@@ -303,8 +377,8 @@
           "spec": "Catalogue page for 'i20 1400 2016' (generic catalogue, low confidence). Generic replacement 45, Knecht 65, MANN 75, original 290.",
           "priceMin": 45,
           "priceMax": 290,
-          "priceSource": "s15",
-          "priceBasis": "unit not stated",
+          "priceSource": "s15, s23",
+          "priceBasis": "unit not stated. Prices read December 2026: Colmobil (importer) parts price list: 238.96 before VAT as printed (281.97 with 18% VAT added by us), original, part number 28113-C8000 (MANN's catalogue and cross-reference rows name the i20 GB 1.4) [s23]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
           "totalMin": 45,
           "totalMax": 290
         }
@@ -320,7 +394,8 @@
         "s1",
         "s11",
         "s4",
-        "s3"
+        "s3",
+        "s23"
       ],
       "notes": "Importer manual (s21, PDF p.391-394): air cleaner element inspected at 15,000 km and replaced at 30,000 km, alternating: replace every 30,000 km or 24 months. Replaces the earlier figure taken from the previous generation's table (35,000 / 75,000 km).",
       "cost": {
@@ -352,11 +427,11 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "Catalogue page for 'i20 1400 2016' (generic catalogue, low confidence): generic replacement 60, original 270. Separately s18 lists an aftermarket filter 'i20 from 2010' at 35 (sale; regular 60, out of stock) - fitment to the 2015+ body not stated, so not used for the range.",
-          "priceMin": 60,
+          "priceMin": 55,
           "priceMax": 270,
-          "priceSource": "s15",
-          "priceBasis": "unit not stated",
-          "totalMin": 60,
+          "priceSource": "s15, s23, s25, s26",
+          "priceBasis": "unit not stated. Prices read December 2026: Colmobil (importer) parts price list: 208.00 before VAT as printed (245.44 with 18% VAT added by us), original, part number 97133-2H001 (fit rests on cross-reference catalogues only, lower confidence) [s23]; Just Motor: 200, VAT not stated, original, part number 97133-2H001 (unit not stated) [s25]; Topaz Parts: 55 incl. VAT, original or aftermarket not stated (titled for i20 from 2015) [s26]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "totalMin": 55,
           "totalMax": 270
         }
       ],
@@ -371,19 +446,22 @@
         "s12",
         "s4",
         "s11",
-        "s3"
+        "s3",
+        "s23",
+        "s25",
+        "s26"
       ],
       "notes": "Importer manual (s21, PDF p.391-394): climate-control air filter replaced in every column: every 15,000 km or 12 months. Replaces the earlier figure from the previous generation's table. An independent garage says every two years or 30,000 km.",
       "cost": {
         "type": "estimated",
-        "partsMin": 60,
+        "partsMin": 55,
         "partsMax": 270,
-        "independentMin": 150,
+        "independentMin": 145,
         "independentMax": 430,
-        "authorizedMin": 195,
+        "authorizedMin": 190,
         "authorizedMax": 510
       },
-      "costMin": 150,
+      "costMin": 145,
       "costMax": 510,
       "costNote": "Added to a periodic visit: parts + extra labour only.",
       "noteHe": "מוחלף בכל טיפול (15,000 ק\"מ או שנה), לפי ספר הרכב של היבואן. המחיר הוא הערכה."
@@ -528,18 +606,23 @@
           "name": "נוזל קירור (אתילן גליקול)",
           "quantity": 4.3,
           "unit": "ליטר",
-          "spec": "System capacity 4.3 L for the 1.4; ethylene-glycol based coolant for aluminium radiators (s2). No Israeli price found.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "spec": "System capacity 4.3 L for the 1.4; ethylene-glycol based coolant for aluminium radiators (s2).",
+          "priceMin": 70.88,
+          "priceMax": 70.88,
+          "priceSource": "s27, s23",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). One shop only. A 4 L concentrate mixed 1:1 gives 8 L, which covers the 4.3 L system. Prices read December 2026: Petrotech: 70.88 incl. VAT, original or aftermarket not stated (blue concentrate, 4 L, sale price; page says taxes included) [s27]. Not in the range (importer's own coolant, per 1 L): Colmobil (importer) parts price list: 95.79 before VAT as printed (113.03 with 18% VAT added by us), original, part number 99927ADEP02 (the importer's 'נוזל קירור 1 ליטר'; the list does not say which models it is for or whether it is concentrate) [s23].",
+          "totalMin": 70.88,
+          "totalMax": 70.88,
+          "totalNote": "one pack or unit covers the job"
         }
       ],
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
         "s21",
-        "s3"
+        "s3",
+        "s27",
+        "s23"
       ],
       "notes": "Importer manual (s21, PDF p.391-394): engine coolant, first replacement at 200,000 km or 120 months, then every 40,000 km or 24 months. Capacity 4.3 L for the 1.25 / 1.4 engines (PDF p.482). The earlier 210,000 km figure came from one foreign site.",
       "cost": null,
@@ -563,10 +646,10 @@
           "quantity": 6.8,
           "unit": "ליטר",
           "spec": "Total capacity 6.8 L, fluid type SP-III (importer manual). Only needed if the fluid is replaced; the scheduled item is an inspection.",
-          "priceMin": 75,
-          "priceMax": 75,
-          "priceSource": "s22",
-          "priceBasis": "per 1 L, original"
+          "priceMin": 55,
+          "priceMax": 181.09,
+          "priceSource": "s22, s28, s29, s30, s31, s23",
+          "priceBasis": "per 1 L, original. SP-III fluid, per 1 L bottle. Prices read December 2026: Autostore: 55 incl. VAT, original (1 L, out of stock) [s28]; Topaz Parts: 70 incl. VAT, original (1 L, out of stock) [s29]; Autohitech: 75, VAT not stated, original (04500-00100, 1 L) [s30]; Motorstore: 100, VAT not stated, original (04500-00100, 1 L; shipping extra) [s31]; Colmobil (importer) parts price list: 153.47 before VAT as printed (181.09 with 18% VAT added by us), original, part number 04500-00100 (the importer's SP-III, per litre) [s23]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged."
         }
       ],
       "labourHours": null,
@@ -576,7 +659,12 @@
         "s2",
         "s4",
         "s11",
-        "s22"
+        "s22",
+        "s28",
+        "s29",
+        "s30",
+        "s31",
+        "s23"
       ],
       "notes": "Importer manual (s21, PDF p.391-394): automatic transmission fluid 'inspect every 60,000 km or every 48 months'. This is an inspection, not a replacement; no replacement interval is printed for normal use. Fluid for a replacement: 6.8 L, DIAMOND ATF SP-III / SK ATF SP-III (PDF p.482). Israeli price of the original fluid: 75 NIS per 1 L (s22); the amount drained in a service is not stated, so no total is computed.",
       "cost": null,
@@ -665,5 +753,52 @@
     "Authorized-centre prices for this generation"
   ],
   "status": "DRAFT - schedule from the importer's Hebrew owner's manual (read as page images, independently checked): 15,000 km / 12 month steps. Brake fluid replacement is a labelled estimate. The earlier '15,000 then every 20,000 km' evidence is recorded as a conflict. Not checked against a service booklet",
-  "checkedAgainstSources": "2026-12-24"
+  "checkedAgainstSources": "2026-12-24",
+  "importerPartPrices": [
+    {
+      "part": "מסנן שמן",
+      "partNumber": "26300-02503",
+      "price": 137.34,
+      "priceWithoutVat": 116.39,
+      "original": true,
+      "sourceId": "s23",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. fit rests on cross-reference catalogues only, lower confidence"
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "28113-C8000",
+      "price": 281.97,
+      "priceWithoutVat": 238.96,
+      "original": true,
+      "sourceId": "s23",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. MANN's catalogue and cross-reference rows name the i20 GB 1.4"
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "97133-2H001",
+      "price": 245.44,
+      "priceWithoutVat": 208.0,
+      "original": true,
+      "sourceId": "s23",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. fit rests on cross-reference catalogues only, lower confidence"
+    },
+    {
+      "part": "נוזל קירור (אתילן גליקול)",
+      "partNumber": "99927ADEP02",
+      "price": 113.03,
+      "priceWithoutVat": 95.79,
+      "original": true,
+      "sourceId": "s23",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's 'נוזל קירור 1 ליטר'; the list does not say which models it is for or whether it is concentrate"
+    },
+    {
+      "part": "שמן תיבה אוטומטית ATF SP-III",
+      "partNumber": "04500-00100",
+      "price": 181.09,
+      "priceWithoutVat": 153.47,
+      "original": true,
+      "sourceId": "s23",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's SP-III, per litre"
+    }
+  ]
 }

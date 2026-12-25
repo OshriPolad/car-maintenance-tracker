@@ -8,6 +8,7 @@ export const queryKeys = {
   vehicle: (id: string) => ["vehicle", id] as const,
   nextServices: (id: string) => ["next-services", id] as const,
   serviceRecords: (id: string) => ["service-records", id] as const,
+  reminderSettings: ["reminder-settings"] as const,
 };
 
 export function useVehicle(id: string) {

@@ -59,8 +59,21 @@ model User {
   createdAt    DateTime @default(now())
   updatedAt    DateTime @updatedAt
 
-  vehicles      Vehicle[]
-  refreshTokens RefreshToken[]
+  vehicles         Vehicle[]
+  refreshTokens    RefreshToken[]
+  reminderSettings ReminderSettings?
+}
+
+// Which reminder emails a user wants. No row = the defaults (everything on), so existing users
+// need no backfill. Kept in its own table so the User row itself does not change.
+model ReminderSettings {
+  userId    String   @id
+  service   Boolean  @default(true) // a service is due soon or overdue
+  test      Boolean  @default(true) // the annual test is about to expire
+  updateKm  Boolean  @default(true) // the mileage was not updated for 30 days
+  updatedAt DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
 }
 
 model Vehicle {

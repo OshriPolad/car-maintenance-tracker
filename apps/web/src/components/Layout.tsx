@@ -32,9 +32,14 @@ export default function Layout() {
 
           <nav aria-label="ניווט ראשי" className="flex items-center gap-1 text-sm">
             {status === "authenticated" && (
-              <NavLink to="/vehicles" className={navClasses}>
-                הרכבים שלי
-              </NavLink>
+              <>
+                <NavLink to="/vehicles" className={navClasses}>
+                  הרכבים שלי
+                </NavLink>
+                <NavLink to="/settings" className={navClasses}>
+                  תזכורות
+                </NavLink>
+              </>
             )}
             {status === "anonymous" && (
               <>

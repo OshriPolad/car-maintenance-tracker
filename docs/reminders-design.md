@@ -26,6 +26,8 @@ Actions.
 | Endpoint and its guard | `apps/api/src/reminders/reminders.controller.ts`, `cron-secret.guard.ts` |
 | The job | `apps/api/src/reminders/reminders.service.ts` |
 | Email sending | `apps/api/src/reminders/email.service.ts` |
+| The user's switches (API) | `apps/api/src/reminders/reminder-settings.controller.ts`, `reminder-settings.service.ts` |
+| The user's switches (web) | `apps/web/src/pages/SettingsPage.tsx` |
 | What is due and the deduplication key (pure, tested) | `packages/shared/src/engine/reminders.ts` |
 | Email text in Hebrew (pure, tested) | `packages/shared/src/reminder-email.ts` |
 
@@ -35,13 +37,24 @@ Actions.
 |---|---|---|
 | `SERVICE` | At least one service is "due soon" or "overdue" in the service engine: within 1,000 km or 30 days of its due point, or past it. One email lists all of them. | Every due service with its due km and date. Logging the service moves its due point, so the next milestone gets a new key. |
 | `TEST` | 30 days before the annual test expires, and again 7 days before. | The expiry date and the window (`30d` or `7d`). |
+| `UPDATE_KM` | The mileage of the vehicle was not updated for 30 days. Sent again every 30 days while it stays old. | The date of the last mileage update and the 30-day period number. Updating the mileage starts a new key. |
 
 The annual test date is read from the Ministry of Transport registry. The lookup is cached for up to
 30 days, so before a test reminder is sent the date is read again (at most one day old). An owner
 who already renewed the test gets no email.
 
-Not in this version: insurance reminders, "update your mileage" reminders, and a per-user switch to
-turn reminders off.
+### The user's switches
+
+Each user chooses which of the three kinds to get, on the web page `/settings` ("תזכורות" in the
+navigation). Every email ends with a link to that page.
+
+- API: `GET` and `PATCH /api/users/me/reminder-settings`, with the user taken from the access token.
+  The body holds only `service`, `test` and `updateKm`; anything else is dropped.
+- Storage: table `ReminderSettings`, one row per user. A user with no row gets the defaults: all on.
+- The daily job does not even calculate a kind that is off, so no `Reminder` row is written for it.
+  Turning a kind back on later sends the reminders that are due at that time.
+
+Not in this version: insurance reminders, and switches per vehicle (the switches are per account).
 
 ## 3. No duplicates
 

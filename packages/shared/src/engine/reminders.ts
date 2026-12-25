@@ -40,7 +40,35 @@ export interface TestReminderPlan {
   daysLeft: number;
 }
 
-export type ReminderPlan = ServiceReminderPlan | TestReminderPlan;
+/** Days without a mileage update after which the owner is asked to update it. */
+export const UPDATE_KM_AFTER_DAYS = 30;
+
+export interface UpdateKmReminderPlan {
+  type: "UPDATE_KM";
+  targetKey: string;
+  dueDate: null;
+  dueKm: null;
+  /** Whole days since the mileage was last updated. */
+  daysSinceUpdate: number;
+}
+
+export type ReminderPlan = ServiceReminderPlan | TestReminderPlan | UpdateKmReminderPlan;
+
+/** Which reminder emails a user wants. A user with no saved choice gets all of them. */
+export interface ReminderSettings {
+  service: boolean;
+  test: boolean;
+  updateKm: boolean;
+}
+
+export const DEFAULT_REMINDER_SETTINGS: ReminderSettings = {
+  service: true,
+  test: true,
+  updateKm: true,
+};
+
+/** Body of PATCH /users/me/reminder-settings: only the switches that change. */
+export type UpdateReminderSettingsRequest = Partial<ReminderSettings>;
 
 /**
  * One SERVICE reminder per vehicle, listing every service the engine marks "due-soon" or
@@ -107,5 +135,27 @@ export function planTestReminder(
     dueKm: null,
     window,
     daysLeft,
+  };
+}
+
+/**
+ * UPDATE_KM reminder: the mileage was not updated for 30 days. Service reminders by km depend on
+ * a current mileage, so the owner is asked to update it, once per 30 days for as long as it
+ * stays old. Updating the mileage moves `kmUpdatedAt`, which starts a new key.
+ */
+export function planUpdateKmReminder(kmUpdatedAt: string, now: Date): UpdateKmReminderPlan | null {
+  const updated = new Date(kmUpdatedAt);
+  if (Number.isNaN(updated.getTime())) return null;
+
+  const daysSinceUpdate = Math.floor((now.getTime() - updated.getTime()) / DAY_MS);
+  if (daysSinceUpdate < UPDATE_KM_AFTER_DAYS) return null;
+
+  const period = Math.floor(daysSinceUpdate / UPDATE_KM_AFTER_DAYS);
+  return {
+    type: "UPDATE_KM",
+    targetKey: `update-km:${updated.toISOString().slice(0, 10)}:${period}`,
+    dueDate: null,
+    dueKm: null,
+    daysSinceUpdate,
   };
 }

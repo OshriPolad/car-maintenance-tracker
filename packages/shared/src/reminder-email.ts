@@ -61,6 +61,8 @@ export function buildReminderEmail(
   plan: ReminderPlan,
   vehicle: ReminderEmailVehicle,
   vehicleUrl: string,
+  /** Page where the owner turns reminders on and off. */
+  settingsUrl: string,
 ): ReminderEmail {
   const vehicleName = `${vehicle.make} ${vehicle.model} ${vehicle.year}`;
   const plate = formatPlate(vehicle.plate);
@@ -78,6 +80,11 @@ export function buildReminderEmail(
     intro = `תוקף רישיון הרכב (טסט) של ${vehicleName}, מספר רישוי ${plate}, מסתיים בתאריך ${formatDateHe(plan.dueDate)}.`;
     lines = ["התאריך נלקח ממאגר משרד התחבורה. אם כבר חידשת את הרישיון, אפשר להתעלם מההודעה."];
     action = "לעמוד הרכב";
+  } else if (plan.type === "UPDATE_KM") {
+    subject = `תזכורת: עדכון קילומטראז׳ ל-${vehicleName} (${plate})`;
+    intro = `הקילומטראז׳ של ${vehicleName}, מספר רישוי ${plate}, לא עודכן כבר ${plan.daysSinceUpdate} ימים.`;
+    lines = ["עדכון הקילומטראז׳ לוקח חצי דקה, ובלעדיו אי אפשר לדעת מתי הטיפול הבא מגיע."];
+    action = "לעדכון הקילומטראז׳";
   } else {
     const anyOverdue = plan.services.some((s) => s.overdue);
     subject = anyOverdue
@@ -89,7 +96,10 @@ export function buildReminderEmail(
   }
 
   const footer =
-    "המחירים הם הערכה בלבד. ההודעה נשלחה מ-Car Maintenance Tracker כי הרכב רשום בחשבון שלך.";
+    plan.type === "SERVICE"
+      ? "המחירים הם הערכה בלבד. ההודעה נשלחה מ-Car Maintenance Tracker כי הרכב רשום בחשבון שלך."
+      : "ההודעה נשלחה מ-Car Maintenance Tracker כי הרכב רשום בחשבון שלך.";
+  const settingsLabel = "לבחירת התזכורות שיישלחו אליך, או לכיבוי שלהן";
 
   const text = [
     intro,
@@ -99,6 +109,7 @@ export function buildReminderEmail(
     `${action}: ${vehicleUrl}`,
     "",
     footer,
+    `${settingsLabel}: ${settingsUrl}`,
   ].join("\n");
 
   const html = [
@@ -108,7 +119,7 @@ export function buildReminderEmail(
     ...lines.map((l) => `<li>${escapeHtml(l)}</li>`),
     "</ul>",
     `<p><a href="${escapeHtml(vehicleUrl)}" style="display:inline-block;background:#2563eb;color:#ffffff;text-decoration:none;padding:10px 18px;border-radius:8px">${escapeHtml(action)}</a></p>`,
-    `<p style="font-size:13px;color:#6b7280">${escapeHtml(footer)}</p>`,
+    `<p style="font-size:13px;color:#6b7280">${escapeHtml(footer)}<br><a href="${escapeHtml(settingsUrl)}" style="color:#6b7280">${escapeHtml(settingsLabel)}</a></p>`,
     "</div>",
   ].join("");
 

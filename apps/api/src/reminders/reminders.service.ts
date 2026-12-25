@@ -5,12 +5,15 @@ import {
   buildReminderEmail,
   planServiceReminder,
   planTestReminder,
+  planUpdateKmReminder,
   type ReminderPlan,
+  type ReminderSettings,
 } from "@cmt/shared";
 import { PlateLookupService } from "../integrations/plate-lookup.service";
 import { PrismaService } from "../prisma/prisma.service";
 import { VehicleServicesService } from "../vehicles/vehicle-services.service";
 import { EmailService } from "./email.service";
+import { toReminderSettings } from "./reminder-settings.service";
 
 /** Tries inside one run, for errors worth retrying (429, 5xx, network). */
 export const MAX_ATTEMPTS_PER_RUN = 3;
@@ -32,13 +35,17 @@ export interface RemindersRunSummary {
   errors: number;
 }
 
-type VehicleWithOwner = Vehicle & { user: { email: string } };
+type SettingsRow = { service: boolean; test: boolean; updateKm: boolean };
+type VehicleWithOwner = Vehicle & {
+  user: { email: string; reminderSettings: SettingsRow | null };
+};
 
 /**
  * The daily reminders job. Owner: DevSecOps & Team Lead (Oshri). Design: docs/reminders-design.md.
  *
  * For every vehicle it asks the shared engine which reminder is due today (service due, annual
- * test) and sends at most one email per milestone:
+ * test, mileage not updated), leaves out the kinds the owner turned off, and sends at most one
+ * email per milestone:
  * - No duplicates: the Reminder table has a unique key (vehicleId, type, targetKey). A row that is
  *   already SENT is skipped, so running the job twice a day sends nothing twice.
  * - Retry: up to 3 tries in a run for 429 / 5xx / network errors; a reminder that still failed is
@@ -63,7 +70,7 @@ export class RemindersService {
     }
 
     const vehicles = await this.prisma.vehicle.findMany({
-      include: { user: { select: { email: true } } },
+      include: { user: { select: { email: true, reminderSettings: true } } },
       orderBy: { createdAt: "asc" },
     });
 
@@ -77,7 +84,8 @@ export class RemindersService {
 
     for (const vehicle of vehicles) {
       try {
-        for (const plan of await this.planFor(vehicle, now)) {
+        const settings = toReminderSettings(vehicle.user.reminderSettings);
+        for (const plan of await this.planFor(vehicle, settings, now)) {
           const outcome = await this.deliver(vehicle, plan, now);
           summary[outcome] += 1;
         }
@@ -92,16 +100,32 @@ export class RemindersService {
     return summary;
   }
 
-  /** The reminders this vehicle should get today (0, 1 or 2). */
-  private async planFor(vehicle: Vehicle, now: Date): Promise<ReminderPlan[]> {
+  /**
+   * The reminders this vehicle should get today (0 to 3). A kind the owner turned off is not
+   * even calculated, so no Reminder row is written for it.
+   */
+  private async planFor(
+    vehicle: Vehicle,
+    settings: ReminderSettings,
+    now: Date,
+  ): Promise<ReminderPlan[]> {
     const plans: ReminderPlan[] = [];
 
-    const next = await this.vehicleServices.getNextServicesForVehicle(vehicle, now);
-    const servicePlan = planServiceReminder(next.scheduled);
-    if (servicePlan) plans.push(servicePlan);
+    if (settings.service) {
+      const next = await this.vehicleServices.getNextServicesForVehicle(vehicle, now);
+      const servicePlan = planServiceReminder(next.scheduled);
+      if (servicePlan) plans.push(servicePlan);
+    }
 
-    const testPlan = await this.planTest(vehicle, now);
-    if (testPlan) plans.push(testPlan);
+    if (settings.test) {
+      const testPlan = await this.planTest(vehicle, now);
+      if (testPlan) plans.push(testPlan);
+    }
+
+    if (settings.updateKm) {
+      const kmPlan = planUpdateKmReminder(vehicle.kmUpdatedAt.toISOString(), now);
+      if (kmPlan) plans.push(kmPlan);
+    }
 
     return plans;
   }
@@ -145,6 +169,7 @@ export class RemindersService {
       plan,
       { make: vehicle.make, model: vehicle.model, year: vehicle.year, plate: vehicle.plate },
       `${webUrl}/vehicles/${vehicle.id}`,
+      `${webUrl}/settings`,
     );
 
     let attempts = reminder.attempts;

@@ -1,9 +1,14 @@
 import { describe, expect, it } from "vitest";
 import { buildReminderEmail, escapeHtml, formatDateHe, formatPlate } from "./reminder-email";
-import type { ServiceReminderPlan, TestReminderPlan } from "./engine/reminders";
+import type {
+  ServiceReminderPlan,
+  TestReminderPlan,
+  UpdateKmReminderPlan,
+} from "./engine/reminders";
 
 const vehicle = { make: "Hyundai", model: "i20", year: 2019, plate: "12345678" };
 const url = "https://example.test/vehicles/abc";
+const settingsUrl = "https://example.test/settings";
 
 const servicePlan: ServiceReminderPlan = {
   type: "SERVICE",
@@ -59,7 +64,7 @@ describe("formatting helpers", () => {
 
 describe("buildReminderEmail", () => {
   it("writes a service reminder with every due service, its due point and its estimate", () => {
-    const email = buildReminderEmail(servicePlan, vehicle, url);
+    const email = buildReminderEmail(servicePlan, vehicle, url, settingsUrl);
     expect(email.subject).toBe("תזכורת: טיפול באיחור ל-Hyundai i20 2019 (123-45-678)");
     expect(email.text).toContain(
       'החלפת שמן ומסנן (באיחור) – ב-30,000 ק"מ או עד 01.05.2026 · הערכת מחיר: 449–650 ₪',
@@ -72,20 +77,25 @@ describe("buildReminderEmail", () => {
 
   it("says 'מתקרב' when nothing is overdue", () => {
     const plan = { ...servicePlan, services: [servicePlan.services[1]] };
-    expect(buildReminderEmail(plan, vehicle, url).subject).toBe(
+    expect(buildReminderEmail(plan, vehicle, url, settingsUrl).subject).toBe(
       "תזכורת: טיפול מתקרב ל-Hyundai i20 2019 (123-45-678)",
     );
   });
 
   it("writes a test reminder with the days left and the expiry date", () => {
-    const email = buildReminderEmail(testPlan, vehicle, url);
+    const email = buildReminderEmail(testPlan, vehicle, url, settingsUrl);
     expect(email.subject).toBe("תזכורת: הטסט של Hyundai i20 2019 (123-45-678) פג בעוד 30 ימים");
     expect(email.text).toContain("24.01.2027");
     expect(email.text).toContain("משרד התחבורה");
   });
 
   it("says 'היום' on the last day", () => {
-    const email = buildReminderEmail({ ...testPlan, daysLeft: 0, window: 7 }, vehicle, url);
+    const email = buildReminderEmail(
+      { ...testPlan, daysLeft: 0, window: 7 },
+      vehicle,
+      url,
+      settingsUrl,
+    );
     expect(email.subject).toContain("פג היום");
   });
 
@@ -94,9 +104,31 @@ describe("buildReminderEmail", () => {
       ...servicePlan,
       services: [{ ...servicePlan.services[1], name: "<script>alert(1)</script>" }],
     };
-    const email = buildReminderEmail(plan, { ...vehicle, model: "<b>i20</b>" }, url);
+    const email = buildReminderEmail(plan, { ...vehicle, model: "<b>i20</b>" }, url, settingsUrl);
     expect(email.html).not.toContain("<script>");
     expect(email.html).not.toContain("<b>i20</b>");
     expect(email.html).toContain("&lt;script&gt;");
+  });
+
+  it("writes an update-mileage reminder with the number of days", () => {
+    const plan: UpdateKmReminderPlan = {
+      type: "UPDATE_KM",
+      targetKey: "update-km:2026-11-01:1",
+      dueDate: null,
+      dueKm: null,
+      daysSinceUpdate: 54,
+    };
+    const email = buildReminderEmail(plan, vehicle, url, settingsUrl);
+    expect(email.subject).toBe("תזכורת: עדכון קילומטראז׳ ל-Hyundai i20 2019 (123-45-678)");
+    expect(email.text).toContain("לא עודכן כבר 54 ימים");
+    expect(email.text).not.toContain("הערכה בלבד");
+  });
+
+  it("always links to the settings page, where reminders are turned off", () => {
+    for (const plan of [servicePlan, testPlan]) {
+      const email = buildReminderEmail(plan, vehicle, url, settingsUrl);
+      expect(email.text).toContain(settingsUrl);
+      expect(email.html).toContain(`href="${settingsUrl}"`);
+    }
   });
 });

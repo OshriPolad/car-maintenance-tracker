@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { planServiceReminder, planTestReminder } from "./reminders";
+import { planServiceReminder, planTestReminder, planUpdateKmReminder } from "./reminders";
 import type { NextService, ServiceTemplateItem } from "../types";
 
 function item(id: string, name: string): ServiceTemplateItem {
@@ -124,5 +124,42 @@ describe("planTestReminder", () => {
     const before = planTestReminder("2027-01-01T00:00:00.000Z", now)!;
     expect(planTestReminder("2028-01-01T00:00:00.000Z", now)).toBeNull();
     expect(before.targetKey).toContain("2027-01-01");
+  });
+});
+
+describe("planUpdateKmReminder", () => {
+  const now = new Date("2026-12-25T06:00:00.000Z");
+
+  it("returns null while the mileage is less than 30 days old, or the date is unreadable", () => {
+    expect(planUpdateKmReminder("2026-12-01T10:00:00.000Z", now)).toBeNull(); // 23 days
+    expect(planUpdateKmReminder("2026-11-25T07:00:00.000Z", now)).toBeNull(); // 29 days, 23 hours
+    expect(planUpdateKmReminder("not a date", now)).toBeNull();
+  });
+
+  it("asks for an update from day 30", () => {
+    const plan = planUpdateKmReminder("2026-11-25T06:00:00.000Z", now)!;
+    expect(plan).toMatchObject({
+      type: "UPDATE_KM",
+      daysSinceUpdate: 30,
+      dueDate: null,
+      dueKm: null,
+    });
+    expect(plan.targetKey).toBe("update-km:2026-11-25:1");
+  });
+
+  it("keeps one key for 30 days, then asks again", () => {
+    const updated = "2026-10-01T06:00:00.000Z";
+    const day40 = planUpdateKmReminder(updated, new Date("2026-11-10T06:00:00.000Z"))!;
+    const day59 = planUpdateKmReminder(updated, new Date("2026-11-29T06:00:00.000Z"))!;
+    const day60 = planUpdateKmReminder(updated, new Date("2026-11-30T06:00:00.000Z"))!;
+    expect(day40.targetKey).toBe(day59.targetKey);
+    expect(day60.targetKey).not.toBe(day59.targetKey);
+    expect(day60.targetKey).toBe("update-km:2026-10-01:2");
+  });
+
+  it("starts a new key after the owner updates the mileage", () => {
+    const before = planUpdateKmReminder("2026-10-01T06:00:00.000Z", now)!;
+    const after = planUpdateKmReminder("2026-11-20T06:00:00.000Z", now)!;
+    expect(before.targetKey).not.toBe(after.targetKey);
   });
 });

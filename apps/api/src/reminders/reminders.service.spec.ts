@@ -12,9 +12,15 @@ jest.mock("@sentry/nestjs", () => ({ captureException: jest.fn(), captureMessage
 const NOW = new Date("2026-12-25T06:00:00.000Z");
 const OWNER_EMAIL = "owner@example.test";
 
-type VehicleRow = Vehicle & { user: { email: string } };
+type SettingsRow = { service: boolean; test: boolean; updateKm: boolean };
+type VehicleRow = Vehicle & { user: { email: string; reminderSettings: SettingsRow | null } };
 
-function vehicleRow(id: string, plate = "12345678"): VehicleRow {
+function vehicleRow(
+  id: string,
+  settings: SettingsRow | null = null,
+  kmUpdatedAt: Date = NOW,
+): VehicleRow {
+  const plate = "12345678";
   return {
     id,
     userId: "user-1",
@@ -25,12 +31,12 @@ function vehicleRow(id: string, plate = "12345678"): VehicleRow {
     vehicleType: "CAR",
     fuelType: "PETROL",
     currentKm: 29500,
-    kmUpdatedAt: NOW,
+    kmUpdatedAt,
     lastServiceKm: 15000,
     lastServiceDate: null,
     createdAt: NOW,
     updatedAt: NOW,
-    user: { email: OWNER_EMAIL },
+    user: { email: OWNER_EMAIL, reminderSettings: settings },
   };
 }
 
@@ -317,5 +323,92 @@ describe("RemindersService", () => {
     const text = JSON.stringify(summary);
     expect(text).not.toContain(OWNER_EMAIL);
     expect(text).not.toContain("12345678");
+  });
+
+  describe("update-mileage reminder", () => {
+    const OLD_KM_DATE = new Date("2026-11-01T06:00:00.000Z"); // 54 days before NOW
+
+    beforeEach(() => {
+      vehicleServicesMock.getNextServicesForVehicle.mockResolvedValue(nextServices("ok"));
+    });
+
+    it("is sent when the mileage was not updated for 30 days", async () => {
+      prismaMock.vehicle.findMany.mockResolvedValue([vehicleRow("vehicle-1", null, OLD_KM_DATE)]);
+      const summary = await service.runDaily(NOW);
+      expect(summary).toMatchObject({ sent: 1 });
+      expect(prismaMock.reminder.create).toHaveBeenCalledWith({
+        data: {
+          vehicleId: "vehicle-1",
+          type: "UPDATE_KM",
+          targetKey: "update-km:2026-11-01:1",
+          dueDate: null,
+          dueKm: null,
+          status: "PENDING",
+        },
+      });
+      const sent = emailMock.send.mock.calls[0][0] as { subject: string; text: string };
+      expect(sent.subject).toContain("עדכון קילומטראז׳");
+      expect(sent.text).toContain("/settings");
+    });
+
+    it("is not sent while the mileage is fresh", async () => {
+      const summary = await service.runDaily(NOW);
+      expect(summary).toMatchObject({ sent: 0 });
+      expect(emailMock.send).not.toHaveBeenCalled();
+    });
+  });
+
+  describe("the owner's switches", () => {
+    const OLD_KM_DATE = new Date("2026-11-01T06:00:00.000Z");
+    const allOn = { service: true, test: true, updateKm: true };
+
+    beforeEach(() => {
+      // Everything is due: service due soon, test in 26 days, mileage 54 days old.
+      plateLookupMock.lookup.mockResolvedValue({ testValidUntil: "2027-01-20T00:00:00.000Z" });
+    });
+
+    function sentTypes(): string[] {
+      return prismaMock.reminder.create.mock.calls.map(
+        (call) => (call[0] as { data: { type: string } }).data.type,
+      );
+    }
+
+    it("sends all three kinds to a user who never saved a choice", async () => {
+      prismaMock.vehicle.findMany.mockResolvedValue([vehicleRow("vehicle-1", null, OLD_KM_DATE)]);
+      const summary = await service.runDaily(NOW);
+      expect(summary).toMatchObject({ sent: 3 });
+      expect(sentTypes()).toEqual(["SERVICE", "TEST", "UPDATE_KM"]);
+    });
+
+    it.each([
+      ["service", ["TEST", "UPDATE_KM"]],
+      ["test", ["SERVICE", "UPDATE_KM"]],
+      ["updateKm", ["SERVICE", "TEST"]],
+    ] as const)("leaves out %s when the owner turned it off", async (off, expected) => {
+      prismaMock.vehicle.findMany.mockResolvedValue([
+        vehicleRow("vehicle-1", { ...allOn, [off]: false }, OLD_KM_DATE),
+      ]);
+      await service.runDaily(NOW);
+      expect(sentTypes()).toEqual(expected);
+    });
+
+    it("does not ask the registry when test reminders are off", async () => {
+      prismaMock.vehicle.findMany.mockResolvedValue([
+        vehicleRow("vehicle-1", { ...allOn, test: false }, OLD_KM_DATE),
+      ]);
+      await service.runDaily(NOW);
+      expect(plateLookupMock.lookup).not.toHaveBeenCalled();
+    });
+
+    it("sends nothing, and writes no row, when everything is off", async () => {
+      prismaMock.vehicle.findMany.mockResolvedValue([
+        vehicleRow("vehicle-1", { service: false, test: false, updateKm: false }, OLD_KM_DATE),
+      ]);
+      const summary = await service.runDaily(NOW);
+      expect(summary).toEqual({ vehicles: 1, sent: 0, skipped: 0, failed: 0, errors: 0 });
+      expect(emailMock.send).not.toHaveBeenCalled();
+      expect(prismaMock.reminder.create).not.toHaveBeenCalled();
+      expect(vehicleServicesMock.getNextServicesForVehicle).not.toHaveBeenCalled();
+    });
   });
 });

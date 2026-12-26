@@ -1,0 +1,650 @@
+{
+  "make": "Hyundai",
+  "model": "Kona",
+  "registry": {
+    "makes": [
+      "יונדאי"
+    ],
+    "models": [
+      "KONA HYBRID"
+    ]
+  },
+  "vehicleType": "CAR",
+  "yearFrom": 2020,
+  "yearTo": 2022,
+  "engine": {
+    "fuelType": "HYBRID",
+    "displacementCc": 1580,
+    "engineCode": "G4LE",
+    "transmission": "6-speed dual-clutch (DCT), front-wheel drive",
+    "note": "1st generation (OS) 1.6 GDI naturally aspirated + electric motor, front-wheel drive, 6-speed DCT; 104 hp petrol, 139 hp combined in the importer's 2022 brochure (s2), 141 hp in press (s3, s4). Registry: KONA HYBRID, G4LE, 2020-2022. Israeli sales evidence: launched May 2020 (s3); carzone deliveries: 2020 hybrid Premium 977 of 3,074 Konas (figure from hyundai-kona.json, page not reopened); 2021 hybrid Premium 1,133 of 3,620, the largest single trim, other hybrid trims not split out (s5); 2022 4,375 Konas, the page's trim names do not say which are hybrid (s6); facelift hybrid confirmed on sale March 2022 (s4). The hybrid was NOT the only Kona: 1.6 T-GDi petrol (file hyundai-kona-2018-2022) and Kona Electric were sold alongside, and nothing shows the hybrid outsold the turbo."
+  },
+  "israelInterval": {
+    "firstAtKm": null,
+    "km": 15000,
+    "months": 12,
+    "source": "s19",
+    "note": "Importer's Hebrew manual, 2022 edition: schedule columns every 15,000 km / 12 months [s19]. Earlier editions for 2020-2021 were not read."
+  },
+  "specs": {
+    "engineOilL": 3.8,
+    "coolantEngineL": 6.0,
+    "coolantInverterL": 2.4,
+    "dctFluidL": "1.6-1.7",
+    "clutchActuatorFluidCc": 100,
+    "fuelTankL": 38,
+    "hvBatteryKwh": 1.56,
+    "tyres": {
+      "Premium": "225/45 R16 (as extracted from brochure; check)",
+      "Prestige/Supreme": "205/60 R18 (as extracted; check)"
+    },
+    "warranty": "Brochure appears to say 5 years / 100,000 km vehicle and 7 years / 150,000 km battery; layout ambiguous",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "collectedBy": "research agent",
+  "collectedAt": "2026-12-26",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "official manual",
+      "title": "Hyundai Kona OS HEV owner's manual PDF (1st generation hybrid): capacities (p. 2-13) and Europe maintenance schedule",
+      "url": "https://dmassets.hyundai.com/is/content/hyundaiautoever/Kona+OS+HEVpdf",
+      "access": "opened (page extracts)",
+      "date": ""
+    },
+    {
+      "id": "s2",
+      "type": "importer brochure",
+      "title": "Colmobil brochure, Kona hybrid 2022: 1,580 cc GDI, 104 hp + 43.5 hp, 139 hp combined, 6-speed DCT, 38 L tank, tyres, 1.56 kWh battery, warranty",
+      "url": "https://campaigns.hyundaimotors.co.il/publish/02_2022/hy_aokonahybrid_2022/4786_mifralogue_kona_hybrid_2022-1-1.pdf",
+      "access": "opened (stored copy)",
+      "date": "2022"
+    },
+    {
+      "id": "s3",
+      "type": "press",
+      "title": "auto.co.il: Israeli launch of the Kona hybrid (141 hp, 6-speed, Premium and Prestige)",
+      "url": "https://www.auto.co.il/articles/car-news/local-news/133631/",
+      "access": "opened",
+      "date": "2020-05-17"
+    },
+    {
+      "id": "s4",
+      "type": "press",
+      "title": "icar.co.il: facelift Kona hybrid returns to Israel (141 hp, 6DCT, three trims)",
+      "url": "https://www.icar.co.il/חדשות_רכב/יונדאי_קונה:_הגרסה_ההיברידית_חוזרת_לישראל/",
+      "access": "opened",
+      "date": "2022-03-01"
+    },
+    {
+      "id": "s5",
+      "type": "market data",
+      "title": "carzone.co.il: Hyundai Kona deliveries by trim, 2021",
+      "url": "https://www.carzone.co.il/Hyundai/Kona/2021/compare/",
+      "access": "opened",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "s6",
+      "type": "market data",
+      "title": "carzone.co.il: Hyundai Kona 2022 deliveries by trim",
+      "url": "https://www.carzone.co.il/Hyundai/Kona/2022/",
+      "access": "opened",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "s7",
+      "type": "parts catalogue",
+      "title": "AUTODOC: Kona OS 1.6 GDi Hybrid 141 hp, G4LE, 2019-2023 - oil filter OE numbers",
+      "url": "https://www.autodoc.parts/car-parts/oil-filter-10359/hyundai/kona/kona-os/137594-1-6-gdi-hybrid",
+      "access": "opened",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "s8",
+      "type": "parts catalogue",
+      "title": "AUTODOC: same car - air filter OE numbers",
+      "url": "https://www.autodoc.parts/car-parts/air-filter-10360/hyundai/kona/kona-os/137594-1-6-gdi-hybrid",
+      "access": "opened",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "s9",
+      "type": "parts catalogue",
+      "title": "AUTODOC: same car - cabin filter OE numbers",
+      "url": "https://www.autodoc.parts/car-parts/air-filter-passenger-compartment-10363/hyundai/kona/kona-os/137594-1-6-gdi-hybrid",
+      "access": "opened",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "s10",
+      "type": "importer parts price list",
+      "title": "Colmobil spare-parts price list for Hyundai (HYU.PDF, 495 pages, about 22,000 rows; the page says the list is in force from 03.01.2024). Rows give catalogue number, description, price before VAT and availability; they do not name car models, so fit to the car comes from the part number. Each row used was read twice by the lead on 2026-12-25",
+      "url": "https://prodmedia.colmobil.co.il/spare-parts/HYU.PDF",
+      "access": "not reopened in this round; taken from the project's hyundai-ioniq.json (s12), originally: opened in a browser by the lead (PDF text read by position)",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s11",
+      "type": "parts shop",
+      "title": "shakedparts.com - Hyundai air filter category (item named for Elantra and Kona)",
+      "url": "https://www.shakedparts.com/c/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%90%D7%95%D7%99%D7%A8-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99",
+      "access": "not reopened in this round; taken from the project's hyundai-kona.json (s10), originally: opened",
+      "date": "2026-12"
+    },
+    {
+      "id": "s12",
+      "type": "Israeli parts shop (price page)",
+      "title": "Petrotech: blue concentrated radiator coolant (ethylene glycol, for aluminium radiators), 4 L; the page says taxes are included",
+      "url": "https://www.petrotech.co.il/products/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%9C%D7%A8%D7%93%D7%99%D7%90%D7%98%D7%95%D7%A8-%D7%9B%D7%97%D7%95%D7%9C-%D7%9E%D7%A8%D7%95%D7%9B%D7%96-%D7%90%D7%91",
+      "access": "not reopened in this round; taken from the project's hyundai-kona.json (s16), originally: opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s13",
+      "type": "garage price list",
+      "title": "eyalm.co.il - Hyundai Kona service page (intervals, no prices; 1st-gen turbo and hybrid)",
+      "url": "https://eyalm.co.il/%D7%9E%D7%92%D7%96%D7%99%D7%9F-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%9E%D7%95%D7%A1%D7%9A/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9C%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%A7%D7%95%D7%A0%D7%94-kona/",
+      "access": "not reopened in this round; taken from the project's hyundai-kona.json (s6), originally: opened",
+      "date": "2021-01-21 (modified 2023-05-04)"
+    },
+    {
+      "id": "s14",
+      "type": "price index",
+      "title": "Midrag - average price of a 15,000 km service for Hyundai (all models): 811.56 NIS; lowest 585.2, highest 1,276",
+      "url": "https://www.midrag.co.il/Content/PriceList/9208",
+      "access": "not reopened in this round; taken from the project's hyundai-kona.json (s15), originally: search result text",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "s15",
+      "type": "garage price list",
+      "title": "mkmotors.co.il - annual service for Hyundai Kona, 499 NIS (engine and years not stated)",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99%D7%A7%D7%95%D7%A0%D7%94",
+      "access": "not reopened in this round; taken from the project's night/new/hyundai-kona-2018-2022.json (s4), originally: opened",
+      "date": "2026-12"
+    },
+    {
+      "id": "s16",
+      "type": "parts shop",
+      "title": "Ambil Shop - cabin filter 'Hyundai Kona, Tucson from 2015', replaces 97133-D1000, 22 NIS",
+      "url": "https://ambil-shop.co.il/product/12287/",
+      "access": "not reopened in this round; taken from the project's night/new/hyundai-kona-2018-2022.json (s10), originally: opened",
+      "date": "2026-12"
+    },
+    {
+      "id": "s17",
+      "type": "garage price list",
+      "title": "samarly.co.il - Hyundai service prices (15,000 km from 555 NIS; Kona not named)",
+      "url": "https://samarly.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9C%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%9E%D7%97%D7%99%D7%A8/",
+      "access": "not reopened in this round; taken from the project's night/new/hyundai-kona-2018-2022.json (s19), originally: opened",
+      "date": "2023-10-18"
+    },
+    {
+      "id": "s18",
+      "type": "parts shop",
+      "title": "Otopoint and SOLO - Motul DOT 4 LV brake fluid, 500 ml bottle: 42 and 42.33 NIS. Generic by grade, not model-specific. Confirmed by an independent checker",
+      "url": "https://www.otopoint.co.il/",
+      "access": "not reopened in this round; taken from the project's night/new/hyundai-kona-2018-2022.json (s17), originally: taken from a finished repository file, NOT reopened in this run",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "s19",
+      "type": "importer document",
+      "title": "Colmobil (Hyundai importer) Hebrew owner's manual 'Kona Hybrid 2022' (554 pages), regular maintenance schedule, section 9 pages 9-8 to 9-11 (PDF p477-480)",
+      "url": "https://www.hyundaimotors.co.il/maintenance/",
+      "access": "PDF opened in the browser from the importer's manuals page; the schedule pages are images, rendered and read from the page image by the project lead (2026-12-26), once; no second reader",
+      "date": "2022 edition"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 3.8,
+          "unit": "ליטר",
+          "spec": "SAE 5W-30, API latest or ACEA A5/B5; 3.8 L drain and refill (s1). Price is generic 5W-30 by grade, not model-specific; taken from hyundai-kona.json, not reopened",
+          "priceMin": 129,
+          "priceMax": 242,
+          "priceSource": "generic",
+          "priceBasis": "129 per 4 L pack to 242 per 5 L pack Checker saw 129 per 4 L at one shop; the 242 per 5 L figure is the generic range used in the other Hyundai files and was not re-seen."
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "26300-35505, shown as OE number for Kona OS 1.6 GDi Hybrid 2019-2023 G4LE (s7). Colmobil list: 114.33 before VAT as printed; 134.91 is with 18% VAT added by us (s10). Aftermarket low end not found for this car",
+          "priceMin": 134.91,
+          "priceMax": 134.91,
+          "priceSource": "s10",
+          "priceBasis": "per unit"
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s19",
+        "s1",
+        "s13"
+      ],
+      "notes": "IMPORTER DOCUMENT [s19]: Engine oil and oil filter: R in every column. | Earlier notes: INTERIM: from the Europe table of the English OS HEV manual (s1). The importer's Hebrew manual 'קונה היברידית 2022' is to be read by the project lead and outranks this. s13 (Israeli garage page, 1st-gen turbo and hybrid) says 15,000 km or a year.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 264,
+        "partsMax": 377,
+        "independentMin": 504,
+        "independentMax": 817,
+        "authorizedMin": 624,
+        "authorizedMax": 1037
+      },
+      "costMin": 504,
+      "costMax": 1037,
+      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר מנוע",
+      "intervalKm": 45000,
+      "intervalMonths": 36,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת מסנן אוויר בכל טיפול",
+        "החלפת מסנן אוויר"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "LOW CONFIDENCE. Price is a shop item named 'Elantra and Kona', no years or engine (s11). The catalogue page for this hybrid lists 28113-F2000, 28113-CM100, 28113-Q5000 and 28113-F0000 (s8), a mixed list; correct number for the G4LE not established",
+          "priceMin": 30,
+          "priceMax": 30,
+          "priceSource": "s11",
+          "priceBasis": "unit not stated"
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s19",
+        "s1"
+      ],
+      "notes": "IMPORTER DOCUMENT [s19]: Air filter: I I R I I R I I (replace at 45 and 90). The draft's 60,000 / 48 came from a foreign Europe table. Read once from an image; the importer's Ioniq book has the same row (checker). Changed from 60000 km / 48 months / first None in the research draft. | Earlier notes: INTERIM: from the Europe table of the English OS HEV manual (s1). The importer's Hebrew manual 'קונה היברידית 2022' is to be read by the project lead and outranks this. The importer's table for the NEXT generation replaces the air filter every 15,000 km, so check this row first.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 30,
+        "partsMax": 30,
+        "independentMin": 90,
+        "independentMax": 150,
+        "authorizedMin": 120,
+        "authorizedMax": 210
+      },
+      "costMin": 90,
+      "costMax": 210,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Low: aftermarket item titled Kona and Tucson from 2015, replaces 97133-D1000 (s16). High: original 97133-G2000, 200.00 before VAT as printed, 236.00 with VAT added by us (s10). Both numbers appear on the catalogue page for this hybrid (s9), which also lists F2100, D3000 and D3200; confirm by VIN. Top is more than 3x bottom",
+          "priceMin": 22,
+          "priceMax": 236,
+          "priceSource": "s16, s10",
+          "priceBasis": "per unit"
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.4,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s19"
+      ],
+      "notes": "IMPORTER DOCUMENT [s19]: Climate control air filter: R at 30, 60, 90, 120. | Earlier notes: Interval not readable in the manual extract (s1 shows four replacements in eight columns, positions lost). Read it from the Hebrew manual.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 22,
+        "partsMax": 236,
+        "independentMin": 82,
+        "independentMax": 396,
+        "authorizedMin": 112,
+        "authorizedMax": 476
+      },
+      "costMin": 82,
+      "costMax": 476,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 165000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 4,
+          "unit": "יחידה",
+          "spec": "4-cylinder engine (quantity from that, not from a parts page). Plug type and part number for this car not found",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s19",
+        "s1"
+      ],
+      "notes": "IMPORTER DOCUMENT [s19]: Spark plugs: replace every 165,000 km. | Earlier notes: INTERIM: from the Europe table of the English OS HEV manual (s1). The importer's Hebrew manual 'קונה היברידית 2022' is to be read by the project lead and outranks this."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת נוזל בלמים",
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "DOT-4 LV / ISO4925 Class 6 (s1). Generic by grade (Motul DOT 4 LV), 500 ml bottle; change quantity not stated",
+          "priceMin": 38,
+          "priceMax": 42.33,
+          "priceSource": "s18",
+          "priceBasis": "per 500 ml bottle Checker: the cited shop page is a home page; Autostore shows this grade at 38 incl. VAT per 500 ml."
+        }
+      ],
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s19",
+        "s1"
+      ],
+      "notes": "IMPORTER DOCUMENT [s19]: Brake fluid: I R I R I R I R. | Earlier notes: INTERIM: from the Europe table of the English OS HEV manual (s1). The importer's Hebrew manual 'קונה היברידית 2022' is to be read by the project lead and outranks this.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 38,
+        "partsMax": 42,
+        "independentMin": 158,
+        "independentMax": 282,
+        "authorizedMin": 218,
+        "authorizedMax": 402
+      },
+      "costMin": 158,
+      "costMax": 402,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "engine-clutch-actuator-fluid",
+      "name": "החלפת נוזל מפעיל מצמד המנוע",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקה",
+        "החלפת נוזל מפעיל המצמד"
+      ],
+      "parts": [
+        {
+          "name": "נוזל מפעיל מצמד",
+          "quantity": 0.1,
+          "unit": "ליטר",
+          "spec": "100 ± 20 cc, DOT3 or DOT4 (s1). Price generic DOT 4 LV, 500 ml bottle",
+          "priceMin": 38,
+          "priceMax": 42.33,
+          "priceSource": "s18",
+          "priceBasis": "per 500 ml bottle Checker: the cited shop page is a home page; Autostore shows this grade at 38 incl. VAT per 500 ml."
+        }
+      ],
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE by the project lead, no source: same kind of job as a brake fluid change (bleeding a hydraulic circuit); wide range on purpose",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s19",
+        "s1"
+      ],
+      "notes": "IMPORTER DOCUMENT [s19]: Engine clutch actuator fluid: I R I R I R I R. | Earlier notes: INTERIM: from the Europe table of the English OS HEV manual (s1). The importer's Hebrew manual 'קונה היברידית 2022' is to be read by the project lead and outranks this.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 38,
+        "partsMax": 42,
+        "independentMin": 158,
+        "independentMax": 282,
+        "authorizedMin": 218,
+        "authorizedMax": 402
+      },
+      "costMin": 158,
+      "costMax": 402,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "hsg-belt",
+      "name": "החלפת רצועת HSG",
+      "intervalKm": 105000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת רצועת HSG כל 15,000 ק\"מ או 12 חודשים",
+        "החלפת רצועת HSG"
+      ],
+      "parts": [
+        {
+          "name": "רצועת HSG",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Price left empty. The Ioniq file has 25212-03HA0 (importer 606.48 with VAT added by us), but no opened page ties that number to the Kona hybrid",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.5,
+        "origin": "ESTIMATE by the project lead, no source: belt replacement; wide range on purpose",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s19",
+        "s1"
+      ],
+      "notes": "IMPORTER DOCUMENT [s19]: HSG belt: inspect every 15,000 km or 12 months; replace every 105,000 km or 48 months. | Earlier notes: INTERIM: from the Europe table of the English OS HEV manual (s1). The importer's Hebrew manual 'קונה היברידית 2022' is to be read by the project lead and outranks this."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור (מנוע וממיר)",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 210000,
+      "actions": [
+        "בדיקת מערכת הקירור",
+        "החלפת נוזל קירור"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": 8.4,
+          "unit": "ליטר",
+          "spec": "System capacities: engine 6.0 L + inverter 2.4 L, phosphate-based ethylene glycol (s1). Generic 4 L concentrate at 70.88 (sale price, s12): mixed 1:1 gives 8 L, slightly short of 8.4 L, and the page does not state phosphate chemistry. Importer 99927ADEP02, 1 L, 95.79 before VAT (113.03 with VAT added by us, s10); the list does not name models or say if it is concentrate",
+          "priceMin": 70.88,
+          "priceMax": 70.88,
+          "priceSource": "s12",
+          "priceBasis": "per 4 L pack Checker: the product page says phosphate-free while the manual asks for a phosphate-based coolant; price by product only, fit not shown."
+        }
+      ],
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 19 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s19",
+        "s1"
+      ],
+      "notes": "IMPORTER DOCUMENT [s19]: Engine coolant and inverter coolant: first replacement at 210,000 km or 120 months, then every 30,000 km or 24 months. | Earlier notes: INTERIM: from the Europe table of the English OS HEV manual (s1). The importer's Hebrew manual 'קונה היברידית 2022' is to be read by the project lead and outranks this. First replacement 210,000 km / 120 months, then every 30,000 km / 24 months.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 71,
+        "partsMax": 71,
+        "independentMin": 221,
+        "independentMax": 311,
+        "authorizedMin": 296,
+        "authorizedMax": 431
+      },
+      "costMin": 221,
+      "costMax": 431,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "dct-fluid",
+      "name": "בדיקת נוזל תיבת הילוכים כפולת מצמדים",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת נוזל תיבת הילוכים כפולת מצמדים"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s19"
+      ],
+      "notes": "IMPORTER DOCUMENT [s19]: Dual-clutch gearbox fluid: I at 60 and 120. Inspection only. | Earlier notes: Inspection columns not readable in the manual extract.",
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול 15,000 ליונדאי (כל הדגמים, ממוצע דיווחי לקוחות)",
+      "price": 811.56,
+      "priceMax": 1276,
+      "provider": "Midrag",
+      "date": "2026-12-04",
+      "sourceId": "s14",
+      "note": "All Hyundai models, not Kona-specific; lowest 585.2"
+    },
+    {
+      "service": "טיפול שנתי ליונדאי קונה",
+      "price": 499,
+      "priceMax": null,
+      "provider": "mkmotors.co.il",
+      "date": "see source",
+      "sourceId": "s15",
+      "note": "Engine and years not stated"
+    },
+    {
+      "service": "טיפול 15,000 ליונדאי (החל מ-)",
+      "price": 555,
+      "priceMax": null,
+      "provider": "samarly.co.il",
+      "date": "see source",
+      "sourceId": "s17",
+      "note": "Starting price; Kona not named"
+    }
+  ],
+  "importerPartPrices": [
+    {
+      "part": "מסנן שמן",
+      "partNumber": "26300-35505",
+      "price": 134.91,
+      "priceWithoutVat": 114.33,
+      "original": true,
+      "sourceId": "s10",
+      "note": "Number shown for this car by s7; price with 18% VAT added by us"
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "97133-G2000",
+      "price": 236.0,
+      "priceWithoutVat": 200.0,
+      "original": true,
+      "sourceId": "s10",
+      "note": "One of several numbers listed for this car by s9; confirm by VIN"
+    },
+    {
+      "part": "נוזל קירור",
+      "partNumber": "99927ADEP02",
+      "price": 113.03,
+      "priceWithoutVat": 95.79,
+      "original": true,
+      "sourceId": "s10",
+      "note": "1 L; list names no models. From the project's earlier importer reading (hyundai-kona.json)"
+    }
+  ],
+  "missing": [
+    "A second reader for the importer manual; the 2020-2021 editions",
+    "Prices for spark plugs and the HSG belt; importer prices re-read",
+    "Authorized-garage prices per service step"
+  ],
+  "status": "Schedule from the importer's Hebrew manual (read by the lead from the page image); prices are shop estimates; not verified by a booklet or invoice.",
+  "notes": "REGISTRY (read 2026-12-26): 'KONA HYBRID' with engine G4LE in 2020-2022. The petrol 'KONA' and the electric have other names or fuel types.",
+  "checkedAgainstSources": "2026-12-26: independent checker (36 confirmed, 6 not supported, 8 could not open; corrected here). Importer manual read by the lead only. Importer part prices, the coolant price and two service prices could not be re-opened by the checker."
+}

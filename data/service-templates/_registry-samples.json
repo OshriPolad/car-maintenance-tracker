@@ -355,7 +355,7 @@
       "model": "KONA HYBRID",
       "year": 2021,
       "registryFuel": "בנזין",
-      "expectedFile": null
+      "expectedFile": "hyundai-kona-hybrid-2020-2022.json"
     },
     {
       "make": "יונדאי ד. קורי",
@@ -369,7 +369,7 @@
       "model": "TUCSON HYBRID",
       "year": 2025,
       "registryFuel": "בנזין",
-      "expectedFile": null
+      "expectedFile": "hyundai-tucson-hybrid-2025-2026.json"
     },
     {
       "make": "יונדאי ד. קורי",

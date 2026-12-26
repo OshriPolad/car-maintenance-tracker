@@ -1,0 +1,560 @@
+{
+  "make": "Hyundai",
+  "model": "Tucson",
+  "registry": {
+    "makes": [
+      "יונדאי"
+    ],
+    "models": [
+      "TUCSON HYBRID"
+    ]
+  },
+  "vehicleType": "CAR",
+  "yearFrom": 2025,
+  "yearTo": 2026,
+  "engine": {
+    "fuelType": "HYBRID",
+    "displacementCc": 1598,
+    "engineCode": "G4FT",
+    "transmission": "6-speed automatic (FWD or AWD)",
+    "note": "4th generation (NX4) facelift, 1.6 T-GDi turbo petrol (1,598 cc) + electric motor, 6-speed automatic. Two Israeli forms: long body AWD (230 hp, s5) and, from June 2026, regular body front-wheel drive (s3: 178 hp petrol, combined printed as 236 hp; spec page s4 says 230 hp). Sales: carzone lists 5,132 Tucsons for 2026 (period not stated); the four leading versions are all hybrids (Ultimate 4x4 1,310, Pure 4x4 1,154, Executive 4x4 537, Pro 490), about 68% together (s6). Registry codes: G4FT 2025-2026 and G4FZ 2026. No opened source says what G4FZ is or how it differs from G4FT (a plausible guess is the front-wheel-drive version added in 2026; NOT established). Catalogue pages used here are for G4FT only. PLUG-IN hybrid (TUCSON PHEV, from August 2026) is NOT covered."
+  },
+  "israelInterval": {
+    "firstAtKm": null,
+    "km": 15000,
+    "months": 12,
+    "source": "s1",
+    "note": "Columns 15,000-120,000 km / 12-96 months. The schedule comes from the 2025 book only; the 2026 book was not read."
+  },
+  "specs": {
+    "engineOilL": 4.8,
+    "atfL": 6.0,
+    "atfSpec": "SP4M-1",
+    "coolantEngineL": 7.7,
+    "coolantInverterL": 1.76,
+    "brakeFluidSystemL": 0.84,
+    "rearDiffL": "0.53-0.63 (AWD)",
+    "transferCaseL": "0.62-0.68 (AWD)",
+    "fuelTankL": "52 (manual s2) vs 54 (spec page s4)",
+    "tyres": "235/50 R19 (Icon); One trim 17-inch",
+    "warranty": "5 years vehicle, 7 years battery (s3)",
+    "sourceIds": [
+      "s2",
+      "s3",
+      "s4"
+    ]
+  },
+  "collectedBy": "research agent",
+  "collectedAt": "2026-12-26",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "importer owner's manual (Hebrew, Colmobil)",
+      "title": "Colmobil Hebrew owner's manual Tucson hybrid 2025, read by the project lead (620 pages, schedule PDF p.545-546); listed on https://www.hyundaimotors.co.il/maintenance/",
+      "url": "https://www.hyundaimotors.co.il/maintenance/",
+      "access": "read by the project lead, not by this agent",
+      "date": ""
+    },
+    {
+      "id": "s2",
+      "type": "official manual",
+      "title": "Hyundai online owner's manual NX4 HEV 2025 (en_GN): lubricants and capacities",
+      "url": "https://ownersmanual.hyundai.com/full_webhelp/NX4HEV/2025/en_GN/id30a015a8f2d.html",
+      "access": "opened",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "s3",
+      "type": "press",
+      "title": "auto.co.il: Tucson hybrid regular body (front-wheel drive) Israeli launch",
+      "url": "https://www.auto.co.il/articles/car-news/local-news/hyundai-tucson-hybrid-europe-ver/",
+      "access": "opened",
+      "date": "2026-06-24"
+    },
+    {
+      "id": "s4",
+      "type": "press",
+      "title": "auto.co.il spec page: Tucson 2026 turbo hybrid Icon 2x4",
+      "url": "https://www.auto.co.il/cars/hyundai/tucson/2026/icon-2x4/",
+      "access": "opened",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "s5",
+      "type": "press",
+      "title": "auto.co.il road test: Tucson hybrid AWD",
+      "url": "https://www.auto.co.il/articles/test-drives/road-tests/138298/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s6",
+      "type": "market data",
+      "title": "carzone.co.il: Tucson 2026 deliveries by version",
+      "url": "https://www.carzone.co.il/Hyundai/Tucson/2026/compare/",
+      "access": "opened",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "s7",
+      "type": "parts shop",
+      "title": "VPARTS: oil filter 'Tucson/Kona from 21', 263502M000",
+      "url": "https://vparts.shop/shop/%D7%97%D7%9C%D7%A7%D7%99-%D7%97%D7%99%D7%9C%D7%95%D7%A3-%D7%9C%D7%A8%D7%9B%D7%91/%D7%9E%D7%A1%D7%A0%D7%A0%D7%99%D7%9D/%D7%9E%D7%A1%D7%A0%D7%A0%D7%99-%D7%A9%D7%9E%D7%9F/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%98%D7%95%D7%A1%D7%95%D7%9F-%D7%A7%D7%95%D7%A0%D7%94-%D7%9E-21/",
+      "access": "opened (page extract)",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "s8",
+      "type": "parts shop",
+      "title": "VPARTS: oil filter 'Tucson from 22 1.6', 263502M100",
+      "url": "https://vparts.shop/shop/%D7%97%D7%9C%D7%A7%D7%99-%D7%97%D7%99%D7%9C%D7%95%D7%A3-%D7%9C%D7%A8%D7%9B%D7%91/%D7%9E%D7%A1%D7%A0%D7%A0%D7%99%D7%9D/%D7%9E%D7%A1%D7%A0%D7%A0%D7%99-%D7%A9%D7%9E%D7%9F/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%98%D7%95%D7%A1%D7%95%D7%9F-%D7%9E22-1-6/",
+      "access": "opened (page extract)",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "s9",
+      "type": "parts catalogue",
+      "title": "AUTODOC: Tucson NX4 1.6 T-GDi Hybrid HTRAC, G4FT - oil filter OE numbers",
+      "url": "https://www.autodoc.parts/car-parts/oil-filter-10359/hyundai/tucson/tucson-nx4e-nx4a/142833-1-6-t-gdi-hybrid-htrac",
+      "access": "opened",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "s10",
+      "type": "parts catalogue",
+      "title": "AUTODOC (it): Tucson 1.6 T-GDi Hybrid G4FT - cabin filter OE numbers",
+      "url": "https://www.autodoc24.it/car-parts/air-filter-passenger-compartment-10363/hyundai/tucson/tucson-nx4e-nx4a/142831-1-6-t-gdi-hybrid",
+      "access": "opened",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "s11",
+      "type": "parts catalogue (US)",
+      "title": "hyundaipartsdeal: 2025 Tucson Hybrid air cleaner element 28113-P0400 (US market)",
+      "url": "https://www.hyundaipartsdeal.com/parts-list/2025-hyundai-tucson-hybrid/engine/air_cleaner.html",
+      "access": "opened",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "s12",
+      "type": "garage price list",
+      "title": "ad-raanana.co.il: Hyundai Tucson service promo",
+      "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%98%D7%95%D7%A1%D7%95%D7%9F/",
+      "access": "opened",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "s13",
+      "type": "importer parts price list",
+      "title": "Colmobil spare-parts price list for Hyundai (HYU.PDF, 495 pages, about 22,000 rows; the page says the list is in force from 03.01.2024). Rows give catalogue number, description, price before VAT and availability; they do not name car models, so fit to the car comes from the part number. Each row used was read twice by the lead on 2026-12-25",
+      "url": "https://prodmedia.colmobil.co.il/spare-parts/HYU.PDF",
+      "access": "not reopened in this round; taken from the project's hyundai-elantra.json (s15), originally: opened in a browser by the lead (PDF text read by position)",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s14",
+      "type": "price index",
+      "title": "Midrag - average price of a 15,000 km service for Hyundai (all models): 811.56 NIS; lowest 585.2, highest 1,276",
+      "url": "https://www.midrag.co.il/Content/PriceList/9208",
+      "access": "not reopened in this round; taken from the project's hyundai-kona.json (s15), originally: search result text",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "s15",
+      "type": "Israeli parts shop (price page)",
+      "title": "Petrotech: blue concentrated radiator coolant (ethylene glycol, for aluminium radiators), 4 L; the page says taxes are included",
+      "url": "https://www.petrotech.co.il/products/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%9C%D7%A8%D7%93%D7%99%D7%90%D7%98%D7%95%D7%A8-%D7%9B%D7%97%D7%95%D7%9C-%D7%9E%D7%A8%D7%95%D7%9B%D7%96-%D7%90%D7%91",
+      "access": "not reopened in this round; taken from the project's hyundai-kona.json (s16), originally: opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s16",
+      "type": "garage price list",
+      "title": "Samarly (self-described authorized Hyundai centre): what a Hyundai service costs, Tucson",
+      "url": "https://samarly.co.il/%D7%9B%D7%9E%D7%94-%D7%A2%D7%95%D7%9C%D7%94-%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9C%D7%A8%D7%9B%D7%91-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%95%D7%9E%D7%94-%D7%9E%D7%A9%D7%A4%D7%99%D7%A2-%D7%A2%D7%9C/",
+      "access": "not reopened in this round; taken from the project's night/new/hyundai-tucson-2021-2026.json (s6), originally: opened",
+      "date": "2026-05-27"
+    },
+    {
+      "id": "s17",
+      "type": "parts shop",
+      "title": "Otopoint and SOLO - Motul DOT 4 LV brake fluid, 500 ml bottle: 42 and 42.33 NIS. Generic by grade, not model-specific. Confirmed by an independent checker",
+      "url": "https://www.otopoint.co.il/",
+      "access": "not reopened in this round; taken from the project's night/new/hyundai-kona-2018-2022.json (s17), originally: taken from a finished repository file, NOT reopened in this run",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "s18",
+      "type": "Israeli parts shop (price)",
+      "title": "MK Motors: Motul 6100 Save-Lite 0W-20 (API SP, ILSAC GF-6A), 4 L",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/113136",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 4.8,
+          "unit": "ליטר",
+          "spec": "Drain and refill 4.8 L; SAE 0W-20 API SN PLUS/SP or ILSAC GF-6 outside the Middle East, SAE 5W-30 ACEA A5/B5 for the Middle East list (which does not name Israel) (s2). No price recorded for a pack of the right grade",
+          "priceMin": 149,
+          "priceMax": 149,
+          "priceSource": "s18",
+          "priceBasis": "unknown Price by fluid grade, not a listing for this car (estimate). 149 per 4 L pack, VAT not stated; the fill is 4.8 L, so the total is the pack price scaled to 4.8 L by us. 0W-20 is the manual's grade outside the Middle East list [s18].",
+          "totalMin": 179,
+          "totalMax": 179,
+          "totalNote": "computed by us from the pack prices"
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "VPARTS titles name Tucson from 21 / from 22 and the fitment list includes Hybrid; 263502M000 and 263502M100, 120 NIS each (s7, s8). The catalogue page for the G4FT hybrid lists both numbers (s9)",
+          "priceMin": 120,
+          "priceMax": 120,
+          "priceSource": "s7, s8",
+          "priceBasis": "per unit"
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s18"
+      ],
+      "notes": "Colmobil Hebrew owner's manual Tucson hybrid 2025, read by the project lead (s1). Oil and filter replaced at every column.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 299,
+        "partsMax": 299,
+        "independentMin": 539,
+        "independentMax": 739,
+        "authorizedMin": 659,
+        "authorizedMax": 959
+      },
+      "costMin": 539,
+      "costMax": 959,
+      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר מנוע",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן אוויר"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "US catalogue lists 28113-P0400 for the 2025 Tucson Hybrid (s11); not confirmed for Israeli cars. No Israeli price found",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "Colmobil Hebrew owner's manual Tucson hybrid 2025, read by the project lead (s1). Replaced at every column."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "בדיקת מסנן מזגן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת מסנן מזגן (החלפה לפי הצורך)"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "Part price for reference (not charged at an inspection): Original 97133-L1000: 305.00 before VAT as printed on the importer list, 359.90 with 18% VAT added by us (s13). The number is one of five listed for the G4FT hybrid (s10: L1000, L1100, N9000, N9100, R2000); confirm by VIN. No aftermarket price for this car found | Colmobil Hebrew owner's manual Tucson hybrid 2025, read by the project lead (s1). The row is INSPECT at every column; no replacement interval is printed in the lead's reading. Do not present as a scheduled replacement. s12 (garage, not hybrid-specific) replaces every 2 years or 30,000 km.",
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 45000,
+      "intervalMonths": 36,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת נוזל בלמים",
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "DOT-4 LV, ISO4925 Class-6; system 0.84 ± 0.02 L (s2), not a change quantity. Price generic by grade, Motul DOT 4 LV 500 ml",
+          "priceMin": 38,
+          "priceMax": 42.33,
+          "priceSource": "s17",
+          "priceBasis": "per 500 ml bottle Checker: the cited shop page is a home page; Autostore shows this grade at 38 incl. VAT per 500 ml."
+        }
+      ],
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "Colmobil Hebrew owner's manual Tucson hybrid 2025, read by the project lead (s1). I I R I I R I I: replaced at 45,000 and 90,000 km.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 38,
+        "partsMax": 42,
+        "independentMin": 158,
+        "independentMax": 282,
+        "authorizedMin": 218,
+        "authorizedMax": 402
+      },
+      "costMin": 158,
+      "costMax": 402,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 45000,
+      "intervalMonths": null,
+      "firstAtKm": 75000,
+      "actions": [
+        "החלפת מצתים (לאמת מרווח)"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 4,
+          "unit": "יחידה",
+          "spec": "US catalogue lists 18875-08085 (4 needed) for 2025 Tucson TCI/GDI; it does not name the hybrid. No Israeli price found",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "IMPORTER DOCUMENT [s1]: the table prints R in the 75,000 and 120,000 km columns only (confirmed from the page image). Recorded as first at 75,000 km and again 45,000 km later, exactly as printed; the table ends at 120,000 km and gives no further step. | Colmobil Hebrew owner's manual Tucson hybrid 2025, read by the project lead (s1). NEEDS VISUAL CHECK: replacement marks were read at the 5th and 8th columns (75,000 km / 60 months and 120,000 km / 96 months) by text position. These are not equal steps, so no repeat interval is recorded; check the page image.",
+      "noteHe": "לפי ספר הרכב של היבואן: החלפה ב-75,000 ק\"מ וב-120,000 ק\"מ. הטבלה מסתיימת ב-120,000 ק\"מ."
+    },
+    {
+      "id": "hsg-belt",
+      "name": "החלפת רצועת HSG",
+      "intervalKm": 105000,
+      "intervalMonths": 84,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת רצועת HSG",
+        "החלפת רצועת HSG"
+      ],
+      "parts": [
+        {
+          "name": "רצועת HSG",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Part number for this car not found",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.5,
+        "origin": "ESTIMATE by the project lead, no source: belt replacement; wide range on purpose",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "The 84 months is the header of the 105,000 km column, not a printed label. | Colmobil Hebrew owner's manual Tucson hybrid 2025, read by the project lead (s1). I ... R at the 7th column (105,000 km / 84 months by column header). The row label was not recorded in the reading; in the Kona book it reads 48 months or 105,000 km, so check the label."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור (מנוע ומערכת היברידית)",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 150000,
+      "actions": [
+        "החלפת נוזל קירור"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": 9.46,
+          "unit": "ליטר",
+          "spec": "Engine 7.70 L + inverter 1.76 L, phosphate-based ethylene glycol (s2). Generic 4 L concentrate 70.88 (s15) gives 8 L at 1:1, which is short of 9.46 L, and states no phosphate chemistry. Importer 99927ADEP02 1 L: 95.79 before VAT (113.03 with VAT added by us); list names no models",
+          "priceMin": 70.88,
+          "priceMax": 70.88,
+          "priceSource": "s15",
+          "priceBasis": "per 4 L pack"
+        }
+      ],
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 19 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "Colmobil Hebrew owner's manual Tucson hybrid 2025, read by the project lead (s1). First replacement after 120 months or 150,000 km, then every 24 months or 30,000 km.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 71,
+        "partsMax": 71,
+        "independentMin": 221,
+        "independentMax": 311,
+        "authorizedMin": 296,
+        "authorizedMax": 431
+      },
+      "costMin": 221,
+      "costMax": 431,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "fuel-tank-air-filter",
+      "name": "החלפת מסנן אוויר של מיכל הדלק",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן אוויר של מיכל הדלק"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר למיכל הדלק",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": null,
+          "priceMin": null,
+          "priceMax": null
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "IMPORTER DOCUMENT [s1]: Fuel tank air filter: R at 60 and 120 (from the page image).",
+      "cost": null,
+      "costMin": null,
+      "costMax": null
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול ליונדאי טוסון: שמן, מסנן שמן מקורי ודיסקית",
+      "price": 650,
+      "priceMax": null,
+      "provider": "ad-raanana.co.il",
+      "date": "read 2026-12-26",
+      "sourceId": "s12",
+      "note": "Includes labour and VAT. Page contradicts itself on hybrids (says hybrids included, and petrol-only)"
+    },
+    {
+      "service": "עלות שנתית ממוצעת לטיפולים, טוסון היברידי (הערכת כתבה)",
+      "price": 1500,
+      "priceMax": 2500,
+      "provider": "auto.co.il road test",
+      "date": "see source",
+      "sourceId": "s5",
+      "note": "Press estimate, not a price list"
+    },
+    {
+      "service": "טיפול 15,000 ליונדאי (כל הדגמים, ממוצע דיווחי לקוחות)",
+      "price": 811.56,
+      "priceMax": 1276,
+      "provider": "Midrag",
+      "date": "2026-12-04",
+      "sourceId": "s14",
+      "note": "Not Tucson-specific"
+    }
+  ],
+  "importerPartPrices": [
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "97133-L1000",
+      "price": 359.9,
+      "priceWithoutVat": 305.0,
+      "original": true,
+      "sourceId": "s13",
+      "note": "VAT added by us; fit from catalogue s10, confirm by VIN"
+    },
+    {
+      "part": "נוזל קירור",
+      "partNumber": "99927ADEP02",
+      "price": 113.03,
+      "priceWithoutVat": 95.79,
+      "original": true,
+      "sourceId": "s13",
+      "note": "1 L; names no models"
+    }
+  ],
+  "missing": [
+    "The 2026 edition of the importer manual; a second reader",
+    "Prices for engine oil, air filter, spark plugs, HSG belt",
+    "What engine code G4FZ is",
+    "Authorized-garage prices per service step"
+  ],
+  "status": "Schedule from the importer's Hebrew manual (read by the lead by text position and from the page image); prices are shop estimates; not verified by a booklet or invoice.",
+  "notes": "REGISTRY (read 2026-12-26): 'TUCSON HYBRID' with engine G4FT in 2025-2026; 2026 also has G4FZ rows (not explained by any source) and a separate 'TUCSON PHEV', which is not covered.",
+  "checkedAgainstSources": "2026-12-26: independent checker (25 confirmed, 3 not supported, 4 could not open, 8 importer rows match the lead's reading; corrected here)."
+}

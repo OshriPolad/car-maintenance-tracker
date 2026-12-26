@@ -189,6 +189,22 @@
       "url": "https://www.autodoc.parts/car-parts/engine-oil-12094/skoda/octavia/octavia-iv-nx3/139764-1-5-tsi",
       "access": "opened",
       "date": ""
+    },
+    {
+      "id": "s22",
+      "type": "Israeli parts shop (price)",
+      "title": "Autostore: VW-approved engine oils (Castrol EDGE 5W-30 LL 504.00/507.00, 4 L; Motul Specific 0W-20 508.00/509.00, 5 L)",
+      "url": "https://www.autostore.co.il/product/%D7%A9%D7%9E%D7%9F-castrol-edge-5w30-ll-4l/",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s23",
+      "type": "Israeli parts shop (price)",
+      "title": "Autostore: Motul Specific 0W-20 VW 508.00/509.00, 5 L",
+      "url": "https://www.autostore.co.il/product/%D7%A9%D7%9E%D7%9F-motul-specific-508-00-509-00-0w20-5l/",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
     }
   ],
   "services": [
@@ -208,9 +224,13 @@
           "quantity": 4.3,
           "unit": "ליטר",
           "spec": "Grade NOT settled: retail listings for DPCA show VW 504 00/507 00 and also 0W-20 VW 508 00/509 00. Quantity 4.3 L comes from retail product listings, not the manual. Check the oil-filler label or manual.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": ""
+          "priceMin": 160,
+          "priceMax": 219,
+          "priceSource": "s22",
+          "priceBasis": "ESTIMATE. Price by fluid grade, not a listing for this car (estimate). The VW oil standard for this engine in Israel is not settled, so the range spans both candidates: 160.00 incl. VAT per 4 L (504.00/507.00) to 219.00 incl. VAT per 5 L (508.00/509.00). The 4.3 L fill needs more than the 4 L pack, so the low total is that price scaled to 4.3 L by us [s22].",
+          "totalMin": 172,
+          "totalMax": 219,
+          "totalNote": "computed by us from the pack prices"
         },
         {
           "name": "מסנן שמן",
@@ -232,10 +252,24 @@
       "sourcesCount": 2,
       "sourceIds": [
         "s1",
-        "s5"
+        "s5",
+        "s22",
+        "s23"
       ],
       "notes": "ESTIMATE: no importer (Champion Motors) source; third-party sources only. | s1 gives 15,000 km or one year for a 2021 Octavia; s5 gives a generic fixed regime of 15,000 km / 1 year (long-life up to 30,000 km / 2 years). The importer's regime is not documented.",
-      "noteHe": "הערכה: לפי מקורות שאינם של היבואן. לא נמצא מסמך של היבואן לדגם זה, וייתכן שהמרווח בישראל שונה."
+      "noteHe": "הערכה: לפי מקורות שאינם של היבואן. לא נמצא מסמך של היבואן לדגם זה, וייתכן שהמרווח בישראל שונה.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 224,
+        "partsMax": 274,
+        "independentMin": 464,
+        "independentMax": 714,
+        "authorizedMin": 584,
+        "authorizedMax": 934
+      },
+      "costMin": 464,
+      "costMax": 934,
+      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "inspection",

@@ -26,7 +26,7 @@ Collected 2026-12-02. Every file is `"verified": false` until checked against a 
 | `mitsubishi-outlander-2022-2025.json` | Mitsubishi Outlander (4th generation) 2.5 | 2022-2025 | 15,000 km as an estimate (Australian official schedule) | 7/8 (0 inspections) | 492-692 | 612-912 | 600-1500 (3) | DRAFT |
 | `mitsubishi-outlander.json` | Mitsubishi Outlander | 2013-2021 | 15,000 km | 7/7 | 419-902 | 539-1122 | 499-926 (5) | DRAFT |
 | `seat-ibiza.json` | Seat Ibiza | 2017-2026 | 15,000 km | 5/8 | 488-726 | 608-946 | 244-1732 (14) | USABLE WITH GAPS |
-| `skoda-octavia-2021-2026.json` | Skoda Octavia (NX) 1.5 TSI | 2021-2026 | 15,000 km as an estimate (third-party sources) | 6/9 (0 inspections) | no total (a part price is missing) | - | 319-850 (2) | DRAFT |
+| `skoda-octavia-2021-2026.json` | Skoda Octavia (NX) 1.5 TSI | 2021-2026 | 15,000 km as an estimate (third-party sources) | 6/9 (0 inspections) | 464-714 | 584-934 | 319-850 (2) | DRAFT |
 | `skoda-octavia.json` | Skoda Octavia | 2013-2018 | 15,000 km | 6/9 | 379-767 | 499-987 | 600-708 (3) | DRAFT |
 | `sym-cruisym-300.json` | SYM Cruisym 300 | 2017-2026 | 1,000 then every 5,000 km | 8/9 | - | 323-1440 (5) | DRAFT |
 | `sym-joymax-250.json` | SYM Joymax Z 250 / Joymax Z+ 250 | 2019-2026 | 1,000 then every 5,000 km | 8/11 | - | 373-1897 (10) | DRAFT |

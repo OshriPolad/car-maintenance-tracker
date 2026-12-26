@@ -190,6 +190,14 @@
       "url": "https://www.mazdapartsfactor.com/oem-parts/mazda-2019-2024-mazda-3-filter-element-pah9133a0a",
       "access": "opened",
       "date": "read 2026-12-25"
+    },
+    {
+      "id": "s21",
+      "type": "Israeli parts shop (price)",
+      "title": "Just Motor and Otopoint: original Mazda FL-22 coolant",
+      "url": "https://www.justmotor.co.il/product/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-mazda-fl-22--1l",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
     }
   ],
   "services": [
@@ -447,10 +455,13 @@
           "quantity": 6.5,
           "unit": "ליטר",
           "spec": "Mazda FL-22; 6.5 L is the system capacity, 2.0 automatic LHD (s2)",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 70,
+          "priceMax": 205,
+          "priceSource": "s21",
+          "priceBasis": "unknown Price by fluid grade, not a listing for this car (estimate). 70 per 1 L, original, ready to use (Just Motor, VAT not shown) and 205 per 3.78 L container (Otopoint, listing dated 2022-11-12). Total for the 6.5 L system computed by us: two 3.78 L containers (410) to seven 1 L bottles (490) [s21].",
+          "totalMin": 410,
+          "totalMax": 490,
+          "totalNote": "computed by us from the pack prices"
         }
       ],
       "labourHours": {
@@ -462,9 +473,22 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s1",
-        "s2"
+        "s2",
+        "s21"
       ],
-      "notes": "First replacement at 195,000 km or 10 years (120 months), then every 90,000 km or 5 years."
+      "notes": "First replacement at 195,000 km or 10 years (120 months), then every 90,000 km or 5 years.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 410,
+        "partsMax": 490,
+        "independentMin": 560,
+        "independentMax": 730,
+        "authorizedMin": 635,
+        "authorizedMax": 850
+      },
+      "costMin": 560,
+      "costMax": 850,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "fuel-filter",

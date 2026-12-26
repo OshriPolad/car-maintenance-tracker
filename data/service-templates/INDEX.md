@@ -16,14 +16,14 @@ Collected 2026-12-02. Every file is `"verified": false` until checked against a 
 | `kia-niro.json` | Kia Niro | 2017-2022 | 15,000 km | 8/9 | 408-827 | 528-1047 | 499-650 (3) | DRAFT |
 | `kia-picanto-2017-2020.json` | Kia Picanto | 2017-2020 | 15,000 km | 7/7 | 343-825 | 463-1045 | 450-1150 (10) | DRAFT |
 | `kia-picanto-2021-2024.json` | Kia Picanto | 2021-2024 | 15,000 km | 7/7 | 498-825 | 618-1045 | 450-1150 (10) | DRAFT |
-| `kia-sportage-2022-2026.json` | Kia Sportage (NQ5) 1.6 T-GDi | 2022-2026 | 15,000 km as an estimate (Europe table; non-Europe tables say 10,000 km) | 6/6 (0 inspections) | no total (a part price is missing) | - | 650-1350 (4) | DRAFT |
+| `kia-sportage-2022-2026.json` | Kia Sportage (NQ5) 1.6 T-GDi | 2022-2026 | 15,000 km as an estimate (Europe table; non-Europe tables say 10,000 km) | 6/6 (0 inspections) | 481-745 | 601-965 | 650-1350 (4) | DRAFT |
 | `kia-sportage.json` | Kia Sportage | 2016-2021 | 15,000 km | 7/7 | 442-725 | 562-945 | 650-1000 (3) | DRAFT |
 | `kymco-movie-125.json` | Kymco Movie S 125i (מובי S 125) | 2019-2025 | 1,000 then every 4,000 km (importer price list) | 7/9 | - | 374-1753 (21) | USABLE WITH GAPS, importer service prices 2026 |
 | `mazda-2.json` | Mazda 2 | 2015-2025 | 15,000 km | 8/8 | 405-704 | 525-864 | 500-975 (4) | DRAFT |
 | `mazda-3-2020-2025.json` | Mazda 3 (BP) 2.0 | 2020-2025 | 15,000 km (Israel table of the official manual; importer spec sheet) | 8/8 (1 inspections) | 489-777 | 609-997 | 320-1753 (4) | DRAFT |
 | `mazda-3.json` | Mazda 3 | 2013-2018 | 15,000 km | 8/8 | 538-912 | 703-1132 | 400-975 (4) | DRAFT |
 | `mazda-cx-5.json` | Mazda CX-5 | 2017-2025 | 15,000 km | 7/7 | 467-784 | 617-984 | 499-975 (4) | DRAFT |
-| `mitsubishi-outlander-2022-2025.json` | Mitsubishi Outlander (4th generation) 2.5 | 2022-2025 | 15,000 km as an estimate (Australian official schedule) | 7/8 (0 inspections) | no total (a part price is missing) | - | 600-1500 (3) | DRAFT |
+| `mitsubishi-outlander-2022-2025.json` | Mitsubishi Outlander (4th generation) 2.5 | 2022-2025 | 15,000 km as an estimate (Australian official schedule) | 7/8 (0 inspections) | 492-692 | 612-912 | 600-1500 (3) | DRAFT |
 | `mitsubishi-outlander.json` | Mitsubishi Outlander | 2013-2021 | 15,000 km | 7/7 | 419-902 | 539-1122 | 499-926 (5) | DRAFT |
 | `seat-ibiza.json` | Seat Ibiza | 2017-2026 | 15,000 km | 5/8 | 488-726 | 608-946 | 244-1732 (14) | USABLE WITH GAPS |
 | `skoda-octavia-2021-2026.json` | Skoda Octavia (NX) 1.5 TSI | 2021-2026 | 15,000 km as an estimate (third-party sources) | 6/9 (0 inspections) | no total (a part price is missing) | - | 319-850 (2) | DRAFT |

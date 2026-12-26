@@ -109,6 +109,54 @@
       "url": "https://www.solomycar.co.il/article/196/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%AA%D7%A7%D7%95%D7%A4%D7%AA%D7%99-%D7%9E%D7%99%D7%A6%D7%95%D7%91%D7%99%D7%A9%D7%99-%D7%90%D7%90%D7%95%D7%98%D7%9C%D7%A0%D7%93%D7%A8",
       "access": "opened",
       "date": ""
+    },
+    {
+      "id": "s11",
+      "type": "Israeli parts shop (price)",
+      "title": "Autostore: Motul Hybrid 0W-20 API SP, 4 L",
+      "url": "https://www.autostore.co.il/product/%D7%A9%D7%9E%D7%9F-motul-hybrid-0w20-4l/",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s12",
+      "type": "Israeli parts shop (price)",
+      "title": "VPARTS: oil filter MQ718353",
+      "url": "https://vparts.shop/shop/%D7%97%D7%9C%D7%A7%D7%99-%D7%97%D7%99%D7%9C%D7%95%D7%A3-%D7%9C%D7%A8%D7%9B%D7%91/%D7%9E%D7%A1%D7%A0%D7%A0%D7%99%D7%9D/%D7%9E%D7%A1%D7%A0%D7%A0%D7%99-%D7%A9%D7%9E%D7%9F/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F-%D7%9E%D7%99%D7%A6%D7%95%D7%91%D7%99%D7%A9%D7%99-%D7%90%D7%95%D7%98%D7%9C%D7%A0%D7%93%D7%A8-%D7%9E-22/",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s13",
+      "type": "Israeli parts shop (price)",
+      "title": "Topaz: air filter, Outlander from 2022",
+      "url": "https://topazparts.co.il/product/%D7%A4-%D7%90%D7%95%D7%99%D7%A8-%D7%9E%D7%99%D7%A6%D7%95%D7%91%D7%99%D7%A9%D7%99-%D7%90%D7%90%D7%95%D7%98%D7%9C%D7%A0%D7%93%D7%A8-%D7%9E-2022-%D7%A0%D7%99%D7%A1%D7%9F-%D7%A7%D7%A9%D7%A7%D7%90%D7%99/",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s14",
+      "type": "Israeli parts shop (price)",
+      "title": "Topaz: carbon cabin filter, Outlander 2.5 from 2022",
+      "url": "https://topazparts.co.il/product/%D7%A4-%D7%9E%D7%96%D7%92%D7%9F-%D7%9E%D7%99%D7%A6%D7%95%D7%91%D7%99%D7%A9%D7%99-%D7%90%D7%90%D7%95%D7%98%D7%9C%D7%A0%D7%93%D7%A8-2-5-%D7%9E-2022-%D7%A4%D7%97%D7%9D/",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s15",
+      "type": "Israeli parts shop (price)",
+      "title": "Autostore and Harel: Mitsubishi CVTF-J4 (MZ320262), 4 L",
+      "url": "https://www.autostore.co.il/product/%D7%A9%D7%9E%D7%9F-mitsubishi-cvt-fluid-eco-j4-4l/",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s16",
+      "type": "Israeli parts shop (price)",
+      "title": "Autostore: DOT 3/4 and DOT 4 brake fluid",
+      "url": "https://www.autostore.co.il/product-category/%D7%A0%D7%95%D7%96%D7%9C%D7%99%D7%9D/%D7%A0%D7%95%D7%96%D7%9C%D7%99-%D7%A9%D7%9E%D7%A0%D7%99-%D7%91%D7%9C%D7%9E%D7%99%D7%9D/",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
     }
   ],
   "services": [
@@ -128,18 +176,23 @@
           "quantity": 5.1,
           "unit": "ליטר",
           "spec": "SP 0W-20; 5.1 L drain-and-refill with filter, 4.8 L without (Canadian 2023 manual)",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": ""
+          "priceMin": 129,
+          "priceMax": 129,
+          "priceSource": "s11",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). 129.00 incl. VAT per 4 L pack, shown out of stock. The fill is 5.1 L, so the total below is the pack price scaled to 5.1 L by us [s11].",
+          "totalMin": 164,
+          "totalMax": 164,
+          "totalNote": "computed by us from the pack prices"
         },
         {
           "name": "מסנן שמן",
           "quantity": 1,
           "unit": "יחידה",
           "spec": "part number not confirmed",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": ""
+          "priceMin": 88,
+          "priceMax": 88,
+          "priceSource": "s12",
+          "priceBasis": "88.00, VAT not stated, part number MQ718353, which two catalogue pages tie to the 2022-2025 Outlander 2.5; the shop's own description text names other engines [s12]."
         }
       ],
       "labourHours": {
@@ -152,9 +205,23 @@
       "sourceIds": [
         "s7",
         "s9",
-        "s8"
+        "s8",
+        "s11",
+        "s12"
       ],
-      "notes": "Australian Mitsubishi schedule for the 22MY ZM Outlander [s7]: 15,000 km or 12 months, severe use 7,500 km. Goldmobil gives 15,000 km for the Outlander (generation not named). s8 confirms quantity and grade only."
+      "notes": "Australian Mitsubishi schedule for the 22MY ZM Outlander [s7]: 15,000 km or 12 months, severe use 7,500 km. Goldmobil gives 15,000 km for the Outlander (generation not named). s8 confirms quantity and grade only.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 252,
+        "partsMax": 252,
+        "independentMin": 492,
+        "independentMax": 692,
+        "authorizedMin": 612,
+        "authorizedMax": 912
+      },
+      "costMin": 492,
+      "costMax": 912,
+      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "cabin-filter",
@@ -171,9 +238,10 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": ""
+          "priceMin": 55,
+          "priceMax": 55,
+          "priceSource": "s14",
+          "priceBasis": "55 incl. VAT; the page names the Outlander 2.5 from 2022; no brand or part number [s14]."
         }
       ],
       "labourHours": {
@@ -184,10 +252,23 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
-        "s7"
+        "s7",
+        "s14"
       ],
       "notes": "ESTIMATE: Mitsubishi Australia's 22MY schedule; no Israeli or importer document for this generation. | Australian Mitsubishi schedule for the 22MY ZM Outlander [s7]: the 'air purifier filter' row is marked R at every service column, more often in severe use. Reading it as the cabin filter is our interpretation; the table layout was flattened.",
-      "noteHe": "הערכה: לפי לוח התחזוקה הרשמי של היצרן לשוק האוסטרלי. לא נמצא מסמך של היבואן לדגם זה."
+      "noteHe": "הערכה: לפי לוח התחזוקה הרשמי של היצרן לשוק האוסטרלי. לא נמצא מסמך של היבואן לדגם זה.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 55,
+        "partsMax": 55,
+        "independentMin": 115,
+        "independentMax": 215,
+        "authorizedMin": 145,
+        "authorizedMax": 295
+      },
+      "costMin": 115,
+      "costMax": 295,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "air-filter",
@@ -204,9 +285,10 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": ""
+          "priceMin": 40,
+          "priceMax": 40,
+          "priceSource": "s13",
+          "priceBasis": "40 incl. VAT; the page names the Outlander from 2022, with no engine, brand or part number [s13]."
         }
       ],
       "labourHours": {
@@ -218,10 +300,23 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s7",
-        "s9"
+        "s9",
+        "s13"
       ],
       "notes": "ESTIMATE: Mitsubishi Australia's 22MY schedule; no Israeli or importer document for this generation. | Australian Mitsubishi schedule for the 22MY ZM Outlander [s7]: PR25 engine 30,000 km / 24 months; inspect in between. Goldmobil lists the air filter at the Outlander 30,000 km service (km only).",
-      "noteHe": "הערכה: לפי לוח התחזוקה הרשמי של היצרן לשוק האוסטרלי. לא נמצא מסמך של היבואן לדגם זה."
+      "noteHe": "הערכה: לפי לוח התחזוקה הרשמי של היצרן לשוק האוסטרלי. לא נמצא מסמך של היבואן לדגם זה.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 40,
+        "partsMax": 40,
+        "independentMin": 100,
+        "independentMax": 160,
+        "authorizedMin": 130,
+        "authorizedMax": 220
+      },
+      "costMin": 100,
+      "costMax": 220,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "brake-fluid",
@@ -236,18 +331,20 @@
         {
           "name": "נוזל בלמים",
           "quantity": null,
-          "unit": "ליטר",
+          "unit": "בקבוק",
           "spec": "DOT 3 or DOT 4 (Canadian 2023 manual)",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": ""
+          "priceMin": 35,
+          "priceMax": 79,
+          "priceSource": "s16",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Motul DOT 3&4 35.00 incl. VAT per 500 ml and 55.00 per 1 L; Castrol React DOT 4 79.00 per 1 L [s16]."
         }
       ],
       "labourHours": null,
       "sourcesCount": 0,
       "sourceIds": [
         "s7",
-        "s8"
+        "s8",
+        "s16"
       ],
       "notes": "No interval: the Australian row's marks could not be read in three editions. Mitsubishi Canada prints every 30 months / 48,000 km for this car (another market; not used). | INTERVAL NOT READ: the Australian table has a 'Change brake fluid' row with seven R marks, but the column positions did not survive text extraction. The previous generation's figure was not carried over.",
       "noteHe": "מועד ההחלפה לא נקרא ממסמך רשמי לשוק מתאים; מומלץ לשאול במוסך."
@@ -265,11 +362,15 @@
         {
           "name": "נוזל CVT",
           "quantity": null,
-          "unit": "ליטר",
+          "unit": "אריזת 4 ליטר",
           "spec": "Mitsubishi CVTF-J4 or J4+; total capacity 7.9 L (not the drain quantity)",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": ""
+          "priceMin": 329,
+          "priceMax": 339,
+          "priceSource": "s15",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 4 L pack: 329 sale price, VAT not shown (Harel) to 339.00 incl. VAT, out of stock (Autostore). The drain quantity is not sourced, so one pack is assumed for a partial change [s15].",
+          "totalMin": 329,
+          "totalMax": 339,
+          "totalNote": "computed by us from the pack prices"
         }
       ],
       "labourHours": {
@@ -282,10 +383,23 @@
       "sourceIds": [
         "s7",
         "s8",
-        "s9"
+        "s9",
+        "s15"
       ],
       "notes": "ESTIMATE: Mitsubishi Australia's 22MY schedule; no Israeli or importer document for this generation. | Australian Mitsubishi schedule for the 22MY ZM Outlander [s7]: 90,000 km normal use, 40,000 km severe use. Goldmobil lists gearbox oil at 60,000 km for the Outlander without naming the generation; the more cautious reading may be preferred.",
-      "noteHe": "הערכה: לפי לוח התחזוקה הרשמי של היצרן לשוק האוסטרלי. לא נמצא מסמך של היבואן לדגם זה."
+      "noteHe": "הערכה: לפי לוח התחזוקה הרשמי של היצרן לשוק האוסטרלי. לא נמצא מסמך של היבואן לדגם זה.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 329,
+        "partsMax": 339,
+        "independentMin": 569,
+        "independentMax": 939,
+        "authorizedMin": 689,
+        "authorizedMax": 1239
+      },
+      "costMin": 569,
+      "costMax": 1239,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "spark-plugs",

@@ -253,6 +253,14 @@
       "url": "https://web.archive.org/web/20210502152806/https://www.hyundaimotors.co.il/wp-content/uploads/2019/06/i30_2009_heb-compressed.pdf",
       "access": "opened in a browser by the lead from the Internet Archive; pages are stored sideways, so the tables were rendered upright and read from the page images, once",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s29",
+      "type": "press article quoting a price-comparison service",
+      "title": "Auto: garage price gaps between cities (Engie data), small service at 95,000 km on a Hyundai i30 2008-2011",
+      "url": "https://www.auto.co.il/article/129226-car-news",
+      "access": "opened by a research agent and re-opened by an independent checker (2026-12-25)",
+      "date": "2017-03-07"
     }
   ],
   "services": [
@@ -825,6 +833,14 @@
       "provider": "carpartsonline.co.il - parts kit, not a service; oil quantity not stated",
       "date": "2026-12-02",
       "sourceId": "s9"
+    },
+    {
+      "service": "טיפול קטן ב-95,000 ק\"מ (ממוצע לפי עיר)",
+      "price": 400,
+      "priceMax": 650,
+      "provider": "Engie averages quoted by Auto: 400 in Petah Tikva, 650 in Tel Aviv; VAT not stated; 2017",
+      "date": "2017-03-07",
+      "sourceId": "s29"
     }
   ],
   "missing": [

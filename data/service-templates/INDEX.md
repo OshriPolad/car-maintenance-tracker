@@ -6,8 +6,8 @@ Collected 2026-12-02. Every file is `"verified": false` until checked against a 
 |---|---|---|---|---|---|---|---|
 | `hyundai-elantra.json` | Hyundai Elantra (CN7) Hybrid | 2021-2026 | 12,000 km (importer's Hebrew manual, 2021 edition; 15,000 km in the 2025 edition) | 9/9 (1 is an inspection) | 401-817 | 521-1037 | 499-949 (5) | DRAFT |
 | `hyundai-i10.json` | Hyundai i10 | 2014-2019 | 15,000 then every 20,000 km | 6/6 | 360-716 | 480-936 | 433-1347 (8) | DRAFT |
-| `hyundai-i20.json` | Hyundai i20 | 2015-2018 | 15,000 km (importer's Hebrew manual; earlier '15,000 then 20,000' recorded as a conflict) | 8/8 (brake fluid is a labelled estimate; 2 are inspections) | 349-706 | 469-926 | 433-970 (8) | DRAFT |
 | `hyundai-i20-1.0-tgdi.json` | Hyundai i20 1.0 T-GDi | 2019-2020 | 15,000 km (importer's Hebrew manual) | 8/8 (brake fluid is a labelled estimate; 2 are inspections) | 449-650 (from real prices) | 539-952 | 449-1600 (4, generic i20 pages) | DRAFT |
+| `hyundai-i20.json` | Hyundai i20 | 2015-2018 | 15,000 km (importer's Hebrew manual; earlier '15,000 then 20,000' recorded as a conflict) | 8/8 (brake fluid is a labelled estimate; 2 are inspections) | 349-706 | 469-926 | 433-970 (8) | DRAFT |
 | `hyundai-i30.json` | Hyundai i30 | 2007-2012 | 20,000 km | 8/10 | 401-817 | 521-1037 | 499-1400 (10) | DRAFT |
 | `hyundai-ioniq.json` | Hyundai Ioniq (AE) Hybrid | 2016-2022 | 15,000 km | 8/9 | 422-817 | 542-1037 | 499-1194 (5) | DRAFT |
 | `hyundai-kona.json` | Hyundai Kona | 2023-2026 | 15,000 km | 8/8 | 439-757 | 559-977 | 812 avg, all Hyundai (1) | DRAFT |

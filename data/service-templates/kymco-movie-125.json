@@ -193,6 +193,14 @@
       "url": "https://www.oferavnir.co.il/treatment-price-list/",
       "access": "opened",
       "date": "2026-12-24"
+    },
+    {
+      "id": "s21",
+      "type": "parts shop",
+      "title": "Ambil Shop: spark plug NGK CPR8EA-9 for the Kymco Movie S (from 2018)",
+      "url": "https://ambil-shop.co.il/product/10865/",
+      "access": "opened by a research agent and re-opened by an independent checker (2026-12-25)",
+      "date": "no date; read 2026-12"
     }
   ],
   "services": [
@@ -335,10 +343,12 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "NGK CPR8EA-9 (importer kit s17; earlier CR7HSA was the old Movie 125), gap 0.6-0.7 mm (service manual; importer kit also names CPR8EA-9 (importer kit s17; earlier CR7HSA was the old Movie 125))",
-          "priceMin": null,
-          "priceMax": null,
-          "priceBasis": "unknown",
-          "priceSource": ""
+          "priceMin": 42,
+          "priceMax": 42,
+          "priceBasis": "Per plug: Ambil 42, VAT not stated, sale price (53 regular); the page names the Movie S from 2018, engine size not stated",
+          "priceSource": "s21",
+          "totalMin": 42,
+          "totalMax": 42
         }
       ],
       "labourHours": null,
@@ -347,7 +357,8 @@
         "s1",
         "s17",
         "s18",
-        "s15"
+        "s15",
+        "s21"
       ],
       "notes": "ISRAELI BASIS: the importer sells an original kit 'for the large service' of the Movie S 125 containing rollers, belt, air filter and spark plug (s17); the Israeli price table has the large service at 8,000 and 16,000 km (s1); an owners' forum lists the same contents for a Movie 8,000 km service (s18, older generation). The 8,000 km figure combines these sources - no single document prints it. Manual chart (s15): every 5,000 km. Plug type for the Israeli Movie S per importer kit: NGK CPR8EA-9 (s17); manual p.34 prints CR8E; CR7HSA belongs to the OLD Movie 125 kit and is wrong for this model.",
       "cost": null,

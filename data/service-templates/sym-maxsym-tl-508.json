@@ -231,6 +231,14 @@
       "url": "https://www.autostore.co.il/product-category/%D7%A0%D7%95%D7%96%D7%9C%D7%99%D7%9D/%D7%A0%D7%95%D7%96%D7%9C%D7%99-%D7%A9%D7%9E%D7%A0%D7%99-%D7%91%D7%9C%D7%9E%D7%99%D7%9D/",
       "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s26",
+      "type": "parts shop",
+      "title": "Autostore: IPONE Radiator Liquid 1 L, ready to use (generic motorcycle coolant; names no scooter)",
+      "url": "https://www.autostore.co.il/product/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%9B%D7%97%D7%95%D7%9C-ipone-radiator-liquid-1l/",
+      "access": "opened by a research agent and re-opened by an independent checker (2026-12-25)",
+      "date": "no date; read 2026-12"
     }
   ],
   "services": [
@@ -654,10 +662,10 @@
           "quantity": 1.4,
           "unit": "ליטר",
           "spec": "Coolant capacity 1.4 L (s1 p.41); s2 says 1,400 cc plus 270 cc reserve tank; the 465 cc TL 500 manual says 1.3 L (s4). 50% ethylene glycol.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceBasis": "unknown",
-          "priceSource": ""
+          "priceMin": 49,
+          "priceMax": 49,
+          "priceBasis": "Price by fluid type, not a listing for this model (estimate). Per 1 L ready-to-use pack: Autostore 49 incl. VAT, one source; that this product matches the manual's coolant type is not confirmed.",
+          "priceSource": "s26"
         }
       ],
       "labourHours": null,

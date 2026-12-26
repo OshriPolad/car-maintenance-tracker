@@ -310,9 +310,9 @@
           "unit": "ליטר",
           "spec": "SAE 0W-16 (API SN/SP Resource-Conserving or ILSAC GF-6B); 0W-20 allowed as a substitute",
           "priceMin": 209,
-          "priceMax": 70,
+          "priceMax": 350,
           "priceSource": "s9, s10",
-          "priceBasis": "min: per 5 L can; max: per 1 L genuine bottle (sale price, shown out of stock)",
+          "priceBasis": "Shown per fill: 209 to 350. As printed by the shops: min: per 5 L can; max: per 1 L genuine bottle (sale price, shown out of stock) (209 per pack / 70 per bottle).",
           "totalMin": 209,
           "totalMax": 350,
           "totalNote": "max = five 1 L bottles at 70"
@@ -352,18 +352,7 @@
         "independentMin": 585,
         "independentMax": 926,
         "authorizedMin": 705,
-        "authorizedMax": 1146,
-        "ownersPaid": {
-          "label": "טיפול תקופתי לטויוטה קורולה",
-          "average": 799,
-          "min": 528,
-          "max": 1540,
-          "source": "דיווחי לקוחות באתר מידרג",
-          "sourceTitle": "טיפול תקופתי לטויוטה קורולה",
-          "url": "https://www.midrag.co.il/Content/PriceList/293183",
-          "readOn": "2026-12-14",
-          "note": "What customers reported paying for a periodic service; whole visit incl. VAT, not tied to this engine or model year unless the title says so. See _community-prices.json."
-        }
+        "authorizedMax": 1146
       },
       "costMin": 585,
       "costMax": 1146,
@@ -653,7 +642,12 @@
           "totalNote": "one pack or unit covers the job"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE by the project lead, no source: taken as the same job as an engine coolant change (the range sourced for that job in this data set)",
+        "estimate": true
+      },
       "sourcesCount": 1,
       "sourceIds": [
         "s31",
@@ -665,9 +659,17 @@
         "s27"
       ],
       "notes": "IMPORTER DOCUMENT [s31]: Hybrid system coolant: 'החלפה ראשונה ב 240,000 ק\"מ ומאז כל 90,000 ק\"מ'; inspected every 30,000 km. Changed from None km / None months, (no interval was recorded before). | Earlier notes: Left null because sources disagree and the European text was not readable with confidence: Toyota NZ (s3) says first at 150,000 km then every 75,000 km; Toyota Europe Auris documents gave different, unclear first-replacement figures. Capacity from s7.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
+      "cost": {
+        "type": "estimated",
+        "partsMin": 165,
+        "partsMax": 219,
+        "independentMin": 315,
+        "independentMax": 459,
+        "authorizedMin": 390,
+        "authorizedMax": 579
+      },
+      "costMin": 315,
+      "costMax": 579,
       "costNote": "Not computed: a part price or the interval is missing.",
       "noteHe": "לפי לוח האחזקה של היבואן: החלפה ראשונה ב-240,000 ק\"מ, ואז כל 90,000 ק\"מ."
     },

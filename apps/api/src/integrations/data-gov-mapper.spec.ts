@@ -25,6 +25,7 @@ describe("data-gov-mapper", () => {
       vehicleType: "CAR",
       fuelType: "PETROL",
       testValidUntil: "2027-06-27T00:00:00.000Z",
+      engineCode: "2NR",
     });
   });
 
@@ -41,6 +42,16 @@ describe("data-gov-mapper", () => {
       fuelType: "PETROL",
       testValidUntil: null,
     });
+  });
+
+  it("keeps the registry engine code, trimmed and upper-cased, and leaves it out when absent", () => {
+    const record = carFixture.result.records[0];
+    expect(
+      mapDataGovRecord({ ...record, degem_manoa: " g4fp " }, "CAR", "22012602").engineCode,
+    ).toBe("G4FP");
+    expect(mapDataGovRecord({ ...record, degem_manoa: "" }, "CAR", "22012602")).not.toHaveProperty(
+      "engineCode",
+    );
   });
 
   it("returns null for missing or invalid tokef_dt values", () => {

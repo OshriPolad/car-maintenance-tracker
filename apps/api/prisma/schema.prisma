@@ -85,6 +85,7 @@ model Vehicle {
   year        Int
   vehicleType VehicleType @default(CAR)
   fuelType    FuelType
+  engineCode  String? // Registry engine code (degem_manoa); null when unknown
   currentKm   Int         @default(0)
   kmUpdatedAt     DateTime    @default(now())
   lastServiceKm   Int?
@@ -106,6 +107,8 @@ model ServiceTemplate {
   model          String
   registryMakes  String[]    @default([])
   registryModels String[]    @default([])
+  registryEngineCodes String[] @default([]) // Registry engine codes this file covers; empty = any
+  engineCodeRequired  Boolean  @default(false) // true: match only a vehicle whose engine code is listed
   vehicleType    VehicleType @default(CAR)
   yearFrom       Int
   yearTo         Int

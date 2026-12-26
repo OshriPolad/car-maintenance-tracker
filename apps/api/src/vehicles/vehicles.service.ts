@@ -51,6 +51,7 @@ export class VehiclesService {
           year: lookup.year,
           vehicleType: lookup.vehicleType,
           fuelType: lookup.fuelType,
+          engineCode: lookup.engineCode,
           currentKm: dto.currentKm,
           kmUpdatedAt: new Date(),
           lastServiceKm: dto.lastServiceKm ?? null,

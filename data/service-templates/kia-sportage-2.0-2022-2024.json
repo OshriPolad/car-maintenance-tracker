@@ -1,0 +1,462 @@
+{
+  "make": "Kia",
+  "model": "Sportage",
+  "registry": {
+    "makes": [
+      "קיה"
+    ],
+    "models": [
+      "SPORTAGE"
+    ],
+    "engineCodes": [
+      "G4NL"
+    ],
+    "engineCodeRequired": true
+  },
+  "vehicleType": "CAR",
+  "yearFrom": 2022,
+  "yearTo": 2024,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 1999,
+    "engineCode": "G4NL",
+    "transmission": "6-speed automatic",
+    "note": "5th generation (NQ5), Smartstream 2.0 MPI, 156 hp (s3, s4, s5). On sale from 2022 (launch of the generation March 2022, 2.0 announced July 2022, s4). Deliveries (s6-s8): 2022 2.0 Urban 1,669 of 5,744 (top named version; 2022 may mix the previous generation); 2023 2.0 Urban 1,630 + Premium 1,308 of 4,615 (63.7%); 2024 2.0 Urban 1,258 of 4,656 (1.6 turbo Urban 1,327 and Premium 1,283 were ahead). Engine code from the registry, matched by s15."
+  },
+  "israelInterval": {
+    "firstAtKm": null,
+    "km": 15000,
+    "months": 12,
+    "source": "s1",
+    "note": "15,000 km / 12 months for engine oil in BOTH tables of Kia's Hebrew online manual for the 2.0 (Europe, and the general outside-Europe entry). Only a region list (Middle East, Iran, India and others; Israel is not named) gets 10,000 km. The rows that differ between the tables are cabin filter, brake fluid, air filter and the first drive belt inspection."
+  },
+  "collectedBy": "research agent",
+  "collectedAt": "2026-12-26",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "official manual",
+      "title": "Kia Hebrew online owner's manual NQ5S 2024, ch. 8 scheduled maintenance: Smartstream G2.0, Europe and outside-Europe tables",
+      "url": "https://ownersmanual.kia.com/full_webhelp/NQ5S/2024/he_IL/topics/chapter8_4.html",
+      "access": "opened",
+      "date": "2024"
+    },
+    {
+      "id": "s2",
+      "type": "official manual",
+      "title": "Kia online owner's manual NQ5 2022 (en_RG), recommended lubricants and capacities",
+      "url": "https://ownersmanual.kia.com/full_webhelp/NQ5/2022/en_RG/topics/chapter9_8.html",
+      "access": "opened",
+      "date": "2022"
+    },
+    {
+      "id": "s3",
+      "type": "importer spec sheet",
+      "title": "Kia Israel spec sheet, Sportage 2.0: 1,999 cc SmartStream MPI, 156 hp, 6AT",
+      "url": "https://kia-israel.co.il/catalog/mifrat_sportage_2l.pdf",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s4",
+      "type": "press",
+      "title": "Cartube, 2022 Sportage 2.0 Urban and 1.6 turbo hybrid/plug-in in Israel",
+      "url": "https://www.cartube.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA-%D7%A8%D7%9B%D7%91/%D7%97%D7%93%D7%A9-%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C-2022-%D7%A7%D7%99%D7%94-%D7%A1%D7%A4%D7%95%D7%A8%D7%98%D7%90%D7%96-2-0-%D7%90%D7%95%D7%A8%D7%91%D7%9F-%D7%95%D7%A1%D7%A4%D7%95%D7%A8%D7%98%D7%90%D7%96-1-6-%D7%98%D7%95%D7%A8%D7%91%D7%95-%D7%94%D7%99%D7%91%D7%A8%D7%99%D7%93%D7%99-%D7%95%D7%A4%D7%9C%D7%90%D7%92-%D7%90%D7%99%D7%9F",
+      "access": "opened",
+      "date": "2022-07-06"
+    },
+    {
+      "id": "s5",
+      "type": "press",
+      "title": "Auto.co.il, Sportage 2.0 trims and prices",
+      "url": "https://www.auto.co.il/articles/car-news/local-news/135583/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s6",
+      "type": "press",
+      "title": "Carzone, Sportage 2022 deliveries by version",
+      "url": "https://www.carzone.co.il/Kia/Sportage/2022/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s7",
+      "type": "press",
+      "title": "Carzone, Sportage 2023 deliveries by version",
+      "url": "https://www.carzone.co.il/Kia/Sportage/2023/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s8",
+      "type": "press",
+      "title": "Carzone, Sportage 2024 deliveries by version",
+      "url": "https://www.carzone.co.il/Kia/Sportage/2024/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s9",
+      "type": "parts shop",
+      "title": "MK Motors: Hyundai original 5W-30 ACEA A5/B5, 4 L, 129",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/0510000410",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s10",
+      "type": "parts shop",
+      "title": "Autohitech engine oils: Castrol GTX 5W-30 A5/B5, 5 L, 185",
+      "url": "https://autohitech.co.il/%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2-%D7%9C%D7%A8%D7%9B%D7%91",
+      "access": "opened",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "s11",
+      "type": "parts shop",
+      "title": "Autostore: Motul DOT4 LV Class 6, 500 ml, 38 incl. VAT",
+      "url": "https://www.autostore.co.il/product/%D7%A0%D7%95%D7%96%D7%9C-%D7%A9%D7%9E%D7%9F-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-motul-dot4-lv-class-6/",
+      "access": "opened",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "s12",
+      "type": "parts shop",
+      "title": "Just Motor: LOREN LCF6065 carbon cabin filter, 50 (title names Sportage; cars from 2020)",
+      "url": "https://www.justmotor.co.il/product/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%9E%D7%96%D7%92%D7%9F-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%98%D7%95%D7%A1%D7%95%D7%9F-%D7%9E22%D7%A1%D7%95%D7%A0%D7%98%D7%94%D7%A1%D7%A0%D7%98%D7%94-%D7%A4%D7%94%D7%90%D7%99%D7%95%D7%A0%D7%99%D7%A7%D7%A7%D7%95%D7%A0%D7%94%D7%90%D7%95%D7%A4%D7%98%D7%99%D7%9E%D7%94%D7%A1%D7%A4%D7%95%D7%A8%D7%98%D7%90%D7%96--loren-%D7%A2%D7%9D-%D7%A4%D7%97%D7%9D",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s13",
+      "type": "garage price list",
+      "title": "A.D. Raanana: Kia Sportage periodic service (URL says from 2021)",
+      "url": "https://ad-raanana.co.il/%D7%A7%D7%99%D7%94-%D7%A1%D7%A4%D7%95%D7%A8%D7%98%D7%90%D7%96-%D7%9E%D7%A9%D7%A0%D7%AA-2021/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s14",
+      "type": "market average",
+      "title": "iGarage: approximate Kia Sportage service prices",
+      "url": "https://www.igarage.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9C%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9C%D7%A8%D7%9B%D7%91-%D7%A7%D7%99%D7%94/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A7%D7%99%D7%94-%D7%A1%D7%A4%D7%95%D7%A8%D7%98%D7%90%D7%96",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s15",
+      "type": "parts catalogue (foreign)",
+      "title": "AUTODOC: oil filter for Sportage NQ5 2.0 MPI (G4NL), OEM references",
+      "url": "https://www.autodoc.parts/car-parts/oil-filter-10359/kia/sportage/sportage-v-nq5/145950-2-0-mpi",
+      "access": "opened",
+      "date": ""
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 4.3,
+          "unit": "ליטר",
+          "spec": "Drain and refill (s2). Middle East / North Africa list: 5W-30 ACEA A5/B5, or 0W-30 API SN PLUS/SP or ILSAC GF-6; elsewhere 0W-20 API SN PLUS/SP or GF-6; full synthetic. Israel is not named. | Grade unresolved: 5W-30 A5/B5 belongs to the Middle East list while the interval is the general one.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "s9, s10",
+          "priceBasis": "per pack: 129 for 4 L (Hyundai original, below the 4.3 L fill), 185 for 5 L (Castrol GTX A5/B5); by grade, not a listing for this car; VAT not stated"
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "26300-35505 / -35503 / -35504 (foreign catalogue s15, not confirmed by the importer). No Israeli price opened for this car.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 40 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "notes": "Engine oil by grade was found at 129-185 NIS per pack (s9, s10), but the oil filter has no price yet, so no price is shown for this service rather than a parts-only figure. | Europe table: 15,000 km or 12 months; severe 7,500 km / 6 months. Outside Europe: 10,000 km / 12 months; severe 7,500 km / 6 months in most regions, 5,000 km / 6 months in the Middle East list."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן (תא נוסעים)",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן תא נוסעים"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "LOREN LCF6065, carbon, aftermarket",
+          "priceMin": 50,
+          "priceMax": 50,
+          "priceSource": "s12",
+          "priceBasis": "per unit; VAT not stated. An original 97133F2100 is listed at 181 by the same shop without years; fit to NQ5 not confirmed, not used."
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.4,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 38 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "ESTIMATE: Europe table; outside Europe: cabin filter 15,000 / 12, brake fluid 45,000 / 36, air filter 45,000 / 36, first drive belt inspection 30,000 km. | Europe: replace at every column (30,000 km / 24 months). Outside Europe: replace every 15,000 km / 12 months.",
+      "noteHe": "הערכה: לפי הטבלה האירופית בספר הרכב. בטבלה לשאר העולם המרווח שונה, ולא נמצא מסמך שקובע איזו טבלה חלה בישראל.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 50,
+        "partsMax": 50,
+        "independentMin": 110,
+        "independentMax": 210,
+        "authorizedMin": 140,
+        "authorizedMax": 290
+      },
+      "costMin": 110,
+      "costMax": 290,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת מסנן אוויר",
+        "החלפת מסנן אוויר"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 39 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "ESTIMATE: Europe table; outside Europe: cabin filter 15,000 / 12, brake fluid 45,000 / 36, air filter 45,000 / 36, first drive belt inspection 30,000 km. | Europe: inspect at 30,000, replace at 60,000, alternating. Outside Europe: replace at 45,000 / 90,000; China, India and Middle East: replace every 15,000.",
+      "noteHe": "הערכה: לפי הטבלה האירופית בספר הרכב. בטבלה לשאר העולם המרווח שונה, ולא נמצא מסמך שקובע איזו טבלה חלה בישראל."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "DOT-4 LV (SAE J1704, FMVSS 116, ISO 4925 class 6); reservoir 410 +/- 20 cc (s2)",
+          "priceMin": 38,
+          "priceMax": 38,
+          "priceSource": "s11",
+          "priceBasis": "per 500 ml bottle, incl. VAT; by grade, not a listing for this car"
+        }
+      ],
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 38 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "notes": "ESTIMATE: Europe table; outside Europe: cabin filter 15,000 / 12, brake fluid 45,000 / 36, air filter 45,000 / 36, first drive belt inspection 30,000 km. | Europe: replace at every column. Outside Europe (except Australia / New Zealand): inspect, inspect, replace at 45,000 km / 36 months.",
+      "noteHe": "הערכה: לפי הטבלה האירופית בספר הרכב. בטבלה לשאר העולם המרווח שונה, ולא נמצא מסמך שקובע איזו טבלה חלה בישראל.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 38,
+        "partsMax": 38,
+        "independentMin": 158,
+        "independentMax": 278,
+        "authorizedMin": 218,
+        "authorizedMax": 398
+      },
+      "costMin": 158,
+      "costMax": 398,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 150000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": null,
+          "unit": "יחידה",
+          "spec": "No part number or plug count read for this engine",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 40 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "150,000 km in both tables; may be replaced early with other work. No month figure."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 210000,
+      "actions": [
+        "החלפת נוזל קירור"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": 6.6,
+          "unit": "ליטר",
+          "spec": "Ethylene glycol, phosphate-based, for aluminium radiators; 6.6 L system capacity (s2)",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        }
+      ],
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 36 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "notes": "First at 210,000 km or 120 months, then every 30,000 km or 24 months; same in both tables."
+    },
+    {
+      "id": "drive-belt",
+      "name": "בדיקת רצועת הינע",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 90000,
+      "actions": [
+        "בדיקת רצועת הינע ומותחן"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "The marks sit on a row shared with another engine and the 2.0 cells are empty in the text extract; needs a page view (checker). | ESTIMATE: Europe table; outside Europe: cabin filter 15,000 / 12, brake fluid 45,000 / 36, air filter 45,000 / 36, first drive belt inspection 30,000 km. | Inspection only. Europe: first at 90,000 km (72 months by the column header), then every 30,000. Outside Europe: 30,000, 60,000, 90,000...",
+      "noteHe": "הערכה: לפי הטבלה האירופית בספר הרכב. בטבלה לשאר העולם המרווח שונה, ולא נמצא מסמך שקובע איזו טבלה חלה בישראל.",
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול תקופתי (שמן ומסנן, בדיקות)",
+      "price": 650,
+      "priceMax": null,
+      "provider": "A.D. Raanana",
+      "date": "2026-12-26",
+      "sourceId": "s13",
+      "note": "Incl. labour and VAT; brake fluid separate; engine not stated; no interval stated. Date is when opened."
+    },
+    {
+      "service": "טיפול 15,000 ק\"מ",
+      "price": 650,
+      "priceMax": 850,
+      "provider": "iGarage (approximate average)",
+      "date": "",
+      "sourceId": "s14",
+      "note": "Generic: no generation or engine"
+    },
+    {
+      "service": "טיפול 60,000 ק\"מ",
+      "price": 950,
+      "priceMax": 1250,
+      "provider": "iGarage (approximate average)",
+      "date": "",
+      "sourceId": "s14",
+      "note": "Generic"
+    },
+    {
+      "service": "טיפול 90,000 ק\"מ",
+      "price": 1000,
+      "priceMax": 1350,
+      "provider": "iGarage (approximate average)",
+      "date": "",
+      "sourceId": "s14",
+      "note": "Generic"
+    }
+  ],
+  "missing": [
+    "An authorized-garage invoice or importer statement settling the regional table",
+    "Prices for oil filter, air filter, spark plugs, coolant; spark plug quantity",
+    "Drive belt row read from the page",
+    "Labour times from a source"
+  ],
+  "status": "Schedule from the Europe table of Kia's Hebrew online manual; oil interval is the same in both tables; other rows labelled as estimates; not verified by a booklet or invoice.",
+  "notes": "Automatic transmission fluid: no service under normal use in both tables; severe use every 90,000 km (read for Europe); 6.7 L SP4-M1 (s2). The 1.6 T-GDi and hybrid are separate (see the kia-sportage 2022-2026 draft). The manual page was read through a text extraction, not viewed as a page. | REGISTRY (read 2026-12-26): SPORTAGE with engine code G4NL (2.0) in 2022-2024, next to G4FP (1.6 turbo) in 2022-2026 under the same name. This file matches only a vehicle whose registry engine code is G4NL; a vehicle stored without an engine code gets the 1.6 turbo file.",
+  "checkedAgainstSources": "2026-12-26: independent checker (35 confirmed, 2 wrong, 2 not supported; corrected here). Manual read as text by agents only."
+}

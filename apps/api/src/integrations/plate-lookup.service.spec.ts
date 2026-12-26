@@ -86,6 +86,7 @@ describe("PlateLookupService", () => {
       vehicleType: "CAR",
       fuelType: "PETROL",
       testValidUntil: "2027-06-27T00:00:00.000Z",
+      engineCode: "2NR",
     });
     expect(global.fetch).toHaveBeenCalledTimes(1);
 
@@ -132,7 +133,7 @@ describe("PlateLookupService", () => {
         fuelType: "PETROL",
         testValidUntil: null,
       },
-      schemaVersion: 1,
+      schemaVersion: 2,
       fetchedAt: expiredDate,
       expiresAt: new Date(Date.now() - 1000),
     });
@@ -186,7 +187,7 @@ describe("PlateLookupService", () => {
     cacheStore.set("22012602", {
       plate: "22012602",
       payload: stalePayload,
-      schemaVersion: 1,
+      schemaVersion: 2,
       fetchedAt: new Date(Date.now() - 40 * 24 * 60 * 60 * 1000),
       expiresAt: new Date(Date.now() - 10 * 24 * 60 * 60 * 1000),
     });

@@ -26,6 +26,7 @@ Collected 2026-12-02. Every file is `"verified": false` until checked against a 
 | `kia-niro.json` | Kia Niro | 2017-2022 | 15,000 km | 8/9 | 408-827 | 528-1047 | 499-650 (3) | DRAFT |
 | `kia-picanto-2017-2020.json` | Kia Picanto | 2017-2020 | 15,000 km | 7/7 | 343-825 | 463-1045 | 450-1150 (10) | DRAFT |
 | `kia-picanto-2021-2024.json` | Kia Picanto | 2021-2025 | 15,000 km | 7/7 | 498-825 | 618-1045 | 450-1150 (10) | DRAFT |
+| `kia-sportage-2.0-2022-2024.json` | Kia Sportage (NQ5) 2.0 | 2022-2024 | 15,000 km (both tables of Kia's Hebrew manual; matched by engine code G4NL) | 7/7 (1 inspections) | no total (a part price is missing) | - | 650-1350 (4) | DRAFT |
 | `kia-sportage-2022-2026.json` | Kia Sportage (NQ5) 1.6 T-GDi | 2022-2026 | 15,000 km as an estimate (Europe table; non-Europe tables say 10,000 km) | 6/6 (0 inspections) | 481-745 | 601-965 | 650-1350 (4) | DRAFT |
 | `kia-sportage.json` | Kia Sportage | 2016-2021 | 15,000 km | 7/7 | 442-725 | 562-945 | 650-1000 (3) | DRAFT |
 | `kymco-movie-125.json` | Kymco Movie S 125i (מובי S 125) | 2019-2025 | 1,000 then every 4,000 km (importer price list) | 7/9 | - | 374-1753 (21) | USABLE WITH GAPS, importer service prices 2026 |

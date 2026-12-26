@@ -454,6 +454,70 @@
       "year": 2019,
       "registryFuel": "בנזין",
       "expectedFile": null
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "SPORTAGE",
+      "year": 2023,
+      "registryFuel": "בנזין",
+      "engineCode": "G4NL",
+      "expectedFile": "kia-sportage-2.0-2022-2024.json"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "SPORTAGE",
+      "year": 2023,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FP",
+      "expectedFile": "kia-sportage-2022-2026.json"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "SPORTAGE",
+      "year": 2025,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FT",
+      "expectedFile": null
+    },
+    {
+      "make": "יונדאי טורקיה",
+      "model": "TUCSON",
+      "year": 2023,
+      "registryFuel": "בנזין",
+      "engineCode": "G4NL",
+      "expectedFile": null
+    },
+    {
+      "make": "יונדאי טורקיה",
+      "model": "TUCSON",
+      "year": 2023,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FP",
+      "expectedFile": "hyundai-tucson-2021-2025.json"
+    },
+    {
+      "make": "סקודה צ'כיה",
+      "model": "OCTAVIA",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "engineCode": "DLA",
+      "expectedFile": null
+    },
+    {
+      "make": "סקודה צ'כיה",
+      "model": "OCTAVIA",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "engineCode": "DFY",
+      "expectedFile": "skoda-octavia-2021-2026.json"
+    },
+    {
+      "make": "סקודה צ'כיה",
+      "model": "OCTAVIA FL",
+      "year": 2025,
+      "registryFuel": "בנזין",
+      "engineCode": "DXD",
+      "expectedFile": "skoda-octavia-2021-2026.json"
     }
   ]
 }

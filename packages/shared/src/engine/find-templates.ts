@@ -1,6 +1,7 @@
 import type { ServiceTemplate, Vehicle } from "../types";
 
-export type VehicleMatchInput = Pick<Vehicle, "make" | "model" | "year" | "fuelType">;
+export type VehicleMatchInput = Pick<Vehicle, "make" | "model" | "year" | "fuelType"> &
+  Partial<Pick<Vehicle, "engineCode">>;
 
 /**
  * Normalizes registry/template text: trims, uppercases, and collapses
@@ -29,16 +30,46 @@ export function isFuelCompatible(
 }
 
 /**
+ * Engine rule. The registry gives one model name to cars with different engines
+ * (a 2023 "SPORTAGE" is the 1.6 turbo or the 2.0), so a vehicle file may list the
+ * registry engine codes it covers:
+ * - file lists no codes: any vehicle passes (the behaviour before engine codes existed).
+ * - vehicle has a code: it must be one of the file's codes.
+ * - vehicle has no code (added before the lookup stored it): it passes, unless the file
+ *   sets engineCodeRequired. That flag marks the second file of a shared name, so a
+ *   vehicle without a code still gets exactly one file.
+ */
+export function isEngineCompatible(
+  template: Pick<ServiceTemplate, "registryEngineCodes" | "engineCodeRequired">,
+  vehicleEngineCode: string | null | undefined,
+): boolean {
+  const codes = (template.registryEngineCodes ?? []).map((c) => c.trim().toUpperCase());
+  const vehicleCode = (vehicleEngineCode ?? "").trim().toUpperCase();
+  if (codes.length === 0) return true;
+  if (vehicleCode.length === 0) return template.engineCodeRequired !== true;
+  return codes.includes(vehicleCode);
+}
+
+/**
  * Finds all service template rows matching a vehicle by:
  * 1. Year within [yearFrom, yearTo] and a compatible fuelType (see isFuelCompatible).
  * 2. Registry match: normalized vehicle.make starts with one of registryMakes,
  *    and normalized vehicle.model equals one of registryModels.
  *    Falls back to exact normalized make/model match so existing seed data still works.
+ * 3. Engine code, when the file lists codes (see isEngineCompatible).
  */
 export function findTemplatesForVehicle<
   T extends Pick<
     ServiceTemplate,
-    "make" | "model" | "registryMakes" | "registryModels" | "yearFrom" | "yearTo" | "fuelType"
+    | "make"
+    | "model"
+    | "registryMakes"
+    | "registryModels"
+    | "registryEngineCodes"
+    | "engineCodeRequired"
+    | "yearFrom"
+    | "yearTo"
+    | "fuelType"
   >,
 >(vehicle: VehicleMatchInput, templates: readonly T[]): T[] {
   const targetMake = normalizeRegistryText(vehicle.make);
@@ -49,6 +80,9 @@ export function findTemplatesForVehicle<
       return false;
     }
     if (!isFuelCompatible(t.fuelType, vehicle.fuelType)) {
+      return false;
+    }
+    if (!isEngineCompatible(t, vehicle.engineCode)) {
       return false;
     }
 

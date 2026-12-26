@@ -11,7 +11,7 @@
   },
   "vehicleType": "CAR",
   "yearFrom": 2021,
-  "yearTo": 2024,
+  "yearTo": 2025,
   "engine": {
     "fuelType": "PETROL",
     "displacementCc": null,
@@ -230,6 +230,14 @@
       "url": "https://cdnmedia.kia-israel.co.il/www/cars-book/Picanto-AMT-2021.pdf",
       "access": "opened in a browser by the lead; schedule read by text position (page image not checked for this edition; the three other Talcar books read the same way matched their page images)",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s26",
+      "type": "press",
+      "title": "auto.co.il - Kia Picanto facelift in Israel: same 1.2 four-cylinder engine (79 hp, was 84) and the same 5-speed single-clutch gearbox",
+      "url": "https://www.auto.co.il/articles/car-news/local-news/137514/",
+      "access": "opened by a research agent through page extracts (2026-12-26); not checked independently",
+      "date": "2024-09-23"
     }
   ],
   "services": [
@@ -689,5 +697,6 @@
       "sourceId": "s19",
       "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer row names the Picanto from 2017; a change of filter for the 2021 engine is not excluded"
     }
-  ]
+  ],
+  "notes": "YEARS (2026-12-26): extended from 2024 to 2025. The facelifted 2025 car keeps the 1.2 engine and gearbox [s26], and the registry shows PICANTO with engine G4LF in 2024-2026. 2026 is left out: from June 2026 a 1.0 three-cylinder (registry code G3LG) is sold under the same name. The schedule was not re-read for the facelift; the file name keeps '2021-2024'."
 }

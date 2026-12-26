@@ -205,6 +205,14 @@
       "url": "https://www.hyundaimotors.co.il/maintenance/",
       "access": "PDF opened in the browser from the importer's manuals page; schedule pages read by text position with pdf.js by the project lead (2026-12-25/26), column headers 15-120 thousand km / 12-96 months confirmed; no second reader",
       "date": "2021 edition"
+    },
+    {
+      "id": "s23",
+      "type": "Israeli parts shop (price)",
+      "title": "VPARTS: oil filter 26350-2M000, Kona 1.6 from 2021",
+      "url": "https://vparts.shop/shop/%D7%97%D7%9C%D7%A7%D7%99-%D7%97%D7%99%D7%9C%D7%95%D7%A3-%D7%9C%D7%A8%D7%9B%D7%91/%D7%9E%D7%A1%D7%A0%D7%A0%D7%99%D7%9D/%D7%9E%D7%A1%D7%A0%D7%A0%D7%99-%D7%A9%D7%9E%D7%9F/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%98%D7%95%D7%A1%D7%95%D7%9F-%D7%A7%D7%95%D7%A0%D7%94-%D7%9E-21/",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
     }
   ],
   "services": [
@@ -234,10 +242,10 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "Original 26300-35505, listed for 2019 Kona TCI/GDI (and MPI) by a US catalogue, which also lists 26300-35504 [s9]. NOT confirmed for the 2021-2022 Smartstream engine. Outlier: top is more than 3x bottom.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "s14, s13, s12",
-          "priceBasis": "Price removed: 26300-35505 is not shown to fit the 2021-2022 engine (a US catalogue lists other numbers for it)."
+          "priceMin": 120,
+          "priceMax": 120,
+          "priceSource": "s14, s13, s12, s23",
+          "priceBasis": "Price removed: 26300-35505 is not shown to fit the 2021-2022 engine (a US catalogue lists other numbers for it). 120.00, VAT and stock not stated; fit shown for the 1.6 from 2022, 2021 only by the page title [s23]."
         }
       ],
       "labourHours": {
@@ -252,9 +260,22 @@
         "s1",
         "s2",
         "s3",
-        "s4"
+        "s4",
+        "s23"
       ],
-      "notes": "IMPORTER DOCUMENT [s22]: Engine oil and oil filter: R in every column. Severe use: 5,000 km / 6 months. | Earlier notes: Europe table, both manuals: every 15,000 km / 12 months; severe 7,500 km / 6 months. Except-Europe: s1 extraction gives 10,000 km / 12 months for 1.6 T-GDi; s2 gives 15,000 km (Middle East 10,000 km); severe 5,000 km / 6 months. s3 and s4 confirm 15,000 km or a year in Israel. Importer's turbo manual not read. "
+      "notes": "IMPORTER DOCUMENT [s22]: Engine oil and oil filter: R in every column. Severe use: 5,000 km / 6 months. | Earlier notes: Europe table, both manuals: every 15,000 km / 12 months; severe 7,500 km / 6 months. Except-Europe: s1 extraction gives 10,000 km / 12 months for 1.6 T-GDi; s2 gives 15,000 km (Middle East 10,000 km); severe 5,000 km / 6 months. s3 and s4 confirm 15,000 km or a year in Israel. Importer's turbo manual not read. ",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 270,
+        "partsMax": 290,
+        "independentMin": 510,
+        "independentMax": 730,
+        "authorizedMin": 630,
+        "authorizedMax": 950
+      },
+      "costMin": 510,
+      "costMax": 950,
+      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "cabin-filter",

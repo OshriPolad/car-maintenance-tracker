@@ -4,7 +4,7 @@ Collected 2026-12-02. Every file is `"verified": false` until checked against a 
 
 | File | Vehicle | Years | Israeli interval | Items with interval | Basic service: independent / authorized (NIS) | Real prices found: min-max (count) | State |
 |---|---|---|---|---|---|---|---|
-| `hyundai-elantra-2017-2020.json` | Hyundai Elantra (AD) 1.6 petrol | 2017-2020 | 15,000 km (importer's Hebrew manual 2016-2018) | 7/8 (2 inspections) | no total (a part price is missing) | - | 650-650 (1) | DRAFT |
+| `hyundai-elantra-2017-2020.json` | Hyundai Elantra (AD) 1.6 petrol | 2017-2020 | 15,000 km (importer's Hebrew manual 2016-2018) | 7/8 (2 inspections) | 401-674 | 521-894 | 650-650 (1) | DRAFT |
 | `hyundai-elantra.json` | Hyundai Elantra (CN7) Hybrid | 2021-2026 | 12,000 km (importer's Hebrew manual, 2021 edition; 15,000 km in the 2025 edition) | 9/9 (1 is an inspection) | 401-817 | 521-1037 | 499-949 (5) | DRAFT |
 | `hyundai-i10.json` | Hyundai i10 | 2014-2019 | 15,000 then every 20,000 km | 6/6 | 360-716 | 480-936 | 433-1347 (8) | DRAFT |
 | `hyundai-i20-1.0-tgdi.json` | Hyundai i20 1.0 T-GDi | 2019-2020 | 15,000 km (importer's Hebrew manual) | 8/8 (brake fluid is a labelled estimate; 2 are inspections) | 449-650 (from real prices) | 539-952 | 449-1600 (4, generic i20 pages) | DRAFT |
@@ -15,9 +15,9 @@ Collected 2026-12-02. Every file is `"verified": false` until checked against a 
 | `hyundai-i30.json` | Hyundai i30 | 2007-2012 | 20,000 km | 8/10 | 401-817 | 521-1037 | 499-1400 (10) | DRAFT |
 | `hyundai-ioniq.json` | Hyundai Ioniq (AE) Hybrid | 2016-2022 | 15,000 km | 8/9 | 422-817 | 542-1037 | 499-1194 (5) | DRAFT |
 | `hyundai-kona-2018-2020.json` | Hyundai Kona 1.6 T-GDi | 2018-2020 | 15,000 km (importer's Hebrew manual 2018-2020) | 8/8 (2 inspections) | 422-745 | 542-965 | 499-1276 (3) | DRAFT |
-| `hyundai-kona-2021-2022.json` | Hyundai Kona 1.6 T-GDi (facelift) | 2021-2022 | 15,000 km (importer's Hebrew manual 2021) | 8/8 (2 inspections) | no total (a part price is missing) | - | 499-1276 (3) | DRAFT |
+| `hyundai-kona-2021-2022.json` | Hyundai Kona 1.6 T-GDi (facelift) | 2021-2022 | 15,000 km (importer's Hebrew manual 2021) | 8/8 (2 inspections) | 510-730 | 630-950 | 499-1276 (3) | DRAFT |
 | `hyundai-kona.json` | Hyundai Kona | 2023-2026 | 15,000 km | 8/8 | 439-757 | 559-977 | 812 avg, all Hyundai (1) | DRAFT |
-| `hyundai-tucson-2021-2025.json` | Hyundai Tucson (NX4) 1.6 T-GDi petrol | 2021-2025 | 15,000 km (Europe table and Israeli garage pages; no importer document) | 7/9 (1 inspections) | no total (a part price is missing) | - | 400-4000 (5) | DRAFT |
+| `hyundai-tucson-2021-2025.json` | Hyundai Tucson (NX4) 1.6 T-GDi petrol | 2021-2025 | 15,000 km (Europe table and Israeli garage pages; no importer document) | 7/9 (1 inspections) | 539-739 | 659-959 | 400-4000 (5) | DRAFT |
 | `hyundai-tucson.json` | Hyundai Tucson | 2016-2020 | 15,000 km (importer's Hebrew manual, 2015-2017 edition) | 7/8 (brake fluid interval is an open conflict) | 422-745 | 542-965 | 450-1200 (5) | DRAFT |
 | `kia-niro.json` | Kia Niro | 2017-2022 | 15,000 km | 8/9 | 408-827 | 528-1047 | 499-650 (3) | DRAFT |
 | `kia-picanto-2017-2020.json` | Kia Picanto | 2017-2020 | 15,000 km | 7/7 | 343-825 | 463-1045 | 450-1150 (10) | DRAFT |

@@ -165,6 +165,22 @@
       "url": "https://www.hyundaimotors.co.il/maintenance/",
       "access": "PDF opened in the browser from the importer's manuals page; schedule pages read by text position with pdf.js by the project lead (2026-12-25/26), column headers 15-120 thousand km / 12-96 months confirmed; no second reader",
       "date": "2016-2018 edition"
+    },
+    {
+      "id": "s19",
+      "type": "Israeli parts shop (price)",
+      "title": "MK Motors and Otopoint: 5W-30 A5/B5 engine oil, 4 L",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/0510000410",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s20",
+      "type": "Israeli parts shop (price)",
+      "title": "Otopoint: Hyundai/Kia original ATF SP-4, 1 L",
+      "url": "https://www.otopoint.co.il/items/2755407-%D7%A9%D7%9E%D7%9F-%D7%92%D7%99%D7%A8-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%A7%D7%99%D7%94-SP4-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%A7%D7%99%D7%94-%D7%9E%D7%A7%D7%95%D7%A8%D7%99",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
     }
   ],
   "services": [
@@ -184,10 +200,13 @@
           "quantity": 3.3,
           "unit": "ליטר",
           "spec": "3.3 L drain and refill, 3.7 L total; 0W-30 or 5W-30. Third-party figures [s10], not read in a manual. An Israeli owner plans 5W-30 ACEA A5/B5 [s8].",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": ""
+          "priceMin": 129,
+          "priceMax": 149,
+          "priceSource": "s19",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). 129 per 4 L (Hyundai original 05100-00410) to 149 per 4 L (Castrol Magnatec A5); the 4 L pack covers the 3.3 L fill; VAT not stated. The grade itself is not from a manual [s19].",
+          "totalMin": 129,
+          "totalMax": 149,
+          "totalNote": "computed by us from the pack prices"
         },
         {
           "name": "מסנן שמן",
@@ -212,9 +231,22 @@
         "s5",
         "s6",
         "s8",
-        "s10"
+        "s10",
+        "s19"
       ],
-      "notes": "IMPORTER DOCUMENT [s18]: Engine oil and oil filter: R in every column. Severe use: 7,500 km / 6 months. | Earlier notes: s5/s6 give the 15,000 km / 12 month replacement; s10 agrees; s8 shows only the 15,000 step. Severe: 7,500 km / 6 months (Europe), 5,000 km / 6 months (except Europe, Middle East)."
+      "notes": "IMPORTER DOCUMENT [s18]: Engine oil and oil filter: R in every column. Severe use: 7,500 km / 6 months. | Earlier notes: s5/s6 give the 15,000 km / 12 month replacement; s10 agrees; s8 shows only the 15,000 step. Severe: 7,500 km / 6 months (Europe), 5,000 km / 6 months (except Europe, Middle East).",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 161,
+        "partsMax": 234,
+        "independentMin": 401,
+        "independentMax": 674,
+        "authorizedMin": 521,
+        "authorizedMax": 894
+      },
+      "costMin": 401,
+      "costMax": 894,
+      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "air-filter",
@@ -453,10 +485,10 @@
           "quantity": null,
           "unit": "ליטר",
           "spec": "An owner cites 6.7 L (capacity) from the manual and SP4 fluid [s8].",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": ""
+          "priceMin": 85,
+          "priceMax": 85,
+          "priceSource": "s20",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). 85 per 1 L; the grade is an owner's citation; page dated 2020-03-01 [s20]."
         }
       ],
       "labourHours": null,
@@ -465,7 +497,8 @@
         "s5",
         "s9",
         "s8",
-        "s17"
+        "s17",
+        "s20"
       ],
       "notes": "No interval in regular use. Severe use: replace every 90,000 km (importer's manual [s18]). | No scheduled replacement in normal use: the manual prints 'no check, no service required' (s5) and a garage answers inspection only (s9). Severe use: an owner says the manual calls for replacement at 90,000 km [s17]; the severe row itself was not read.",
       "noteHe": "לפי ספר הרכב של היבואן אין החלפה קבועה בשימוש רגיל; בתנאי שימוש קשים מחליפים כל 90,000 ק\"מ."

@@ -182,6 +182,22 @@
       "url": "https://autohitech.co.il/catalog.asp?page=newshowprod.asp&prodid=2490704",
       "access": "opened",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s20",
+      "type": "Israeli parts shop (price)",
+      "title": "Otopoint: DOT 4 brake fluid, 500 ml (Brembo, Lukoil)",
+      "url": "https://www.otopoint.co.il/98249-%D7%A9%D7%9E%D7%9F-%D7%91%D7%9C%D7%9E%D7%99%D7%9D",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s21",
+      "type": "Israeli parts shop (price)",
+      "title": "Just Motor: Hyundai original coolant concentrate 0710000201, 2 L (makes 5 L mixed)",
+      "url": "https://www.justmotor.co.il/product/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-2-%D7%9C%D7%99%D7%98%D7%A8-%D7%A6%D7%91%D7%A2-%D7%90%D7%93%D7%95%D7%9D",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
     }
   ],
   "services": [
@@ -327,11 +343,12 @@
         {
           "name": "נוזל בלמים",
           "quantity": null,
-          "unit": "ליטר",
+          "unit": "בקבוק 500 מ\"ל",
           "spec": "DOT-3 or DOT-4, 0.7-0.8 L system (s1) | System capacity 0.8 L (not the change quantity)",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": ""
+          "priceMin": 25,
+          "priceMax": 30,
+          "priceSource": "s20",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). 25 to 30 per 500 ml; VAT not stated [s20]."
         }
       ],
       "labourHours": {
@@ -343,10 +360,23 @@
       "sourcesCount": 2,
       "sourceIds": [
         "s1",
-        "s10"
+        "s10",
+        "s20"
       ],
       "notes": "ESTIMATE: Europe table of the manufacturer's manual; sibling importer books suggest the Israeli table may differ for this row. | Read from the Finnish manual (s1) as text extracts, not page images. Europe table columns read as 30,000 km steps; the month header is uncertain (s1 extract shows 12..96, the English i30 2018 manual page extract shows 24..192). Replaced in every column (30,000 km). The 24 months is from an Israeli garage page for the i30 (s10, months only).",
-      "noteHe": "הערכה: לפי לוח התחזוקה האירופי של היצרן. ספר הרכב של היבואן לדגם זה לא נקרא, וייתכן שהמרווח בישראל שונה."
+      "noteHe": "הערכה: לפי לוח התחזוקה האירופי של היצרן. ספר הרכב של היבואן לדגם זה לא נקרא, וייתכן שהמרווח בישראל שונה.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 25,
+        "partsMax": 30,
+        "independentMin": 145,
+        "independentMax": 270,
+        "authorizedMin": 205,
+        "authorizedMax": 390
+      },
+      "costMin": 145,
+      "costMax": 390,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "spark-plugs",
@@ -395,11 +425,12 @@
         {
           "name": "נוזל קירור",
           "quantity": null,
-          "unit": "ליטר",
+          "unit": "אריזת 2 ליטר תרכיז",
           "spec": "System capacity 6.1 L; ethylene-glycol based, with distilled water (s1) | System capacity 6.1 L (not the change quantity)",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": ""
+          "priceMin": 109,
+          "priceMax": 109,
+          "priceSource": "s21",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). 109 promotion price per 2 L of concentrate, the maker's own coolant; chemistry not printed on the page; VAT not stated [s21]."
         }
       ],
       "labourHours": {
@@ -410,10 +441,23 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
-        "s1"
+        "s1",
+        "s21"
       ],
       "notes": "ESTIMATE: Europe table of the manufacturer's manual; sibling importer books suggest the Israeli table may differ for this row. | Europe: first at 210,000 km or 10 years, then every 30,000 km / 24 months. Outside Europe: first 200,000 km / 120 months, then 40,000 km / 24 months. s12 says 120,000 km / 8 years.",
-      "noteHe": "הערכה: לפי לוח התחזוקה האירופי של היצרן. ספר הרכב של היבואן לדגם זה לא נקרא, וייתכן שהמרווח בישראל שונה."
+      "noteHe": "הערכה: לפי לוח התחזוקה האירופי של היצרן. ספר הרכב של היבואן לדגם זה לא נקרא, וייתכן שהמרווח בישראל שונה.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 109,
+        "partsMax": 109,
+        "independentMin": 259,
+        "independentMax": 349,
+        "authorizedMin": 334,
+        "authorizedMax": 469
+      },
+      "costMin": 259,
+      "costMax": 469,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "dct-fluid",

@@ -215,6 +215,14 @@
       "url": "https://www.sym.com.es/downloads/manual-usuario-cruisym-.pdf",
       "access": "opened in the browser's PDF viewer by the lead; chart read from the page image, once",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s24",
+      "type": "parts shop",
+      "title": "Autostore: IPONE Radiator Liquid 1 L, ready to use (generic motorcycle coolant; names no scooter)",
+      "url": "https://www.autostore.co.il/product/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%9B%D7%97%D7%95%D7%9C-ipone-radiator-liquid-1l/",
+      "access": "opened by a research agent and re-opened by an independent checker (2026-12-25)",
+      "date": "no date; read 2026-12"
     }
   ],
   "services": [
@@ -476,10 +484,10 @@
           "quantity": 1.4,
           "unit": "ליטר",
           "spec": "50% ethylene-glycol mix (s1, s2). 1.4 L is the system capacity printed in s2 without saying which model (125 or 300); the alpha spec page (s3) was scrambled. Treat the quantity as unconfirmed for the 300.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceBasis": "unknown",
-          "priceSource": ""
+          "priceMin": 49,
+          "priceMax": 49,
+          "priceBasis": "Price by fluid type, not a listing for this model (estimate). Per 1 L ready-to-use pack: Autostore 49 incl. VAT, one source; that this product matches the manual's coolant type is not confirmed.",
+          "priceSource": "s24"
         }
       ],
       "labourHours": null,

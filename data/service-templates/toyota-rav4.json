@@ -241,9 +241,9 @@
           "unit": "ליטר",
           "spec": "0W-16 recommended; 0W-20 and 5W-30 listed as approved alternatives. Capacity 4.5 L with filter, 4.2 L without (Japan-market manual for AXAH52/54, s7). No Israeli price found for 0W-16. For reference only: bestparts.co.il shows original Toyota 5W-30 4 L at 175 NIS (regular 225) on a generic page that does not name the RAV4 (s12) - not used as a price.",
           "priceMin": 229,
-          "priceMax": 73,
+          "priceMax": 365,
           "priceSource": "s14, s15",
-          "priceBasis": "min: per 5 L pack of 0W-16 (shown out of stock); max: per 946 ml bottle of Toyota original 0W-16",
+          "priceBasis": "Shown per fill: 229 to 365. As printed by the shops: min: per 5 L pack of 0W-16 (shown out of stock); max: per 946 ml bottle of Toyota original 0W-16 (229 per pack / 73 per bottle).",
           "totalMin": 229,
           "totalMax": 365,
           "totalNote": "max = five bottles for the 4.5 L fill; no page names the RAV4"
@@ -283,18 +283,7 @@
         "independentMin": 515,
         "independentMax": 904,
         "authorizedMin": 635,
-        "authorizedMax": 1124,
-        "ownersPaid": {
-          "label": "טיפול תקופתי לרכבי טויוטה",
-          "average": 799,
-          "min": 579,
-          "max": 1269,
-          "source": "דיווחי לקוחות באתר מידרג",
-          "sourceTitle": "טיפול תקופתי לטויוטה",
-          "url": "https://www.midrag.co.il/Content/PriceList/221756",
-          "readOn": "2026-12-14",
-          "note": "What customers reported paying for a periodic service; whole visit incl. VAT, not tied to this engine or model year unless the title says so. See _community-prices.json."
-        }
+        "authorizedMax": 1124
       },
       "costMin": 515,
       "costMax": 1124,
@@ -582,7 +571,12 @@
           "totalNote": "one pack or unit covers the job"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE by the project lead, no source: taken as the same job as an engine coolant change (the range sourced for that job in this data set)",
+        "estimate": true
+      },
       "sourcesCount": 3,
       "sourceIds": [
         "s23",
@@ -594,9 +588,17 @@
         "s22"
       ],
       "notes": "July 2023 sheet [s24] (cars from 2024): first replacement after 240,000 km, then every 75,000 km (the 2019-2023 sheet says every 90,000 km). | IMPORTER DOCUMENT [s23]: Hybrid system coolant: 'החלפה ראשונה לאחר 240,000 ק\"מ ומאז כל 90,000 ק\"מ'. | Earlier notes: First replacement at 240,000 km confirmed by s5 and s6 (s6 adds 16 years). Repeat interval disagrees: 90,000 km in s5 (used), 75,000 km / 5 years in s6. The NZ generic hybrid schedule (s8) uses 150,000 km first, a different rule, not counted. First change confirmed by two sources; the 90,000 km repeat by one (another says 75,000 km). Quantity is the circuit capacity, not a stated refill amount.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
+      "cost": {
+        "type": "estimated",
+        "partsMin": 165,
+        "partsMax": 219,
+        "independentMin": 315,
+        "independentMax": 459,
+        "authorizedMin": 390,
+        "authorizedMax": 579
+      },
+      "costMin": 315,
+      "costMax": 579,
       "costNote": "Not computed: a part price or the interval is missing."
     },
     {
@@ -639,6 +641,14 @@
       "date": "2026-12-02",
       "sourceId": "s14",
       "note": "Hybrid, years and labour not stated"
+    },
+    {
+      "service": "טיפול תקופתי בסיסי: שמן מנוע, מסנן שמן, בדיקות (מוסך עצמאי)",
+      "price": 650,
+      "priceMax": null,
+      "provider": "AD Raanana; incl. labour and VAT; years and engine not named; filters, brake fluid and plugs are extra",
+      "date": "2026-12",
+      "sourceId": "s13"
     }
   ],
   "missing": [

@@ -214,6 +214,14 @@
       "url": "https://books.union-motors.co.il/app/api/files/788/download",
       "access": "image-only PDF opened in the browser and read by the project lead from the page image (2026-12-25); read once, small print; no second reader; upper part of the sheet only, some row labels cut",
       "date": "2021-07-05"
+    },
+    {
+      "id": "s24",
+      "type": "importer price list",
+      "title": "Union Motors (Toyota importer) online parts finder: each item gives code, description, price before VAT, the models it fits, stock (list updated 25/12/2026)",
+      "url": "https://online.toyota.co.il/toyota/parts/",
+      "access": "opened in a browser by the lead on 2026-12-26 through the page's own search; rows seen in one or two queries",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -327,10 +335,10 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "Part number not confirmed",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 232.46,
+          "priceMax": 232.46,
+          "priceSource": "s24",
+          "priceBasis": "unknown Importer (Union Motors) parts finder, read December 2026: 197.00 before VAT as printed (232.46 with 18% VAT added by us), original, part number 17801K0030, per unit; the importer lists it for 'YARIS 2020 HYBRID' [s24]."
         }
       ],
       "labourHours": {
@@ -342,9 +350,22 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s23",
-        "s2"
+        "s2",
+        "s24"
       ],
-      "notes": "IMPORTER DOCUMENT [s23]: Air filter: R at 60 and 120 (24 : I, 48 : R). The draft's 75,000 / 60 came from a New Zealand sheet that does not name the Yaris. Changed from 75000 km / 60 months / first None in the research draft. | Earlier notes: Toyota NZ generic petrol-hybrid schedule (s2), not Yaris-specific and not Israeli; the Union Motors Yaris Hybrid sheet was not opened and outranks it. Inspect every service, replace at 75,000 km / 5 years, sooner in dust. WARNING: the importer's Corolla Hybrid sheet (sister model, in toyota-corolla.json) says 60,000 km / 48 months, so the Yaris sheet may well differ from this value."
+      "notes": "IMPORTER DOCUMENT [s23]: Air filter: R at 60 and 120 (24 : I, 48 : R). The draft's 75,000 / 60 came from a New Zealand sheet that does not name the Yaris. Changed from 75000 km / 60 months / first None in the research draft. | Earlier notes: Toyota NZ generic petrol-hybrid schedule (s2), not Yaris-specific and not Israeli; the Union Motors Yaris Hybrid sheet was not opened and outranks it. Inspect every service, replace at 75,000 km / 5 years, sooner in dust. WARNING: the importer's Corolla Hybrid sheet (sister model, in toyota-corolla.json) says 60,000 km / 48 months, so the Yaris sheet may well differ from this value.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 232,
+        "partsMax": 232,
+        "independentMin": 292,
+        "independentMax": 352,
+        "authorizedMin": 322,
+        "authorizedMax": 412
+      },
+      "costMin": 292,
+      "costMax": 412,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "cabin-filter",
@@ -389,10 +410,13 @@
           "quantity": 3,
           "unit": "יחידה",
           "spec": "3-cylinder engine; M15A family plugs Denso FC16HR-Q8 / NGK DILKAR6T8 (s4, not confirmed specifically for FXE). No price for these",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 199.21,
+          "priceMax": 199.21,
+          "priceSource": "s24",
+          "priceBasis": "unknown Importer (Union Motors) parts finder, read December 2026: 168.82 before VAT as printed (199.21 with 18% VAT added by us), original, part number 9091901301, per unit; the importer lists it for 'YARIS 2020 GAS' and 'YARIS 2020 HYBRID' [s24].",
+          "totalMin": 597.63,
+          "totalMax": 597.63,
+          "totalNote": "computed by us: unit price x 3"
         }
       ],
       "labourHours": {
@@ -406,9 +430,22 @@
         "s23",
         "s2",
         "s4",
-        "s5"
+        "s5",
+        "s24"
       ],
-      "notes": "IMPORTER DOCUMENT [s23]: Spark plugs: every 90,000 km. Months are not on the importer sheet (72 came from the New Zealand sheet). Changed from 90000 km / 72 months / first None in the research draft. | Earlier notes: Toyota NZ generic petrol-hybrid schedule (s2), not Yaris-specific and not Israeli; the Union Motors Yaris Hybrid sheet was not opened and outranks it. Plugs are in the schedule group done at 90,000 km / 6 years. s5 says 90-100 thousand km (unofficial, not counted)."
+      "notes": "IMPORTER DOCUMENT [s23]: Spark plugs: every 90,000 km. Months are not on the importer sheet (72 came from the New Zealand sheet). Changed from 90000 km / 72 months / first None in the research draft. | Earlier notes: Toyota NZ generic petrol-hybrid schedule (s2), not Yaris-specific and not Israeli; the Union Motors Yaris Hybrid sheet was not opened and outranks it. Plugs are in the schedule group done at 90,000 km / 6 years. s5 says 90-100 thousand km (unofficial, not counted).",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 598,
+        "partsMax": 598,
+        "independentMin": 688,
+        "independentMax": 918,
+        "authorizedMin": 733,
+        "authorizedMax": 1078
+      },
+      "costMin": 688,
+      "costMax": 1078,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "engine-coolant",
@@ -579,8 +616,10 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": null,
-          "priceMin": null,
-          "priceMax": null
+          "priceMin": 720.73,
+          "priceMax": 720.73,
+          "priceSource": "s24",
+          "priceBasis": "Importer (Union Motors) parts finder, read December 2026: 610.79 before VAT as printed (720.73 with 18% VAT added by us), original, part number 77103K0010, per unit; the importer lists it for 'YARIS 2020 HYBRID' [s24]."
         }
       ],
       "labourHours": {
@@ -591,12 +630,22 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
-        "s23"
+        "s23",
+        "s24"
       ],
       "notes": "IMPORTER DOCUMENT [s23]: One row with R at 120 only (144 : R); identified as the fuel filter by its position, the label was cut. Estimate.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null
+      "cost": {
+        "type": "estimated",
+        "partsMin": 721,
+        "partsMax": 721,
+        "independentMin": 961,
+        "independentMax": 1081,
+        "authorizedMin": 1081,
+        "authorizedMax": 1261
+      },
+      "costMin": 961,
+      "costMax": 1261,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     }
   ],
   "realServicePrices": [

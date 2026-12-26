@@ -157,6 +157,14 @@
       "url": "https://books.union-motors.co.il/app/api/files/462/download",
       "access": "image-only PDF opened in the browser and read by the project lead from the page image (2026-12-25); read once, small print; no second reader",
       "date": "2017-04-05"
+    },
+    {
+      "id": "s17",
+      "type": "importer price list",
+      "title": "Union Motors (Toyota importer) online parts finder: each item gives code, description, price before VAT, the models it fits, stock (list updated 25/12/2026)",
+      "url": "https://online.toyota.co.il/toyota/parts/",
+      "access": "opened in a browser by the lead on 2026-12-26 through the page's own search; rows seen in one or two queries",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -316,13 +324,16 @@
       "parts": [
         {
           "name": "מצת",
-          "quantity": null,
+          "quantity": 4,
           "unit": "יחידה",
           "spec": "s3 says platinum or iridium tipped. Part number and count not sourced. No price with confirmed fitment for the 1.5 2NR-FKE.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceBasis": "unknown",
-          "priceSource": ""
+          "priceMin": 250.37,
+          "priceMax": 250.37,
+          "priceBasis": "unknown Importer (Union Motors) parts finder, read December 2026: 212.18 before VAT as printed (250.37 with 18% VAT added by us), original, part number 9091901289, per unit; the importer lists it for 'יאריס בנזין 2017' (and RAV-4 2019 H) [s17].",
+          "priceSource": "s17",
+          "totalMin": 1001.48,
+          "totalMax": 1001.48,
+          "totalNote": "computed by us: unit price x 4"
         }
       ],
       "labourHours": {
@@ -334,9 +345,22 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s16",
-        "s3"
+        "s3",
+        "s17"
       ],
-      "notes": "IMPORTER DOCUMENT [s16]: Spark plugs: replace every 90,000 km. | Earlier notes: No interval readable for 2NR-FKE."
+      "notes": "IMPORTER DOCUMENT [s16]: Spark plugs: replace every 90,000 km. | Earlier notes: No interval readable for 2NR-FKE.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 1001,
+        "partsMax": 1001,
+        "independentMin": 1091,
+        "independentMax": 1321,
+        "authorizedMin": 1136,
+        "authorizedMax": 1481
+      },
+      "costMin": 1091,
+      "costMax": 1481,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "air-filter",

@@ -182,6 +182,14 @@
       "url": "https://books.union-motors.co.il/app/api/files/421/download",
       "access": "image-only PDF opened in the browser and read by the project lead from the page image (2026-12-25); read once, small print; no second reader",
       "date": "2016-03-20"
+    },
+    {
+      "id": "s20",
+      "type": "importer price list",
+      "title": "Union Motors (Toyota importer) online parts finder: each item gives code, description, price before VAT, the models it fits, stock (list updated 25/12/2026)",
+      "url": "https://online.toyota.co.il/toyota/parts/",
+      "access": "opened in a browser by the lead on 2026-12-26 through the page's own search; rows seen in one or two queries",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -250,8 +258,8 @@
           "spec": "Low: aftermarket, title names Corolla from 2008 (sale, 40 regular, out of stock). High: 'original' on a generic catalogue page.",
           "priceMin": 30,
           "priceMax": 270,
-          "priceBasis": "per unit. OUTLIER: top is more than three times the bottom; both kept",
-          "priceSource": "s10, s9"
+          "priceBasis": "per unit. OUTLIER: top is more than three times the bottom; both kept Importer (Union Motors) parts finder, read December 2026: 187.00 before VAT as printed (220.66 with 18% VAT added by us), original, part number 87139YZZ30, per unit; the importer lists it for 'קורולה אוטומטית 2013' (and the Yaris hybrid); described as the improved cabin filter [s20].",
+          "priceSource": "s10, s9, s20"
         }
       ],
       "labourHours": {
@@ -264,7 +272,8 @@
       "sourceIds": [
         "s1",
         "s10",
-        "s9"
+        "s9",
+        "s20"
       ],
       "notes": "Not in the part of the importer sheet that was read; 30,000 km comes from the Israeli site table [s1]. 30,000 km from the Israeli table (s1) only. No months printed for this item.",
       "cost": {
@@ -347,8 +356,8 @@
           "spec": "Generic Corolla 1600 2017 catalogue page: replacement 45, Knecht 65, MANN 75, 'original' 290. Per-item fitment not stated.",
           "priceMin": 45,
           "priceMax": 290,
-          "priceBasis": "per unit; generic catalogue. OUTLIER: top is more than three times the bottom",
-          "priceSource": "s9"
+          "priceBasis": "per unit; generic catalogue. OUTLIER: top is more than three times the bottom Importer (Union Motors) parts finder, read December 2026: 160.68 before VAT as printed (189.60 with 18% VAT added by us), original, part number 178010D060, per unit; the importer lists it for 'קורולה ידנית 2013' and 'קורולה אוטומטית 2013' [s20].",
+          "priceSource": "s9, s20"
         }
       ],
       "labourHours": {
@@ -361,7 +370,8 @@
       "sourceIds": [
         "s19",
         "s1",
-        "s9"
+        "s9",
+        "s20"
       ],
       "notes": "IMPORTER DOCUMENT [s19]: Air filter: R at 60 and 120 (24 : I, 48 : R). Severe use: inspect every 7,500 km. Changed from 60000 km / None months / first None in the research draft. | Earlier notes: 60,000 km from s1 only. The column mapping in s2 was unreadable.",
       "cost": {
@@ -394,8 +404,8 @@
           "spec": "Denso SC20HR11, Toyota 90919-01253, per a forum thread about a 2014 Corolla (s6); confirm against a parts catalogue.",
           "priceMin": 74,
           "priceMax": 225,
-          "priceBasis": "per unit or per set not stated (unknown). Generic catalogue: replacement 74, NGK 120, Denso 125, 'original' 160, Champion 225. OUTLIER: top is more than three times the bottom",
-          "priceSource": "s9"
+          "priceBasis": "per unit or per set not stated (unknown). Generic catalogue: replacement 74, NGK 120, Denso 125, 'original' 160, Champion 225. OUTLIER: top is more than three times the bottom Importer (Union Motors) parts finder, read December 2026: 144.20 before VAT as printed (170.16 with 18% VAT added by us), original, part number 9091901275, per unit; the importer lists it for 'קורולה ידנית 2013', 'קורולה אוטומטית 2013' and 'קורולה 6 2016' [s20]. Earlier shop prices do not say whether they are per plug or per set, so no total is computed.",
+          "priceSource": "s9, s20"
         }
       ],
       "labourHours": {
@@ -409,7 +419,8 @@
         "s19",
         "s1",
         "s6",
-        "s9"
+        "s9",
+        "s20"
       ],
       "notes": "IMPORTER DOCUMENT [s19]: Spark plugs: replace every 90,000 km. No months given. | Earlier notes: 90,000 km from s1; a forum member (s6, weak) gives the same figure. s2 shows a 210,000 km spark plug line whose engine column is unreadable; not used.",
       "cost": {
@@ -489,8 +500,10 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": null,
-          "priceMin": null,
-          "priceMax": null
+          "priceMin": 934.52,
+          "priceMax": 934.52,
+          "priceSource": "s20",
+          "priceBasis": "Importer (Union Motors) parts finder, read December 2026: 791.97 before VAT as printed (934.52 with 18% VAT added by us), original, part number 7702402320, per unit; the importer lists it for 'קורולה ידנית 2013' and 'קורולה אוטומטית 2013'; described as the fuel filter assembly [s20]."
         }
       ],
       "labourHours": {
@@ -501,12 +514,22 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
-        "s19"
+        "s19",
+        "s20"
       ],
       "notes": "IMPORTER DOCUMENT [s19]: Fuel filter: replace every 120,000 km (144 : R).",
-      "cost": null,
-      "costMin": null,
-      "costMax": null
+      "cost": {
+        "type": "estimated",
+        "partsMin": 935,
+        "partsMax": 935,
+        "independentMin": 1175,
+        "independentMax": 1295,
+        "authorizedMin": 1295,
+        "authorizedMax": 1475
+      },
+      "costMin": 1175,
+      "costMax": 1475,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "drive-belt",

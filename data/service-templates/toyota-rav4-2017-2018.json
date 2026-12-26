@@ -141,6 +141,38 @@
       "url": "https://books.union-motors.co.il/app/api/files/395/download",
       "access": "image-only PDF opened in the browser and read by the project lead from the page image (2026-12-25); read once, small print; no second reader",
       "date": "2016-03-20"
+    },
+    {
+      "id": "s16",
+      "type": "Israeli parts shop (price)",
+      "title": "Autohitech: Toyota original 5W-30 SN (08880-83714), 4 L",
+      "url": "https://autohitech.co.il/%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2-4-%D7%9C%D7%99%D7%98%D7%A8-5w30-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-sn-%D7%A1%D7%99%D7%A0%D7%98%D7%98%D7%99-%D7%9E%D7%9C%D7%90",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s17",
+      "type": "Israeli parts shop (price)",
+      "title": "Autostore: Toyota oil filter 04152-YZZA1 (list page)",
+      "url": "https://www.autostore.co.il/product-brands/toyota/",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s18",
+      "type": "Israeli parts shop (price)",
+      "title": "Shaked Parts: air filter, RAV4 2500 from 2014 hybrid",
+      "url": "https://www.shakedparts.com/p/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%90%D7%95%D7%95%D7%99%D7%A8-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%A4%D7%A8%D7%99%D7%95%D7%A1-%D7%9E09-%D7%90%D7%95%D7%A8%D7%99%D7%A1-%D7%9E11-%D7%A8%D7%90%D7%91-4-%D7%9E14",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s19",
+      "type": "Israeli parts shop (price)",
+      "title": "Bosch DOT 4 brake fluid, 500 ml",
+      "url": "https://www.autostore.co.il/product/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-bosch-dot4/",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
     }
   ],
   "services": [
@@ -159,24 +191,24 @@
           "name": "שמן מנוע",
           "quantity": 4.4,
           "unit": "ליטר",
-          "spec": "0W-20, ILSAC GF-5; 4.4 L drain and refill with filter, 4.0 L without (US-market owner's manual, not an Israeli or European edition) [s7]. Priced by grade; the page does not name the RAV4 and says only that the oil meets current API/ILSAC standards. | importer sheet: API SL/SM/SN, 4.4 L (08880-83389)",
-          "priceMin": 70,
-          "priceMax": 70,
-          "priceSource": "s9",
-          "priceBasis": "per 946 ml bottle, Toyota original 0W-20; VAT not stated",
-          "totalMin": 350,
-          "totalMax": 350,
-          "totalNote": "five 946 ml bottles to cover 4.4 L"
+          "spec": "5W-30 by the importer sheet's part number 08880-83389 (API SL/SM/SN on the sheet); 4.4 L. The US manual's 0W-20 is not used.",
+          "priceMin": 180,
+          "priceMax": 180,
+          "priceSource": "s9, s16",
+          "priceBasis": "per 946 ml bottle, Toyota original 0W-20; VAT not stated REPLACES the earlier 0W-20 price. Price by fluid grade, not a listing for this car (estimate). The importer sheet's fluids table gives part 08880-83389, which two parts pages describe as Toyota 5W-30 (ACEA C2, API SN); the priced item is another Toyota 5W-30 number. 180 per 4 L pack, VAT not stated; the fill is 4.4 L, so the total is the pack price scaled to 4.4 L by us [s16].",
+          "totalMin": 198,
+          "totalMax": 198,
+          "totalNote": "computed by us from the pack prices"
         },
         {
           "name": "מסנן שמן",
           "quantity": 1,
           "unit": "יחידה",
           "spec": "No listing for this car was opened",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 63,
+          "priceMax": 63,
+          "priceSource": "s17",
+          "priceBasis": "unknown 63.00, VAT and stock not stated; fit by part-number chain on three US catalogues (2AR-FXE hybrid, 2017 and 2018), no Israeli catalogue [s17]."
         }
       ],
       "labourHours": {
@@ -191,9 +223,23 @@
         "s6",
         "s1",
         "s7",
-        "s9"
+        "s9",
+        "s16",
+        "s17"
       ],
-      "notes": "IMPORTER DOCUMENT [s15]: Engine oil and oil filter: R in every column (12 : R). Severe use: every 7,500 km / 6 months. | Earlier notes: Toyota Europe schedule: oil and filter at 15,000 km or 12 months at the latest; severe use every 6 months [s6]. The importer page confirms 15,000 km / 1 year for Toyota models in general, without naming the RAV4 [s1]."
+      "notes": "IMPORTER DOCUMENT [s15]: Engine oil and oil filter: R in every column (12 : R). Severe use: every 7,500 km / 6 months. | Earlier notes: Toyota Europe schedule: oil and filter at 15,000 km or 12 months at the latest; severe use every 6 months [s6]. The importer page confirms 15,000 km / 1 year for Toyota models in general, without naming the RAV4 [s1].",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 261,
+        "partsMax": 261,
+        "independentMin": 501,
+        "independentMax": 701,
+        "authorizedMin": 621,
+        "authorizedMax": 921
+      },
+      "costMin": 501,
+      "costMax": 921,
+      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "brake-fluid",
@@ -208,12 +254,12 @@
         {
           "name": "נוזל בלמים",
           "quantity": null,
-          "unit": "ליטר",
+          "unit": "בקבוק 500 מ\"ל",
           "spec": "DOT3 or DOT4 per the Europe schedule [s6]; the US manual names DOT 3 [s7]. No price page opened.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 25,
+          "priceMax": 25,
+          "priceSource": "s19",
+          "priceBasis": "unknown Price by fluid grade, not a listing for this car (estimate). 25.00 incl. VAT per 500 ml, shown out of stock [s19]."
         }
       ],
       "labourHours": {
@@ -227,9 +273,22 @@
         "s15",
         "s6",
         "s8",
-        "s7"
+        "s7",
+        "s19"
       ],
-      "notes": "IMPORTER DOCUMENT [s15]: Brake fluid: R at 30/60/90/120/150 (12 : I, 24 : R). Changed from None km / 24 months / first None in the research draft. | Earlier notes: 24 months from the Toyota Europe schedule [s6]; its km columns were unreadable. An Israeli garage's generic RAV4 page (years and generation not stated) says every 2 years or 30,000 km [s8]; the 30,000 km is left out of intervalKm."
+      "notes": "IMPORTER DOCUMENT [s15]: Brake fluid: R at 30/60/90/120/150 (12 : I, 24 : R). Changed from None km / 24 months / first None in the research draft. | Earlier notes: 24 months from the Toyota Europe schedule [s6]; its km columns were unreadable. An Israeli garage's generic RAV4 page (years and generation not stated) says every 2 years or 30,000 km [s8]; the 30,000 km is left out of intervalKm.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 25,
+        "partsMax": 25,
+        "independentMin": 145,
+        "independentMax": 265,
+        "authorizedMin": 205,
+        "authorizedMax": 385
+      },
+      "costMin": 145,
+      "costMax": 385,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "engine-coolant",
@@ -402,10 +461,10 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "Leads only, fit to the 2.5 hybrid NOT confirmed (neither names the engine): Uri Gal original filter listed for Corolla/Avensis/Verso/RAV4 2013-2018/Auris/Yaris, 151 regular, 76 on sale [s13]; Shaked Parts filter for Prius 2009 / Auris 2011 / RAV4 2014, 30 [s14]. Both group the RAV4 with smaller-engined models.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 30,
+          "priceMax": 40,
+          "priceSource": "s18",
+          "priceBasis": "unknown 30 sale price (40 regular), replacement part, no brand or part number, VAT not stated; the page says 'RAV4 2500 from 2014 hybrid' with no end year. Low confidence [s18]."
         }
       ],
       "labourHours": {
@@ -419,9 +478,22 @@
         "s15",
         "s6",
         "s13",
-        "s14"
+        "s14",
+        "s18"
       ],
-      "notes": "IMPORTER DOCUMENT [s15]: Air filter: R at 60 and 120 (24 : I, 48 : R). Severe use: inspect every 7,500 km. | Earlier notes: Interval unreadable in the Europe schedule [s6]."
+      "notes": "IMPORTER DOCUMENT [s15]: Air filter: R at 60 and 120 (24 : I, 48 : R). Severe use: inspect every 7,500 km. | Earlier notes: Interval unreadable in the Europe schedule [s6].",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 30,
+        "partsMax": 40,
+        "independentMin": 90,
+        "independentMax": 160,
+        "authorizedMin": 120,
+        "authorizedMax": 220
+      },
+      "costMin": 90,
+      "costMax": 220,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "fuel-filter",

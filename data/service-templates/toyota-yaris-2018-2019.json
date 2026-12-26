@@ -165,6 +165,30 @@
       "url": "https://online.toyota.co.il/toyota/parts/",
       "access": "opened in a browser by the lead on 2026-12-26 through the page's own search; rows seen in one or two queries",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s18",
+      "type": "Israeli parts shop (price)",
+      "title": "Autohitech: Toyota original 5W-30 SN (08880-83714), 4 L",
+      "url": "https://www.autostore.co.il/product/%D7%A9%D7%9E%D7%9F-toyota-5w30-1l/",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s19",
+      "type": "Israeli parts shop (price)",
+      "title": "Uri Gal: Toyota original air filter, Yaris 1.5 from 2017 (list page)",
+      "url": "https://www.shakedparts.com/p/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%9E%D7%96%D7%92%D7%9F-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%A7%D7%95%D7%A8%D7%95%D7%9C%D7%94-%D7%9E08-%D7%99%D7%90%D7%A8%D7%99%D7%A1-%D7%9E10-%D7%94%D7%99%D7%99%D7%9C%D7%A7%D7%A1-%D7%95%D7%99%D7%92%D7%95-%D7%9E06-%D7%9C%D7%A0%D7%93-%D7%A7%D7%A8%D7%95%D7%96%D7%A8-%D7%9E09",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s20",
+      "type": "Israeli parts shop (price)",
+      "title": "Shaked Parts: cabin filter, Yaris from 2010",
+      "url": "https://www.shakedparts.com/p/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%9E%D7%96%D7%92%D7%9F-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%A7%D7%95%D7%A8%D7%95%D7%9C%D7%94-%D7%9E08-%D7%99%D7%90%D7%A8%D7%99%D7%A1-%D7%9E10-%D7%94%D7%99%D7%99%D7%9C%D7%A7%D7%A1-%D7%95%D7%99%D7%92%D7%95-%D7%9E06-%D7%9C%D7%A0%D7%93-%D7%A7%D7%A8%D7%95%D7%96%D7%A8-%D7%9E09",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
     }
   ],
   "services": [
@@ -184,10 +208,13 @@
           "quantity": 3.1,
           "unit": "ליטר",
           "spec": "3.6 L, API SL-SN / ILSAC [s9], third-party technical data, not the manual; another site (auto-abc.eu) gives 3.4 L and 5W-30. Viscosity not confirmed, so no price. | importer sheet fluids table: API SL/SM/SN, 3.1 L (08880-83389)",
-          "priceMin": null,
-          "priceMax": null,
-          "priceBasis": "unknown",
-          "priceSource": ""
+          "priceMin": 180,
+          "priceMax": 180,
+          "priceBasis": "unknown Price by fluid grade, not a listing for this car (estimate). The importer sheet's fluids table gives part 08880-83389 (Toyota 5W-30 per two parts pages). 180 per 4 L pack, which covers the 3.1 L fill; VAT not stated [s18].",
+          "priceSource": "s18",
+          "totalMin": 180,
+          "totalMax": 180,
+          "totalNote": "computed by us from the pack prices"
         },
         {
           "name": "מסנן שמן",
@@ -212,7 +239,8 @@
         "s1",
         "s2",
         "s3",
-        "s9"
+        "s9",
+        "s18"
       ],
       "notes": "IMPORTER DOCUMENT [s16]: Oil and oil filter: R in every column (12 : R). Severe use: every 7,500 km. Changed from 15000 km / 12 months / first 15000 in the research draft. | Earlier notes: s1 gives the importer's 15,000 km / 1 year rule (not model-specific), s2 the same for the 1.5 Yaris (carried over, not reopened), s3 footnote: replace after 12 months even without the reminder."
     },
@@ -377,10 +405,10 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "No price with confirmed fitment for the 1.5 2NR-FKE.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceBasis": "unknown",
-          "priceSource": ""
+          "priceMin": 76,
+          "priceMax": 151,
+          "priceBasis": "unknown 76 sale price (151 regular), in the shop's Toyota-original category; the page says Yaris 1.5 from 2017; VAT, stock and part number not stated [s19].",
+          "priceSource": "s19"
         }
       ],
       "labourHours": {
@@ -392,9 +420,22 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s16",
-        "s3"
+        "s3",
+        "s19"
       ],
-      "notes": "IMPORTER DOCUMENT [s16]: Air filter: R at 60 and 120 (24 : I, 48 : R). Severe use: inspect every 7,500 km. | Earlier notes: s3 shows 90,000 km (100,000 allowed) on an air cleaner row but it cannot be tied to this engine. The importer's 1.3 sheet says 60,000 km / 48 months; different engine."
+      "notes": "IMPORTER DOCUMENT [s16]: Air filter: R at 60 and 120 (24 : I, 48 : R). Severe use: inspect every 7,500 km. | Earlier notes: s3 shows 90,000 km (100,000 allowed) on an air cleaner row but it cannot be tied to this engine. The importer's 1.3 sheet says 60,000 km / 48 months; different engine.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 76,
+        "partsMax": 151,
+        "independentMin": 136,
+        "independentMax": 271,
+        "authorizedMin": 166,
+        "authorizedMax": 331
+      },
+      "costMin": 136,
+      "costMax": 331,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "cabin-filter",
@@ -411,10 +452,10 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "No price with confirmed fitment for the 1.5 2NR-FKE.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceBasis": "unknown",
-          "priceSource": ""
+          "priceMin": 30,
+          "priceMax": 40,
+          "priceBasis": "unknown 30 sale price (40 regular), replacement part, no brand or part number, VAT not stated; the page says 'Yaris from 2010' with no end year. Low confidence [s20].",
+          "priceSource": "s20"
         }
       ],
       "labourHours": {
@@ -426,9 +467,22 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s16",
-        "s3"
+        "s3",
+        "s20"
       ],
-      "notes": "IMPORTER DOCUMENT [s16]: Air-conditioning filter: C (clean) at 15/45/75..., R at 30/60/90/120/150. | Earlier notes: Rows unreadable in s3. The importer's 1.3 sheet says replace every 30,000 km; different engine."
+      "notes": "IMPORTER DOCUMENT [s16]: Air-conditioning filter: C (clean) at 15/45/75..., R at 30/60/90/120/150. | Earlier notes: Rows unreadable in s3. The importer's 1.3 sheet says replace every 30,000 km; different engine.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 30,
+        "partsMax": 40,
+        "independentMin": 90,
+        "independentMax": 200,
+        "authorizedMin": 120,
+        "authorizedMax": 280
+      },
+      "costMin": 90,
+      "costMax": 280,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "cvt-fluid-inspection",

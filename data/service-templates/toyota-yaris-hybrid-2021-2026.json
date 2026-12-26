@@ -222,6 +222,14 @@
       "url": "https://online.toyota.co.il/toyota/parts/",
       "access": "opened in a browser by the lead on 2026-12-26 through the page's own search; rows seen in one or two queries",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s25",
+      "type": "Israeli parts shop (price)",
+      "title": "Autohitech: oil filter 90915-YZZM3, Yaris hybrid 2021-2022",
+      "url": "https://autohitech.co.il/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%99%D7%90%D7%A8%D7%99%D7%A1-%D7%94%D7%99%D7%91%D7%99%D7%A8%D7%93-1.5-2021-2022",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
     }
   ],
   "services": [
@@ -251,10 +259,10 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "Part number not confirmed for this car",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 85,
+          "priceMax": 85,
+          "priceSource": "s25",
+          "priceBasis": "unknown 85, VAT and stock not stated; the page title covers 2021-2022; later years by a third-party chain to 2024 only [s25]."
         }
       ],
       "labourHours": {
@@ -268,9 +276,22 @@
         "s23",
         "s1",
         "s2",
-        "s5"
+        "s5",
+        "s25"
       ],
-      "notes": "IMPORTER DOCUMENT [s23]: Oil and oil filter: R in every column (12 : R). Severe use: every 7,500 km. | Earlier notes: 15,000 km / 12 months: importer general rule (s1, Yaris not named) and NZ hybrid schedule (s2). s5 gives 12 months / 10,000 miles, third party, not counted."
+      "notes": "IMPORTER DOCUMENT [s23]: Oil and oil filter: R in every column (12 : R). Severe use: every 7,500 km. | Earlier notes: 15,000 km / 12 months: importer general rule (s1, Yaris not named) and NZ hybrid schedule (s2). s5 gives 12 months / 10,000 miles, third party, not counted.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 235,
+        "partsMax": 284,
+        "independentMin": 475,
+        "independentMax": 724,
+        "authorizedMin": 595,
+        "authorizedMax": 944
+      },
+      "costMin": 475,
+      "costMax": 944,
+      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "brake-fluid",

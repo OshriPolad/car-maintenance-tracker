@@ -30,6 +30,7 @@ function vehicleRow(
     year: 2019,
     vehicleType: "CAR",
     fuelType: "PETROL",
+    engineCode: null,
     currentKm: 29500,
     kmUpdatedAt,
     lastServiceKm: 15000,

@@ -17,6 +17,7 @@ const lookupResult: VehicleLookupResult = {
   vehicleType: "CAR",
   fuelType: "HYBRID",
   testValidUntil: null,
+  engineCode: "2ZR",
 };
 
 const vehicle: Vehicle = {
@@ -28,6 +29,7 @@ const vehicle: Vehicle = {
   year: lookupResult.year,
   vehicleType: lookupResult.vehicleType,
   fuelType: lookupResult.fuelType,
+  engineCode: "2ZR",
   currentKm: 85000,
   kmUpdatedAt: new Date("2026-01-02T00:00:00Z"),
   lastServiceKm: null,
@@ -80,6 +82,7 @@ describe("VehiclesService", () => {
         year: 2022,
         vehicleType: "CAR",
         fuelType: "HYBRID",
+        engineCode: "2ZR",
         currentKm: 85000,
         kmUpdatedAt: expect.any(Date),
         lastServiceKm: null,

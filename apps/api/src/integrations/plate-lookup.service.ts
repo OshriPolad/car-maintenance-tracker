@@ -15,7 +15,8 @@ const CARS_RESOURCE_ID = "053cea08-09bc-40ec-8f7a-156f0677aff3";
 const MOTORCYCLES_RESOURCE_ID = "bf9df4e2-d90d-4c0a-a400-19e15af8e95f";
 const REQUEST_TIMEOUT_MS = 6000;
 const CACHE_TTL_MS = 30 * 24 * 60 * 60 * 1000;
-const CACHE_SCHEMA_VERSION = 1;
+// 2: the cached lookup result gained the registry engine code.
+const CACHE_SCHEMA_VERSION = 2;
 
 interface DataGovSearchResponse {
   success?: boolean;

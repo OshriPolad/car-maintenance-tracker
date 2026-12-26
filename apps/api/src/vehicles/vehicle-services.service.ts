@@ -154,7 +154,7 @@ export class VehicleServicesService {
 
   /**
    * The schedule rows of the one vehicle file that matches this vehicle. The matching rules
-   * (registry names, year range, hybrid rule) live in the shared engine.
+   * (registry names, year range, hybrid rule, engine code) live in the shared engine.
    */
   private async findTemplates(vehicle: Vehicle): Promise<TemplateRow[]> {
     const candidates = await this.prisma.serviceTemplate.findMany({
@@ -162,7 +162,13 @@ export class VehicleServicesService {
       orderBy: [{ make: "asc" }, { model: "asc" }, { yearFrom: "asc" }, { serviceKey: "asc" }],
     });
     const matched = findTemplatesForVehicle(
-      { make: vehicle.make, model: vehicle.model, year: vehicle.year, fuelType: vehicle.fuelType },
+      {
+        make: vehicle.make,
+        model: vehicle.model,
+        year: vehicle.year,
+        fuelType: vehicle.fuelType,
+        engineCode: vehicle.engineCode,
+      },
       candidates,
     );
     if (matched.length === 0) return [];

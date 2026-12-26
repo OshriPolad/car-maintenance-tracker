@@ -548,9 +548,13 @@
     "models": [
       "OCTAVIA",
       "OCTAVIA FL"
+    ],
+    "engineCodes": [
+      "DFY",
+      "DXD"
     ]
   },
-  "notes": "REGISTRY (read 2026-12-26): 'OCTAVIA' with engine DFY (1.5 TSI mild hybrid) in 2021-2024 and 'OCTAVIA FL' DXD in 2024-2026. The same names also carry the 1.0 TSI (DLA, 2020-2024), diesels and others, which would match this file. Model years 2019-2020 are in neither Octavia file.",
+  "notes": "REGISTRY (read 2026-12-26): 'OCTAVIA' with engine DFY (1.5 TSI mild hybrid) in 2021-2024 and 'OCTAVIA FL' DXD in 2024-2026. The same names also carry the 1.0 TSI (DLA, 2020-2024), diesels and others, which would match this file. Model years 2019-2020 are in neither Octavia file. | ENGINE CODES (2026-12-27): the file lists registry engine codes DFY, DXD. A vehicle whose stored engine code is different gets no schedule from this file; a vehicle stored without a code still matches.",
   "status": "Weak: schedule from third-party sources, every row labelled as an estimate; no importer document; not verified.",
   "checkedAgainstSources": "2026-12-26: independent checker (28 confirmed, 1 not supported; corrected here)."
 }

@@ -7,6 +7,9 @@
     ],
     "models": [
       "SPORTAGE"
+    ],
+    "engineCodes": [
+      "G4FP"
     ]
   },
   "vehicleType": "CAR",
@@ -500,6 +503,6 @@
     "The 2.0 petrol and the hybrid have no file"
   ],
   "status": "Schedule from the Europe table of Kia's Hebrew online manual, labelled as estimates: every non-Europe table gives 10,000 km for this engine and no Israeli source settles which applies; not verified.",
-  "notes": "REGISTRY (read 2026-12-26): SPORTAGE with engine G4FP (1.6 turbo petrol) in 2022-2026. The same name also carries the 2.0 petrol (G4NL, 2022-2024), which led sales in 2022-2023 and would match this file, and a hybrid in 2025. 2022 may include previous-generation cars (G4FJ).",
+  "notes": "REGISTRY (read 2026-12-26): SPORTAGE with engine G4FP (1.6 turbo petrol) in 2022-2026. The same name also carries the 2.0 petrol (G4NL, 2022-2024), which led sales in 2022-2023 and would match this file, and a hybrid in 2025. 2022 may include previous-generation cars (G4FJ). | ENGINE CODES (2026-12-27): the file lists registry engine codes G4FP. A vehicle whose stored engine code is different gets no schedule from this file; a vehicle stored without a code still matches.",
   "checkedAgainstSources": "2026-12-26: independent checker (35 confirmed, 1 wrong, 3 not supported; corrected here). Manual read as text by agents only."
 }

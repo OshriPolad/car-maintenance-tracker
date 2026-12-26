@@ -7,6 +7,7 @@ export interface DataGovVehicleRecord {
   tozeret_nm?: string;
   kinuy_mishari?: string;
   degem_nm?: string;
+  degem_manoa?: string;
   shnat_yitzur?: number | string;
   sug_delek_nm?: string;
   tokef_dt?: string | null;
@@ -80,6 +81,8 @@ export function mapDataGovRecord(
 
   const fuelType = mapFuelType(record.sug_delek_nm);
   const testValidUntil = parseTestValidUntil(record.tokef_dt);
+  // Registry engine code (degem_manoa), e.g. "G4FP". Left out when the registry has none.
+  const engineCode = (record.degem_manoa ?? "").trim().toUpperCase() || undefined;
 
   return {
     plate,
@@ -89,5 +92,6 @@ export function mapDataGovRecord(
     vehicleType,
     fuelType,
     testValidUntil,
+    ...(engineCode ? { engineCode } : {}),
   };
 }

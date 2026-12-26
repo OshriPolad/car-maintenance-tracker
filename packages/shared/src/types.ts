@@ -23,6 +23,8 @@ export interface Vehicle {
   year: number;
   vehicleType: VehicleType;
   fuelType: FuelType;
+  /** Registry engine code (degem_manoa), when the plate lookup returned one. */
+  engineCode?: string | null;
   currentKm: number;
   kmUpdatedAt: string; // ISO timestamp
   lastServiceKm?: number | null;
@@ -95,6 +97,10 @@ export interface ServiceTemplate {
   model: string;
   registryMakes?: string[];
   registryModels?: string[];
+  /** Registry engine codes this vehicle file covers. Empty or missing: any engine. */
+  registryEngineCodes?: string[];
+  /** true: the file matches only a vehicle whose engine code is listed. */
+  engineCodeRequired?: boolean;
   vehicleType?: VehicleType;
   yearFrom: number;
   yearTo: number;
@@ -182,4 +188,6 @@ export interface VehicleLookupResult {
   vehicleType: VehicleType;
   fuelType: FuelType;
   testValidUntil: string | null;
+  /** Registry engine code (degem_manoa); absent when the registry has none. */
+  engineCode?: string;
 }

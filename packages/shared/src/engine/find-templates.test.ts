@@ -1,5 +1,10 @@
 import { describe, expect, it } from "vitest";
-import { findTemplatesForVehicle, isFuelCompatible, normalizeRegistryText } from "./find-templates";
+import {
+  findTemplatesForVehicle,
+  isEngineCompatible,
+  isFuelCompatible,
+  normalizeRegistryText,
+} from "./find-templates";
 import type { ServiceTemplate } from "../types";
 
 const templates: ServiceTemplate[] = [
@@ -252,6 +257,80 @@ describe("findTemplatesForVehicle", () => {
       expect(isFuelCompatible("HYBRID", "ELECTRIC")).toBe(false);
       expect(isFuelCompatible("PLUGIN_HYBRID", "PETROL")).toBe(false);
       expect(isFuelCompatible("PETROL", "PETROL")).toBe(true);
+    });
+  });
+
+  describe("engine code rule", () => {
+    const base = templates[0];
+    const turbo: ServiceTemplate = {
+      ...base,
+      id: "s16",
+      make: "Kia",
+      model: "Sportage",
+      registryModels: ["SPORTAGE"],
+      registryEngineCodes: ["G4FP"],
+      yearFrom: 2022,
+      yearTo: 2026,
+      name: "1.6 turbo",
+    };
+    const twoLitre: ServiceTemplate = {
+      ...turbo,
+      id: "s20",
+      registryEngineCodes: ["G4NL"],
+      engineCodeRequired: true,
+      yearTo: 2024,
+      name: "2.0",
+    };
+    const sportage = {
+      make: "קיה סלובקיה",
+      model: "SPORTAGE",
+      year: 2023,
+      fuelType: "PETROL" as const,
+    };
+    const names = (engineCode?: string | null) =>
+      findTemplatesForVehicle({ ...sportage, engineCode }, [turbo, twoLitre]).map((t) => t.name);
+
+    it("a vehicle with a listed code gets only the file for that engine", () => {
+      expect(names("G4FP")).toEqual(["1.6 turbo"]);
+      expect(names("G4NL")).toEqual(["2.0"]);
+    });
+
+    it("compares codes without regard to case or spaces", () => {
+      expect(names(" g4nl ")).toEqual(["2.0"]);
+    });
+
+    it("a vehicle without a code gets the default file only", () => {
+      expect(names(undefined)).toEqual(["1.6 turbo"]);
+      expect(names(null)).toEqual(["1.6 turbo"]);
+      expect(names("")).toEqual(["1.6 turbo"]);
+    });
+
+    it("a vehicle with a code that no file lists gets nothing", () => {
+      expect(names("D4FE")).toEqual([]);
+    });
+
+    it("a file without codes accepts any engine code", () => {
+      expect(
+        findTemplatesForVehicle(
+          {
+            make: "קיה סלובקיה",
+            model: "PICANTO",
+            year: 2018,
+            fuelType: "PETROL",
+            engineCode: "G4LA",
+          },
+          templates,
+        ).map((t) => t.id),
+      ).toEqual(["t1"]);
+    });
+
+    it("isEngineCompatible covers the four cases", () => {
+      expect(isEngineCompatible({}, "G4FP")).toBe(true);
+      expect(isEngineCompatible({ registryEngineCodes: ["G4FP"] }, null)).toBe(true);
+      expect(
+        isEngineCompatible({ registryEngineCodes: ["G4FP"], engineCodeRequired: true }, null),
+      ).toBe(false);
+      expect(isEngineCompatible({ registryEngineCodes: ["G4FP"] }, "G4NL")).toBe(false);
     });
   });
 });

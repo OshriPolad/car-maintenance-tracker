@@ -33,6 +33,8 @@ type TemplateData = Pick<
   Prisma.ServiceTemplateCreateManyInput,
   | "registryMakes"
   | "registryModels"
+  | "registryEngineCodes"
+  | "engineCodeRequired"
   | "vehicleType"
   | "name"
   | "intervalKm"
@@ -54,6 +56,8 @@ type DesiredTemplate = TemplateKey & TemplateData;
 const DATA_FIELDS = [
   "registryMakes",
   "registryModels",
+  "registryEngineCodes",
+  "engineCodeRequired",
   "vehicleType",
   "name",
   "intervalKm",
@@ -113,7 +117,12 @@ function dataIsEqual(
     const left = existing[field];
     const right = desired[field];
 
-    if (field === "registryMakes" || field === "registryModels" || field === "actions") {
+    if (
+      field === "registryMakes" ||
+      field === "registryModels" ||
+      field === "registryEngineCodes" ||
+      field === "actions"
+    ) {
       return equalStringArrays(left as string[], right as string[]);
     }
     if (field === "parts" || field === "cost") {
@@ -127,6 +136,8 @@ function templateData(row: DesiredTemplate): TemplateData {
   return {
     registryMakes: row.registryMakes,
     registryModels: row.registryModels,
+    registryEngineCodes: row.registryEngineCodes,
+    engineCodeRequired: row.engineCodeRequired,
     vehicleType: row.vehicleType,
     name: row.name,
     intervalKm: row.intervalKm,
@@ -178,6 +189,8 @@ export async function loadTemplates(
         serviceKey: svc.id,
         registryMakes: file.registry.makes.map((m) => m.trim()),
         registryModels: file.registry.models.map((m) => m.trim()),
+        registryEngineCodes: (file.registry.engineCodes ?? []).map((c) => c.trim().toUpperCase()),
+        engineCodeRequired: file.registry.engineCodeRequired === true,
         vehicleType,
         name: svc.name,
         intervalKm: svc.intervalKm ?? null,

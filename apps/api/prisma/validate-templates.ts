@@ -54,6 +54,10 @@ export interface RawTemplateFile {
   registry: {
     makes: string[];
     models: string[];
+    /** Registry engine codes (degem_manoa) the file covers. Missing or empty: any engine. */
+    engineCodes?: string[];
+    /** true: match only a vehicle whose engine code is listed. */
+    engineCodeRequired?: boolean;
   };
   vehicleType: (typeof VALID_VEHICLE_TYPES)[number];
   yearFrom: number;
@@ -116,6 +120,18 @@ export function validateTemplateObject(fileName: string, raw: unknown): Validati
     }
     if (!isNonEmptyStringArray(registry.models)) {
       errors.push(`[${fileName}] 'registry.models' must be a non-empty array of strings`);
+    }
+    if (registry.engineCodes !== undefined && !isNonEmptyStringArray(registry.engineCodes)) {
+      errors.push(`[${fileName}] 'registry.engineCodes' must be a non-empty array of strings`);
+    }
+    if (
+      registry.engineCodeRequired !== undefined &&
+      typeof registry.engineCodeRequired !== "boolean"
+    ) {
+      errors.push(`[${fileName}] 'registry.engineCodeRequired' must be a boolean`);
+    }
+    if (registry.engineCodeRequired === true && !isNonEmptyStringArray(registry.engineCodes)) {
+      errors.push(`[${fileName}] 'registry.engineCodeRequired' needs 'registry.engineCodes'`);
     }
   }
   if (

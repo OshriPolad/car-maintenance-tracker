@@ -14,7 +14,12 @@ const DATA_DIR = join(__dirname, "../../../../data/service-templates");
 interface TemplateFile {
   make: string;
   model: string;
-  registry: { makes: string[]; models: string[] };
+  registry: {
+    makes: string[];
+    models: string[];
+    engineCodes?: string[];
+    engineCodeRequired?: boolean;
+  };
   yearFrom: number;
   yearTo: number;
   engine: { fuelType: FuelType };
@@ -25,6 +30,8 @@ interface Sample {
   model: string;
   year: number;
   registryFuel: string;
+  /** Registry engine code (degem_manoa); samples without one behave like an older vehicle. */
+  engineCode?: string;
   expectedFile: string | null;
 }
 
@@ -49,6 +56,8 @@ const templates = readdirSync(DATA_DIR)
       model: data.model,
       registryMakes: data.registry.makes,
       registryModels: data.registry.models,
+      registryEngineCodes: data.registry.engineCodes,
+      engineCodeRequired: data.registry.engineCodeRequired,
       yearFrom: data.yearFrom,
       yearTo: data.yearTo,
       fuelType: data.engine.fuelType,
@@ -63,18 +72,29 @@ describe("findTemplatesForVehicle against real registry samples", () => {
     expect(templates.length).toBeGreaterThanOrEqual(26);
   });
 
-  it.each(samples.map((s) => [`${s.make} / ${s.model} / ${s.year}`, s] as const))(
-    "%s",
-    (_label, sample) => {
-      const fuelType = REGISTRY_FUEL[sample.registryFuel];
-      expect(fuelType, `unknown registry fuel "${sample.registryFuel}"`).toBeDefined();
+  it.each(
+    samples.map(
+      (s) =>
+        [
+          `${s.make} / ${s.model} / ${s.year}${s.engineCode ? ` / ${s.engineCode}` : ""}`,
+          s,
+        ] as const,
+    ),
+  )("%s", (_label, sample) => {
+    const fuelType = REGISTRY_FUEL[sample.registryFuel];
+    expect(fuelType, `unknown registry fuel "${sample.registryFuel}"`).toBeDefined();
 
-      const matched = findTemplatesForVehicle(
-        { make: sample.make, model: sample.model, year: sample.year, fuelType },
-        templates,
-      ).map((t) => t.file);
+    const matched = findTemplatesForVehicle(
+      {
+        make: sample.make,
+        model: sample.model,
+        year: sample.year,
+        fuelType,
+        engineCode: sample.engineCode,
+      },
+      templates,
+    ).map((t) => t.file);
 
-      expect(matched).toEqual(sample.expectedFile ? [sample.expectedFile] : []);
-    },
-  );
+    expect(matched).toEqual(sample.expectedFile ? [sample.expectedFile] : []);
+  });
 });

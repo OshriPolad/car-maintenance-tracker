@@ -1,0 +1,505 @@
+{
+  "make": "Kia",
+  "model": "Sportage",
+  "registry": {
+    "makes": [
+      "קיה"
+    ],
+    "models": [
+      "SPORTAGE"
+    ]
+  },
+  "vehicleType": "CAR",
+  "yearFrom": 2022,
+  "yearTo": 2026,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 1598,
+    "engineCode": "G4FP",
+    "transmission": "7-speed dual-clutch (7DCT)",
+    "note": "5th generation (NQ5), 1.6 T-GDi petrol. 160 hp on the 2026 sheet (s4); 177 hp in the press of 18 Oct 2021 (s5 gives 177 hp for the 1.6 turbo then on sale, before the 5th generation arrived; the NQ5 launch figure was not confirmed). Deliveries (Carzone): 2022 (mixes old and new generation possible): 2.0 Urban 29%, 1.6 petrol Urban+Premium 24%, diesel 12%; 2023: 2.0 Urban+Premium 63%, 1.6 Urban+Premium 21%; 2024: 1.6 Urban+Premium 57%, 2.0 Urban 27%, PHEV 7%; 2025: 1.6 petrol Urban+Premium 69%, hybrid Urban+Premium 23% (s6-s9). Sum of named versions 2022-2025: 1.6 petrol about 8,000, 2.0 about 5,900, so 1.6 petrol leads over the period but NOT in 2022-2023, where the 2.0 MPI 6AT led. Hybrid is not the best seller. 180 hp at launch (2022 test), 160 hp by 2024-2026 (checker)."
+  },
+  "israelInterval": {
+    "firstAtKm": null,
+    "km": 15000,
+    "months": 12,
+    "source": "s1",
+    "note": "PROVISIONAL. This is the Europe table of Kia's Hebrew manual. The same manual's outside-Europe table says 10,000 km / 12 months. No Talcar statement or Israeli garage source for the NQ5 1.6 turbo was found."
+  },
+  "collectedBy": "research agent",
+  "collectedAt": "2026-12-25",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "official manual",
+      "title": "Kia Hebrew online owner's manual NQ5S 2024, ch. 8 scheduled maintenance (petrol 1.6 T-GDi; Europe and outside-Europe tables)",
+      "url": "https://ownersmanual.kia.com/full_webhelp/NQ5S/2024/he_IL/topics/chapter8_4.html",
+      "access": "opened",
+      "date": "2024"
+    },
+    {
+      "id": "s2",
+      "type": "importer owner's manual (Talcar)",
+      "title": "Talcar Hebrew owner's manual, Sportage HYBRID / PHEV 2026 (PDF, ch. 9 schedule, capacities). Hybrid powertrain, not the petrol car of this file",
+      "url": "https://cdnmedia.kia-israel.co.il/www/cars-book/Sportage-Hybrid-2026.pdf",
+      "access": "opened",
+      "date": "2026"
+    },
+    {
+      "id": "s3",
+      "type": "official manual",
+      "title": "Kia online owner's manual NQ5 2022, international English (en_RG), recommended lubricants and capacities",
+      "url": "https://ownersmanual.kia.com/full_webhelp/NQ5/2022/en_RG/topics/chapter9_8.html",
+      "access": "opened",
+      "date": "2022"
+    },
+    {
+      "id": "s4",
+      "type": "importer spec sheet (hosted on auto.co.il)",
+      "title": "Kia Sportage 2026 spec sheet, 1.6 turbo / hybrid / hybrid long: 1.6 turbo petrol 1,598 cc, 160 hp, 7DCT",
+      "url": "https://static.auto.co.il/media/2o5hqqir/kia-sportage-16turboplushybridplushybrid_long-new-2026.pdf",
+      "access": "opened",
+      "date": "2026"
+    },
+    {
+      "id": "s5",
+      "type": "press",
+      "title": "Auto.co.il: Sportage 1.6 turbo Urban added (177 hp, 2.0 155 hp; fifth generation expected early Q2 2022)",
+      "url": "https://www.auto.co.il/articles/car-news/local-news/134730/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s6",
+      "type": "press",
+      "title": "Carzone: Sportage 2022 deliveries by version",
+      "url": "https://www.carzone.co.il/Kia/Sportage/2022/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s7",
+      "type": "press",
+      "title": "Carzone: Sportage 2023 deliveries by version",
+      "url": "https://www.carzone.co.il/Kia/Sportage/2023/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s8",
+      "type": "press",
+      "title": "Carzone: Sportage 2024 deliveries by version",
+      "url": "https://www.carzone.co.il/Kia/Sportage/2024/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s9",
+      "type": "press",
+      "title": "Carzone: Sportage 2025 deliveries by version",
+      "url": "https://www.carzone.co.il/Kia/Sportage/2025/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s10",
+      "type": "parts shop",
+      "title": "VPARTS: oil filter for Tucson NX4 / Sportage NQ5 1.6 turbo and hybrid, OEM cross-reference 26350-2M100",
+      "url": "https://vparts.shop/shop/%D7%97%D7%9C%D7%A7%D7%99-%D7%97%D7%99%D7%9C%D7%95%D7%A3-%D7%9C%D7%A8%D7%9B%D7%91/%D7%9E%D7%A1%D7%A0%D7%A0%D7%99%D7%9D/%D7%9E%D7%A1%D7%A0%D7%A0%D7%99-%D7%A9%D7%9E%D7%9F/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%98%D7%95%D7%A1%D7%95%D7%9F-%D7%9E22-1-6/",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s11",
+      "type": "parts shop",
+      "title": "Just Motor: LOREN carbon cabin filter LCF6065 (lists Sportage; cars from 2020)",
+      "url": "https://www.justmotor.co.il/product/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%9E%D7%96%D7%92%D7%9F-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%98%D7%95%D7%A1%D7%95%D7%9F-%D7%9E22%D7%A1%D7%95%D7%A0%D7%98%D7%94%D7%A1%D7%A0%D7%98%D7%94-%D7%A4%D7%94%D7%90%D7%99%D7%95%D7%A0%D7%99%D7%A7%D7%A7%D7%95%D7%A0%D7%94%D7%90%D7%95%D7%A4%D7%98%D7%99%D7%9E%D7%94%D7%A1%D7%A4%D7%95%D7%A8%D7%98%D7%90%D7%96--loren-%D7%A2%D7%9D-%D7%A4%D7%97%D7%9D",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s12",
+      "type": "parts shop",
+      "title": "Just Motor: MANN CUK23024 carbon cabin filter (lists Sportage; cars from 2020)",
+      "url": "https://www.justmotor.co.il/product/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%9E%D7%96%D7%92%D7%9F-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%98%D7%95%D7%A1%D7%95%D7%9F-%D7%9E22%D7%A1%D7%95%D7%A0%D7%98%D7%94%D7%A1%D7%A0%D7%98%D7%94-%D7%A4%D7%94%D7%90%D7%99%D7%95%D7%A0%D7%99%D7%A7-5%D7%A7%D7%95%D7%A0%D7%94%D7%90%D7%95%D7%A4%D7%98%D7%99%D7%9E%D7%94%D7%A1%D7%A4%D7%95%D7%A8%D7%98%D7%90%D7%96--mann-%D7%A2%D7%9D-%D7%A4%D7%97%D7%9D",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s13",
+      "type": "garage price list",
+      "title": "A.D. Raanana: Kia Sportage periodic service (URL says from 2021)",
+      "url": "https://ad-raanana.co.il/%D7%A7%D7%99%D7%94-%D7%A1%D7%A4%D7%95%D7%A8%D7%98%D7%90%D7%96-%D7%9E%D7%A9%D7%A0%D7%AA-2021/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s14",
+      "type": "market average",
+      "title": "iGarage: approximate Kia Sportage service prices",
+      "url": "https://www.igarage.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9C%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9C%D7%A8%D7%9B%D7%91-%D7%A7%D7%99%D7%94/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A7%D7%99%D7%94-%D7%A1%D7%A4%D7%95%D7%A8%D7%98%D7%90%D7%96",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s15",
+      "type": "Israeli parts shop (price)",
+      "title": "Autohitech: Castrol GTX 5W-30 A5/B5, 5 L",
+      "url": "https://autohitech.co.il/%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2-%D7%9C%D7%A8%D7%9B%D7%91",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s16",
+      "type": "Israeli parts shop (price)",
+      "title": "Autostore: original oil filter 26350-2M100",
+      "url": "https://www.autostore.co.il/product/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F-hyundai-kia-26350-2m100/",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s17",
+      "type": "Israeli parts shop (price)",
+      "title": "Autostore and Just Motor: Motul DOT 4 LV class 6, 500 ml",
+      "url": "https://www.autostore.co.il/product-category/%D7%A0%D7%95%D7%96%D7%9C%D7%99%D7%9D/%D7%A0%D7%95%D7%96%D7%9C%D7%99-%D7%A9%D7%9E%D7%A0%D7%99-%D7%91%D7%9C%D7%9E%D7%99%D7%9D/",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s18",
+      "type": "Israeli parts shop (price)",
+      "title": "Just Motor: original spark plug set 18875-08085 (set of 4)",
+      "url": "https://www.justmotor.co.il/product/%D7%A1%D7%98-%D7%A4%D7%9C%D7%92%D7%99%D7%9D-%D7%9E%D7%A6%D7%AA%D7%99%D7%9D-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%98%D7%95%D7%A1%D7%95%D7%9F-16-%D7%98%D7%95%D7%A8%D7%91%D7%95-%D7%9E21-%D7%9E%D7%A7%D7%95%D7%A8%D7%99",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 4.8,
+          "unit": "ליטר",
+          "spec": "5W-30 ACEA A5/B5 full synthetic (manual's Middle East / North Africa list; Israel is not named). Other markets: 0W-20 API SN PLUS/SP or ILSAC GF-6. 4.8 L from s3; s2 (hybrid) prints the same. | Grade unresolved: 5W-30 A5/B5 is the Middle East grade while the interval is from the Europe table (0W-20 elsewhere).",
+          "priceMin": 185,
+          "priceMax": 185,
+          "priceSource": "s15",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). 185 per 5 L pack, which covers the 4.8 L fill; VAT not stated. The grade itself is unresolved for Israel (see spec). [s15].",
+          "totalMin": 185,
+          "totalMax": 185,
+          "totalNote": "computed by us from the pack prices"
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "26350-2M100 (OEM cross-reference on the shop page)",
+          "priceMin": 56,
+          "priceMax": 120,
+          "priceSource": "s10, s16",
+          "priceBasis": "per unit; VAT not stated; filter maker not named. Page names Sportage NQ5 from 2022, 1.6 turbo 56.00 incl. VAT, original, part number 26350-2M100; fit by number through the shop page that names the Sportage NQ5 1.6 turbo from 2022 (a US catalogue prints 26350-2M000 for this engine) [s16]."
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s10",
+        "s15",
+        "s16"
+      ],
+      "notes": "ESTIMATE: Europe table of the Kia manual; the non-Europe table differs for this row and no Israeli source settles which applies. Outside Europe: oil 10,000 km, spark plugs 70,000 km, brake fluid 45,000 km / 36 months, air filter 45,000 km (15,000 for the Middle East), cabin filter 15,000 km / 12 months. | Europe table: 15,000 km or 12 months; severe 7,500 km / 6 months. Outside-Europe table of the same manual: 10,000 km / 12 months; severe 5,000 km / 6 months. Which table Israeli dealers apply to this car is NOT established. The Talcar hybrid manual (s2) prints the same split, but is a different powertrain and is not counted.",
+      "noteHe": "הערכה: לפי הטבלה האירופית בספר הרכב. בטבלה לשאר העולם המרווח שונה, ולא נמצא מסמך שקובע איזו טבלה חלה בישראל.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 241,
+        "partsMax": 305,
+        "independentMin": 481,
+        "independentMax": 745,
+        "authorizedMin": 601,
+        "authorizedMax": 965
+      },
+      "costMin": 481,
+      "costMax": 965,
+      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן (תא נוסעים)",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן תא נוסעים"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "LOREN LCF6065 (low) / MANN CUK23024 (high), both carbon, aftermarket",
+          "priceMin": 50,
+          "priceMax": 224,
+          "priceSource": "s11, s12",
+          "priceBasis": "per unit; LOREN 50; MANN 175 on sale, 224 regular; VAT not stated; pages list Sportage among cars from 2020, not NQ5 by name. OUTLIER: top is more than three times the bottom. No original part price."
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.4,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s11",
+        "s12"
+      ],
+      "notes": "ESTIMATE: Europe table of the Kia manual; the non-Europe table differs for this row and no Israeli source settles which applies. Outside Europe: oil 10,000 km, spark plugs 70,000 km, brake fluid 45,000 km / 36 months, air filter 45,000 km (15,000 for the Middle East), cabin filter 15,000 km / 12 months. | Europe table: R in every column (30,000 km / 24 months).",
+      "noteHe": "הערכה: לפי הטבלה האירופית בספר הרכב. בטבלה לשאר העולם המרווח שונה, ולא נמצא מסמך שקובע איזו טבלה חלה בישראל.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 50,
+        "partsMax": 224,
+        "independentMin": 110,
+        "independentMax": 384,
+        "authorizedMin": 140,
+        "authorizedMax": 464
+      },
+      "costMin": 110,
+      "costMax": 464,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת מסנן אוויר",
+        "החלפת מסנן אוויר"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "ESTIMATE: Europe table of the Kia manual; the non-Europe table differs for this row and no Israeli source settles which applies. Outside Europe: oil 10,000 km, spark plugs 70,000 km, brake fluid 45,000 km / 36 months, air filter 45,000 km (15,000 for the Middle East), cabin filter 15,000 km / 12 months. | Europe table read as I at 30,000 and R at 60,000, alternating. The text extraction of the hybrid manual (s2) read R I R I for the same columns (column alignment unreliable there); check both on the page. Replace more often in dusty conditions. Outside-Europe figure for petrol not read in this run.",
+      "noteHe": "הערכה: לפי הטבלה האירופית בספר הרכב. בטבלה לשאר העולם המרווח שונה, ולא נמצא מסמך שקובע איזו טבלה חלה בישראל."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "בקבוק 500 מ\"ל",
+          "spec": "DOT-4 LV (SAE J1704, FMVSS 116, ISO 4925 class 6); reservoir 410 cc (s3)",
+          "priceMin": 38,
+          "priceMax": 49,
+          "priceSource": "s17",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 500 ml bottle: 38.00 incl. VAT (Autostore) to 49, VAT not shown (Just Motor) [s17]."
+        }
+      ],
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s3",
+        "s17"
+      ],
+      "notes": "ESTIMATE: Europe table of the Kia manual; the non-Europe table differs for this row and no Israeli source settles which applies. Outside Europe: oil 10,000 km, spark plugs 70,000 km, brake fluid 45,000 km / 36 months, air filter 45,000 km (15,000 for the Middle East), cabin filter 15,000 km / 12 months. | Europe table: R in every column. No price recorded: no shop listing for DOT-4 LV was opened.",
+      "noteHe": "הערכה: לפי הטבלה האירופית בספר הרכב. בטבלה לשאר העולם המרווח שונה, ולא נמצא מסמך שקובע איזו טבלה חלה בישראל.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 38,
+        "partsMax": 49,
+        "independentMin": 158,
+        "independentMax": 289,
+        "authorizedMin": 218,
+        "authorizedMax": 409
+      },
+      "costMin": 158,
+      "costMax": 409,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 75000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 1,
+          "unit": "סט של 4",
+          "spec": "Quantity follows from the 4-cylinder engine | quantity 4 inferred from the cylinder count",
+          "priceMin": 360,
+          "priceMax": 360,
+          "priceSource": "s18",
+          "priceBasis": "360 per SET of 4, original, VAT not shown. Weak fit: the page names the Tucson 1.6 turbo; a US catalogue lists the number for the 2023-2025 Sportage 1.6 [s18].",
+          "totalMin": 360,
+          "totalMax": 360,
+          "totalNote": "computed by us from the pack prices"
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s18"
+      ],
+      "notes": "ESTIMATE: Europe table of the Kia manual; the non-Europe table differs for this row and no Israeli source settles which applies. Outside Europe: oil 10,000 km, spark plugs 70,000 km, brake fluid 45,000 km / 36 months, air filter 45,000 km (15,000 for the Middle East), cabin filter 15,000 km / 12 months. | Europe table: every 75,000 km for the 1.6 T-GDi; no month figure recorded. Severe conditions: more often.",
+      "noteHe": "הערכה: לפי הטבלה האירופית בספר הרכב. בטבלה לשאר העולם המרווח שונה, ולא נמצא מסמך שקובע איזו טבלה חלה בישראל.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 360,
+        "partsMax": 360,
+        "independentMin": 450,
+        "independentMax": 680,
+        "authorizedMin": 495,
+        "authorizedMax": 840
+      },
+      "costMin": 450,
+      "costMax": 840,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 210000,
+      "actions": [
+        "החלפת נוזל קירור"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": 7.5,
+          "unit": "ליטר",
+          "spec": "Ethylene glycol, phosphate-based, for aluminium radiators; 7.5 L system capacity (s3)",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        }
+      ],
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 19 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s3"
+      ],
+      "notes": "First replacement at 210,000 km or 120 months, then every 30,000 km or 24 months. The hybrid manual (s2) starts at 180,000 km: do not mix."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול תקופתי (שמן ומסנן, בדיקות)",
+      "price": 650,
+      "priceMax": null,
+      "provider": "A.D. Raanana (independent garage)",
+      "date": "2026-12-24",
+      "sourceId": "s13",
+      "note": "Incl. labour and VAT; brake fluid and cabin filter extra. URL says Sportage from 2021; engine not stated, petrol and hybrid covered. Date is when the stored copy was retrieved."
+    },
+    {
+      "service": "טיפול 15,000 ק\"מ",
+      "price": 650,
+      "priceMax": 850,
+      "provider": "iGarage (approximate average)",
+      "date": "",
+      "sourceId": "s14",
+      "note": "Generic: no generation, engine or VAT stated"
+    },
+    {
+      "service": "טיפול 60,000 ק\"מ",
+      "price": 950,
+      "priceMax": 1250,
+      "provider": "iGarage (approximate average)",
+      "date": "",
+      "sourceId": "s14",
+      "note": "Generic: no generation, engine or VAT stated"
+    },
+    {
+      "service": "טיפול 90,000 ק\"מ",
+      "price": 1000,
+      "priceMax": 1350,
+      "provider": "iGarage (approximate average)",
+      "date": "",
+      "sourceId": "s14",
+      "note": "Generic: no generation, engine or VAT stated"
+    }
+  ],
+  "missing": [
+    "An authorized-garage invoice or importer statement settling 15,000 or 10,000 km",
+    "Prices for oil, air filter, spark plugs, brake fluid, coolant",
+    "Drive belt interval",
+    "The 2.0 petrol and the hybrid have no file"
+  ],
+  "status": "Schedule from the Europe table of Kia's Hebrew online manual, labelled as estimates: every non-Europe table gives 10,000 km for this engine and no Israeli source settles which applies; not verified.",
+  "notes": "REGISTRY (read 2026-12-26): SPORTAGE with engine G4FP (1.6 turbo petrol) in 2022-2026. The same name also carries the 2.0 petrol (G4NL, 2022-2024), which led sales in 2022-2023 and would match this file, and a hybrid in 2025. 2022 may include previous-generation cars (G4FJ).",
+  "checkedAgainstSources": "2026-12-26: independent checker (35 confirmed, 1 wrong, 3 not supported; corrected here). Manual read as text by agents only."
+}

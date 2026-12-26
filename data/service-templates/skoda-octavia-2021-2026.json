@@ -1,0 +1,556 @@
+{
+  "make": "Skoda",
+  "model": "Octavia",
+  "vehicleType": "CAR",
+  "yearFrom": 2021,
+  "yearTo": 2026,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 1498,
+    "engineCode": "DFY (2021-2024), DXD (2024-2026)",
+    "transmission": "7-speed dual-clutch automatic (DSG)",
+    "note": "4th generation (NX), 1.5 TSI 150 hp, with 48V mild hybrid per the Israeli launch press and current listings. Sales per carzone: 2021 Ambition 1.5 2,819 and Style 1.5 592 of 7,316, against Ambition 1.0 1,921 and Dynamic 1.0 561; 2022 Ambiente 1.5 1,086 and Style 1.5 513 of 3,644, against Ambiente 1.0 532; 2023 Ambition 1.5 2,066 and Style 1.5 487 of 4,259, against Ambition 1.0 543; 2025 1.5 (150 hp) 5,208+ of 5,344. 2024 and 2026 sales not checked. Other variant: 1.0 TSI (110 hp per carzone, 115 hp per launch press), a large minority in 2021 and smaller later. The 2024 facelift added a 1.5 115 hp mild hybrid. A parts catalogue lists codes DPCA (from 11/2019), DFYA (from 11/2020), DXDB (from 04/2024) and DXDE (116 PS, from 04/2024); which codes Israeli cars carry was not checked against the registry, so engineCode is empty. yearFrom is 2021 although the file name says 2020: the NX was launched in August 2020 with the 1.0 arriving October and the 1.5 December, and 2020 deliveries (4,908) were probably mostly 3rd generation. Model years 2019-2020 are covered by neither file."
+  },
+  "israelInterval": {
+    "firstAtKm": null,
+    "km": 15000,
+    "months": 12,
+    "source": "s1",
+    "note": "Israeli price-list page for an Octavia 2021 '15,000 km (or one year)' service. NOT an importer document; the page had a manual-gearbox filter set. No importer statement for the NX was found. A 2019 forum post (3rd gen, 2.0) reports the Champion app showing 20,000 km or one year, unanswered."
+  },
+  "collectedBy": "research agent",
+  "collectedAt": "2026-12-25",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "garage price list",
+      "title": "galgalim - Octavia 2021, 15,000 km (or one year) service price",
+      "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1436&manufacturers=30&modle=542&year=2021&gear=2",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s2",
+      "type": "garage price list",
+      "title": "AD Raanana garage - Skoda Octavia periodic service",
+      "url": "https://ad-raanana.co.il/%D7%A1%D7%A7%D7%95%D7%93%D7%94-%D7%90%D7%95%D7%A7%D7%98%D7%91%D7%99%D7%94/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s3",
+      "type": "official manual",
+      "title": "Skoda Auto - Service and Maintenance packages brochure (generic, all models, undated)",
+      "url": "https://www.skoda-auto.com/_doc/eb5dd7a6-8c4c-4376-a719-799ed4f87427",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s4",
+      "type": "official manual",
+      "title": "ManualsLib - Skoda Octavia IV 2020 service (maintenance) manual",
+      "url": "https://www.manualslib.com/manual/3050537/Skoda-Octavia-Iv-2020.html",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s5",
+      "type": "press",
+      "title": "GarageHub - Skoda maintenance schedule (generic, third-party, low confidence)",
+      "url": "https://getgaragehub.com/learn/vehicles/skoda-maintenance-schedule/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s6",
+      "type": "press",
+      "title": "Wheel - 4th generation Octavia launched in Israel",
+      "url": "https://wheel.co.il/%D7%93%D7%95%D7%A8-4-%D7%A1%D7%A7%D7%95%D7%93%D7%94-%D7%90%D7%95%D7%A7%D7%98%D7%91%D7%99%D7%94-%D7%94%D7%97%D7%93%D7%A9%D7%94-%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%94%D7%97%D7%9C-%D7%9E-134990/",
+      "access": "opened",
+      "date": "2020-08-25"
+    },
+    {
+      "id": "s7",
+      "type": "market average",
+      "title": "carzone - Octavia 2021 deliveries by version",
+      "url": "https://www.carzone.co.il/Skoda/Octavia/2021",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s8",
+      "type": "market average",
+      "title": "carzone - Octavia 2022 deliveries by version",
+      "url": "https://www.carzone.co.il/Skoda/Octavia/2022/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s9",
+      "type": "market average",
+      "title": "carzone - Octavia 2023 deliveries by version",
+      "url": "https://www.carzone.co.il/Skoda/Octavia/2023",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s10",
+      "type": "market average",
+      "title": "carzone - Octavia 2025 deliveries by version",
+      "url": "https://www.carzone.co.il/Skoda/Octavia/2025/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s11",
+      "type": "market average",
+      "title": "carzone - Octavia 2020 deliveries by version",
+      "url": "https://www.carzone.co.il/Skoda/Octavia/2020",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s12",
+      "type": "press",
+      "title": "Champion dealer site cmotors - Octavia (1.5 only, mild hybrid)",
+      "url": "https://www.cmotors.co.il/cars/skoda/octavia/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s13",
+      "type": "press",
+      "title": "pricemyrepair (UK) - Octavia cambelt: Mk4 1.0 and 1.5 TSI use a belt",
+      "url": "https://pricemyrepair.co.uk/cambelt-replacement-cost-skoda-octavia/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s14",
+      "type": "parts shop",
+      "title": "Autostore: VW oil filter 04E115561AC",
+      "url": "https://www.autostore.co.il/product/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F-vw-04e-115-561-ac/",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s15",
+      "type": "parts shop",
+      "title": "Autostore: VW oil filter 04E115561H",
+      "url": "https://www.autostore.co.il/product/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F-vw-04e-115-561-h/",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s16",
+      "type": "parts shop",
+      "title": "skoda-parts.com - fitment of oil filter 04E115561AC to Octavia 4 (fitment only)",
+      "url": "https://www.skoda-parts.com/spare-part/04e115561ac-oil-filter-1-0mpi-1-0tsi-1-5tsi-mann-30913.html",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s17",
+      "type": "parts shop",
+      "title": "MK Motors: spark plug 05E905602 (VAG TSI)",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A4%D7%9C%D7%90%D7%92-%D7%9E%D7%A6%D7%AA-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-05e905602-%D7%9C%D7%A8%D7%9B%D7%91%D7%99-vag",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s18",
+      "type": "parts shop",
+      "title": "skoda-parts.com - fitment of spark plug 05E905602 to Octavia 4 (fitment only)",
+      "url": "https://www.skoda-parts.com/spare-part/05e905602-spark-plug-skoda-35475.html",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s19",
+      "type": "parts shop",
+      "title": "Shaked Parts - Skoda air filters category",
+      "url": "https://www.shakedparts.com/c/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%90%D7%95%D7%99%D7%A8-%D7%A1%D7%A7%D7%95%D7%93%D7%94",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s20",
+      "type": "parts shop",
+      "title": "Harel Parts: cabin filter, Octavia / Rapid / Superb and others",
+      "url": "https://harel-parts.co.il/shop/%D7%97%D7%9C%D7%A7%D7%99-%D7%97%D7%99%D7%9C%D7%95%D7%A3/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%9E%D7%96%D7%92%D7%9F/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%9E%D7%96%D7%92%D7%9F-%D7%A1%D7%A7%D7%95%D7%93%D7%94-%D7%90%D7%95%D7%A7%D7%98%D7%91%D7%99%D7%94-%D7%A8%D7%A4%D7%99%D7%93-%D7%A1%D7%95%D7%A4%D7%A8%D7%91-%D7%A4/",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s21",
+      "type": "parts shop",
+      "title": "autodoc - engine oil for Octavia IV 1.5 TSI DPCA (capacity on product listings)",
+      "url": "https://www.autodoc.parts/car-parts/engine-oil-12094/skoda/octavia/octavia-iv-nx3/139764-1-5-tsi",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s22",
+      "type": "Israeli parts shop (price)",
+      "title": "Autostore: VW-approved engine oils (Castrol EDGE 5W-30 LL 504.00/507.00, 4 L; Motul Specific 0W-20 508.00/509.00, 5 L)",
+      "url": "https://www.autostore.co.il/product/%D7%A9%D7%9E%D7%9F-castrol-edge-5w30-ll-4l/",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s23",
+      "type": "Israeli parts shop (price)",
+      "title": "Autostore: Motul Specific 0W-20 VW 508.00/509.00, 5 L",
+      "url": "https://www.autostore.co.il/product/%D7%A9%D7%9E%D7%9F-motul-specific-508-00-509-00-0w20-5l/",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 4.3,
+          "unit": "ליטר",
+          "spec": "Grade NOT settled: retail listings for DPCA show VW 504 00/507 00 and also 0W-20 VW 508 00/509 00. Quantity 4.3 L comes from retail product listings, not the manual. Check the oil-filler label or manual.",
+          "priceMin": 160,
+          "priceMax": 219,
+          "priceSource": "s22",
+          "priceBasis": "ESTIMATE. Price by fluid grade, not a listing for this car (estimate). The VW oil standard for this engine in Israel is not settled, so the range spans both candidates: 160.00 incl. VAT per 4 L (504.00/507.00) to 219.00 incl. VAT per 5 L (508.00/509.00). The 4.3 L fill needs more than the 4 L pack, so the low total is that price scaled to 4.3 L by us [s22].",
+          "totalMin": 172,
+          "totalMax": 219,
+          "totalNote": "computed by us from the pack prices"
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "04E115561AC fitment to Octavia 4 DPCA/DFYA per catalogue [s16]; fitment of the H number was not confirmed on an opened page. Autostore original: AC 52, H 55, incl. VAT, both shown out of stock.",
+          "priceMin": 52,
+          "priceMax": 55,
+          "priceBasis": "per unit",
+          "priceSource": "s14, s15"
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s5",
+        "s22",
+        "s23"
+      ],
+      "notes": "ESTIMATE: no importer (Champion Motors) source; third-party sources only. | s1 gives 15,000 km or one year for a 2021 Octavia; s5 gives a generic fixed regime of 15,000 km / 1 year (long-life up to 30,000 km / 2 years). The importer's regime is not documented.",
+      "noteHe": "הערכה: לפי מקורות שאינם של היבואן. לא נמצא מסמך של היבואן לדגם זה, וייתכן שהמרווח בישראל שונה.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 224,
+        "partsMax": 274,
+        "independentMin": 464,
+        "independentMax": 714,
+        "authorizedMin": 584,
+        "authorizedMax": 934
+      },
+      "costMin": 464,
+      "costMax": 934,
+      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "inspection",
+      "name": "טיפול ביקורת (אינספקשן)",
+      "intervalKm": 30000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקות תקופתיות לפי הוראות היצרן"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s3",
+        "s5"
+      ],
+      "notes": "ESTIMATE: no importer (Champion Motors) source; third-party sources only. | Brochure: first at 2 years or 30,000 km, then every 30,000 km or 1 year. s5 says every 30,000 km or 2 years, so only the km is confirmed by both.",
+      "noteHe": "הערכה: לפי מקורות שאינם של היבואן. לא נמצא מסמך של היבואן לדגם זה, וייתכן שהמרווח בישראל שונה.",
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": null,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "Grade and quantity not found for this model.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": ""
+        }
+      ],
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s3",
+        "s4",
+        "s2",
+        "s5"
+      ],
+      "notes": "ESTIMATE: no importer (Champion Motors) source; third-party sources only. | Every 2 years. Brochure: first change after 3 years. The Israeli garage (s2) states every 2 years (the 30,000 km on that page belongs to its cabin filter line) (its own policy). km from s2 only.",
+      "noteHe": "הערכה: לפי מקורות שאינם של היבואן. לא נמצא מסמך של היבואן לדגם זה, וייתכן שהמרווח בישראל שונה."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Shop page names Skoda Octavia but gives no years, and its engine codes are older ones: fit to the NX is not confirmed. Catalogue numbers for Octavia 4 are 5Q0819669 and JZW819653G. VAT not stated.",
+          "priceMin": 50,
+          "priceMax": 50,
+          "priceBasis": "unknown",
+          "priceSource": "s20"
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.4,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 3,
+      "sourceIds": [
+        "s3",
+        "s2",
+        "s5"
+      ],
+      "notes": "ESTIMATE: no importer (Champion Motors) source; third-party sources only. | Brochure: after 2 years, with 30,000 or 60,000 km depending on car and engine. s2 and s5: 2 years / 30,000 km. km confirmed by s2 and s5 only.",
+      "noteHe": "הערכה: לפי מקורות שאינם של היבואן. לא נמצא מסמך של היבואן לדגם זה, וייתכן שהמרווח בישראל שונה.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 50,
+        "partsMax": 50,
+        "independentMin": 110,
+        "independentMax": 210,
+        "authorizedMin": 140,
+        "authorizedMax": 290
+      },
+      "costMin": 110,
+      "costMax": 290,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 4,
+          "unit": "יחידה",
+          "spec": "05E905602, fitment to Octavia 4 DPCA/DFYA per catalogue [s18]. 4 cylinders. Shop page names no model and does not state VAT or whether the price is per plug.",
+          "priceMin": 125,
+          "priceMax": 125,
+          "priceBasis": "unknown",
+          "priceSource": "s17"
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s3",
+        "s5"
+      ],
+      "notes": "The Skoda manual lists Israel among countries with a reduced interval, but the column could not be read (pages 33-40 of the maintenance manual need a page read). | ESTIMATE: no importer (Champion Motors) source; third-party sources only. | Brochure: every 4 years (60,000 km). CAUTION: the Octavia IV maintenance manual (s4) shows country-dependent spark plug variants (30,000 km/2 years, 20,000 km/2 years, 15,000 km/1 year, 10,000 km/1 year); which one applies to Israel is unknown.",
+      "noteHe": "הערכה: לפי מקורות שאינם של היבואן. לא נמצא מסמך של היבואן לדגם זה, וייתכן שהמרווח בישראל שונה.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 125,
+        "partsMax": 125,
+        "independentMin": 215,
+        "independentMax": 445,
+        "authorizedMin": 260,
+        "authorizedMax": 605
+      },
+      "costMin": 215,
+      "costMax": 605,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר",
+      "intervalKm": 60000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן אוויר מנוע"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Aftermarket listed as 'Octavia 1.5 TSI from 2017', NX not named, VAT not stated. Catalogue number for Octavia 4 is 5Q0129620G. A lead not counted: MANN C30005 at 100 incl. VAT (Autostore), but MANN's page lists Octavia III, not IV.",
+          "priceMin": 30,
+          "priceMax": 30,
+          "priceBasis": "unknown",
+          "priceSource": "s19"
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s5",
+        "s3"
+      ],
+      "notes": "Conflict: a third-party maintenance plan for this engine gives 90,000 km / 72 months (and 60,000 km / 24 months for the cabin filter), against 60,000 km and 30,000 km here. | ESTIMATE: no importer (Champion Motors) source; third-party sources only. | LOW CONFIDENCE. Only s5 gives 60,000 km for this case (EU). The brochure allows 4 years/60,000 km or 6 years/90,000 km depending on car and engine without saying which.",
+      "noteHe": "הערכה: לפי מקורות שאינם של היבואן. לא נמצא מסמך של היבואן לדגם זה, וייתכן שהמרווח בישראל שונה.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 30,
+        "partsMax": 30,
+        "independentMin": 90,
+        "independentMax": 150,
+        "authorizedMin": 120,
+        "authorizedMax": 210
+      },
+      "costMin": 90,
+      "costMax": 210,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "timing-belt",
+      "name": "רצועת תזמון",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s13",
+        "s3"
+      ],
+      "notes": "No interval. Third parties disagree: 'no recommended period', 'inspect from 60,000 miles', and '120,000 km or six years' (one source already in this file). No Israeli source. | Belt, not chain (s13, UK page). No Israeli source on replacing it in the NX was found. s13 says there is no fixed change interval and gives an inspection point in miles (not converted or used). UK forum replies conflict. s3 mentions belt replacement with no interval.",
+      "noteHe": "לא נמצא מועד החלפה ממקור מוסמך לדגם זה; מומלץ לשאול במוסך מורשה."
+    },
+    {
+      "id": "dsg-oil",
+      "name": "שמן תיבת הילוכים DSG",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s3",
+        "s5"
+      ],
+      "notes": "s5: the 1.5 TSI typically uses dry-clutch DQ200 with lifetime oil. s3: 120,000 km for a '7-speed DSG' without naming the unit. The gearbox type of Israeli cars was not confirmed."
+    },
+    {
+      "id": "coolant",
+      "name": "נוזל קירור",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [],
+      "notes": "No replacement interval found for this engine. Skoda Egypt's table (Octavia A8 1.4, different engine and market) was not used."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול תקופתי לדגמי 2021 ואילך, כולל שמן, מסנן שמן ובדיקות, כולל מע\"מ",
+      "price": 600,
+      "priceMax": null,
+      "provider": "AD Raanana (independent garage)",
+      "date": "read 2026-12-25",
+      "sourceId": "s2"
+    },
+    {
+      "service": "טיפול 15,000 ק\"מ או שנה, אוקטביה 2021 (מסונן לתיבה ידנית; מנוע לא צוין)",
+      "price": 319,
+      "priceMax": 850,
+      "provider": "galgalim price list",
+      "date": "read 2026-12-25",
+      "sourceId": "s1"
+    }
+  ],
+  "missing": [
+    "Champion Motors maintenance document",
+    "Intervals for timing belt, DSG oil, coolant",
+    "Spark plug interval for Israel",
+    "Oil grade, capacity and price; brake fluid price",
+    "Model years 2019-2020; the 1.0 TSI"
+  ],
+  "registry": {
+    "makes": [
+      "סקודה"
+    ],
+    "models": [
+      "OCTAVIA",
+      "OCTAVIA FL"
+    ]
+  },
+  "notes": "REGISTRY (read 2026-12-26): 'OCTAVIA' with engine DFY (1.5 TSI mild hybrid) in 2021-2024 and 'OCTAVIA FL' DXD in 2024-2026. The same names also carry the 1.0 TSI (DLA, 2020-2024), diesels and others, which would match this file. Model years 2019-2020 are in neither Octavia file.",
+  "status": "Weak: schedule from third-party sources, every row labelled as an estimate; no importer document; not verified.",
+  "checkedAgainstSources": "2026-12-26: independent checker (28 confirmed, 1 not supported; corrected here)."
+}

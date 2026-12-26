@@ -391,6 +391,69 @@
       "year": 2022,
       "registryFuel": "בנזין",
       "expectedFile": "hyundai-i20-2022-2023.json"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "NIRO HEV",
+      "year": 2025,
+      "registryFuel": "בנזין",
+      "expectedFile": "kia-niro-2024-2026.json"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "SPORTAGE",
+      "year": 2024,
+      "registryFuel": "בנזין",
+      "expectedFile": "kia-sportage-2022-2026.json"
+    },
+    {
+      "make": "מזדה יפן",
+      "model": "MAZDA3",
+      "year": 2023,
+      "registryFuel": "בנזין",
+      "expectedFile": "mazda-3-2020-2025.json"
+    },
+    {
+      "make": "מזדה יפן",
+      "model": "MAZDA 3",
+      "year": 2019,
+      "registryFuel": "בנזין",
+      "expectedFile": null
+    },
+    {
+      "make": "מיצובישי יפן",
+      "model": "OUTLANDER",
+      "year": 2023,
+      "registryFuel": "בנזין",
+      "expectedFile": "mitsubishi-outlander-2022-2025.json"
+    },
+    {
+      "make": "מיצובישי יפן",
+      "model": "OUTLANDER",
+      "year": 2026,
+      "registryFuel": "בנזין",
+      "expectedFile": null
+    },
+    {
+      "make": "סקודה צ'כיה",
+      "model": "OCTAVIA",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "expectedFile": "skoda-octavia-2021-2026.json"
+    },
+    {
+      "make": "סקודה צ'כיה",
+      "model": "OCTAVIA FL",
+      "year": 2025,
+      "registryFuel": "בנזין",
+      "expectedFile": "skoda-octavia-2021-2026.json"
+    },
+    {
+      "make": "סקודה צ'כיה",
+      "model": "OCTAVIA",
+      "year": 2019,
+      "registryFuel": "בנזין",
+      "expectedFile": null
     }
   ]
 }

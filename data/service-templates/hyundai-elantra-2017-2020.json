@@ -1,0 +1,535 @@
+{
+  "make": "Hyundai",
+  "model": "Elantra (AD)",
+  "vehicleType": "CAR",
+  "yearFrom": 2017,
+  "yearTo": 2020,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 1591,
+    "engineCode": "G4FG",
+    "transmission": "6-speed torque-converter automatic",
+    "note": "6th generation (AD), 1.6 petrol, 127 hp at 6,300 rpm, front-wheel drive. auto.co.il 2017 spec sheet: 1,591 cc, 6-speed planetary automatic. auto.co.il road test of 20.04.2016: port injection (MPI), replacing the earlier engine's direct injection. CONFLICT: carzone's 2017-2020 pages say direct injection; the road test is explicit and is followed. Carzone lists only this 127 hp 1.6 automatic in 2017-2020 (its review text mentions a turbo that is in no trim list). Deliveries per carzone: 3,323 (2017), 2,388 (2018), 1,840 (2019, facelift), 1,104 (2020). Some AD cars were also delivered in 2021 (756, per the existing CN7 file), outside this range. Engine code G4FG comes from a foreign parts-shop search title for the AD 1.6 128 hp [s14], not from an Israeli document."
+  },
+  "israelInterval": {
+    "firstAtKm": null,
+    "km": 15000,
+    "months": 12,
+    "source": "s18",
+    "note": "Importer's manual for the Elantra 2016-2018: schedule columns every 15,000 km / 12 months [s18]."
+  },
+  "collectedBy": "research agent",
+  "collectedAt": "2026-12-25",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "press",
+      "title": "auto.co.il - Hyundai Elantra 2017 spec sheet",
+      "url": "https://www.auto.co.il/cars/hyundai/elantra/2017/528238/",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s2",
+      "type": "press",
+      "title": "auto.co.il - Hyundai Elantra road test (1.6 automatic)",
+      "url": "https://www.auto.co.il/articles/test-drives/110557/",
+      "access": "opened",
+      "date": "2016-04-20"
+    },
+    {
+      "id": "s3",
+      "type": "market average",
+      "title": "carzone.co.il - Elantra 2017 (also the 2018, 2019 and 2020 pages)",
+      "url": "https://www.carzone.co.il/Hyundai/Elantra/2017/",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s4",
+      "type": "market average",
+      "title": "carzone.co.il - Elantra 2019 (facelift)",
+      "url": "https://www.carzone.co.il/Hyundai/Elantra/2019/",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s5",
+      "type": "official manual (third-party mirror)",
+      "title": "Hyundai Elantra 2017 owner's manual, 637 pages, with 'For Europe' and 'Except Europe' tables (mirror excerpts, table text flattened)",
+      "url": "https://www.carmanualsonline.info/hyundai-elantra-2017-owner-s-manual/?srch=service+interval",
+      "access": "opened",
+      "date": "2017"
+    },
+    {
+      "id": "s6",
+      "type": "official manual (third-party mirror)",
+      "title": "Same manual, excerpt with oil, air filter, spark plug and drive belt rows",
+      "url": "https://www.carmanualsonline.info/hyundai-elantra-2017-owner-s-manual/?srch=spark+plug",
+      "access": "opened",
+      "date": "2017"
+    },
+    {
+      "id": "s7",
+      "type": "official manual (third-party mirror)",
+      "title": "Same manual, spark plug search excerpt",
+      "url": "https://www.carmanualsonline.info/hyundai-elantra-2017-owner-s-manual/?srch=spark+plugs",
+      "access": "opened",
+      "date": "2017"
+    },
+    {
+      "id": "s8",
+      "type": "owner report (forum)",
+      "title": "Carsforum - Elantra 2018, advice about an upcoming service",
+      "url": "https://carsforum.co.il/topic/724306-%D7%90%D7%9C%D7%A0%D7%98%D7%A8%D7%94-2018-%D7%94%D7%AA%D7%99%D7%99%D7%A2%D7%A6%D7%95%D7%AA-%D7%A2%D7%9C-%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A7%D7%A8%D7%95%D7%91/",
+      "access": "opened",
+      "date": "2023-06-16"
+    },
+    {
+      "id": "s9",
+      "type": "garage answer",
+      "title": "hyundai-h6.co.il (garage Q&A) - gearbox oil on a 2017 Elantra",
+      "url": "https://hyundai-h6.co.il/%D7%A9%D7%90%D7%9C-%D7%90%D7%AA-%D7%94%D7%9E%D7%95%D7%9E%D7%97%D7%94/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s10",
+      "type": "third-party database",
+      "title": "auto-abc.eu - Elantra 1.6 petrol 2016-2019 service data",
+      "url": "https://www.auto-abc.eu/Hyundai-Elantra/v15133-2016/service",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s11",
+      "type": "garage price list",
+      "title": "A.D. Raanana - Hyundai Elantra / i35 service offer",
+      "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i35/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s12",
+      "type": "parts shop",
+      "title": "carpartsonline.co.il - parts for Hyundai Elantra 1600 2017",
+      "url": "https://carpartsonline.co.il/%D7%97%D7%9C%D7%A7%D7%99%D7%9D/%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99/%D7%90%D7%9C%D7%A0%D7%98%D7%A8%D7%94/1600-2017",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s13",
+      "type": "parts shop",
+      "title": "Autostore - original Hyundai/Kia oil filter 26300-35505",
+      "url": "https://www.autostore.co.il/product/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F-hyundai-kia-26300-35505/",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s14",
+      "type": "parts shop",
+      "title": "onlinecarparts - spark plugs, Elantra AD 1.6 128 hp 2016-2020 G4FG (search result title only)",
+      "url": "https://www.onlinecarparts.co.uk/car-brands/spare-parts-hyundai/elantra-saloon-ad/128261/10251/spark-plug.html",
+      "access": "snippet-only",
+      "date": ""
+    },
+    {
+      "id": "s15",
+      "type": "parts shop",
+      "title": "M.K. Motors - Hyundai/Kia oil filter 26300-35505",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/2630035505",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s16",
+      "type": "parts shop",
+      "title": "Autohitech - original Hyundai oil filter 26300-35505",
+      "url": "https://autohitech.co.il/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-%D7%9B%D7%9C%D7%9C%D7%99-%D7%97%D7%99%D7%A6%D7%95%D7%A0%D7%99",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s17",
+      "type": "owner report (forum)",
+      "title": "Carsforum - automatic gearbox oil change, Hyundai Elantra 2017",
+      "url": "https://carsforum.co.il/topic/687947-%D7%94%D7%97%D7%9C%D7%A4%D7%AA-%D7%A9%D7%9E%D7%9F-%D7%92%D7%99%D7%A8-%D7%9C%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%90%D7%9C%D7%A0%D7%98%D7%A8%D7%94-2017/",
+      "access": "opened",
+      "date": "2021-01-08"
+    },
+    {
+      "id": "s18",
+      "type": "importer document",
+      "title": "Colmobil (Hyundai importer) Hebrew owner's manual: Elantra 2016-2018 (364 pages), table 'regular maintenance - petrol engine (for Europe)', PDF p276-279. The 2019-2021 book shows the same pattern of marks in a scan but was not read row by row",
+      "url": "https://www.hyundaimotors.co.il/maintenance/",
+      "access": "PDF opened in the browser from the importer's manuals page; schedule pages read by text position with pdf.js by the project lead (2026-12-25/26), column headers 15-120 thousand km / 12-96 months confirmed; no second reader",
+      "date": "2016-2018 edition"
+    },
+    {
+      "id": "s19",
+      "type": "Israeli parts shop (price)",
+      "title": "MK Motors and Otopoint: 5W-30 A5/B5 engine oil, 4 L",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/0510000410",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s20",
+      "type": "Israeli parts shop (price)",
+      "title": "Otopoint: Hyundai/Kia original ATF SP-4, 1 L",
+      "url": "https://www.otopoint.co.il/items/2755407-%D7%A9%D7%9E%D7%9F-%D7%92%D7%99%D7%A8-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%A7%D7%99%D7%94-SP4-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%A7%D7%99%D7%94-%D7%9E%D7%A7%D7%95%D7%A8%D7%99",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 3.3,
+          "unit": "ליטר",
+          "spec": "3.3 L drain and refill, 3.7 L total; 0W-30 or 5W-30. Third-party figures [s10], not read in a manual. An Israeli owner plans 5W-30 ACEA A5/B5 [s8].",
+          "priceMin": 129,
+          "priceMax": 149,
+          "priceSource": "s19",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). 129 per 4 L (Hyundai original 05100-00410) to 149 per 4 L (Castrol Magnatec A5); the 4 L pack covers the 3.3 L fill; VAT not stated. The grade itself is not from a manual [s19].",
+          "totalMin": 129,
+          "totalMax": 149,
+          "totalNote": "computed by us from the pack prices"
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Part 26300-35505; fit to the AD 1.6 MPI was not confirmed by an opened catalogue.",
+          "priceMin": 32,
+          "priceMax": 85,
+          "priceSource": "s13, s15, s16, s12",
+          "priceBasis": "per unit: 32 incl. VAT [s13]; 39 [s15]; 65, original, fit list names the hybrid and not this petrol car [s16]; 50-85 on a generic catalogue page titled Elantra 1600 2017 (engine not named, VAT not stated, low confidence) [s12] Checker: generic 'Elantra 1600' catalogue ladder, the same prices appear on the shop's pages for other models; not tied to this engine."
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 22 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s18",
+        "s5",
+        "s6",
+        "s8",
+        "s10",
+        "s19"
+      ],
+      "notes": "IMPORTER DOCUMENT [s18]: Engine oil and oil filter: R in every column. Severe use: 7,500 km / 6 months. | Earlier notes: s5/s6 give the 15,000 km / 12 month replacement; s10 agrees; s8 shows only the 15,000 step. Severe: 7,500 km / 6 months (Europe), 5,000 km / 6 months (except Europe, Middle East).",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 161,
+        "partsMax": 234,
+        "independentMin": 401,
+        "independentMax": 674,
+        "authorizedMin": 521,
+        "authorizedMax": 894
+      },
+      "costMin": 401,
+      "costMax": 894,
+      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר מנוע",
+      "intervalKm": 45000,
+      "intervalMonths": 36,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת מסנן אוויר",
+        "החלפת מסנן אוויר"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Foreign catalogue lists 28113-F2000 for the 2017 Elantra (US engines); not confirmed for the 1.6 MPI. Shaked shows a 30 NIS filter for 'Elantra and Kona' without years: not used.",
+          "priceMin": 45,
+          "priceMax": 290,
+          "priceSource": "s12",
+          "priceBasis": "per unit: 45 aftermarket to 290 original, generic catalogue page titled Elantra 1600 2017 (engine not named, VAT not stated, low confidence) [s12]. OUTLIER: top is more than three times the bottom. Checker: generic 'Elantra 1600' catalogue ladder, the same prices appear on the shop's pages for other models; not tied to this engine."
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s18",
+        "s6",
+        "s7",
+        "s10"
+      ],
+      "notes": "IMPORTER DOCUMENT [s18]: Air filter: I I R I I R I I (replace at 45 and 90). | Earlier notes: Europe table: inspect, replace at 45,000 and 90,000 km; months (36) follow from the 15,000 km / 12 month columns. Replace more often in severe use. The except-Europe air filter row was not readable.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 45,
+        "partsMax": 290,
+        "independentMin": 105,
+        "independentMax": 410,
+        "authorizedMin": 135,
+        "authorizedMax": 470
+      },
+      "costMin": 105,
+      "costMax": 470,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Foreign listings give 97133-F2000 for 2017-2020; not confirmed by an opened catalogue.",
+          "priceMin": 60,
+          "priceMax": 270,
+          "priceSource": "s12",
+          "priceBasis": "per unit: 60 aftermarket to 270 original, generic catalogue page titled Elantra 1600 2017 (engine not named, VAT not stated, low confidence) [s12]. OUTLIER: top is more than three times the bottom. Checker: generic 'Elantra 1600' catalogue ladder, the same prices appear on the shop's pages for other models; not tied to this engine."
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.4,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s18",
+        "s5",
+        "s11"
+      ],
+      "notes": "IMPORTER DOCUMENT [s18]: Climate control filter: R at 30, 60, 90, 120. | Earlier notes: UNCERTAIN: the Europe row shows four R marks in eight 15,000 km columns; the positions were lost in the flattened text, so 30,000 km / 24 months assumes every second column. The except-Europe row shows eight R marks (every 15,000 km / 12 months). s11 (garage, generation not stated) says every 2 years or 30,000 km.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 60,
+        "partsMax": 270,
+        "independentMin": 120,
+        "independentMax": 430,
+        "authorizedMin": 150,
+        "authorizedMax": 510
+      },
+      "costMin": 120,
+      "costMax": 510,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "בדיקת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "Grade and capacity not read for this car.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s5",
+        "s8",
+        "s11"
+      ],
+      "notes": "ESTIMATE: every 2 years or 30,000 km, from an Israeli garage page [s11]. The importer's manual [s18] marks brake/clutch fluid I (inspect) in every column and prints no replacement interval. | Earlier notes: NO REPLACEMENT INTERVAL RECORDED. Europe gasoline row is inspect only (I in all eight columns); the except-Europe row was not readable. An owner also says the service plans show no replacement [s8]. A generic garage page says replace every 2 years or 30,000 km [s11]. Needs a decision or the importer's document.",
+      "noteHe": "הערכה: כל שנתיים או 30,000 ק\"מ, לפי נוהג של מוסכים בישראל. בספר הרכב של היבואן הנוזל רק נבדק בכל טיפול, ולא מודפס מועד להחלפה.",
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 165000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 4,
+          "unit": "יחידה",
+          "spec": "Quantity 4 for the 4-cylinder engine [s1]. Plug part number for the 1.6 MPI not established.",
+          "priceMin": 74,
+          "priceMax": 225,
+          "priceSource": "s12",
+          "priceBasis": "unknown (page does not say per plug or per set): 74 to 225; original 160; generic catalogue page titled Elantra 1600 2017 (engine not named, VAT not stated, low confidence) [s12]. OUTLIER: top is more than three times the bottom. Checker: generic 'Elantra 1600' catalogue ladder, the same prices appear on the shop's pages for other models; not tied to this engine."
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s18",
+        "s6",
+        "s7"
+      ],
+      "notes": "IMPORTER DOCUMENT [s18]: Spark plugs: replace every 165,000 km. | Earlier notes: Both Europe and except-Europe tables: replace every 165,000 km (three excerpts of one manual, counted once). CONFLICT: s10 says 60,000 km; an Israeli owner replaced them at 90,000 km [s8]. The manual is followed. Replace earlier in severe use.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 74,
+        "partsMax": 225,
+        "independentMin": 164,
+        "independentMax": 545,
+        "authorizedMin": 209,
+        "authorizedMax": 705
+      },
+      "costMin": 164,
+      "costMax": 705,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "drive-belts",
+      "name": "בדיקת רצועות הינע",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 90000,
+      "actions": [
+        "בדיקת רצועות הינע"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s18",
+        "s6"
+      ],
+      "notes": "IMPORTER DOCUMENT [s18]: Drive belt: first inspection at 90,000 km or 72 months, then every 30,000 km or 24 months. Inspection only. | Earlier notes: Inspection, not scheduled replacement: first at 90,000 km or 72 months, then every 30,000 km or 24 months (Europe table).",
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 210000,
+      "actions": [
+        "בדיקת מפלס נוזל קירור"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "Capacity and type not read.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s18",
+        "s8"
+      ],
+      "notes": "IMPORTER DOCUMENT [s18]: Engine coolant: first replacement at 210,000 km or 10 years, then every 30,000 km or 24 months. | Earlier notes: NOT ESTABLISHED. The manual's coolant row was not in any readable excerpt. One Israeli owner says it is not due until 210,000 km [s8]; not recorded as an interval.",
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    },
+    {
+      "id": "auto-transmission-fluid",
+      "name": "שמן תיבת הילוכים אוטומטית",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [],
+      "parts": [
+        {
+          "name": "שמן גיר אוטומטי",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "An owner cites 6.7 L (capacity) from the manual and SP4 fluid [s8].",
+          "priceMin": 85,
+          "priceMax": 85,
+          "priceSource": "s20",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). 85 per 1 L; the grade is an owner's citation; page dated 2020-03-01 [s20]."
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s5",
+        "s9",
+        "s8",
+        "s17",
+        "s20"
+      ],
+      "notes": "No interval in regular use. Severe use: replace every 90,000 km (importer's manual [s18]). | No scheduled replacement in normal use: the manual prints 'no check, no service required' (s5) and a garage answers inspection only (s9). Severe use: an owner says the manual calls for replacement at 90,000 km [s17]; the severe row itself was not read.",
+      "noteHe": "לפי ספר הרכב של היבואן אין החלפה קבועה בשימוש רגיל; בתנאי שימוש קשים מחליפים כל 90,000 ק\"מ."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "Periodic service for Hyundai Elantra / i35: oil, original oil filter, checks; incl. labour and VAT. Generation and engine not stated; air filter, cabin filter, brake fluid and plugs extra (600 NIS quoted for 2021 and newer).",
+      "price": 650,
+      "priceMax": null,
+      "provider": "A.D. Raanana (independent garage)",
+      "date": "2026-12-25 (date page was read)",
+      "sourceId": "s11"
+    }
+  ],
+  "missing": [
+    "A second reader for the importer manual; the 2019-2021 book row by row",
+    "Brake fluid replacement interval from the importer or manufacturer (estimate on file)",
+    "Prices for engine oil, brake fluid, coolant; prices tied to this engine",
+    "Official oil capacity and grade",
+    "Authorized-garage prices per service step"
+  ],
+  "status": "Schedule from the importer's Hebrew manual (read by the lead by text position); prices are shop estimates; not verified by a booklet or invoice.",
+  "registry": {
+    "makes": [
+      "יונדאי"
+    ],
+    "models": [
+      "ELANTRA"
+    ]
+  },
+  "notes": "REGISTRY (read 2026-12-26): ELANTRA with engine G4FG, petrol, in 2017-2020 (an LPG row exists for 2020).",
+  "checkedAgainstSources": "2026-12-25: independent checker (29 confirmed, 3 not supported; corrected here); importer manual read by the lead only."
+}

@@ -1,0 +1,638 @@
+{
+  "make": "Hyundai",
+  "model": "Tucson",
+  "registry": {
+    "makes": [
+      "יונדאי"
+    ],
+    "models": [
+      "TUCSON"
+    ]
+  },
+  "vehicleType": "CAR",
+  "yearFrom": 2021,
+  "yearTo": 2025,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 1598,
+    "engineCode": "G4FP",
+    "transmission": "7-speed dual-clutch (DCT), front-wheel drive",
+    "note": "4th generation (NX4), 1.6 T-GDi turbo petrol, 180 hp at launch (s10). Chosen as best seller. carzone deliveries (s9): 2022 the three named 1.6T trims 5,123 of 7,651 (67%), 2.0 Premium 18%; 2023 the named 1.6 trims were Elite 26%, Prestige 17%, Panoramic 15% (58%), Prime 2.0 16%; 2024 three 1.6T trims 1,730 of 3,208 (54%), 2.0 Prime 17%; 2025 three 1.6T trims 2,261 of 4,294 (53%), long hybrid Ultimate 15% (the unnamed rest is not split). 2021 and 2026 deliveries not checked; 2026 spec page still lists 1.6T + 7DCT (s11). NOT covered: 2.0 MPI with 6-speed automatic (2021 to at least 2024) and the hybrid: 1.6 T-GDi HEV with 6-speed automatic, mainly the long 4x4 version (s12), plus a front-wheel-drive European-spec hybrid added in 2026 (press headline, not opened beyond search). This file must not be used for them. Checker's re-count (carzone): named 1.6T petrol trims were 55% (2021), 67% (2022), 58% (2023), 54% (2024), 53% (2025); in 2026 the hybrid leads (68%), so the file ends at 2025. 160 hp from the 2024 facelift."
+  },
+  "israelInterval": {
+    "firstAtKm": null,
+    "km": 15000,
+    "months": 12,
+    "source": "s6",
+    "note": "Israeli garage pages (s6 May 2026, s7) say 15,000 km or one year for Tucson, matching the Europe schedule (s1, s2). No Colmobil document for this generation was opened. Manual table columns are every 30,000 km / 24 months, with oil every 15,000 km / 12 months. No importer document for the petrol car of this generation was found on the importer's manuals page (only hybrid and plug-in books). Outside-Europe table of the same manual: oil every 10,000 km / 12 months."
+  },
+  "collectedBy": "research agent",
+  "collectedAt": "2026-12-25",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "official manual",
+      "title": "Hyundai online owner's manual, Tucson NX4 2025 (en_GN): Europe normal maintenance, 4 table pages",
+      "url": "https://ownersmanual.hyundai.com/full_webhelp/NX4/2025/en_GN/id716a9627f96.html",
+      "access": "opened",
+      "date": "2026-12-25",
+      "note": "Other table pages: id8808cd4e64f, id4bfc48a76dd, ideff6b1abfe1. International edition, not the Israeli importer's. Read through a page-summarising fetch tool, so cell positions in I/R rows need a visual check."
+    },
+    {
+      "id": "s2",
+      "type": "official manual",
+      "title": "Hyundai Tucson owner's manual 2023, Estonian edition (hyundai.fi): maintenance table and capacities",
+      "url": "https://www.hyundai.fi/wp-content/uploads/sites/3/tucson_owners_manual_2023_ee.pdf",
+      "access": "opened",
+      "date": "2026-12-25",
+      "note": "Europe schedule and capacity table. Table layout partly merged in the text layer."
+    },
+    {
+      "id": "s3",
+      "type": "official manual",
+      "title": "Hyundai online manual NX4: except-Europe normal schedule (one page only)",
+      "url": "https://ownersmanual.hyundai.com/full_webhelp/NX4/2025/en_GN/id389fa953b6a.html",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s4",
+      "type": "official manual",
+      "title": "Hyundai online manual NX4: severe usage (Europe and except Europe)",
+      "url": "https://ownersmanual.hyundai.com/full_webhelp/NX4/2025/en_GN/id26f7cffa806.html",
+      "access": "opened",
+      "date": "2026-12-25",
+      "note": "Except-Europe severe page: id3d5d5abd51f."
+    },
+    {
+      "id": "s5",
+      "type": "official manual",
+      "title": "Hyundai online manual NX4: recommended lubricants and capacities; viscosity",
+      "url": "https://ownersmanual.hyundai.com/full_webhelp/NX4/2025/en_GN/idcd4ca75644f.html",
+      "access": "opened",
+      "date": "2026-12-25",
+      "note": "Viscosity page: id2349f800499."
+    },
+    {
+      "id": "s6",
+      "type": "garage price list",
+      "title": "Samarly (self-described authorized Hyundai centre): what a Hyundai service costs, Tucson",
+      "url": "https://samarly.co.il/%D7%9B%D7%9E%D7%94-%D7%A2%D7%95%D7%9C%D7%94-%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9C%D7%A8%D7%9B%D7%91-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%95%D7%9E%D7%94-%D7%9E%D7%A9%D7%A4%D7%99%D7%A2-%D7%A2%D7%9C/",
+      "access": "opened",
+      "date": "2026-05-27"
+    },
+    {
+      "id": "s7",
+      "type": "garage price list",
+      "title": "Eyal Moti car services: Tucson service (2.0 and 1.6 turbo)",
+      "url": "https://eyalm.co.il/%D7%9E%D7%92%D7%96%D7%99%D7%9F-%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%9E%D7%95%D7%A1%D7%9A/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9C%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%98%D7%95%D7%A1%D7%95%D7%9F/",
+      "access": "opened",
+      "date": "2023-05-04"
+    },
+    {
+      "id": "s8",
+      "type": "market average",
+      "title": "galgalim.co.il: 15,000 km service, Tucson 2023",
+      "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1436&manufacturers=22&modle=287&year=2023&gear=2",
+      "access": "opened",
+      "date": "",
+      "note": "The page had manual gear selected, so weak."
+    },
+    {
+      "id": "s9",
+      "type": "market average",
+      "title": "carzone.co.il Tucson deliveries by version 2022, 2023, 2024, 2025",
+      "url": "https://www.carzone.co.il/Hyundai/Tucson/2022/compare/",
+      "access": "opened",
+      "date": "2026-12-25",
+      "note": "Other years: same pattern /2023/compare, /2024/compare/, /2025/compare/. 2021 not opened."
+    },
+    {
+      "id": "s10",
+      "type": "press",
+      "title": "auto.co.il: Tucson 2021 Israeli launch",
+      "url": "https://www.auto.co.il/articles/car-news/local-news/134413/",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s11",
+      "type": "press",
+      "title": "auto.co.il: spec page Tucson 2026 Elite 1.6 turbo petrol, 7-speed DCT, 2WD",
+      "url": "https://www.auto.co.il/cars/hyundai/tucson/2026/580814/",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s12",
+      "type": "press",
+      "title": "auto.co.il: spec page Tucson 2025 Long Ultimate turbo hybrid, 6-speed automatic, 4x4",
+      "url": "https://www.auto.co.il/cars/hyundai/tucson/2025/537604/",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s13",
+      "type": "parts catalogue (foreign, US)",
+      "title": "hyundaipartsdeal: 2022 Tucson oil filter; 28113-N9000; 97133-N9100 (fitment only, no prices used)",
+      "url": "https://www.hyundaipartsdeal.com/oem-2022-hyundai-tucson-oil_filter.html",
+      "access": "opened",
+      "date": "2026-12-25",
+      "note": "Also /genuine/hyundai-filter-air-cleaner~28113-n9000.html and /genuine/hyundai-filter-assy-air~97133-n9100.html."
+    },
+    {
+      "id": "s14",
+      "type": "Israeli parts shop (price)",
+      "title": "MK Motors: Motul 6100 Save-Lite 0W-20 (API SP, ILSAC GF-6A), 4 L",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/113136",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s15",
+      "type": "Israeli parts shop (price)",
+      "title": "VPARTS: oil filter 26350-2M100 / 26350-2M000, Tucson NX4 1.6 T-GDi",
+      "url": "https://vparts.shop/shop/%D7%97%D7%9C%D7%A7%D7%99-%D7%97%D7%99%D7%9C%D7%95%D7%A3-%D7%9C%D7%A8%D7%9B%D7%91/%D7%9E%D7%A1%D7%A0%D7%A0%D7%99%D7%9D/%D7%9E%D7%A1%D7%A0%D7%A0%D7%99-%D7%A9%D7%9E%D7%9F/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%98%D7%95%D7%A1%D7%95%D7%9F-%D7%9E22-1-6/",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s16",
+      "type": "Israeli parts shop (price)",
+      "title": "Just Motor: original spark plug set 18875-08085 (set of 4), Tucson 1.6 turbo from 2021",
+      "url": "https://www.justmotor.co.il/product/%D7%A1%D7%98-%D7%A4%D7%9C%D7%92%D7%99%D7%9D-%D7%9E%D7%A6%D7%AA%D7%99%D7%9D-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%98%D7%95%D7%A1%D7%95%D7%9F-16-%D7%98%D7%95%D7%A8%D7%91%D7%95-%D7%9E21-%D7%9E%D7%A7%D7%95%D7%A8%D7%99",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s17",
+      "type": "Israeli parts shop (price)",
+      "title": "Just Motor: MANN CUK23024 carbon cabin filter",
+      "url": "https://www.justmotor.co.il/product/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%9E%D7%96%D7%92%D7%9F-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%98%D7%95%D7%A1%D7%95%D7%9F-%D7%9E22%D7%A1%D7%95%D7%A0%D7%98%D7%94%D7%A1%D7%A0%D7%98%D7%94-%D7%A4%D7%94%D7%90%D7%99%D7%95%D7%A0%D7%99%D7%A7-5%D7%A7%D7%95%D7%A0%D7%94%D7%90%D7%95%D7%A4%D7%98%D7%99%D7%9E%D7%94%D7%A1%D7%A4%D7%95%D7%A8%D7%98%D7%90%D7%96--mann-%D7%A2%D7%9D-%D7%A4%D7%97%D7%9D",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s18",
+      "type": "Israeli parts shop (price)",
+      "title": "Otopoint: Motul DOT 4 LV, 500 ml",
+      "url": "https://www.otopoint.co.il/items/9376654-%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-Classes-3-4-6-500ML-DOT-4-LV-MOTUL",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s19",
+      "type": "Israeli parts shop (price)",
+      "title": "Just Motor: Hyundai original coolant concentrate 0710000201, 2 L (makes 5 L mixed)",
+      "url": "https://www.justmotor.co.il/product/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-2-%D7%9C%D7%99%D7%98%D7%A8-%D7%A6%D7%91%D7%A2-%D7%90%D7%93%D7%95%D7%9D",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s20",
+      "type": "Israeli parts shop (price)",
+      "title": "Otopoint and Just Motor: Hyundai original MTF & DCTF 70W (04300KX1B0), 1 L",
+      "url": "https://www.otopoint.co.il/items/8574717-%D7%A9%D7%9E%D7%9F-%D7%92%D7%99%D7%A8-HYUNDAI-MTF-DCTF-70W-SINTHETIC-1L-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-original-",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 4.8,
+          "unit": "ליטר",
+          "spec": "SAE 0W-20, API SN PLUS/SP or ILSAC GF-6 (s5, s2). 4.8 L is the manual's change quantity. The Estonian manual gives 5W-30 ACEA A5/B5 for the Middle East. No Israeli price recorded for a pack that names both viscosity and standard.",
+          "priceMin": 149,
+          "priceMax": 149,
+          "priceBasis": "unknown Price by fluid grade, not a listing for this car (estimate). 149 per 4 L pack, VAT not stated; the fill is 4.8 L, so the total is the pack price scaled to 4.8 L by us [s14].",
+          "priceSource": "s14",
+          "totalMin": 179,
+          "totalMax": 179,
+          "totalNote": "computed by us from the pack prices"
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Candidate number 26350-2M000 (filter element) from a US catalogue for 2022 Tucson TCI/GDI (s13); the page does not print '1.6', and fit to Israeli cars is not confirmed. Do NOT assume 26300-35505 (used on the older 2.0).",
+          "priceMin": 120,
+          "priceMax": 120,
+          "priceBasis": "unknown 120.00 on both pages; one names the NX4 1.6 T-GDi from 2021 (2M100), the other the 1.6 for 2022-2026 (2M000), and each lists the other number as an alternative; VAT not stated [s15].",
+          "priceSource": "s15"
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 22 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s6",
+        "s7",
+        "s13",
+        "s14",
+        "s15"
+      ],
+      "notes": "Europe schedule (s1, s2): every 15,000 km or 12 months. Israeli garages state the same for Tucson, not specific to the model year (s6, s7). s1 and s2 are two editions of the same manufacturer schedule. Severe use, except Europe: every 5,000 km or 6 months (s4). The except-Europe normal oil row was not read. The importer's manual for this generation was not read.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 299,
+        "partsMax": 299,
+        "independentMin": 539,
+        "independentMax": 739,
+        "authorizedMin": 659,
+        "authorizedMax": 959
+      },
+      "costMin": 539,
+      "costMax": 959,
+      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן (מסנן אבקנים)",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Candidate number 97133-N9100 (US catalogue, 2022-2026 Tucson, s13); Israeli fit not confirmed.",
+          "priceMin": 175,
+          "priceMax": 224,
+          "priceBasis": "unknown 175 sale price (224 regular), aftermarket (MANN), in stock, VAT not stated; fit to engine G4FP from 11.2020 through a catalogue chain [s17].",
+          "priceSource": "s17"
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.4,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s17"
+      ],
+      "notes": "ESTIMATE: Europe table of the manufacturer's manual; sibling importer books suggest the Israeli table may differ for this row. | Replace in every column of the Europe table (30,000 km / 24 months steps). The older importer manual for the previous generation said 15,000 km; not carried over.",
+      "noteHe": "הערכה: לפי לוח התחזוקה האירופי של היצרן. ספר הרכב של היבואן לדגם זה לא נקרא, וייתכן שהמרווח בישראל שונה.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 175,
+        "partsMax": 224,
+        "independentMin": 235,
+        "independentMax": 384,
+        "authorizedMin": 265,
+        "authorizedMax": 464
+      },
+      "costMin": 235,
+      "costMax": 464,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת מסנן אוויר",
+        "החלפת מסנן אוויר"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Candidate number 28113-N9000 (US catalogue lists it for the 2022-2026 Tucson GDI engine, not the turbo, s13). Fit to 1.6 T-GDi not confirmed.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "notes": "ESTIMATE: Europe table of the manufacturer's manual; sibling importer books suggest the Israeli table may differ for this row. | Europe table alternates inspect / replace on 30,000 km columns, inspect first (Estonian text reads K V K V...), so replacement every 60,000 km / 48 months. Read from text, not from page images: verify. Except Europe (s3): replace at 36 and 72 months (45,000 / 90,000 km); Middle East list: every 12 months. No Israeli evidence which column garages apply.",
+      "noteHe": "הערכה: לפי לוח התחזוקה האירופי של היצרן. ספר הרכב של היבואן לדגם זה לא נקרא, וייתכן שהמרווח בישראל שונה."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת נוזל בלמים (כל 15,000 ק\"מ או שנה)",
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "בקבוק 500 מ\"ל",
+          "spec": "DOT-4 LV (SAE J1704), ISO4925 Class 6. System capacity about 0.82 L LHD (s5); this is not a change quantity.",
+          "priceMin": 42,
+          "priceMax": 42,
+          "priceBasis": "unknown Price by fluid grade, not a listing for this car (estimate). 42 per 500 ml (SAE J1704, ISO 4925 class 6 printed); VAT not stated [s18].",
+          "priceSource": "s18"
+        }
+      ],
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s5",
+        "s18"
+      ],
+      "notes": "ESTIMATE: Europe table of the manufacturer's manual; sibling importer books suggest the Israeli table may differ for this row. | Europe: inspect every 15,000 km / 12 months, replace every 30,000 km / 24 months.",
+      "noteHe": "הערכה: לפי לוח התחזוקה האירופי של היצרן. ספר הרכב של היבואן לדגם זה לא נקרא, וייתכן שהמרווח בישראל שונה.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 42,
+        "partsMax": 42,
+        "independentMin": 162,
+        "independentMax": 282,
+        "authorizedMin": 222,
+        "authorizedMax": 402
+      },
+      "costMin": 162,
+      "costMax": 402,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 75000,
+      "intervalMonths": 60,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 1,
+          "unit": "סט של 4",
+          "spec": "4-cylinder engine. No part number for the 1.6 T-GDi NX4 found in an opened source.",
+          "priceMin": 360,
+          "priceMax": 360,
+          "priceBasis": "unknown 360 per SET of 4, original, in stock, VAT not stated [s16].",
+          "priceSource": "s16",
+          "totalMin": 360,
+          "totalMax": 360,
+          "totalNote": "computed by us from the pack prices"
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s16"
+      ],
+      "notes": "Conflict between editions outside Europe: 75,000 km (2025 edition) and 70,000 km (2023 edition); the Europe table says 75,000 km / 60 months. | 1.6 T-GDi: every 75,000 km (Europe adds 60 months). Same distance in the except-Europe page.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 360,
+        "partsMax": 360,
+        "independentMin": 450,
+        "independentMax": 680,
+        "authorizedMin": 495,
+        "authorizedMax": 840
+      },
+      "costMin": 450,
+      "costMax": 840,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 180000,
+      "actions": [
+        "החלפת נוזל קירור"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": null,
+          "unit": "אריזת 2 ליטר תרכיז",
+          "spec": "Ethylene-glycol coolant for aluminium radiators. System capacity conflicts: 7.2 L 2WD DCT (s5) vs 7.63 L, or 7.83 L Europe/Middle East (s2). Quantity left empty.",
+          "priceMin": 109,
+          "priceMax": 109,
+          "priceBasis": "unknown Price by fluid grade, not a listing for this car (estimate). 109 promotion price per 2 L of concentrate, the maker's own coolant; chemistry not printed on the page; VAT not stated [s19].",
+          "priceSource": "s19"
+        }
+      ],
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 19 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s19"
+      ],
+      "notes": "ESTIMATE: Europe table of the manufacturer's manual; sibling importer books suggest the Israeli table may differ for this row. | First replacement at 180,000 km or 10 years, then every 30,000 km or 24 months.",
+      "noteHe": "הערכה: לפי לוח התחזוקה האירופי של היצרן. ספר הרכב של היבואן לדגם זה לא נקרא, וייתכן שהמרווח בישראל שונה.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 109,
+        "partsMax": 109,
+        "independentMin": 259,
+        "independentMax": 349,
+        "authorizedMin": 334,
+        "authorizedMax": 469
+      },
+      "costMin": 259,
+      "costMax": 469,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "transmission-fluid",
+      "name": "שמן תיבת הילוכים כפולת מצמדים (DCT)",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "אין החלפה מתוכננת בתנאי שימוש רגילים"
+      ],
+      "parts": [
+        {
+          "name": "שמן תיבת הילוכים DCT",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "API GL-4 SAE 70W; 1.6-1.7 L fill (s5).",
+          "priceMin": 195,
+          "priceMax": 197,
+          "priceBasis": "unknown Price by fluid grade, not a listing for this car (estimate). 195 to 197 per 1 L; VAT not stated [s20].",
+          "priceSource": "s20"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s4",
+        "s5",
+        "s20"
+      ],
+      "notes": "Normal use: no check, no service. Severe use (driving conditions listed in s4): replace every 120,000 km. Not recorded as a normal interval."
+    },
+    {
+      "id": "drive-belt",
+      "name": "בדיקת רצועת אביזרים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 90000,
+      "actions": [
+        "בדיקת רצועת אביזרים, מותחן וגלגלות"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s2"
+      ],
+      "notes": "ESTIMATE: Europe table of the manufacturer's manual; sibling importer books suggest the Israeli table may differ for this row. | Inspect first at 90,000 km or 72 months, then every 30,000 km or 24 months. Inspection only.",
+      "noteHe": "הערכה: לפי לוח התחזוקה האירופי של היצרן. ספר הרכב של היבואן לדגם זה לא נקרא, וייתכן שהמרווח בישראל שונה.",
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    },
+    {
+      "id": "fuel-additive",
+      "name": "תוסף דלק",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "הוספת תוסף דלק"
+      ],
+      "parts": [
+        {
+          "name": "תוסף דלק",
+          "quantity": null,
+          "unit": "יחידה",
+          "spec": "Type as specified in the manual; not recorded.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown",
+          "priceSource": ""
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 0,
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "notes": "No interval: both manual editions make the additive conditional on EN228-grade petrol being unavailable. | Europe table: add every 15,000 km or 12 months for G1.6 T-GDi. Whether Israeli garages do this is unknown.",
+      "noteHe": "לפי ספר הרכב נדרש רק כשאין דלק באיכות התקן האירופי; אין מועד קבוע."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול בסיסי (15,000 ק\"מ או שנה)",
+      "price": 550,
+      "priceMax": 900,
+      "provider": "Samarly",
+      "date": "2026-05-27",
+      "sourceId": "s6",
+      "note": "Tucson, range over model years and engines; VAT not stated."
+    },
+    {
+      "service": "טיפול מתקדם (30,000 ק\"מ או שנתיים)",
+      "price": 1200,
+      "priceMax": 2200,
+      "provider": "Samarly",
+      "date": "2026-05-27",
+      "sourceId": "s6",
+      "note": "Same caveat."
+    },
+    {
+      "service": "טיפול שוטף ראשון",
+      "price": 800,
+      "priceMax": 1000,
+      "provider": "Eyal Moti",
+      "date": "2023-05-04",
+      "sourceId": "s7",
+      "note": "Approximate average; 2.0 and 1.6 turbo; VAT not stated."
+    },
+    {
+      "service": "טיפול כ-90,000 ק\"מ",
+      "price": 3500,
+      "priceMax": 4000,
+      "provider": "Eyal Moti",
+      "date": "2023-05-04",
+      "sourceId": "s7",
+      "note": "Approximate average."
+    },
+    {
+      "service": "טיפול 15,000 ק\"מ, טוסון 2023",
+      "price": 400,
+      "priceMax": 700,
+      "provider": "galgalim.co.il",
+      "date": "2026-12-25 (page viewed)",
+      "sourceId": "s8",
+      "note": "Manual gear was selected on the page; weak."
+    }
+  ],
+  "missing": [
+    "Importer's Hebrew manual for the 1.6 T-GDi petrol",
+    "All part prices and confirmed part numbers",
+    "Valve clearance inspection interval",
+    "The 2.0 petrol and the hybrid have no file"
+  ],
+  "status": "Schedule from the manufacturer's Europe table, labelled as estimates: no importer document for this car was read; not verified by a booklet or invoice.",
+  "notes": "REGISTRY (read 2026-12-26): TUCSON with engine G4FP (1.6 turbo petrol) in 2021-2026. The same registry name also carries the 2.0 petrol (G4NL, 2021-2024) and a diesel (2021-2022); a 2.0 petrol car would match this file although its schedule may differ. Hybrids are 'TUCSON HYBRID'. 2021 may include previous-generation cars.",
+  "checkedAgainstSources": "2026-12-25: independent checker (38 confirmed, 1 wrong, 1 not supported; corrected here). No importer document read."
+}

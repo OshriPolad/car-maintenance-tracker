@@ -1,0 +1,558 @@
+{
+  "make": "Kia",
+  "model": "Niro",
+  "registry": {
+    "makes": [
+      "קיה"
+    ],
+    "models": [
+      "NIRO HEV",
+      "NIRO"
+    ]
+  },
+  "vehicleType": "CAR",
+  "yearFrom": 2024,
+  "yearTo": 2026,
+  "engine": {
+    "fuelType": "HYBRID",
+    "displacementCc": 1580,
+    "engineCode": "G4LL",
+    "transmission": "6-speed dual-clutch automatic (DCT)",
+    "note": "2nd generation (SG2) hybrid, 1.6 GDI petrol + electric motor. The SG2 hybrid reached Israel in May 2024 (s5); the Feb 2023 SG2 launch was plug-in and electric only, so yearFrom is 2024, not 2023. Outputs differ by source and year: 141 hp (s5), 129 hp (s6, Aug 2024), 138 hp facelift from Aug 2026 (s7); 6-speed DCT in s6 and s7. Deliveries (s8): 2025 5,400, almost all LX/EX hybrid; 2026 3,336, all hybrid. 2024 SG2 LX 1,511 + EX 1,060; 2023 deliveries were mainly plug-in. Not covered: plug-in hybrid, EV, and Niro Plus (first-generation body)."
+  },
+  "israelInterval": {
+    "firstAtKm": null,
+    "km": 15000,
+    "months": 12,
+    "source": "s1",
+    "note": "Europe table of the importer-hosted Hebrew manual. INFERENCE: the manual also has non-Europe tables (Middle East oil 10,000 km / 12 months) and the part read does not name Israel. Choosing Europe rests on the project's first-generation Niro file, where the importer's single Israel table and Israeli press give 15,000 km / 12 months. No Israeli source specific to the SG2 hybrid interval was found. Oil stays at 15,000 km in both tables unless Israel counts as 'Middle East' (10,000 km); the first-generation file's importer manual says 15,000 km."
+  },
+  "collectedBy": "research agent",
+  "collectedAt": "2026-12-25",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "importer owner's manual (Hebrew, Talcar)",
+      "title": "Talcar-hosted Hebrew Kia Niro hybrid / plug-in hybrid owner's manual (NIRO_PHEV_General_Heb_01), chapter 8 maintenance (printed pp. 8-9 to 8-14) and capacities (pp. 9-9, 9-10)",
+      "url": "https://cdnmedia.kia-israel.co.il/www/cars-book/NIRO_PHEV_General_Heb_01_%D7%A4%D7%9C%D7%90%D7%92%D7%90%D7%99%D7%9F.pdf",
+      "access": "opened",
+      "date": "accessed 2026-12-25",
+      "note": "Read as extracted text through WebFetch summaries; page images NOT viewed. Europe and non-Europe tables; Israel is not named in the part read. File name says PHEV; the content also gives HEV figures."
+    },
+    {
+      "id": "s2",
+      "type": "official manual",
+      "title": "Kia owner's manual web, Niro SG2 (general region, 2023 edition) - scheduled maintenance",
+      "url": "https://ownersmanual.kia.com/full_webhelp/SG2/2023/en_RG/topics/chapter8_4.html",
+      "access": "opened",
+      "date": "accessed 2026-12-25"
+    },
+    {
+      "id": "s3",
+      "type": "official manual",
+      "title": "Kia owner's manual web, Niro SG2 2025 (en_GB) - scheduled maintenance, Europe",
+      "url": "https://ownersmanual.kia.com/full_webhelp/SG2/2025/en_GB/topics/chapter9_4.html",
+      "access": "opened",
+      "date": "accessed 2026-12-25",
+      "note": "Same manufacturer schedule as s2; counted together with it. Also opened: SG2/2024/en_GB/topics/t00730.html."
+    },
+    {
+      "id": "s4",
+      "type": "garage price list",
+      "title": "ad-raanana.co.il - Kia Niro service page (independent garage)",
+      "url": "https://ad-raanana.co.il/%D7%A7%D7%99%D7%94-%D7%A0%D7%99%D7%A8%D7%95/",
+      "access": "opened",
+      "date": "accessed 2026-12-25",
+      "note": "Does not name the generation; splits price at model year 2021."
+    },
+    {
+      "id": "s5",
+      "type": "press",
+      "title": "carzone.co.il news - new Niro hybrid 2024 in Israel",
+      "url": "https://www.carzone.co.il/news/%D7%92%D7%A8%D7%A1%D7%AA-%D7%94%D7%99%D7%91%D7%A8%D7%99%D7%93-%D7%97%D7%93%D7%A9%D7%94-%D7%9C%D7%A7%D7%99%D7%94-%D7%A0%D7%99%D7%A8%D7%95-2024-%D7%9E%D7%97%D7%99%D7%A8-178990-%D7%A9%D7%A7%D7%9C/",
+      "access": "opened",
+      "date": "2024-05-02"
+    },
+    {
+      "id": "s6",
+      "type": "press",
+      "title": "auto.co.il road test - Niro hybrid (second generation)",
+      "url": "https://www.auto.co.il/articles/test-drives/road-tests/137385/",
+      "access": "opened",
+      "date": "2024-08-11"
+    },
+    {
+      "id": "s7",
+      "type": "press",
+      "title": "auto.co.il - facelifted Niro launched in Israel",
+      "url": "https://www.auto.co.il/articles/car-news/local-news/kia-niro-fl/",
+      "access": "opened",
+      "date": "2026-08-05"
+    },
+    {
+      "id": "s8",
+      "type": "market average",
+      "title": "carzone.co.il - Niro 2025 deliveries by version",
+      "url": "https://www.carzone.co.il/Kia/Niro/2025/",
+      "access": "opened",
+      "date": "accessed 2026-12-25",
+      "note": "Also opened: /Kia/Niro (2026 deliveries), /Kia/Niro/2024/, /Kia/Niro/2023/."
+    },
+    {
+      "id": "s9",
+      "type": "parts catalogue (US, fitment only)",
+      "title": "kiapartsnow.com - 2023 Kia Niro 1.6 Kappa PE parts (air filter, cabin filter, oil filter, spark plug, drive belt pages)",
+      "url": "https://www.kiapartsnow.com/oem-2023-kia-niro-spark_plug.html",
+      "access": "opened",
+      "date": "accessed 2026-12-25",
+      "note": "US market; prices not used. Also opened: oem-2023-kia-niro-cabin_air_filter.html, -oil_filter.html, -drive_belt.html, and kiapartsnow.com/oem-2023-kia-niro-air_filter.html."
+    },
+    {
+      "id": "s10",
+      "type": "parts shop",
+      "title": "MK Motors - Hyundai/Kia 5W-30 A5/B5 engine oil 4 L",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/0510000410",
+      "access": "opened",
+      "date": "page copy retrieved 2026-12-02"
+    },
+    {
+      "id": "s11",
+      "type": "parts shop",
+      "title": "autohitech.co.il - engine oils (Castrol GTX 5W-30 A5/B5 5 L)",
+      "url": "https://autohitech.co.il/%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2-%D7%9C%D7%A8%D7%9B%D7%91",
+      "access": "opened",
+      "date": "accessed 2026-12-25"
+    },
+    {
+      "id": "s12",
+      "type": "parts shop",
+      "title": "MK Motors - oil filter 26300-35505",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/2630035505",
+      "access": "opened",
+      "date": "page copy retrieved 2026-12-24"
+    },
+    {
+      "id": "s13",
+      "type": "importer parts price list",
+      "title": "Talcar price for 26300-35505 as recorded in the project's kia-niro.json (s15 there)",
+      "url": "https://kia-israel.co.il/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F-%D7%97%D7%9C%D7%A4%D7%99%D7%9D",
+      "access": "not read in this run: copied from data/service-templates/kia-niro.json",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s14",
+      "type": "parts shop",
+      "title": "Autostore - Motul DOT4 LV Class 6, 500 ml",
+      "url": "https://www.autostore.co.il/product/%D7%A0%D7%95%D7%96%D7%9C-%D7%A9%D7%9E%D7%9F-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-motul-dot4-lv-class-6/",
+      "access": "opened",
+      "date": "accessed 2026-12-25"
+    },
+    {
+      "id": "s15",
+      "type": "parts shop",
+      "title": "Just Motor - Motul DOT4 LV Class 6, 500 ml",
+      "url": "https://www.justmotor.co.il/product/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-motul-dot4-lv-class-6",
+      "access": "opened",
+      "date": "accessed 2026-12-25"
+    },
+    {
+      "id": "s16",
+      "type": "parts shop",
+      "title": "MK Motors - brake fluid page",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%9E%D7%A0%D7%99%D7%9D-%D7%95%D7%AA%D7%95%D7%A1%D7%A4%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A9%D7%9E%D7%9F-%D7%91%D7%9C%D7%9E%D7%99%D7%9D",
+      "access": "opened",
+      "date": "accessed 2026-12-25"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן",
+        "בדיקות תקופתיות לפי ספר הרכב"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 3.8,
+          "unit": "ליטר",
+          "spec": "SAE 5W-30, ACEA A5/B5, 3.8 L drain and refill (s1 p. 9-9)",
+          "priceMin": 129,
+          "priceMax": 185,
+          "priceSource": "s10, s11",
+          "priceBasis": "By grade, not a listing for this car. 129 per 4 L pack (Hyundai/Kia original, s10); 185 per 5 L pack (Castrol GTX A5/B5, s11). VAT not stated. Total Quartz A5/B5 4 L at 130 (bestparts) was out of stock and is not used.",
+          "totalMin": 129,
+          "totalMax": 185,
+          "totalNote": "one pack covers the 3.8 L fill"
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Part number 26300-35505 (s9: US catalogue, 2023 Niro 1.6 Kappa PE; hybrid not named)",
+          "priceMin": 39,
+          "priceMax": 39,
+          "priceSource": "s12, s13",
+          "priceBasis": "per unit. MK Motors 39, VAT and originality not stated, page names no model (s12). Talcar 122.88 before VAT, 145.00 with 18% VAT added by us; copied from kia-niro.json, not re-read (s13). OUTLIER: top is more than three times the bottom. The 145 importer figure was dropped from the range: copied from the first-generation file and not re-read (checker)."
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13"
+      ],
+      "notes": "Europe table: every 15,000 km or 12 months (s1, s2, s3). Non-Europe table in the same manual: Middle East and several other regions 10,000 km or 12 months. The manual also says to add a fuel additive every 15,000 km or 12 months where fuel quality calls for it; not listed as a separate service.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 168,
+        "partsMax": 224,
+        "independentMin": 408,
+        "independentMax": 664,
+        "authorizedMin": 528,
+        "authorizedMax": 884
+      },
+      "costMin": 408,
+      "costMax": 884,
+      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Part number 97133-N9100 (s9, US catalogue). No Israeli price found for this number.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.4,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s9"
+      ],
+      "notes": "ESTIMATE: Europe table of the Kia manual; the non-Europe table differs for this row and no Israeli source settles which applies. | Europe table: R in every 24-month / 30,000 km column. Non-Europe table: R in every 12-month / 15,000 km column. s4 says every 2 years or 30,000 km (generation not named).",
+      "noteHe": "הערכה: לפי הטבלה האירופית בספר הרכב. בטבלה לשאר העולם המרווח שונה, ולא נמצא מסמך שקובע איזו טבלה חלה בישראל."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "DOT-4 (SAE J1704 DOT-4 / ISO 4925 Class 6), quantity 'as required' (s1)",
+          "priceMin": 38,
+          "priceMax": 49,
+          "priceSource": "s14, s15",
+          "priceBasis": "By grade, per 500 ml bottle: 38 incl. VAT (s14); 49, VAT not stated (s15). Motul DOT4 LV in both. Change quantity not sourced."
+        }
+      ],
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s14",
+        "s15"
+      ],
+      "notes": "ESTIMATE: Europe table of the Kia manual; the non-Europe table differs for this row and no Israeli source settles which applies. | Europe table: R every 30,000 km / 24 months. Non-Europe table: replace at 45,000 km / 36 months (except Australia/NZ). s4 says every 2 years or 30,000 km (generation not named).",
+      "noteHe": "הערכה: לפי הטבלה האירופית בספר הרכב. בטבלה לשאר העולם המרווח שונה, ולא נמצא מסמך שקובע איזו טבלה חלה בישראל.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 38,
+        "partsMax": 49,
+        "independentMin": 158,
+        "independentMax": 289,
+        "authorizedMin": 218,
+        "authorizedMax": 409
+      },
+      "costMin": 158,
+      "costMax": 409,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "engine-clutch-actuator-fluid",
+      "name": "החלפת נוזל מפעיל מצמד המנוע (מערכת היברידית)",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל מפעיל מצמד המנוע",
+        "בדיקת צנרת המפעיל"
+      ],
+      "parts": [
+        {
+          "name": "נוזל מפעיל מצמד",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "FMVSS 116 DOT-3 or DOT-4, quantity 'as required' (s1)",
+          "priceMin": 35,
+          "priceMax": 45,
+          "priceSource": "s16",
+          "priceBasis": "By grade, per 500 ml bottle: Liqui Moly DOT4 35, Motul DOT 3&4 45; VAT not stated (s16)."
+        }
+      ],
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE by the project lead, no source: same kind of job as a brake fluid change (bleeding a hydraulic circuit); wide range on purpose",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s16"
+      ],
+      "notes": "Checker: the 2024 and 2025 editions give 30,000 km / 24 months outside Europe too. | Europe: replace every 30,000 km / 24 months. Non-Europe: every 40,000 km / 24 months.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 35,
+        "partsMax": 45,
+        "independentMin": 155,
+        "independentMax": 285,
+        "authorizedMin": 215,
+        "authorizedMax": 405
+      },
+      "costMin": 155,
+      "costMax": 405,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת מסנן אוויר",
+        "החלפת מסנן אוויר מנוע"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Part number 28113-AT100 (s9, US catalogue). No Israeli price found.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s9"
+      ],
+      "notes": "Checker: the English manuals (2023-2025) read I, R, I, R (inspect at 30,000, replace at 60,000); the Hebrew PDF extracts in reverse order because of right-to-left text. | ESTIMATE: Europe table of the Kia manual; the non-Europe table differs for this row and no Israeli source settles which applies. | Europe: inspect at 30,000, replace at 60,000 km / 48 months, alternating (s2, s3 columns I R I R). The Hebrew PDF's extracted text reads 'R I R I', most likely right-to-left order; CHECK against the page image (p. 8-10). Non-Europe: replace at 45,000 / 90,000; China, India, Middle East: every 15,000 km.",
+      "noteHe": "הערכה: לפי הטבלה האירופית בספר הרכב. בטבלה לשאר העולם המרווח שונה, ולא נמצא מסמך שקובע איזו טבלה חלה בישראל."
+    },
+    {
+      "id": "hsg-belt",
+      "name": "החלפת רצועת מתנע-גנרטור היברידי (HSG)",
+      "intervalKm": 105000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת הרצועה כל 15,000 ק\"מ או 12 חודשים",
+        "החלפת רצועת HSG"
+      ],
+      "parts": [
+        {
+          "name": "רצועת HSG",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "s9 lists one drive belt for the 2023 Niro 1.6, 25212-08HA0, without calling it the HSG belt; fit to this job not confirmed. No Israeli price found.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.5,
+        "origin": "ESTIMATE by the project lead, no source: belt replacement; wide range on purpose",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "notes": "Europe and standard non-Europe: inspect every 15,000 km / 12 months, replace every 105,000 km / 48 months. Middle East and some other regions: inspect every 10,000 km, replace at 100,000 km / 48 months."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 150000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 4,
+          "unit": "יחידה",
+          "spec": "Part number 18871-11075, 4 per car (s9, US catalogue). No Israeli price found.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s9"
+      ],
+      "notes": "Every 150,000 km in both tables; no month figure read."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור (מנוע וממיר)",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 180000,
+      "actions": [
+        "החלפת נוזל קירור"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "System capacities: engine 6.7 L plus HEV inverter 1.8 L (s1); ethylene glycol with phosphate. No price looked up as a confirmed grade match.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 19 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "notes": "First replacement at 180,000 km or 120 months, then every 30,000 km or 24 months."
+    },
+    {
+      "id": "dct-fluid",
+      "name": "שמן תיבת הילוכים כפולת מצמדים (DCT) - ללא טיפול תקופתי",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "אין בדיקה או החלפה תקופתית בתנאי שימוש רגילים"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "notes": "Manual: no check, no service in normal use; replace if the gearbox was submerged in water. Severe use: replace every 120,000 km. Capacity 1.6-1.7 L (s1)."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול תקופתי קיה נירו, שנת ייצור 2021 ומעלה (שמן, מסנן שמן מקורי ובדיקות)",
+      "price": 600,
+      "priceMax": null,
+      "provider": "ad-raanana.co.il - independent garage, Ra'anana (incl. VAT; generation and engine not named)",
+      "date": "accessed 2026-12-25",
+      "sourceId": "s4"
+    }
+  ],
+  "missing": [
+    "An authorized-garage invoice or importer statement settling the regional table",
+    "Prices for air filter, cabin filter, spark plugs, HSG belt, coolant",
+    "Authorized-garage prices per service step",
+    "A page-image read of the manual's schedule"
+  ],
+  "notes": "REGISTRY (read 2026-12-26): 'NIRO HEV' with engine G4LL in 2024-2026 (G4LM also in 2026) and 'NIRO' G4LL in 2024-2025. Plug-in, EV and Niro Plus have other names or fuel types and are not covered. The second-generation hybrid reached Israel in May 2024; 2023 has no hybrid of this generation.",
+  "status": "Schedule from the Europe table of the Hebrew manual on the importer's media host; which regional table applies in Israel is not settled; not verified by a booklet or invoice.",
+  "checkedAgainstSources": "2026-12-26: independent checker (47 confirmed, 2 not supported, 1 could not open; corrected here). Manual read as text by agents only, not by the lead."
+}

@@ -183,6 +183,14 @@
       "url": "https://www.otopoint.co.il/",
       "access": "not reopened in this round; taken from the project's night/new/hyundai-kona-2018-2022.json (s17), originally: taken from a finished repository file, NOT reopened in this run",
       "date": "2026-12-23"
+    },
+    {
+      "id": "s18",
+      "type": "Israeli parts shop (price)",
+      "title": "MK Motors: Motul 6100 Save-Lite 0W-20 (API SP, ILSAC GF-6A), 4 L",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/113136",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
+      "date": "read 2026-12"
     }
   ],
   "services": [
@@ -202,10 +210,13 @@
           "quantity": 4.8,
           "unit": "ליטר",
           "spec": "Drain and refill 4.8 L; SAE 0W-20 API SN PLUS/SP or ILSAC GF-6 outside the Middle East, SAE 5W-30 ACEA A5/B5 for the Middle East list (which does not name Israel) (s2). No price recorded for a pack of the right grade",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 149,
+          "priceMax": 149,
+          "priceSource": "s18",
+          "priceBasis": "unknown Price by fluid grade, not a listing for this car (estimate). 149 per 4 L pack, VAT not stated; the fill is 4.8 L, so the total is the pack price scaled to 4.8 L by us. 0W-20 is the manual's grade outside the Middle East list [s18].",
+          "totalMin": 179,
+          "totalMax": 179,
+          "totalNote": "computed by us from the pack prices"
         },
         {
           "name": "מסנן שמן",
@@ -226,9 +237,22 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
-        "s1"
+        "s1",
+        "s18"
       ],
-      "notes": "Colmobil Hebrew owner's manual Tucson hybrid 2025, read by the project lead (s1). Oil and filter replaced at every column."
+      "notes": "Colmobil Hebrew owner's manual Tucson hybrid 2025, read by the project lead (s1). Oil and filter replaced at every column.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 299,
+        "partsMax": 299,
+        "independentMin": 539,
+        "independentMax": 739,
+        "authorizedMin": 659,
+        "authorizedMax": 959
+      },
+      "costMin": 539,
+      "costMax": 959,
+      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "air-filter",
@@ -272,24 +296,13 @@
       "actions": [
         "בדיקת מסנן מזגן (החלפה לפי הצורך)"
       ],
-      "parts": [
-        {
-          "name": "מסנן מזגן",
-          "quantity": 1,
-          "unit": "יחידה",
-          "spec": "Original 97133-L1000: 305.00 before VAT as printed on the importer list, 359.90 with 18% VAT added by us (s13). The number is one of five listed for the G4FT hybrid (s10: L1000, L1100, N9000, N9100, R2000); confirm by VIN. No aftermarket price for this car found",
-          "priceMin": 359.9,
-          "priceMax": 359.9,
-          "priceSource": "s13",
-          "priceBasis": "per unit"
-        }
-      ],
+      "parts": [],
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
         "s1"
       ],
-      "notes": "Colmobil Hebrew owner's manual Tucson hybrid 2025, read by the project lead (s1). The row is INSPECT at every column; no replacement interval is printed in the lead's reading. Do not present as a scheduled replacement. s12 (garage, not hybrid-specific) replaces every 2 years or 30,000 km.",
+      "notes": "Part price for reference (not charged at an inspection): Original 97133-L1000: 305.00 before VAT as printed on the importer list, 359.90 with 18% VAT added by us (s13). The number is one of five listed for the G4FT hybrid (s10: L1000, L1100, N9000, N9100, R2000); confirm by VIN. No aftermarket price for this car found | Colmobil Hebrew owner's manual Tucson hybrid 2025, read by the project lead (s1). The row is INSPECT at every column; no replacement interval is printed in the lead's reading. Do not present as a scheduled replacement. s12 (garage, not hybrid-specific) replaces every 2 years or 30,000 km.",
       "costNote": "Inspection done as part of the periodic visit; no separate price."
     },
     {

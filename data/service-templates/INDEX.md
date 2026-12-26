@@ -12,7 +12,7 @@ Collected 2026-12-02. Every file is `"verified": false` until checked against a 
 | `hyundai-ioniq.json` | Hyundai Ioniq (AE) Hybrid | 2016-2022 | 15,000 km | 8/9 | 422-817 | 542-1037 | 499-1194 (5) | DRAFT |
 | `hyundai-kona-hybrid-2020-2022.json` | Hyundai Kona Hybrid (1st generation) | 2020-2022 | 15,000 km (importer's Hebrew manual 2022) | 9/9 (1 inspections) | 504-817 | 624-1037 | 499-1276 (3) | DRAFT |
 | `hyundai-kona.json` | Hyundai Kona | 2023-2026 | 15,000 km | 8/8 | 439-757 | 559-977 | 812 avg, all Hyundai (1) | DRAFT |
-| `hyundai-tucson-hybrid-2025-2026.json` | Hyundai Tucson Hybrid (NX4 facelift) | 2025-2026 | 15,000 km (importer's Hebrew manual 2025) | 8/8 (1 inspections) | no total (a part price is missing) | - | 650-2500 (3) | DRAFT |
+| `hyundai-tucson-hybrid-2025-2026.json` | Hyundai Tucson Hybrid (NX4 facelift) | 2025-2026 | 15,000 km (importer's Hebrew manual 2025) | 8/8 (1 inspections) | 539-739 | 659-959 | 650-2500 (3) | DRAFT |
 | `hyundai-tucson.json` | Hyundai Tucson | 2016-2020 | 15,000 km (importer's Hebrew manual, 2015-2017 edition) | 7/8 (brake fluid interval is an open conflict) | 422-745 | 542-965 | 450-1200 (5) | DRAFT |
 | `kia-niro.json` | Kia Niro | 2017-2022 | 15,000 km | 8/9 | 408-827 | 528-1047 | 499-650 (3) | DRAFT |
 | `kia-picanto-2017-2020.json` | Kia Picanto | 2017-2020 | 15,000 km | 7/7 | 343-825 | 463-1045 | 450-1150 (10) | DRAFT |

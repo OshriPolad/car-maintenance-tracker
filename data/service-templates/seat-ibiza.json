@@ -221,6 +221,22 @@
       "url": "https://harel-parts.co.il/shop/%D7%97%D7%9C%D7%A7%D7%99-%D7%97%D7%99%D7%9C%D7%95%D7%A3/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F-vag-04e115561h/",
       "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s25",
+      "type": "Israeli forum (owner's phone quote)",
+      "title": "CarsForum: 30,000 km service for a 2017 Ibiza 1.0 TSI DSG, phone quote from an authorized dealer in Haifa",
+      "url": "https://carsforum.co.il/topic/658690-%D7%98%D7%99%D7%A4%D7%95%D7%9C-30000-%D7%90%D7%99%D7%91%D7%99%D7%96%D7%94-17/",
+      "access": "opened by a research agent and re-opened by an independent checker (2026-12-25)",
+      "date": "2019-05"
+    },
+    {
+      "id": "s26",
+      "type": "garage price list",
+      "title": "VAG Israel (independent specialist, Be'er Sheva): DSG price table, DQ200 gear oil and mechatronic fluid change",
+      "url": "https://vagisrael.co.il/dsg-il",
+      "access": "opened by a research agent and re-opened by an independent checker (2026-12-25)",
+      "date": "no date; read 2026-12"
     }
   ],
   "services": [
@@ -683,6 +699,22 @@
       "date": "2025-05-29",
       "sourceId": "s2",
       "note": "Average 802.76; highest paid 1,460.8; 88% under 1,200. Source page: midrag.co.il/Content/PriceList/119293"
+    },
+    {
+      "service": "טיפול 30,000 ק\"מ: שמן ומסנן שמן, מסנן מזגן, מסנן אוויר, נוזל בלמים (מוסך מורשה)",
+      "price": 1500,
+      "priceMax": null,
+      "provider": "Verbal phone quote of 'about 1,500' from an unnamed authorized dealer in Haifa, reported by the owner; VAT not stated",
+      "date": "2019-05",
+      "sourceId": "s25"
+    },
+    {
+      "service": "החלפת שמן תיבת DSG ונוזל מכטרוניקה (DQ200), מחיר לעבודה בודדת",
+      "price": 600,
+      "priceMax": null,
+      "provider": "VAG Israel, one independent garage; incl. oil, labour and consumables; VAT not stated; names the DQ200 gearbox, not the car. The 60,000 km interval on that page is the garage's own recommendation and is NOT used.",
+      "date": "2026-12",
+      "sourceId": "s26"
     }
   ],
   "missing": [

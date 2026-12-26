@@ -196,6 +196,30 @@
       "url": "https://www.solomycar.co.il/item/14360/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%9E%D7%96%D7%92%D7%9F-%D7%9E%D7%99%D7%A6%D7%95%D7%91%D7%99%D7%A9%D7%99-%D7%9C%D7%A0%D7%A1%D7%A8-%D7%90%D7%90%D7%95%D7%98%D7%9C%D7%A0%D7%93%D7%A8-%D7%9E08",
       "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s23",
+      "type": "parts shop",
+      "title": "MK Motors: original Mitsubishi CVT fluid MZ320262 (J4), 4 L; the page lists the Outlander among its models",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/mz320262",
+      "access": "opened by a research agent and re-opened by an independent checker (2026-12-25)",
+      "date": "no date; read 2026-12"
+    },
+    {
+      "id": "s24",
+      "type": "parts shop",
+      "title": "Ambil Shop: Mitsubishi CVT fluid MZ320262 (J4), 4 L, sale price 528 (regular 660)",
+      "url": "https://ambil-shop.co.il/product/28541/",
+      "access": "opened by a research agent and re-opened by an independent checker (2026-12-25)",
+      "date": "no date; read 2026-12"
+    },
+    {
+      "id": "s25",
+      "type": "Israeli forum (owner's quote)",
+      "title": "CarsForum: gearbox oil for a 2018 Mitsubishi Outlander",
+      "url": "https://carsforum.co.il/topic/705361-%D7%A9%D7%9E%D7%9F-%D7%92%D7%99%D7%A8-%D7%9E%D7%99%D7%A6%D7%95%D7%91%D7%99%D7%A9%D7%99-%D7%90%D7%95%D7%98%D7%9C%D7%A0%D7%93%D7%A8-2018/",
+      "access": "opened by a research agent and re-opened by an independent checker (2026-12-25)",
+      "date": "2022-01"
     }
   ],
   "services": [
@@ -514,10 +538,13 @@
           "name": "נוזל CVT",
           "quantity": null,
           "unit": "ליטר",
-          "spec": "",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": ""
+          "spec": "Mitsubishi CVT fluid J4, part number MZ320262 (by part number; that the 2.0 engine's gearbox needs J4 is not confirmed by an official document)",
+          "priceMin": 399,
+          "priceMax": 528,
+          "priceSource": "s23, s24",
+          "priceBasis": "Per 4 L pack, as the shops show it: MK Motors 399, VAT not stated, original [s23]; Ambil 528, VAT not stated, sale price (660 regular) [s24]. One pack is what a partial drain-and-fill uses according to a forum thread [s25]; the full capacity is not sourced.",
+          "totalMin": 399,
+          "totalMax": 528
         }
       ],
       "labourHours": {
@@ -532,13 +559,24 @@
         "s2",
         "s3",
         "s7",
-        "s11"
+        "s11",
+        "s23",
+        "s24",
+        "s25"
       ],
       "notes": "Official Mitsubishi table for this model (Australian market), read 2026-12-02: automatic transmission / CVT fluid every 90,000 km (severe use 45,000 km). An Israeli site says every fourth service or 80,000 km.",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Not computed: a part price or the interval is missing."
+      "cost": {
+        "type": "estimated",
+        "partsMin": 399,
+        "partsMax": 528,
+        "independentMin": 639,
+        "independentMax": 1128,
+        "authorizedMin": 759,
+        "authorizedMax": 1428
+      },
+      "costMin": 639,
+      "costMax": 1428,
+      "costNote": "Partial drain-and-fill: one 4 L pack + estimated labour. A 2022 forum quote of 900 NIS for this job falls inside the range."
     }
   ],
   "realServicePrices": [
@@ -581,13 +619,21 @@
       "provider": "MK Motors",
       "date": "2026-12-02",
       "sourceId": "s17"
+    },
+    {
+      "service": "החלפה חלקית של שמן תיבת CVT",
+      "price": 900,
+      "priceMax": null,
+      "provider": "Quote from an independent garage reported by the owner of a 2018 Outlander; VAT not stated",
+      "date": "2022-01",
+      "sourceId": "s25"
     }
   ],
   "missing": [
     "Importer (Colmobil) confirmation of the 15,000 km interval (one Israeli site says 20,000 km)",
     "Petrol fuel filter: the official table says every 150,000 km or 10 years (not yet a service entry)",
-    "CVT fluid spec and volume; brake fluid quantity",
-    "Oil price specific to this model; spark plug price basis"
+    "Oil price specific to this model; spark plug price basis",
+    "CVT fluid spec for the 2.0 engine from an official document, and its full volume; brake fluid quantity"
   ],
   "status": "DRAFT - good: full schedule from Mitsubishi's official table for this model (Australian market); Israeli interval not confirmed by the importer",
   "checkedAgainstSources": "2026-12-02",

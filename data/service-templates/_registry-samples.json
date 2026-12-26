@@ -316,6 +316,20 @@
       "expectedFile": null
     },
     {
+      "make": "קיה ד. קוריאה",
+      "model": "PICANTO",
+      "year": 2025,
+      "registryFuel": "בנזין",
+      "expectedFile": "kia-picanto-2021-2024.json"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "PICANTO",
+      "year": 2026,
+      "registryFuel": "בנזין",
+      "expectedFile": null
+    },
+    {
       "make": "יונדאי ד. קורי",
       "model": "I20",
       "year": 2024,

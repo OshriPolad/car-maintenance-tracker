@@ -197,6 +197,14 @@
       "url": "https://www.solomycar.co.il/item/19609/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%9E%D7%96%D7%92%D7%9F-%D7%9E%D7%96%D7%93%D7%94-3-CX5-%D7%9E14-%D7%9E%D7%96%D7%93%D7%94-6-%D7%9E13",
       "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s22",
+      "type": "garage price list",
+      "title": "AD Raanana: Mazda 3 2.0 (BM) basic service offer, labour and VAT included",
+      "url": "https://ad-raanana.co.il/%D7%9E%D7%90%D7%96%D7%93%D7%94-3-%D7%A0%D7%A4%D7%97-2-0-%D7%93%D7%95%D7%A8-3-%D7%93%D7%92%D7%9D-bm/",
+      "access": "opened by a research agent and re-opened by an independent checker (2026-12-25)",
+      "date": "no date; read 2026-12"
     }
   ],
   "services": [
@@ -618,6 +626,14 @@
       "provider": "מידרג - מדריך מחירים",
       "date": "2026-12-02",
       "sourceId": "s16"
+    },
+    {
+      "service": "טיפול בסיסי: שמן מנוע, מסנן שמן, בדיקות",
+      "price": 780,
+      "priceMax": 930,
+      "provider": "AD Raanana; 780 for club members, 930 list price; incl. labour and VAT; filters, brake fluid and plugs are extra",
+      "date": "2026-12",
+      "sourceId": "s22"
     }
   ],
   "missing": [

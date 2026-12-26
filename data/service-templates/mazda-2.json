@@ -192,6 +192,22 @@
       "url": "https://www.mosheparts.co.il/product/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%9E%D7%96%D7%93%D7%94-fl22-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-378l",
       "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s21",
+      "type": "garage price list",
+      "title": "AD Raanana: Mazda 2 1.5 from 2014 basic service offer, labour and VAT included",
+      "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%9E%D7%90%D7%96%D7%93%D7%94-2-dj%D7%82%D7%81-%D7%A0%D7%A4%D7%97-1-5-%D7%9E%D7%A9%D7%A0%D7%AA-2014/",
+      "access": "opened by a research agent and re-opened by an independent checker (2026-12-25)",
+      "date": "no date; read 2026-12"
+    },
+    {
+      "id": "s22",
+      "type": "Israeli forum (garage figure quoted by a member)",
+      "title": "CarsForum: 60,000 km service for a 2015 Mazda 2",
+      "url": "https://carsforum.co.il/topic/648296-%D7%98%D7%99%D7%A4%D7%95%D7%9C-60000-%D7%A7quot%D7%9E-%D7%9C%D7%9E%D7%90%D7%96%D7%93%D7%94-2-%D7%94%D7%97%D7%93%D7%A9%D7%94-2015/",
+      "access": "opened by a research agent and re-opened by an independent checker (2026-12-25)",
+      "date": "2018-10"
     }
   ],
   "services": [
@@ -631,6 +647,22 @@
       "date": "2022-11-30 (page last-modified)",
       "sourceId": "s14",
       "note": "Range including VAT across all listed Mazda models (2, 3, 5, 6, MX-5, CX-5, BT-50), described by the garage as an estimate; not Mazda 2-specific and no contents listed."
+    },
+    {
+      "service": "טיפול בסיסי: שמן מנוע, מסנן שמן, בדיקות",
+      "price": 780,
+      "priceMax": 930,
+      "provider": "AD Raanana; 780 for club members, 930 list price; incl. labour and VAT; filters, brake fluid and plugs are extra",
+      "date": "2026-12",
+      "sourceId": "s21"
+    },
+    {
+      "service": "טיפול 60,000 ק\"מ: שמן, מסננים, נוזל בלמים",
+      "price": 630,
+      "priceMax": null,
+      "provider": "A garage's figure quoted in the forum for a 2015 Mazda 2; incl. VAT",
+      "date": "2018-10",
+      "sourceId": "s22"
     }
   ],
   "missing": [

@@ -706,6 +706,14 @@
       "date": "2026-12-04",
       "sourceId": "s11",
       "note": "Date of the service not shown; page read 2026-12-04"
+    },
+    {
+      "service": "טיפול 30,000 ק\"מ או שנתיים (טווח הצעות מוסכים)",
+      "price": 430,
+      "priceMax": 990,
+      "provider": "Galgalim garage-quote range for the whole visit; VAT not stated, no price date, engine not named, contents not listed; the page says Elantra 2023 and does not say hybrid",
+      "date": "2026-12",
+      "sourceId": "s9"
     }
   ],
   "missing": [

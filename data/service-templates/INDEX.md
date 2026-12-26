@@ -15,7 +15,7 @@ Collected 2026-12-02. Every file is `"verified": false` until checked against a 
 | `hyundai-tucson.json` | Hyundai Tucson | 2016-2020 | 15,000 km (importer's Hebrew manual, 2015-2017 edition) | 7/8 (brake fluid interval is an open conflict) | 422-745 | 542-965 | 450-1200 (5) | DRAFT |
 | `kia-niro.json` | Kia Niro | 2017-2022 | 15,000 km | 8/9 | 408-827 | 528-1047 | 499-650 (3) | DRAFT |
 | `kia-picanto-2017-2020.json` | Kia Picanto | 2017-2020 | 15,000 km | 7/7 | 343-825 | 463-1045 | 450-1150 (10) | DRAFT |
-| `kia-picanto-2021-2024.json` | Kia Picanto | 2021-2024 | 15,000 km | 7/7 | 498-825 | 618-1045 | 450-1150 (10) | DRAFT |
+| `kia-picanto-2021-2024.json` | Kia Picanto | 2021-2025 | 15,000 km | 7/7 | 498-825 | 618-1045 | 450-1150 (10) | DRAFT |
 | `kia-sportage.json` | Kia Sportage | 2016-2021 | 15,000 km | 7/7 | 442-725 | 562-945 | 650-1000 (3) | DRAFT |
 | `kymco-movie-125.json` | Kymco Movie S 125i (מובי S 125) | 2019-2025 | 1,000 then every 4,000 km (importer price list) | 7/9 | - | 374-1753 (21) | USABLE WITH GAPS, importer service prices 2026 |
 | `mazda-2.json` | Mazda 2 | 2015-2025 | 15,000 km | 8/8 | 405-704 | 525-864 | 500-975 (4) | DRAFT |

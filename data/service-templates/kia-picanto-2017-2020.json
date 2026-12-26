@@ -262,6 +262,30 @@
       "url": "https://cdnmedia.kia-israel.co.il/www/cars-book/Picanto-2017-2020.pdf",
       "access": "opened in a browser by the lead; schedule read by text position and checked against the page image",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s30",
+      "type": "Israeli forum (owner's quote)",
+      "title": "CarsForum: Kia Picanto 2018, 4-year service at an authorized garage",
+      "url": "https://carsforum.co.il/topic/712355-%D7%A7%D7%99%D7%94-%D7%A4%D7%99%D7%A7%D7%A0%D7%98%D7%95-2018-%D7%98%D7%99%D7%A4%D7%95%D7%9C-4-%D7%A9%D7%A0%D7%99%D7%9D-%D7%94%D7%AA%D7%99%D7%99%D7%A2%D7%A6%D7%95%D7%AA-%D7%A2%D7%9C-%D7%94%D7%9E%D7%97%D7%99%D7%A8/",
+      "access": "opened by a research agent and re-opened by an independent checker (2026-12-25)",
+      "date": "2022-07-11"
+    },
+    {
+      "id": "s31",
+      "type": "Israeli forum (owner's quote)",
+      "title": "CarsForum: Picanto 2018, authorized garage quote in Ashdod",
+      "url": "https://carsforum.co.il/topic/703281-%D7%A4%D7%99%D7%A7%D7%A0%D7%98%D7%95-2018-%D7%9E%D7%95%D7%A1%D7%9A-%D7%A7%D7%99%D7%94-%D7%9E%D7%95%D7%9E%D7%9C%D7%A5-%D7%91%D7%90%D7%99%D7%96%D7%95%D7%A8-%D7%90%D7%A9%D7%93%D7%95%D7%93-%D7%A9%D7%9C%D7%90-%D7%9E%D7%95%D7%A8%D7%A9%D7%94-%D7%99%D7%91%D7%95%D7%90%D7%9F-%D7%90%D7%95-%D7%93%D7%95%D7%95%D7%A7%D7%90-%D7%9B%D7%9F/",
+      "access": "opened by a research agent and re-opened by an independent checker (2026-12-25)",
+      "date": "2021-11-21"
+    },
+    {
+      "id": "s32",
+      "type": "garage price list",
+      "title": "AD Raanana (independent garage): Kia Picanto periodic service offer, labour and VAT included",
+      "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A7%D7%99%D7%94-%D7%A4%D7%99%D7%A7%D7%A0%D7%98%D7%95/",
+      "access": "opened by a research agent and re-opened by an independent checker (2026-12-25)",
+      "date": "no date; read 2026-12"
     }
   ],
   "services": [
@@ -699,6 +723,30 @@
       "provider": "Abira",
       "date": "2020",
       "sourceId": "s17"
+    },
+    {
+      "service": "טיפול 4 שנים: שמן ומסנן שמן, מסנן אוויר, נוזל בלמים (מוסך מורשה)",
+      "price": 1004,
+      "priceMax": null,
+      "provider": "Authorized garage quote reported by the owner of a 2018 Picanto; VAT not stated",
+      "date": "2022-07-11",
+      "sourceId": "s30"
+    },
+    {
+      "service": "טיפול: מסנן שמן, מסנן אוויר, מסנן מזגן, נוזל בלמים (מוסך מורשה)",
+      "price": 1300,
+      "priceMax": null,
+      "provider": "Authorized garage quote reported by the owner of a 2018 Picanto; VAT not stated",
+      "date": "2021-11-21",
+      "sourceId": "s31"
+    },
+    {
+      "service": "טיפול תקופתי בסיסי: שמן מנוע, מסנן שמן, בדיקות (מוסך עצמאי)",
+      "price": 650,
+      "priceMax": null,
+      "provider": "AD Raanana; incl. labour and VAT; air filter, cabin filter and brake fluid are extra",
+      "date": "2026-12",
+      "sourceId": "s32"
     }
   ],
   "missing": [

@@ -1,0 +1,699 @@
+{
+  "make": "Toyota",
+  "model": "Corolla",
+  "registry": {
+    "makes": [
+      "טויוטה"
+    ],
+    "models": [
+      "COROLLA"
+    ]
+  },
+  "vehicleType": "CAR",
+  "yearFrom": 2017,
+  "yearTo": 2018,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 1598,
+    "engineCode": "1ZR-FAE",
+    "transmission": "CVT automatic; a 6-speed manual GLI sold in tiny numbers",
+    "note": "11th generation facelift sedan, 1.6 petrol 132 hp. 2017: carzone lists 9,142 deliveries, all 1.6: Sun CVT 5,936, GLI CVT 2,179, 50th CVT 1,012, GLI manual 15 (s3). auto.co.il lists the same four 1.6 versions for 2017 and 2018 (s4, s5). 2018 delivery figures not checked. The engine code 1ZR-FAE was taken from the task and matched to s2's engine list; no Israeli source opened here prints it, and the registry (degem_manoa) was not checked. Engine code 1ZR-FAE is printed on the importer sheet [s19]. 2018 deliveries: 5,828, all 1.6 petrol (carzone 2018, found by the checker)."
+  },
+  "israelInterval": {
+    "firstAtKm": 15000,
+    "km": 15000,
+    "months": 12,
+    "source": "s19",
+    "note": "Importer maintenance sheet for the Corolla 1ZR-FAE (2013-): every column is 15,000 km / 12 months [s19]. The sheet is listed for 2017; 2018 is the same generation and has no sheet listed."
+  },
+  "collectedBy": "research agent",
+  "collectedAt": "2026-12-25",
+  "verified": false,
+  "notes": "The importer's maintenance sheet and owner's manual for this car were NOT opened (books.union-motors.co.il is not reachable with the fetch tool), and no Union Motors parts price was read. Per-item km rest mainly on one Israeli third-party table. registry.models is left empty: the registry model strings were not checked. Do not merge with the hybrid file without keeping engines apart. | REGISTRY (read 2026-12-26): COROLLA with engine 1ZR, petrol, in 2017 and 2018.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "press",
+      "title": "Queen of the Road - Toyota Corolla service guide with a per-km table for Corolla 1.6, 2013-2017 (published 2021-01-06)",
+      "url": "https://www.queenoftheroad.co.il/?p=78127",
+      "access": "opened",
+      "date": "2021-01-06"
+    },
+    {
+      "id": "s2",
+      "type": "official manual",
+      "title": "Toyota Maintenance Schedule Europe, Auris (NRE180, ZRE185 with 1ZR-FAE), 14/02/2013 - sister model, not the Corolla",
+      "url": "https://www.toyota-tech.eu/MS/PDFS/4ebad8ab76bc4a70ac358b024461a781.pdf",
+      "access": "opened",
+      "date": "2013-02-14"
+    },
+    {
+      "id": "s3",
+      "type": "press",
+      "title": "carzone.co.il - Toyota Corolla 2017 deliveries by version",
+      "url": "https://www.carzone.co.il/Toyota/Corolla/2017/",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s4",
+      "type": "press",
+      "title": "auto.co.il - Toyota Corolla 2017 versions",
+      "url": "https://www.auto.co.il/cars/toyota/corolla/2017/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s5",
+      "type": "press",
+      "title": "auto.co.il - Toyota Corolla 2018 versions",
+      "url": "https://www.auto.co.il/cars/toyota/corolla/2018/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s6",
+      "type": "forum",
+      "title": "carsforum.co.il - which spark plugs fit a 2014 Corolla (user posts)",
+      "url": "https://carsforum.co.il/topic/618412-%D7%90%D7%99%D7%96%D7%94-%D7%9E%D7%A6%D7%AA%D7%99%D7%9D-%D7%99%D7%A9-%D7%91%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%A7%D7%95%D7%A8%D7%95%D7%9C%D7%94-2014-%D7%9E%D7%A7%D7%95%D7%A8%D7%99%D7%99%D7%9D/",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s7",
+      "type": "technical reference site",
+      "title": "cararac.com - Corolla engine oil capacity (third party, not engine-code specific)",
+      "url": "https://cararac.com/engine_oil/toyota/corolla.html",
+      "access": "opened",
+      "date": ""
+    },
+    {
+      "id": "s8",
+      "type": "parts shop",
+      "title": "autohitech - Toyota oil filter 04152-YZZA6, fitment list includes Corolla 1.6 2009-2021",
+      "url": "https://autohitech.co.il/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-%D7%A7%D7%95%D7%A8%D7%95%D7%9C%D7%94-%D7%90%D7%95%D7%A8%D7%99%D7%A1",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s9",
+      "type": "parts shop",
+      "title": "carpartsonline - Toyota Corolla 1600 2017 (generic catalogue, low confidence)",
+      "url": "https://www.carpartsonline.co.il/%D7%97%D7%9C%D7%A7%D7%99%D7%9D/%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94/%D7%A7%D7%95%D7%A8%D7%95%D7%9C%D7%94/1600-2017",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s10",
+      "type": "parts shop",
+      "title": "shakedparts - cabin filter, Corolla from 2008 (shared listing)",
+      "url": "https://www.shakedparts.com/p/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%9E%D7%96%D7%92%D7%9F-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%A7%D7%95%D7%A8%D7%95%D7%9C%D7%94-%D7%9E08-%D7%99%D7%90%D7%A8%D7%99%D7%A1-%D7%9E10-%D7%94%D7%99%D7%99%D7%9C%D7%A7%D7%A1-%D7%95%D7%99%D7%92%D7%95-%D7%9E06-%D7%9C%D7%A0%D7%93-%D7%A7%D7%A8%D7%95%D7%96%D7%A8-%D7%9E09",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s11",
+      "type": "parts shop",
+      "title": "autohitech - service kit Corolla 1600 2008-2018",
+      "url": "https://autohitech.co.il/catalog.asp?page=newshowprod.asp&prodid=2481953",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s12",
+      "type": "garage price list",
+      "title": "MK Motors - annual service package, Toyota Corolla (engine and years not stated)",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%99%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94%D7%A7%D7%95%D7%A8%D7%95%D7%9C%D7%94",
+      "access": "opened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s13",
+      "type": "Israeli parts shop (price page)",
+      "title": "Otopoint: Brembo DOT 4 brake fluid, 500 ml",
+      "url": "https://www.otopoint.co.il/items/7956255-%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-DOT-4-brembo-%D7%91%D7%A8%D7%9E%D7%91%D7%95",
+      "access": "not opened in this run; copied from toyota-corolla.json (read there 2026-12-25)",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s14",
+      "type": "Israeli parts shop (price page)",
+      "title": "MK Motors brake-fluid page: Liqui Moly DOT4 500 ml and Motul DOT 3 & 4 500 ml",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%9E%D7%A0%D7%99%D7%9D-%D7%95%D7%AA%D7%95%D7%A1%D7%A4%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A9%D7%9E%D7%9F-%D7%91%D7%9C%D7%9E%D7%99%D7%9D",
+      "access": "not opened in this run; copied from toyota-corolla.json (read there 2026-12-25)",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s15",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autohitech: Brembo DOT4 brake fluid, 500 ml",
+      "url": "https://autohitech.co.il/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-dot4",
+      "access": "not opened in this run; copied from toyota-corolla.json (read there 2026-12-25)",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s16",
+      "type": "Israeli parts shop (price page)",
+      "title": "Otopoint: Toyota Super Long Life 50 coolant, 5 L",
+      "url": "https://www.otopoint.co.il/items/9472574-%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%90%D7%93%D7%95%D7%9D-TOYOTA-SUPER-LONG-LIFE-50-COOLANT-5L-original-",
+      "access": "not opened in this run; copied from toyota-corolla.json (read there 2026-12-25)",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s17",
+      "type": "Israeli parts shop (price page)",
+      "title": "BM Group: Toyota Super Long Life coolant, 5 L, incl. VAT, sale price 190 (regular 240)",
+      "url": "https://bmgroup.co.il/product/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-super-long-life-5l/",
+      "access": "not opened in this run; copied from toyota-corolla.json (read there 2026-12-25)",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s18",
+      "type": "Israeli parts shop (price page)",
+      "title": "Just Motor: original Toyota Super Long Life coolant, 5 L",
+      "url": "https://www.justmotor.co.il/product/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-super-long-life",
+      "access": "not opened in this run; copied from toyota-corolla.json (read there 2026-12-25)",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s19",
+      "type": "importer document",
+      "title": "Union Motors (Toyota importer) maintenance sheet 'Corolla 2013-', engine 1ZR-FAE, dated 20.03.2016; listed in the importer's books app for model year 2017 (none listed for 2018)",
+      "url": "https://books.union-motors.co.il/app/api/files/421/download",
+      "access": "image-only PDF opened in the browser and read by the project lead from the page image (2026-12-25); read once, small print; no second reader",
+      "date": "2016-03-20"
+    },
+    {
+      "id": "s20",
+      "type": "importer price list",
+      "title": "Union Motors (Toyota importer) online parts finder: each item gives code, description, price before VAT, the models it fits, stock (list updated 25/12/2026)",
+      "url": "https://online.toyota.co.il/toyota/parts/",
+      "access": "opened in a browser by the lead on 2026-12-26 through the page's own search; rows seen in one or two queries",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s21",
+      "type": "parts shop",
+      "title": "autohitech - Toyota original 5W30 SN 4 L",
+      "url": "https://autohitech.co.il/%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2-4-%D7%9C%D7%99%D7%98%D7%A8-5w30-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-sn-%D7%A1%D7%99%D7%A0%D7%98%D7%98%D7%99-%D7%9E%D7%9C%D7%90",
+      "access": "opened (copied from toyota-yaris.json)",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s22",
+      "type": "parts shop",
+      "title": "otopoint - 0W20 engine oils (first page of 3)",
+      "url": "https://www.otopoint.co.il/98245-%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2/236837",
+      "access": "opened (copied from toyota-yaris.json)",
+      "date": "2026-12-02"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 4.2,
+          "unit": "ליטר",
+          "spec": "Grade not confirmed from an importer document or owner's manual. s7 (third party) lists 0W-20, 5W-30, 10W-40, 15W-40; 4.2 L service fill, 4.7 L dry fill. No oil price recorded: viscosity and standard are not settled.",
+          "priceMin": 180,
+          "priceMax": 278,
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). per pack: 180 for a 4 L pack of Toyota original 5W-30, up to 278 for a 5 L pack of 0W-20; generic listings. The grade for this engine is not confirmed from the importer sheet (viscosity not read), so the range covers the Toyota grades sold in Israel; one pack covers the 4.2 L fill.",
+          "priceSource": "s21, s22",
+          "totalMin": 180,
+          "totalMax": 278
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Toyota 04152-YZZA6; the shop's fitment list names Corolla 1.6 2009-2021. Higher figure: 'original' listing in a generic Corolla 1600 2017 catalogue page (s9).",
+          "priceMin": 39,
+          "priceMax": 78,
+          "priceBasis": "per unit implied; 39 [s8], VAT not stated; 78 'original' (generic catalogue, s9; other listings there 50-85)",
+          "priceSource": "s8, s9"
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s19",
+        "s1",
+        "s2",
+        "s8",
+        "s7",
+        "s21",
+        "s22"
+      ],
+      "notes": "IMPORTER DOCUMENT [s19]: Engine oil and oil filter: R in every column (12 : R). Severe use: every 7,500 km / 6 months. | Earlier notes: s1: every 15,000 km or a year, oil and filter at every visit. s2 (Auris, same engine code): 12 months or 15,000 km, severe use every 6 months. s7 prints 7,500 km / 6 months, which matches severe use and was not used.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 219,
+        "partsMax": 356,
+        "independentMin": 459,
+        "independentMax": 796,
+        "authorizedMin": 579,
+        "authorizedMax": 1016
+      },
+      "costMin": 459,
+      "costMax": 1016,
+      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן",
+      "intervalKm": 30000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Low: aftermarket, title names Corolla from 2008 (sale, 40 regular, out of stock). High: 'original' on a generic catalogue page.",
+          "priceMin": 30,
+          "priceMax": 270,
+          "priceBasis": "per unit. OUTLIER: top is more than three times the bottom; both kept Importer (Union Motors) parts finder, read December 2026: 187.00 before VAT as printed (220.66 with 18% VAT added by us), original, part number 87139YZZ30, per unit; the importer lists it for 'קורולה אוטומטית 2013' (and the Yaris hybrid); described as the improved cabin filter [s20].",
+          "priceSource": "s10, s9, s20"
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.4,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s10",
+        "s9",
+        "s20"
+      ],
+      "notes": "Not in the part of the importer sheet that was read; 30,000 km comes from the Israeli site table [s1]. 30,000 km from the Israeli table (s1) only. No months printed for this item.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 30,
+        "partsMax": 270,
+        "independentMin": 90,
+        "independentMax": 430,
+        "authorizedMin": 120,
+        "authorizedMax": 510
+      },
+      "costMin": 90,
+      "costMax": 510,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "בקבוק 500 מ\"ל",
+          "spec": "DOT3 or DOT4 (s2); s1 names DOT4. Fill quantity not sourced.",
+          "priceMin": 30,
+          "priceMax": 35,
+          "priceBasis": "Per 500 ml bottle, generic DOT 4, not model-specific. Price by fluid grade, not a listing for this car. Per 500 ml bottle. Copied from toyota-corolla.json, not reopened",
+          "priceSource": "s13, s14, s15"
+        }
+      ],
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s19",
+        "s1",
+        "s2",
+        "s13",
+        "s14",
+        "s15"
+      ],
+      "notes": "IMPORTER DOCUMENT [s19]: Brake fluid: R at 30/60/90/120/150 (12 : I, 24 : R). | Earlier notes: 30,000 km from s1; 24 months from s2 (sister model).",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 30,
+        "partsMax": 35,
+        "independentMin": 150,
+        "independentMax": 275,
+        "authorizedMin": 210,
+        "authorizedMax": 395
+      },
+      "costMin": 150,
+      "costMax": 395,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר מנוע",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן אוויר"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Generic Corolla 1600 2017 catalogue page: replacement 45, Knecht 65, MANN 75, 'original' 290. Per-item fitment not stated.",
+          "priceMin": 45,
+          "priceMax": 290,
+          "priceBasis": "per unit; generic catalogue. OUTLIER: top is more than three times the bottom Importer (Union Motors) parts finder, read December 2026: 160.68 before VAT as printed (189.60 with 18% VAT added by us), original, part number 178010D060, per unit; the importer lists it for 'קורולה ידנית 2013' and 'קורולה אוטומטית 2013' [s20].",
+          "priceSource": "s9, s20"
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s19",
+        "s1",
+        "s9",
+        "s20"
+      ],
+      "notes": "IMPORTER DOCUMENT [s19]: Air filter: R at 60 and 120 (24 : I, 48 : R). Severe use: inspect every 7,500 km. Changed from 60000 km / None months / first None in the research draft. | Earlier notes: 60,000 km from s1 only. The column mapping in s2 was unreadable.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 45,
+        "partsMax": 290,
+        "independentMin": 105,
+        "independentMax": 410,
+        "authorizedMin": 135,
+        "authorizedMax": 470
+      },
+      "costMin": 105,
+      "costMax": 470,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 90000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת 4 מצתי אירידיום"
+      ],
+      "parts": [
+        {
+          "name": "מצת אירידיום",
+          "quantity": 4,
+          "unit": "יחידה",
+          "spec": "Denso SC20HR11, Toyota 90919-01253, per a forum thread about a 2014 Corolla (s6); confirm against a parts catalogue.",
+          "priceMin": 74,
+          "priceMax": 225,
+          "priceBasis": "per unit or per set not stated (unknown). Generic catalogue: replacement 74, NGK 120, Denso 125, 'original' 160, Champion 225. OUTLIER: top is more than three times the bottom Importer (Union Motors) parts finder, read December 2026: 144.20 before VAT as printed (170.16 with 18% VAT added by us), original, part number 9091901275, per unit; the importer lists it for 'קורולה ידנית 2013', 'קורולה אוטומטית 2013' and 'קורולה 6 2016' [s20]. Earlier shop prices do not say whether they are per plug or per set, so no total is computed.",
+          "priceSource": "s9, s20"
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s19",
+        "s1",
+        "s6",
+        "s9",
+        "s20"
+      ],
+      "notes": "IMPORTER DOCUMENT [s19]: Spark plugs: replace every 90,000 km. No months given. | Earlier notes: 90,000 km from s1; a forum member (s6, weak) gives the same figure. s2 shows a 210,000 km spark plug line whose engine column is unreadable; not used.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 74,
+        "partsMax": 225,
+        "independentMin": 164,
+        "independentMax": 545,
+        "authorizedMin": 209,
+        "authorizedMax": 705
+      },
+      "costMin": 164,
+      "costMax": 705,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור מנוע",
+      "intervalKm": 75000,
+      "intervalMonths": null,
+      "firstAtKm": 150000,
+      "actions": [
+        "החלפת נוזל קירור מנוע"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור (Toyota Super Long Life Coolant)",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "S-LLC pink (s2). Capacity for this engine not sourced.",
+          "priceMin": 165,
+          "priceMax": 219,
+          "priceBasis": "Price by fluid grade, not a listing for this car. Per 5 L pack. Copied from toyota-corolla.json, not reopened",
+          "priceSource": "s16, s17, s18"
+        }
+      ],
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 19 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s19",
+        "s2",
+        "s16",
+        "s17",
+        "s18"
+      ],
+      "notes": "IMPORTER DOCUMENT [s19]: Engine coolant: first replacement at 150,000 km, then every 75,000 km. The draft's 90,000 came from the Auris Europe schedule. Changed from 90000 km / None months / first 150000 in the research draft. | Earlier notes: Europe schedule for Auris E180: first at 150,000 km, then every 90,000 km, no months. Sister-model document; engine-column mapping not verified (flattened text). The importer's sheet for the Yaris 2011-2017 prints 75,000 km after the first change, so the importer's Corolla sheet may differ too: check it.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 165,
+        "partsMax": 219,
+        "independentMin": 315,
+        "independentMax": 459,
+        "authorizedMin": 390,
+        "authorizedMax": 579
+      },
+      "costMin": 315,
+      "costMax": 579,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "fuel-filter",
+      "name": "החלפת מסנן דלק",
+      "intervalKm": 120000,
+      "intervalMonths": 144,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן דלק"
+      ],
+      "parts": [
+        {
+          "name": "מסנן דלק",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": null,
+          "priceMin": 934.52,
+          "priceMax": 934.52,
+          "priceSource": "s20",
+          "priceBasis": "Importer (Union Motors) parts finder, read December 2026: 791.97 before VAT as printed (934.52 with 18% VAT added by us), original, part number 7702402320, per unit; the importer lists it for 'קורולה ידנית 2013' and 'קורולה אוטומטית 2013'; described as the fuel filter assembly [s20]."
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 0.9,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 4 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s19",
+        "s20"
+      ],
+      "notes": "IMPORTER DOCUMENT [s19]: Fuel filter: replace every 120,000 km (144 : R).",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 935,
+        "partsMax": 935,
+        "independentMin": 1175,
+        "independentMax": 1295,
+        "authorizedMin": 1295,
+        "authorizedMax": 1475
+      },
+      "costMin": 1175,
+      "costMax": 1475,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "drive-belt",
+      "name": "בדיקת רצועת הינע",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": 105000,
+      "actions": [
+        "בדיקת רצועת הינע"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s19"
+      ],
+      "notes": "IMPORTER DOCUMENT [s19]: Drive belt: first inspection at 105,000 km (or 72 months), then every 15,000 km (or 12 months). Inspection only.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    },
+    {
+      "id": "cvt-fluid-inspection",
+      "name": "בדיקת נוזל תיבת הילוכים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת נוזל תיבת הילוכים"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s19"
+      ],
+      "notes": "IMPORTER DOCUMENT [s19]: Automatic gearbox fluid: regular use I at 30/60/... (24 : I); severe use replace at 60 and 120 (48 : R). Inspection only in regular use.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "15,000 km: oil, oil filter",
+      "price": 405,
+      "priceMax": null,
+      "provider": "Queen of the Road table, Corolla 1.6 2013-2017, VAT not stated for this table",
+      "date": "2021-01-06",
+      "sourceId": "s1"
+    },
+    {
+      "service": "30,000 km: oil, filter, cabin filter, brake fluid",
+      "price": 570,
+      "priceMax": null,
+      "provider": "Queen of the Road table, Corolla 1.6 2013-2017, VAT not stated for this table",
+      "date": "2021-01-06",
+      "sourceId": "s1"
+    },
+    {
+      "service": "45,000 km: oil, filter",
+      "price": 405,
+      "priceMax": null,
+      "provider": "Queen of the Road table, Corolla 1.6 2013-2017, VAT not stated for this table",
+      "date": "2021-01-06",
+      "sourceId": "s1"
+    },
+    {
+      "service": "60,000 km: oil, filter, air filter, cabin filter, brake fluid",
+      "price": 615,
+      "priceMax": null,
+      "provider": "Queen of the Road table, Corolla 1.6 2013-2017, VAT not stated for this table",
+      "date": "2021-01-06",
+      "sourceId": "s1"
+    },
+    {
+      "service": "75,000 km: oil, filter",
+      "price": 405,
+      "priceMax": null,
+      "provider": "Queen of the Road table, Corolla 1.6 2013-2017, VAT not stated for this table",
+      "date": "2021-01-06",
+      "sourceId": "s1"
+    },
+    {
+      "service": "90,000 km: oil, filter, cabin filter, iridium plugs, brake fluid",
+      "price": 1015,
+      "priceMax": null,
+      "provider": "Queen of the Road table, Corolla 1.6 2013-2017, VAT not stated for this table",
+      "date": "2021-01-06",
+      "sourceId": "s1"
+    },
+    {
+      "service": "105,000 km: oil, filter",
+      "price": 405,
+      "priceMax": null,
+      "provider": "Queen of the Road table, Corolla 1.6 2013-2017, VAT not stated for this table",
+      "date": "2021-01-06",
+      "sourceId": "s1"
+    },
+    {
+      "service": "120,000 km: oil, filter, air filter, cabin filter, brake fluid",
+      "price": 615,
+      "priceMax": null,
+      "provider": "Queen of the Road table, Corolla 1.6 2013-2017, VAT not stated for this table",
+      "date": "2021-01-06",
+      "sourceId": "s1"
+    },
+    {
+      "service": "Annual service: oil, original oil filter, air filter, checks (engine not stated)",
+      "price": 499,
+      "priceMax": null,
+      "provider": "MK Motors",
+      "date": "2026-12-25",
+      "sourceId": "s12"
+    }
+  ],
+  "missing": [
+    "Union Motors parts prices and confirmed part numbers (air filter, cabin filter; plug number rests on a forum)",
+    "CVT fluid: interval, type (FE or TC), capacity, price",
+    "Engine oil grade from an official source, and oil price",
+    "Coolant capacity (a US 2016 manual page shows 5.5 L, but it is not tied to the 1ZR-FAE) and Israeli confirmation of the coolant interval",
+    "Brake fluid fill quantity",
+    "Labour hours",
+    "Registry model strings and engine code by year",
+    "2018 delivery figures",
+    "Hebrew owner's manual; a second reader for the importer sheet",
+    "Cabin filter row of the importer sheet",
+    "Fuel filter part number and price",
+    "Spark plug price basis (per plug or per set)"
+  ],
+  "status": "Schedule from the importer's own maintenance sheet (read once by the lead); prices are estimates from shops; not verified by a booklet or invoice.",
+  "checkedAgainstSources": "2026-12-25: independent checker opened all 18 sources (41 confirmed, 4 not supported, corrected here); importer sheet read by the lead only."
+}

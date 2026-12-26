@@ -1,0 +1,613 @@
+{
+  "make": "Hyundai",
+  "model": "i10",
+  "registry": {
+    "makes": [
+      "יונדאי"
+    ],
+    "models": [
+      "I10"
+    ]
+  },
+  "vehicleType": "CAR",
+  "yearFrom": 2020,
+  "yearTo": 2025,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 1197,
+    "engineCode": "G4LF",
+    "transmission": "5-speed automated manual (AMT)",
+    "note": "3rd generation (AC3). Israel got only the 1.2 (1,197 cc, 84 hp), with a 5-speed manual or 5-speed single-clutch automated manual, at launch (s3) and after the 2023 facelift (s4); every 2020 and 2022 version in the sales tables is 1.2 (s5, s6). No Israeli evidence of the 1.0 being sold (one road test, auto.co.il/133596, mentions it as another option; not supported by the importer launch coverage). AMT chosen as most common: inferred from the trim mix (manual was a single entry trim, a share not known); no sales split by gearbox exists. Imports stopped because of the Turkish export ban (s7); 2025 kept as last year on the existing i10 file's figure of 76 units, not re-read. An 87 hp 'Open Sky' listing and a 79 hp 2024+ G4LF catalogue entry exist and were not investigated. Registry (degem_manoa) NOT checked. Engine code from a parts catalogue (s15). Automated-only trims (Prime, Supreme) were 73% of 2020 deliveries; 2020 also includes a previous-generation trim. 2025: 76 deliveries (carzone 2025, opened by the checker)."
+  },
+  "israelInterval": {
+    "firstAtKm": null,
+    "km": 15000,
+    "months": 12,
+    "source": "s22",
+    "note": "Importer's Hebrew manual for the i10 2020-2021: the schedule columns are 15, 30, ... 120 thousand km / 12 ... 96 months [s22]. The '15,000 then every 20,000' pattern of the 2014-2019 car is not in this book. The later i10 books on the importer's page were not compared."
+  },
+  "collectedBy": "research agent",
+  "collectedAt": "2026-12-25",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "official manual",
+      "title": "Hyundai i10 (AC3) Finnish owner's manual, 'Tavallinen huolto-ohjelma - Bensiinimoottori (Eurooppa)', pp. 8-9 to 8-14 (read as page extracts, not as page images)",
+      "url": "https://www.hyundai.fi/wp-content/uploads/ac3_fi-lr_.pdf",
+      "access": "opened",
+      "date": "opened 2026-12-25"
+    },
+    {
+      "id": "s2",
+      "type": "official manual",
+      "title": "Hyundai i10 (AC3) English owner's manual: lubricants and capacities (schedule table not readable)",
+      "url": "https://dmassets.hyundai.com/is/content/hyundaiautoever/i10+AC3pdf",
+      "access": "opened",
+      "date": "opened 2026-12-25"
+    },
+    {
+      "id": "s3",
+      "type": "press",
+      "title": "cartube.co.il - new i10 2020 in Israel: 1.2 engine only, 5-speed manual or automated manual, versions and prices",
+      "url": "https://www.cartube.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA-%D7%A8%D7%9B%D7%91/%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i10-%D7%94%D7%97%D7%93%D7%A9%D7%94-2020-%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%9E%D7%97%D7%99%D7%A8-69900-%D7%A9%D7%A7%D7%9C",
+      "access": "opened",
+      "date": "opened 2026-12-25"
+    },
+    {
+      "id": "s4",
+      "type": "press",
+      "title": "auto.co.il - facelifted i10 in Israel: only the 1.2, manual or automated manual",
+      "url": "https://www.auto.co.il/articles/car-news/local-news/136710/",
+      "access": "opened",
+      "date": "2023-11-08"
+    },
+    {
+      "id": "s5",
+      "type": "market average",
+      "title": "carzone.co.il - i10 2020 sales by version (all 1.2)",
+      "url": "https://www.carzone.co.il/Hyundai/i10/2020/",
+      "access": "opened",
+      "date": "opened 2026-12-25"
+    },
+    {
+      "id": "s6",
+      "type": "market average",
+      "title": "carzone.co.il - i10 2022 sales by version (all 1.2)",
+      "url": "https://www.carzone.co.il/Hyundai/i10/2022/",
+      "access": "opened",
+      "date": "opened 2026-12-25"
+    },
+    {
+      "id": "s7",
+      "type": "press",
+      "title": "walla cars - i10 will not return to Israel (Turkish export ban)",
+      "url": "https://www.walla.co.il/cars/car-news/3809796",
+      "access": "opened",
+      "date": "updated 2026-01-18"
+    },
+    {
+      "id": "s8",
+      "type": "press",
+      "title": "motoroni-lapid.co.il - i10 service price list article: first service 15,000 km, then every 20,000 km or yearly (generation and model years not named)",
+      "url": "https://www.motoroni-lapid.co.il/%D7%99%D7%A9-%D7%9C%D7%9A-%D7%A8%D7%9B%D7%91-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%94%D7%A0%D7%94-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i10-%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F-%D7%98%D7%99%D7%A4/",
+      "access": "opened",
+      "date": "2025-07-14"
+    },
+    {
+      "id": "s9",
+      "type": "garage price list",
+      "title": "AD Raanana garage - i10 service price (separate price for 2021 and newer)",
+      "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i10/",
+      "access": "opened",
+      "date": "opened 2026-12-25"
+    },
+    {
+      "id": "s10",
+      "type": "importer",
+      "title": "Hyundai Finland service program page: i10 1.0/1.2 MPI 15,000 km or 12 months (foreign importer)",
+      "url": "https://www.hyundai.fi/omistajalle/huolto-ohjelma/",
+      "access": "opened",
+      "date": "opened 2026-12-25"
+    },
+    {
+      "id": "s11",
+      "type": "parts shop",
+      "title": "autohitech.co.il - engine oil catalogue (generic): Castrol EDGE 0W-20 C5, 5 L",
+      "url": "https://autohitech.co.il/%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2-%D7%9C%D7%A8%D7%9B%D7%91",
+      "access": "opened",
+      "date": "opened 2026-12-25"
+    },
+    {
+      "id": "s12",
+      "type": "parts shop",
+      "title": "Autostore - original Hyundai/Kia oil filter 26300-35505",
+      "url": "https://www.autostore.co.il/product/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F-hyundai-kia-26300-35505/",
+      "access": "opened",
+      "date": "opened 2026-12-25"
+    },
+    {
+      "id": "s13",
+      "type": "parts shop",
+      "title": "MK Motors - oil filter 26300-35505",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/2630035505",
+      "access": "opened",
+      "date": "opened 2026-12-25"
+    },
+    {
+      "id": "s14",
+      "type": "parts shop",
+      "title": "Harel Parts - oil filter i10 / Picanto / Rio / Stonic",
+      "url": "https://harel-parts.co.il/shop/%D7%97%D7%9C%D7%A7%D7%99-%D7%97%D7%99%D7%9C%D7%95%D7%A3/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i10-%D7%A7%D7%99%D7%94-%D7%A4%D7%99%D7%A7%D7%A0%D7%98%D7%95-%D7%A8%D7%99%D7%95-%D7%A1%D7%98%D7%95%D7%A0%D7%99/",
+      "access": "opened",
+      "date": "opened 2026-12-25"
+    },
+    {
+      "id": "s15",
+      "type": "parts shop",
+      "title": "AUTODOC - i10 AC3 1.2 (G4LF) oil filter OE references",
+      "url": "https://www.autodoc.parts/car-parts/oil-filter-10359/hyundai/i10/i10-ac3-ai3/139017-1-2-mpi",
+      "access": "opened",
+      "date": "opened 2026-12-25"
+    },
+    {
+      "id": "s16",
+      "type": "parts shop",
+      "title": "Ambil - air filter i10 3rd gen from 2019 (MYO), cross-reference 28113-K7000",
+      "url": "https://ambil-shop.co.il/product/28327/",
+      "access": "opened",
+      "date": "opened 2026-12-25"
+    },
+    {
+      "id": "s17",
+      "type": "parts shop",
+      "title": "Bachar Topaz - air filter i10 from 2020, price includes VAT",
+      "url": "https://topazparts.co.il/product/%D7%A4-%D7%90%D7%95%D7%99%D7%A8-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i10-%D7%9E-2020/",
+      "access": "opened",
+      "date": "opened 2026-12-25"
+    },
+    {
+      "id": "s18",
+      "type": "parts shop",
+      "title": "Just Motor - cabin filter i10 2020 onward (MONTE-Q)",
+      "url": "https://www.justmotor.co.il/product/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%9E%D7%96%D7%92%D7%9F-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i10-%D7%9E20-%D7%95%D7%90%D7%99%D7%9C%D7%9A",
+      "access": "opened",
+      "date": "opened 2026-12-25"
+    },
+    {
+      "id": "s19",
+      "type": "parts shop",
+      "title": "AUTODOC - i10 AC3 1.2 (G4LF) spark plug OE references, 4 plugs",
+      "url": "https://www.autodoc.parts/car-parts/spark-plug-10251/hyundai/i10/i10-ac3-ai3/139017-1-2-mpi",
+      "access": "opened",
+      "date": "opened 2026-12-25"
+    },
+    {
+      "id": "s20",
+      "type": "importer parts price list",
+      "title": "Colmobil Hyundai price list (HYU.PDF): value NOT re-read in this run; taken from the lead's reading recorded in hyundai-i10.json",
+      "url": "https://prodmedia.colmobil.co.il/spare-parts/HYU.PDF",
+      "access": "not opened in this run (read by the lead, see hyundai-i10.json)",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s21",
+      "type": "parts shop",
+      "title": "autohitech.co.il - DOT4 brake fluid (generic)",
+      "url": "https://autohitech.co.il/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-dot4",
+      "access": "opened",
+      "date": "opened 2026-12-25"
+    },
+    {
+      "id": "s22",
+      "type": "importer document",
+      "title": "Colmobil (Hyundai importer) Hebrew owner's manual 'i10 2020-2021', regular maintenance schedule for petrol engines, section pages after p. 374 of the PDF",
+      "url": "https://www.hyundaimotors.co.il/maintenance/",
+      "access": "PDF opened in the browser; schedule pages (PDF p375-379) read by text position with pdf.js by the project lead (2026-12-25/26), column headers confirmed; no second reader",
+      "date": "2020-2021 edition"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 3.4,
+          "unit": "ליטר",
+          "spec": "Drain-and-refill, G1.2: 3.4 L; SAE 0W-20, API SN PLUS/SP or ILSAC GF-6 (s2). Priced oil is 0W-20 ACEA C5; the listing does not show the API/ILSAC standard, so confirm before use.",
+          "priceMin": 230,
+          "priceMax": 230,
+          "priceSource": "s11",
+          "priceBasis": "per 5 L pack; VAT not stated",
+          "totalMin": 230,
+          "totalMax": 230
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "26300-35505: listed as an OE reference for i10 AC3 1.2 G4LF by AUTODOC (s15); the Israeli shop pages do not list model years. Autostore 32 incl. VAT, original (s12); MK Motors 39, VAT not stated (s13); Harel 35, names i10, no years, different shop code (s14).",
+          "priceMin": 32,
+          "priceMax": 39,
+          "priceSource": "s12, s13, s14",
+          "priceBasis": "per unit Fit of 26300-35505 to this engine is not proven: the catalogue list is pooled.",
+          "totalMin": 32,
+          "totalMax": 39
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s22",
+        "s1",
+        "s2",
+        "s8",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15"
+      ],
+      "notes": "IMPORTER DOCUMENT [s22]: Engine oil, gasket and oil filter: R in every column. Severe use: every 7,500 km / 6 months. Changed from 20000 km / 12 months / first 15000 in the research draft. | Earlier notes: Europe table (s1): replace at every column, 20,000 km / 12 months. firstAtKm 15,000 comes only from an Israeli article that does not name the generation (s8); the Europe table's first column is 20,000. Hyundai Finland's importer page gives 15,000 km / 12 months (s10). Settle with the Israeli importer's manual.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 262,
+        "partsMax": 269,
+        "independentMin": 502,
+        "independentMax": 709,
+        "authorizedMin": 622,
+        "authorizedMax": 929
+      },
+      "costMin": 502,
+      "costMax": 929,
+      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן (מסנן אבקנים)",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Aftermarket MONTE-Q, titled i10 2020 onward. No original price found.",
+          "priceMin": 34,
+          "priceMax": 34,
+          "priceSource": "s18",
+          "priceBasis": "per unit; VAT not stated",
+          "totalMin": 34,
+          "totalMax": 34
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.4,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s22",
+        "s1",
+        "s18"
+      ],
+      "notes": "IMPORTER DOCUMENT [s22]: Climate control air filter: R in every column. Changed from 20000 km / 12 months / first None in the research draft. | Earlier notes: Europe table: replace at every service; more often in severe use. Israeli first visit may be 15,000 km (see israelInterval).",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 34,
+        "partsMax": 34,
+        "independentMin": 94,
+        "independentMax": 194,
+        "authorizedMin": 124,
+        "authorizedMax": 274
+      },
+      "costMin": 94,
+      "costMax": 274,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר",
+      "intervalKm": 45000,
+      "intervalMonths": 36,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן אוויר מנוע"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Aftermarket, i10 2019/2020 onward: Ambil MYO 32 (sale, 40 before), cross-reference 28113-K7000, VAT not stated (s16); Topaz 40 incl. VAT (s17). No original price read.",
+          "priceMin": 32,
+          "priceMax": 40,
+          "priceSource": "s16, s17",
+          "priceBasis": "per unit",
+          "totalMin": 32,
+          "totalMax": 40
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s22",
+        "s1",
+        "s16",
+        "s17"
+      ],
+      "notes": "IMPORTER DOCUMENT [s22]: Air filter: I I R I I R I I (replace at 45 and 90). Changed from 40000 km / 24 months / first None in the research draft. | Earlier notes: Europe table: inspect at 20,000 / 60,000 km, replace at 40,000 / 80,000 km (24 / 48 months).",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 32,
+        "partsMax": 40,
+        "independentMin": 92,
+        "independentMax": 160,
+        "authorizedMin": 122,
+        "authorizedMax": 220
+      },
+      "costMin": 92,
+      "costMax": 220,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים DOT4",
+          "quantity": 0.8,
+          "unit": "ליטר",
+          "spec": "DOT-4; 0.7-0.8 L is the system capacity (s2). Generic Brembo DOT4, not model-specific.",
+          "priceMin": 35,
+          "priceMax": 35,
+          "priceSource": "s21",
+          "priceBasis": "per 500 ml pack; two packs for 0.7-0.8 L",
+          "totalMin": 70,
+          "totalMax": 70
+        }
+      ],
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s22",
+        "s1",
+        "s2",
+        "s21"
+      ],
+      "notes": "IMPORTER DOCUMENT [s22]: Brake/clutch fluid: I R I R I R I R (replace at 30, 60, 90, 120). Changed from 40000 km / 24 months / first None in the research draft. | Earlier notes: Europe table: brake/clutch fluid alternates inspect / replace on 20,000 km columns.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 70,
+        "partsMax": 70,
+        "independentMin": 190,
+        "independentMax": 310,
+        "authorizedMin": 250,
+        "authorizedMax": 430
+      },
+      "costMin": 190,
+      "costMax": 430,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 150000,
+      "intervalMonths": 120,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 4,
+          "unit": "יחידה",
+          "spec": "18848-10080 is one of several OE references AUTODOC lists for G4LF (also 18844-10060, 18868-08095), so the exact Israeli part is unconfirmed (s19). Price is the importer's per single plug: 121.54 before VAT as printed (143.42 with 18% VAT added by us).",
+          "priceMin": 143.42,
+          "priceMax": 143.42,
+          "priceSource": "s20",
+          "priceBasis": "per unit The with-VAT figure is computed by us from a before-VAT price the checker could not re-open.",
+          "totalMin": 573.68,
+          "totalMax": 573.68
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s22",
+        "s1",
+        "s19",
+        "s20"
+      ],
+      "notes": "IMPORTER DOCUMENT [s22]: Spark plugs, 1.2 MPI: replace every 150,000 km or 120 months. Changed from 160000 km / 96 months / first None in the research draft. | Earlier notes: Unleaded fuel: every 160,000 km or 96 months (leaded: 60,000 km / 48 months). May be replaced early during other work.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 574,
+        "partsMax": 574,
+        "independentMin": 664,
+        "independentMax": 894,
+        "authorizedMin": 709,
+        "authorizedMax": 1054
+      },
+      "costMin": 664,
+      "costMax": 1054,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 210000,
+      "actions": [
+        "החלפת נוזל קירור מנוע"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור (אתילן גליקול)",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "System capacity (s2): AMT 5.51 L, MT 5.53 L; the same list also shows 'G1.2 5.89 L', so confirm which applies. No price found. | capacity for the 1.2 is 5.89 L per the checker's reading of the manual (the draft's 5.51/5.53 L are the 1.0 engine); not re-read by the lead",
+          "priceMin": null,
+          "priceMax": null,
+          "priceSource": "",
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 19 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s22",
+        "s1",
+        "s2"
+      ],
+      "notes": "IMPORTER DOCUMENT [s22]: Engine coolant: first replacement at 210,000 km or 10 years, then every 30,000 km or 24 months. Changed from 40000 km / 24 months / first 200000 in the research draft. | Earlier notes: First replacement at 200,000 km or 120 months, then every 40,000 km or 24 months."
+    },
+    {
+      "id": "amt-fluid-inspection",
+      "name": "בדיקת נוזל תיבת הילוכים רובוטית (AMT)",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת נוזל תיבת הילוכים"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s22"
+      ],
+      "notes": "IMPORTER DOCUMENT [s22]: AMT gearbox fluid (if fitted): I at 60 and 120. Inspection only.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    },
+    {
+      "id": "drive-belt",
+      "name": "בדיקת רצועות הינע",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 90000,
+      "actions": [
+        "בדיקת רצועות הינע"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s22"
+      ],
+      "notes": "IMPORTER DOCUMENT [s22]: Drive belts: first inspection at 90,000 km or 72 months, then every 30,000 km or 24 months. Inspection only.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    }
+  ],
+  "visitPattern": [
+    {
+      "atKm": [
+        20000,
+        60000,
+        100000
+      ],
+      "includes": [
+        "oil-change",
+        "cabin-filter"
+      ]
+    },
+    {
+      "atKm": [
+        40000,
+        80000
+      ],
+      "includes": [
+        "oil-change",
+        "cabin-filter",
+        "air-filter",
+        "brake-fluid"
+      ]
+    }
+  ],
+  "visitPatternNote": "Europe table steps (s1), not confirmed for Israel.",
+  "realServicePrices": [
+    {
+      "service": "טיפול שמן ומסנן שמן i10 דגמי 2021 ומעלה (כולל מע\"מ)",
+      "price": 600,
+      "priceMax": null,
+      "provider": "AD Raanana garage",
+      "date": "undated, opened 2026-12-25",
+      "sourceId": "s9"
+    }
+  ],
+  "importerPartPrices": [
+    {
+      "part": "מצת",
+      "partNumber": "18848-10080",
+      "price": 143.42,
+      "priceWithoutVat": 121.54,
+      "original": true,
+      "sourceId": "s20",
+      "note": "Per plug; 18% VAT added by us. Fit to AC3 rests on a catalogue cross-reference only."
+    }
+  ],
+  "missing": [
+    "A second reader for the importer manual; the later i10 books (2022 on) were not compared",
+    "Coolant price and confirmed capacity",
+    "Oil filter part number confirmed for this engine",
+    "Authorized-garage prices per service step",
+    "Labour times"
+  ],
+  "status": "Schedule from the importer's Hebrew manual for 2020-2021 (read by the lead by text position); prices are shop estimates; not verified by a booklet or invoice.",
+  "checkedAgainstSources": "2026-12-25: independent checker (32 confirmed, 1 wrong, 2 not supported, 1 could not open; corrected here); importer manual read by the lead only.",
+  "notes": "REGISTRY (read 2026-12-26): I10 with engine G4LF in 2020-2025; 2020 also has G4LA rows (previous generation). No 2026 rows."
+}

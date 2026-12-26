@@ -28,7 +28,7 @@
       "year": 2021,
       "registryFuel": "בנזין",
       "expectedFile": null,
-      "why": "2021 is mixed in the registry (engine codes G3LC and G3LE, two generations); our 1.0 T-GDi file stops at 2020"
+      "why": "2021 is mixed in the registry (engine codes G3LC and G3LE, two generations); the files stop at 2020 and start again at 2022"
     },
     {
       "make": "יונדאי הודו",
@@ -65,8 +65,7 @@
       "model": "ELANTRA",
       "year": 2019,
       "registryFuel": "בנזין",
-      "expectedFile": null,
-      "why": "petrol generation, not the CN7 hybrid"
+      "expectedFile": "hyundai-elantra-2017-2020.json"
     },
     {
       "make": "יונדאי צ'כיה",
@@ -329,6 +328,69 @@
       "year": 2026,
       "registryFuel": "בנזין",
       "expectedFile": null
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "I20",
+      "year": 2024,
+      "registryFuel": "בנזין",
+      "expectedFile": "hyundai-i20-2024.json"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "KONA",
+      "year": 2019,
+      "registryFuel": "בנזין",
+      "expectedFile": "hyundai-kona-2018-2020.json"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "KONA",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "expectedFile": "hyundai-kona-2021-2022.json"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "KONA HYBRID",
+      "year": 2021,
+      "registryFuel": "בנזין",
+      "expectedFile": null
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "TUCSON",
+      "year": 2023,
+      "registryFuel": "בנזין",
+      "expectedFile": "hyundai-tucson-2021-2025.json"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "TUCSON HYBRID",
+      "year": 2025,
+      "registryFuel": "בנזין",
+      "expectedFile": null
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "I30",
+      "year": 2019,
+      "registryFuel": "בנזין",
+      "expectedFile": "hyundai-i30-2018-2020.json"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "I30",
+      "year": 2017,
+      "registryFuel": "בנזין",
+      "expectedFile": null
+    },
+    {
+      "make": "יונדאי טורקיה",
+      "model": "I20",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "expectedFile": "hyundai-i20-2022-2023.json"
     }
   ]
 }

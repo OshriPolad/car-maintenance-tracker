@@ -189,6 +189,14 @@
       "url": "https://www.shakedparts.com/p/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%9E%D7%96%D7%92%D7%9F-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%A7%D7%95%D7%A8%D7%95%D7%9C%D7%94-%D7%9E08-%D7%99%D7%90%D7%A8%D7%99%D7%A1-%D7%9E10-%D7%94%D7%99%D7%99%D7%9C%D7%A7%D7%A1-%D7%95%D7%99%D7%92%D7%95-%D7%9E06-%D7%9C%D7%A0%D7%93-%D7%A7%D7%A8%D7%95%D7%96%D7%A8-%D7%9E09",
       "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
       "date": "read 2026-12"
+    },
+    {
+      "id": "s21",
+      "type": "parts catalogue (cross-reference)",
+      "title": "der-ersatzteile-profi.de: Eurorepar oil filter 1637766280 cross-references Toyota 04152-YZZA7 and lists 'YARIS 1.5 (NSP131) 2NR-FKE 03/17 - 06/20'",
+      "url": "https://www.der-ersatzteile-profi.de/",
+      "access": "opened by the independent checker through page extracts (2026-12-26); exact page in the checker's report; not viewed by the lead",
+      "date": "read 2026-12"
     }
   ],
   "services": [
@@ -221,10 +229,10 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "No price with confirmed fitment for the 1.5 2NR-FKE. autostore.co.il lists Toyota 90915-YZZN2 at 32 incl. VAT without naming models; the fit to this engine in 2018-2019 is unconfirmed (one foreign shop lists it for Yaris 1.5 from 2020). The carpartsonline 'Yaris 1500 2018' page shows the same figures as its 1300 2011 page for air filter and spark plugs , so it looks like a template and was not used.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceBasis": "unknown",
-          "priceSource": ""
+          "priceMin": 135.7,
+          "priceMax": 135.7,
+          "priceBasis": "ESTIMATE, weak fit: importer price for the cartridge filter 04152-YZZA7, 115.00 before VAT as printed (135.70 with 18% VAT added by us) [s17]. The importer's row names older Yaris models; this engine is tied to the number only by one foreign cross-reference page [s21]. Two other numbers appear on marketplace pages and were not used.",
+          "priceSource": "s17, s21"
         }
       ],
       "labourHours": {
@@ -240,9 +248,23 @@
         "s2",
         "s3",
         "s9",
-        "s18"
+        "s18",
+        "s17",
+        "s21"
       ],
-      "notes": "IMPORTER DOCUMENT [s16]: Oil and oil filter: R in every column (12 : R). Severe use: every 7,500 km. Changed from 15000 km / 12 months / first 15000 in the research draft. | Earlier notes: s1 gives the importer's 15,000 km / 1 year rule (not model-specific), s2 the same for the 1.5 Yaris (carried over, not reopened), s3 footnote: replace after 12 months even without the reminder."
+      "notes": "IMPORTER DOCUMENT [s16]: Oil and oil filter: R in every column (12 : R). Severe use: every 7,500 km. Changed from 15000 km / 12 months / first 15000 in the research draft. | Earlier notes: s1 gives the importer's 15,000 km / 1 year rule (not model-specific), s2 the same for the 1.5 Yaris (carried over, not reopened), s3 footnote: replace after 12 months even without the reminder.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 316,
+        "partsMax": 316,
+        "independentMin": 556,
+        "independentMax": 756,
+        "authorizedMin": 676,
+        "authorizedMax": 976
+      },
+      "costMin": 556,
+      "costMax": 976,
+      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "brake-fluid",

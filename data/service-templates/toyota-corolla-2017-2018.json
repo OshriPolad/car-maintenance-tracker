@@ -190,6 +190,22 @@
       "url": "https://online.toyota.co.il/toyota/parts/",
       "access": "opened in a browser by the lead on 2026-12-26 through the page's own search; rows seen in one or two queries",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s21",
+      "type": "parts shop",
+      "title": "autohitech - Toyota original 5W30 SN 4 L",
+      "url": "https://autohitech.co.il/%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2-4-%D7%9C%D7%99%D7%98%D7%A8-5w30-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-sn-%D7%A1%D7%99%D7%A0%D7%98%D7%98%D7%99-%D7%9E%D7%9C%D7%90",
+      "access": "opened (copied from toyota-yaris.json)",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s22",
+      "type": "parts shop",
+      "title": "otopoint - 0W20 engine oils (first page of 3)",
+      "url": "https://www.otopoint.co.il/98245-%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2/236837",
+      "access": "opened (copied from toyota-yaris.json)",
+      "date": "2026-12-02"
     }
   ],
   "services": [
@@ -209,10 +225,12 @@
           "quantity": 4.2,
           "unit": "ליטר",
           "spec": "Grade not confirmed from an importer document or owner's manual. s7 (third party) lists 0W-20, 5W-30, 10W-40, 15W-40; 4.2 L service fill, 4.7 L dry fill. No oil price recorded: viscosity and standard are not settled.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceBasis": "",
-          "priceSource": ""
+          "priceMin": 180,
+          "priceMax": 278,
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). per pack: 180 for a 4 L pack of Toyota original 5W-30, up to 278 for a 5 L pack of 0W-20; generic listings. The grade for this engine is not confirmed from the importer sheet (viscosity not read), so the range covers the Toyota grades sold in Israel; one pack covers the 4.2 L fill.",
+          "priceSource": "s21, s22",
+          "totalMin": 180,
+          "totalMax": 278
         },
         {
           "name": "מסנן שמן",
@@ -237,9 +255,23 @@
         "s1",
         "s2",
         "s8",
-        "s7"
+        "s7",
+        "s21",
+        "s22"
       ],
-      "notes": "IMPORTER DOCUMENT [s19]: Engine oil and oil filter: R in every column (12 : R). Severe use: every 7,500 km / 6 months. | Earlier notes: s1: every 15,000 km or a year, oil and filter at every visit. s2 (Auris, same engine code): 12 months or 15,000 km, severe use every 6 months. s7 prints 7,500 km / 6 months, which matches severe use and was not used."
+      "notes": "IMPORTER DOCUMENT [s19]: Engine oil and oil filter: R in every column (12 : R). Severe use: every 7,500 km / 6 months. | Earlier notes: s1: every 15,000 km or a year, oil and filter at every visit. s2 (Auris, same engine code): 12 months or 15,000 km, severe use every 6 months. s7 prints 7,500 km / 6 months, which matches severe use and was not used.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 219,
+        "partsMax": 356,
+        "independentMin": 459,
+        "independentMax": 796,
+        "authorizedMin": 579,
+        "authorizedMax": 1016
+      },
+      "costMin": 459,
+      "costMax": 1016,
+      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "cabin-filter",

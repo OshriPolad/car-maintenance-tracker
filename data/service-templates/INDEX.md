@@ -28,11 +28,11 @@ Collected 2026-12-02. Every file is `"verified": false` until checked against a 
 | `sym-joymax-250.json` | SYM Joymax Z 250 / Joymax Z+ 250 | 2019-2026 | 1,000 then every 5,000 km | 8/11 | - | 373-1897 (10) | DRAFT |
 | `sym-joyride-125.json` | SYM Joyride S 125 | 2017-2026 | 1,000 then every 5,000 km | 9/10 | - | 196-4161 (12) | DRAFT |
 | `sym-maxsym-tl-508.json` | SYM Maxsym TL 508 | 2021-2026 | not found (manufacturer manual: 1,000 then every 5,000 km oil, 10,000 km inspections) | 17/17 | - | none | DRAFT |
-| `toyota-corolla-2017-2018.json` | Toyota Corolla 1.6 petrol | 2017-2018 | 15,000 km (importer's maintenance sheet) | 9/9 (2 inspections or cleaning) | no total (a part price is missing) | - | 405-1015 (9) | DRAFT |
+| `toyota-corolla-2017-2018.json` | Toyota Corolla 1.6 petrol | 2017-2018 | 15,000 km (importer's maintenance sheet) | 9/9 (2 inspections or cleaning) | 459-796 | 579-1016 | 405-1015 (9) | DRAFT |
 | `toyota-corolla.json` | Toyota Corolla | 2019-2026 | 15,000 km | 7/9 | 585-926 | 705-1146 | 499-650 (2) | DRAFT |
 | `toyota-rav4-2017-2018.json` | Toyota RAV4 Hybrid (2AR-FXE) | 2017-2018 | 15,000 km (importer's maintenance sheet) | 10/10 (2 inspections or cleaning) | 501-701 | 621-921 | 650-650 (1) | DRAFT |
 | `toyota-rav4.json` | Toyota RAV4 | 2019-2025 | 15,000 km | 8/8 | 515-904 | 635-1124 | 599-650 (2) | DRAFT |
-| `toyota-yaris-2018-2019.json` | Toyota Yaris 1.5 petrol | 2018-2019 | 15,000 km (importer's maintenance sheet) | 9/9 (2 inspections or cleaning) | no total (a part price is missing) | - | 499-499 (1) | DRAFT |
+| `toyota-yaris-2018-2019.json` | Toyota Yaris 1.5 petrol | 2018-2019 | 15,000 km (importer's maintenance sheet) | 9/9 (2 inspections or cleaning) | 556-756 | 676-976 | 499-499 (1) | DRAFT |
 | `toyota-yaris-hybrid-2021-2026.json` | Toyota Yaris Hybrid | 2021-2026 | 15,000 km (importer's 2021 maintenance sheet) | 8/10 (1 inspections or cleaning) | 475-724 | 595-944 | 499-499 (1) | DRAFT |
 | `toyota-yaris.json` | Toyota Yaris | 2011-2017 | 15,000 km | 4/7 | 470-854 | 590-1074 | 179-938 (5) | DRAFT |
 | `yamaha-tmax.json` | Yamaha TMAX 560 (XP560) | 2020-2024 | not found | 12/12 | - | 430-12341 (14) | DRAFT |

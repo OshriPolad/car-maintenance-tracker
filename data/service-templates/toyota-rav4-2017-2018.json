@@ -367,14 +367,31 @@
           "totalNote": "one pack covers the circuit"
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE by the project lead, no source: taken as the same job as an engine coolant change (the range sourced for that job in this data set)",
+        "estimate": true
+      },
       "sourcesCount": 1,
       "sourceIds": [
         "s15",
         "s6",
         "s7"
       ],
-      "notes": "IMPORTER DOCUMENT [s15]: Hybrid system coolant: first replacement after 240,000 km, then every 75,000 km. | Earlier notes: Interval left empty: the Toyota Europe schedule appears to show first replacement at 240,000 km and then every 90,000 km, but the row alignment in the extracted text was unclear [s6]. Read the PDF page as an image to confirm."
+      "notes": "IMPORTER DOCUMENT [s15]: Hybrid system coolant: first replacement after 240,000 km, then every 75,000 km. | Earlier notes: Interval left empty: the Toyota Europe schedule appears to show first replacement at 240,000 km and then every 90,000 km, but the row alignment in the extracted text was unclear [s6]. Read the PDF page as an image to confirm.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 165,
+        "partsMax": 219,
+        "independentMin": 315,
+        "independentMax": 459,
+        "authorizedMin": 390,
+        "authorizedMax": 579
+      },
+      "costMin": 315,
+      "costMax": 579,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "spark-plugs",

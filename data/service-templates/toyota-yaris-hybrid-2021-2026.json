@@ -536,14 +536,31 @@
           "priceBasis": "per 5 L pack; price by fluid type, not a listing for this car. Otopoint 165 (VAT not stated) [s17]; Just Motor 219, original (VAT not stated) [s18]."
         }
       ],
-      "labourHours": null,
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE by the project lead, no source: taken as the same job as an engine coolant change (the range sourced for that job in this data set)",
+        "estimate": true
+      },
       "sourcesCount": 1,
       "sourceIds": [
         "s23",
         "s2",
         "s3"
       ],
-      "notes": "IMPORTER DOCUMENT [s23]: Hybrid system coolant: first replacement after 240,000 km, then every 75,000 km. The draft had 150,000 for the first change. Changed from 75000 km / None months / first 150000 in the research draft. | Earlier notes: Toyota NZ generic petrol-hybrid schedule (s2), not Yaris-specific and not Israeli; the Union Motors Yaris Hybrid sheet was not opened and outranks it. First at 150,000 km, then every 75,000 km. The importer's Corolla sheet differs (first at 240,000 km, then 90,000), so treat as low confidence."
+      "notes": "IMPORTER DOCUMENT [s23]: Hybrid system coolant: first replacement after 240,000 km, then every 75,000 km. The draft had 150,000 for the first change. Changed from 75000 km / None months / first 150000 in the research draft. | Earlier notes: Toyota NZ generic petrol-hybrid schedule (s2), not Yaris-specific and not Israeli; the Union Motors Yaris Hybrid sheet was not opened and outranks it. First at 150,000 km, then every 75,000 km. The importer's Corolla sheet differs (first at 240,000 km, then 90,000), so treat as low confidence.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 165,
+        "partsMax": 219,
+        "independentMin": 315,
+        "independentMax": 459,
+        "authorizedMin": 390,
+        "authorizedMax": 579
+      },
+      "costMin": 315,
+      "costMax": 579,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
       "id": "transaxle-fluid",

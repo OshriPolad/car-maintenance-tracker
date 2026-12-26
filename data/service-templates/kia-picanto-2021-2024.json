@@ -230,6 +230,14 @@
       "url": "https://cdnmedia.kia-israel.co.il/www/cars-book/Picanto-AMT-2021.pdf",
       "access": "opened in a browser by the lead; schedule read by text position (page image not checked for this edition; the three other Talcar books read the same way matched their page images)",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s26",
+      "type": "garage price list",
+      "title": "AD Raanana (independent garage): Kia Picanto periodic service offer, labour and VAT included; 600 NIS for model 2021 and newer",
+      "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A7%D7%99%D7%94-%D7%A4%D7%99%D7%A7%D7%A0%D7%98%D7%95/",
+      "access": "opened by a research agent and re-opened by an independent checker (2026-12-25)",
+      "date": "no date; read 2026-12"
     }
   ],
   "services": [
@@ -650,6 +658,14 @@
       "provider": "Abira",
       "date": "2020",
       "sourceId": "s17"
+    },
+    {
+      "service": "טיפול תקופתי בסיסי: שמן מנוע, מסנן שמן, בדיקות (מוסך עצמאי)",
+      "price": 600,
+      "priceMax": null,
+      "provider": "AD Raanana, price for model 2021 and newer; incl. labour and VAT; filters and brake fluid are extra",
+      "date": "2026-12",
+      "sourceId": "s26"
     }
   ],
   "missing": [

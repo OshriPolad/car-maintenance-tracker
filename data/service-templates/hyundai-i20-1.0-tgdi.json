@@ -270,6 +270,14 @@
       "url": "https://res.cloudinary.com/colmobil/images/v1716388440/ספר-רכב-יונדאי-i20-2018-2021_5400bf557/ספר-רכב-יונדאי-i20-2018-2021_5400bf557.pdf",
       "access": "opened in a browser by the lead; pages are rotated, so the table was read from the page images, once",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s31",
+      "type": "price-comparison site (weighted average of garage quotes)",
+      "title": "Galgalim service-cost index for used cars 2026: average small and big service per model, quotes from January 2025 to June 2026",
+      "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026",
+      "access": "opened by a research agent and re-opened by an independent checker (2026-12-25)",
+      "date": "2026-10"
     }
   ],
   "services": [
@@ -700,6 +708,22 @@
       "provider": "eyalm.co.il (מצטט מחיר ממוצע במוסכים מורשים)",
       "date": "2020-11",
       "sourceId": "s15"
+    },
+    {
+      "service": "טיפול קטן, ממוצע לדגם (15,000 ק\"מ או שנה)",
+      "price": 534,
+      "priceMax": null,
+      "provider": "Galgalim average for the model, all years and versions together (hybrids included); VAT not stated",
+      "date": "2026-10",
+      "sourceId": "s31"
+    },
+    {
+      "service": "טיפול גדול, ממוצע לדגם (90,000 או 120,000 ק\"מ, כולל מצתים ומסננים)",
+      "price": 1045,
+      "priceMax": null,
+      "provider": "Galgalim average for the model, all years and versions together (hybrids included); VAT not stated",
+      "date": "2026-10",
+      "sourceId": "s31"
     }
   ],
   "missing": [

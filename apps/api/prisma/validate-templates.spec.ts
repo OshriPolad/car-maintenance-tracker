@@ -1,4 +1,4 @@
-﻿import { validateAllTemplates, validateTemplateObject } from "./validate-templates";
+import { validateAllTemplates, validateTemplateObject } from "./validate-templates";
 
 function baseFile(overrides: Record<string, unknown> = {}): Record<string, unknown> {
   return {

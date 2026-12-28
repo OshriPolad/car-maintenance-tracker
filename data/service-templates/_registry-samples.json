@@ -27,8 +27,8 @@
       "model": "I20",
       "year": 2021,
       "registryFuel": "בנזין",
-      "expectedFile": null,
-      "why": "2021 is mixed in the registry (engine codes G3LC and G3LE, two generations); the files stop at 2020 and start again at 2022"
+      "expectedFile": "hyundai-i20-2022-2023.json",
+      "why": "a 2021 car stored without an engine code gets the new-generation file; with code G3LC (previous generation) it gets none"
     },
     {
       "make": "יונדאי הודו",
@@ -327,7 +327,7 @@
       "model": "PICANTO",
       "year": 2026,
       "registryFuel": "בנזין",
-      "expectedFile": null
+      "expectedFile": "kia-picanto-2021-2024.json"
     },
     {
       "make": "יונדאי ד. קורי",
@@ -432,7 +432,7 @@
       "model": "OUTLANDER",
       "year": 2026,
       "registryFuel": "בנזין",
-      "expectedFile": null
+      "expectedFile": "mitsubishi-outlander-2022-2025.json"
     },
     {
       "make": "סקודה צ'כיה",
@@ -518,6 +518,110 @@
       "registryFuel": "בנזין",
       "engineCode": "DXD",
       "expectedFile": "skoda-octavia-2021-2026.json"
+    },
+    {
+      "make": "יונדאי טורקיה",
+      "model": "I20",
+      "year": 2021,
+      "registryFuel": "בנזין",
+      "engineCode": "G3LC",
+      "expectedFile": null
+    },
+    {
+      "make": "יונדאי טורקיה",
+      "model": "I20",
+      "year": 2021,
+      "registryFuel": "בנזין",
+      "engineCode": "G3LE",
+      "expectedFile": "hyundai-i20-2022-2023.json"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "PICANTO",
+      "year": 2026,
+      "registryFuel": "בנזין",
+      "engineCode": "G3LG",
+      "expectedFile": null
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "PICANTO",
+      "year": 2026,
+      "registryFuel": "בנזין",
+      "engineCode": "G4LF",
+      "expectedFile": "kia-picanto-2021-2024.json"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "PICANTO",
+      "year": 2021,
+      "registryFuel": "בנזין",
+      "engineCode": "G4LA",
+      "expectedFile": null
+    },
+    {
+      "make": "מיצובישי יפן",
+      "model": "OUTLANDER",
+      "year": 2026,
+      "registryFuel": "בנזין",
+      "engineCode": "4B40",
+      "expectedFile": null
+    },
+    {
+      "make": "טויוטה טורקיה",
+      "model": "YARIS",
+      "year": 2020,
+      "registryFuel": "בנזין",
+      "engineCode": "2NR",
+      "expectedFile": "toyota-yaris-2018-2019.json"
+    },
+    {
+      "make": "טויוטה טורקיה",
+      "model": "YARIS",
+      "year": 2020,
+      "registryFuel": "בנזין",
+      "engineCode": "M15A",
+      "expectedFile": null
+    },
+    {
+      "make": "טויוטה טורקיה",
+      "model": "YARIS HYBRID",
+      "year": 2020,
+      "registryFuel": "בנזין",
+      "engineCode": "1NZ",
+      "expectedFile": null
+    },
+    {
+      "make": "טויוטה טורקיה",
+      "model": "YARIS HYBRID",
+      "year": 2020,
+      "registryFuel": "בנזין",
+      "engineCode": "M15A",
+      "expectedFile": "toyota-yaris-hybrid-2021-2026.json"
+    },
+    {
+      "make": "יונדאי טורקיה",
+      "model": "KONA",
+      "year": 2021,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FJ",
+      "expectedFile": null
+    },
+    {
+      "make": "יונדאי טורקיה",
+      "model": "KONA",
+      "year": 2021,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FP",
+      "expectedFile": "hyundai-kona-2021-2022.json"
+    },
+    {
+      "make": "יונדאי טורקיה",
+      "model": "TUCSON",
+      "year": 2026,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FP",
+      "expectedFile": "hyundai-tucson-2021-2025.json"
     }
   ]
 }

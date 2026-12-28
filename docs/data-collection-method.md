@@ -1,4 +1,4 @@
-﻿# How the service data was collected
+# How the service data was collected
 
 This document explains how the files in `data/service-templates/` were produced in December 2026, so that anyone using or extending them knows how far to trust each value.
 

@@ -1,4 +1,4 @@
-﻿import * as fs from "node:fs";
+import * as fs from "node:fs";
 import * as path from "node:path";
 
 export const VALID_VEHICLE_TYPES = ["CAR", "MOTORCYCLE"] as const;

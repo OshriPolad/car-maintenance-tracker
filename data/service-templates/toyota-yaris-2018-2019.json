@@ -7,11 +7,14 @@
     ],
     "models": [
       "YARIS"
+    ],
+    "engineCodes": [
+      "2NR"
     ]
   },
   "vehicleType": "CAR",
   "yearFrom": 2018,
-  "yearTo": 2019,
+  "yearTo": 2020,
   "engine": {
     "fuelType": "PETROL",
     "displacementCc": 1496,
@@ -603,5 +606,5 @@
   ],
   "status": "Schedule from the importer's own maintenance sheet (read once by the lead); most part prices missing; not verified by a booklet or invoice.",
   "checkedAgainstSources": "2026-12-25: independent checker (26 confirmed, 2 not supported, 2 could not open; corrected here); importer sheet read by the lead only.",
-  "notes": "REGISTRY (read 2026-12-26): 'YARIS' with engine 2NR in 2017-2020. 2017 is covered by toyota-yaris.json. In 2020 the same name also carries the new-generation M15A petrol, so 2020 is left out."
+  "notes": "REGISTRY (read 2026-12-26): 'YARIS' with engine 2NR in 2017-2020. 2017 is covered by toyota-yaris.json. In 2020 the same name also carries the new-generation M15A petrol, so 2020 is left out. | ENGINE CODES (2026-12-27): years 2018-2020 (were 2018-2019), registry engine codes 2NR. Registry: YARIS 2NR in 2018-2020; 2020 also has M15A (the new generation petrol), which gets no schedule from this file. The file name keeps its old years."
 }

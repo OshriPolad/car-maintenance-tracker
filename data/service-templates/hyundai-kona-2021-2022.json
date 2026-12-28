@@ -7,6 +7,9 @@
     ],
     "models": [
       "KONA"
+    ],
+    "engineCodes": [
+      "G4FP"
     ]
   },
   "vehicleType": "CAR",
@@ -576,7 +579,7 @@
     "Authorized-garage prices per service step",
     "Kona Hybrid 2020-2022 has no file"
   ],
-  "notes": "REGISTRY (read 2026-12-26): KONA with engine G4FP, petrol, in 2021-2022; 2021 also has G4FJ cars (the earlier 177 hp engine), which this file would match too.",
+  "notes": "REGISTRY (read 2026-12-26): KONA with engine G4FP, petrol, in 2021-2022; 2021 also has G4FJ cars (the earlier 177 hp engine), which this file would match too. | ENGINE CODES (2026-12-27): years 2021-2022 (were 2021-2022), registry engine codes G4FP. Registry: KONA G4FP in 2021-2022; 2021 also has G4FJ (the earlier engine), which gets no schedule from this file. The file name keeps its old years.",
   "status": "Schedule from the importer's Hebrew manual (read by the lead by text position); prices are shop estimates; not verified by a booklet or invoice.",
   "checkedAgainstSources": "2026-12-25: independent checker went over the research draft; importer manual read by the lead only."
 }

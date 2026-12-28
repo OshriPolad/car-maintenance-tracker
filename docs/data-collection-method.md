@@ -89,10 +89,11 @@ From strongest to weakest:
 
 ## How a value gets better
 
-1. A teammate photographs the service-plan page of a real service booklet, or brings an invoice with km and price.
-2. The value is compared with the file; the source is added to `sources`, and `sourcesCount`, `notes` and `missing` are updated.
-3. When every interval in a file has been checked this way, the file is set to `"verified": true`.
-4. Later, service records logged by users in the app (date, km, what was done, cost) become the best data per model.
+1. A teammate photographs the periodic service table of a real Israeli service booklet and sends it to Oshri. Personal details are covered first.
+2. The table is transcribed into `docs/data-collection/verification-log.md`, line by line, without guessing.
+3. Each service in the file is marked `confirmed`, `corrected` or `not-in-evidence` in the file's `verification` block. A corrected interval takes the booklet's value and keeps the old one under `previous`.
+4. When every service with an interval is `confirmed` or `corrected`, the file is set to `"verified": true`. The validator refuses `"verified": true` without that record.
+5. Later, service records logged by users in the app (date, km, what was done, cost) become the best data per model.
 
 Never change an interval or a price by hand or with AI without a source.
 

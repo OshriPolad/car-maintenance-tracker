@@ -14,7 +14,7 @@
   },
   "vehicleType": "CAR",
   "yearFrom": 2021,
-  "yearTo": 2025,
+  "yearTo": 2026,
   "engine": {
     "fuelType": "PETROL",
     "displacementCc": 1598,
@@ -636,6 +636,6 @@
     "The 2.0 petrol and the hybrid have no file"
   ],
   "status": "Schedule from the manufacturer's Europe table, labelled as estimates: no importer document for this car was read; not verified by a booklet or invoice.",
-  "notes": "REGISTRY (read 2026-12-26): TUCSON with engine G4FP (1.6 turbo petrol) in 2021-2026. The same registry name also carries the 2.0 petrol (G4NL, 2021-2024) and a diesel (2021-2022); a 2.0 petrol car would match this file although its schedule may differ. Hybrids are 'TUCSON HYBRID'. 2021 may include previous-generation cars. | ENGINE CODES (2026-12-27): the file lists registry engine codes G4FP. A vehicle whose stored engine code is different gets no schedule from this file; a vehicle stored without a code still matches.",
+  "notes": "REGISTRY (read 2026-12-26): TUCSON with engine G4FP (1.6 turbo petrol) in 2021-2026. The same registry name also carries the 2.0 petrol (G4NL, 2021-2024) and a diesel (2021-2022); a 2.0 petrol car would match this file although its schedule may differ. Hybrids are 'TUCSON HYBRID'. 2021 may include previous-generation cars. | ENGINE CODES (2026-12-27): the file lists registry engine codes G4FP. A vehicle whose stored engine code is different gets no schedule from this file; a vehicle stored without a code still matches. | ENGINE CODES (2026-12-27): years 2021-2026 (were 2021-2025), registry engine codes G4FP. Registry: TUCSON G4FP in 2021-2026. 2026 was left out before because hybrids lead that year; they carry another registry name. The file name keeps its old years.",
   "checkedAgainstSources": "2026-12-25: independent checker (38 confirmed, 1 wrong, 1 not supported; corrected here). No importer document read."
 }

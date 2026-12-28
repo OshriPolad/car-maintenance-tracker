@@ -1,6 +1,6 @@
 # Service templates index
 
-Collected 2026-12-02. Every file is `"verified": false` until checked against a real service booklet.
+Collected 2026-12-02. A file is `"verified": true` only after every interval in it was checked against a real service booklet; see docs/data-collection/verification-log.md.
 
 | File | Vehicle | Years | Israeli interval | Items with interval | Basic service: independent / authorized (NIS) | Real prices found: min-max (count) | State |
 |---|---|---|---|---|---|---|---|

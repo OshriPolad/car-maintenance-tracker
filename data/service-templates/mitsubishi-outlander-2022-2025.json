@@ -7,11 +7,14 @@
     ],
     "models": [
       "OUTLANDER"
+    ],
+    "engineCodes": [
+      "PR25"
     ]
   },
   "vehicleType": "CAR",
   "yearFrom": 2022,
-  "yearTo": 2025,
+  "yearTo": 2026,
   "engine": {
     "fuelType": "PETROL",
     "displacementCc": 2488,
@@ -539,5 +542,5 @@
   ],
   "status": "Schedule from Mitsubishi Australia's official schedule, labelled as estimates; no part prices; not verified.",
   "checkedAgainstSources": "2026-12-26: independent checker (24 confirmed, 2 wrong, 1 not supported; corrected here).",
-  "notes": "REGISTRY (read 2026-12-26): OUTLANDER with engine PR25 in 2021-2026; 2021 also has the previous generation (4J11, covered by mitsubishi-outlander.json) and 2026 also has the new 1.5 turbo (4B40), so both years are left out."
+  "notes": "REGISTRY (read 2026-12-26): OUTLANDER with engine PR25 in 2021-2026; 2021 also has the previous generation (4J11, covered by mitsubishi-outlander.json) and 2026 also has the new 1.5 turbo (4B40), so both years are left out. | ENGINE CODES (2026-12-27): years 2022-2026 (were 2022-2025), registry engine codes PR25. Registry: OUTLANDER PR25 in 2022-2026; 2026 also has 4B40 (the new 1.5 turbo), which gets no schedule from this file. The file name keeps its old years."
 }

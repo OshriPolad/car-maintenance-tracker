@@ -1,4 +1,4 @@
-import { BadRequestException, Injectable, NotFoundException } from "@nestjs/common";
+import { BadRequestException, Injectable, NotFoundException, Optional } from "@nestjs/common";
 import type { ServiceRecord, ServiceTemplate as TemplateRow, Vehicle } from "@prisma/client";
 import {
   findTemplatesForVehicle,
@@ -9,6 +9,7 @@ import {
   type ServiceRecord as EngineServiceRecord,
   type ServiceTemplateItem,
 } from "@cmt/shared";
+import { PlateLookupService } from "../integrations/plate-lookup.service";
 import { PrismaService } from "../prisma/prisma.service";
 import { CreateServiceRecordsDto } from "./dto/create-service-records.dto";
 import { assertNotInFuture, dateOnlyToDate, dateToDateOnly } from "./dto/last-service.validators";
@@ -23,7 +24,11 @@ import { ServiceRecordResponseDto } from "./dto/service-record-response.dto";
  */
 @Injectable()
 export class VehicleServicesService {
-  constructor(private readonly prisma: PrismaService) {}
+  constructor(
+    private readonly prisma: PrismaService,
+    // Optional so unit tests can build the service without the registry client.
+    @Optional() private readonly plateLookup?: PlateLookupService,
+  ) {}
 
   async getNextServices(vehicleId: string, userId: string): Promise<NextServicesResponse> {
     const vehicle = await this.getOwnedVehicle(vehicleId, userId);
@@ -153,10 +158,30 @@ export class VehicleServicesService {
   }
 
   /**
+   * Vehicles added before the engine code was stored have none. Fill it in from the registry
+   * the first time the schedule is asked for, so the engine rule can apply to them too. The
+   * lookup is cached, and any failure leaves the vehicle as it is.
+   */
+  private async withEngineCode(vehicle: Vehicle): Promise<Vehicle> {
+    if (vehicle.engineCode || !this.plateLookup) return vehicle;
+    try {
+      const lookup = await this.plateLookup.lookup(vehicle.plate);
+      if (!lookup.engineCode) return vehicle;
+      return await this.prisma.vehicle.update({
+        where: { id: vehicle.id },
+        data: { engineCode: lookup.engineCode },
+      });
+    } catch {
+      return vehicle;
+    }
+  }
+
+  /**
    * The schedule rows of the one vehicle file that matches this vehicle. The matching rules
    * (registry names, year range, hybrid rule, engine code) live in the shared engine.
    */
-  private async findTemplates(vehicle: Vehicle): Promise<TemplateRow[]> {
+  private async findTemplates(storedVehicle: Vehicle): Promise<TemplateRow[]> {
+    const vehicle = await this.withEngineCode(storedVehicle);
     const candidates = await this.prisma.serviceTemplate.findMany({
       where: { yearFrom: { lte: vehicle.year }, yearTo: { gte: vehicle.year } },
       orderBy: [{ make: "asc" }, { model: "asc" }, { yearFrom: "asc" }, { serviceKey: "asc" }],

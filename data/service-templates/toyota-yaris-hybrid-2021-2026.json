@@ -7,10 +7,14 @@
     ],
     "models": [
       "YARIS HYBRID"
+    ],
+    "engineCodes": [
+      "M15A",
+      "M15AFXE"
     ]
   },
   "vehicleType": "CAR",
-  "yearFrom": 2021,
+  "yearFrom": 2020,
   "yearTo": 2026,
   "engine": {
     "fuelType": "HYBRID",
@@ -29,7 +33,7 @@
   "collectedBy": "research agent",
   "collectedAt": "2026-12-25",
   "verified": false,
-  "notes": "DRAFT. The Union Motors maintenance sheet for Yaris Hybrid (books.union-motors.co.il, model id 19 per project notes) could not be fetched and must be opened by hand; all per-item intervals except oil are from a generic New Zealand schedule. | REGISTRY (read 2026-12-26): 'YARIS HYBRID' with engine M15A in 2020-2026; in 2020 the same name also carries the old-generation 1NZ hybrid, so the file starts at 2021 (the importer sheet is also dated 2021). The petrol 'YARIS' M15A is a different registry name and is not matched.",
+  "notes": "DRAFT. The Union Motors maintenance sheet for Yaris Hybrid (books.union-motors.co.il, model id 19 per project notes) could not be fetched and must be opened by hand; all per-item intervals except oil are from a generic New Zealand schedule. | REGISTRY (read 2026-12-26): 'YARIS HYBRID' with engine M15A in 2020-2026; in 2020 the same name also carries the old-generation 1NZ hybrid, so the file starts at 2021 (the importer sheet is also dated 2021). The petrol 'YARIS' M15A is a different registry name and is not matched. | ENGINE CODES (2026-12-27): years 2020-2026 (were 2021-2026), registry engine codes M15A, M15AFXE. Registry: YARIS HYBRID M15A from 2020 (M15AFXE in 2026); 2020 also has 1NZ (the previous generation hybrid), which gets no schedule from this file. The file name keeps its old years.",
   "sources": [
     {
       "id": "s1",

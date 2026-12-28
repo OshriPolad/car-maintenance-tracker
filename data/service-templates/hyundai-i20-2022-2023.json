@@ -7,10 +7,13 @@
     ],
     "models": [
       "I20"
+    ],
+    "engineCodes": [
+      "G3LE"
     ]
   },
   "vehicleType": "CAR",
-  "yearFrom": 2022,
+  "yearFrom": 2021,
   "yearTo": 2023,
   "engine": {
     "fuelType": "PETROL",
@@ -566,7 +569,7 @@
     "Whether a mild-hybrid version was sold",
     "Model year 2021 (two generations under one registry name)"
   ],
-  "notes": "REGISTRY (read 2026-12-26): I20 with engine G3LE in 2021-2024 (G3LC also in 2021, probably previous-generation stock). Model year 2021 is left out on purpose: the registry mixes two generations under 'I20' in 2021 (engine codes G3LC and G3LE).",
+  "notes": "REGISTRY (read 2026-12-26): I20 with engine G3LE in 2021-2024 (G3LC also in 2021, probably previous-generation stock). Model year 2021 is left out on purpose: the registry mixes two generations under 'I20' in 2021 (engine codes G3LC and G3LE). | ENGINE CODES (2026-12-27): years 2021-2023 (were 2022-2023), registry engine codes G3LE. Registry: I20 G3LE from 2021; 2021 also has G3LC (previous generation), which gets no schedule from this file. The file name keeps its old years.",
   "status": "Schedule from the importer's Hebrew manual (read by the lead by text position); prices are shop estimates; not verified by a booklet or invoice.",
   "checkedAgainstSources": "2026-12-25: independent checker (30 confirmed, 1 wrong, 4 not supported, 3 could not open; corrected here); importer manual read by the lead only."
 }

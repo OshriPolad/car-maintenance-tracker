@@ -7,6 +7,9 @@
     ],
     "models": [
       "I20"
+    ],
+    "engineCodes": [
+      "G3LE"
     ]
   },
   "vehicleType": "CAR",
@@ -565,7 +568,7 @@
     "Authorized-garage prices per service step",
     "2025-2026 cars (different engine code in the registry)"
   ],
-  "notes": "REGISTRY (read 2026-12-26): I20 with engine G3LE in 2021-2024. 2026 cars appear as 'HYUNDAI I20' with engine G3LK and are not covered; no 2025 rows.",
+  "notes": "REGISTRY (read 2026-12-26): I20 with engine G3LE in 2021-2024. 2026 cars appear as 'HYUNDAI I20' with engine G3LK and are not covered; no 2025 rows. | ENGINE CODES (2026-12-27): years 2024-2024 (were 2024-2024), registry engine codes G3LE. Registry: I20 G3LE in 2024. The file name keeps its old years.",
   "status": "Schedule from the importer's Hebrew manual (read by the lead by text position); prices are shop estimates; not verified by a booklet or invoice.",
   "checkedAgainstSources": "2026-12-25: independent checker went over the research draft; importer manual read by the lead only."
 }

@@ -9,6 +9,36 @@ export const VALID_FUEL_TYPES = [
   "PLUGIN_HYBRID",
   "ELECTRIC",
 ] as const;
+export const VALID_EVIDENCE_TYPES = ["service-booklet", "invoice", "importer-document"] as const;
+export const VALID_VERIFICATION_RESULTS = ["confirmed", "corrected", "not-in-evidence"] as const;
+
+export interface RawVerificationEvidence {
+  id: string;
+  type: (typeof VALID_EVIDENCE_TYPES)[number];
+  vehicleYear: number;
+  engine?: string;
+  receivedOn: string;
+  heldBy: string;
+  pages: string;
+}
+
+export interface RawVerificationService {
+  serviceId: string;
+  result: (typeof VALID_VERIFICATION_RESULTS)[number];
+  evidenceIds: string[];
+  previous?: {
+    intervalKm: number | null;
+    intervalMonths: number | null;
+    firstAtKm: number | null;
+  };
+}
+
+export interface RawVerification {
+  checkedBy: string;
+  checkedOn: string;
+  evidence: RawVerificationEvidence[];
+  services: RawVerificationService[];
+}
 
 export interface RawServiceCost {
   type?: string;
@@ -72,6 +102,7 @@ export interface RawTemplateFile {
   collectedBy: string;
   collectedAt?: string;
   verified: boolean;
+  verification?: RawVerification;
   sources: Array<{ id: string; title?: string; type?: string; url?: string }>;
   services: RawServiceItem[];
   missing?: string[];
@@ -93,6 +124,30 @@ function isNonEmptyStringArray(val: unknown): val is string[] {
     Array.isArray(val) &&
     val.length > 0 &&
     val.every((item) => typeof item === "string" && item.trim() !== "")
+  );
+}
+
+function isValidIsoDate(val: unknown): val is string {
+  if (typeof val !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(val)) {
+    return false;
+  }
+  const [y, m, d] = val.split("-").map(Number);
+  const dt = new Date(Date.UTC(y, m - 1, d));
+  return dt.getUTCFullYear() === y && dt.getUTCMonth() === m - 1 && dt.getUTCDate() === d;
+}
+
+function isValidPrevious(val: unknown): boolean {
+  if (!val || typeof val !== "object" || Array.isArray(val)) return false;
+  const keys = Object.keys(val).sort();
+  if (keys.length !== 3) return false;
+  if (keys[0] !== "firstAtKm" || keys[1] !== "intervalKm" || keys[2] !== "intervalMonths") {
+    return false;
+  }
+  const p = val as Record<string, unknown>;
+  return (
+    isPositiveOrNull(p.intervalKm) &&
+    isPositiveOrNull(p.intervalMonths) &&
+    isPositiveOrNull(p.firstAtKm)
   );
 }
 
@@ -199,6 +254,7 @@ export function validateTemplateObject(fileName: string, raw: unknown): Validati
     });
   }
 
+  const servicesById = new Map<string, Record<string, unknown>>();
   if (!Array.isArray(obj.services) || obj.services.length === 0) {
     errors.push("'services' must be a non-empty array");
   } else {
@@ -217,6 +273,7 @@ export function validateTemplateObject(fileName: string, raw: unknown): Validati
         errors.push(`Duplicate service id '${s.id}'`);
       } else {
         seenServiceIds.add(s.id);
+        servicesById.set(s.id, s);
       }
 
       if (typeof s.name !== "string" || s.name.trim() === "") {
@@ -264,6 +321,187 @@ export function validateTemplateObject(fileName: string, raw: unknown): Validati
         }
       }
     });
+  }
+
+  // Verification rules (R1-R23)
+  if (obj.verification === undefined) {
+    if (obj.verified === true) {
+      errors.push("'verified' is true but 'verification' is missing");
+    }
+  } else if (
+    !obj.verification ||
+    typeof obj.verification !== "object" ||
+    Array.isArray(obj.verification)
+  ) {
+    errors.push("'verification' must be an object");
+  } else {
+    const v = obj.verification as Record<string, unknown>;
+
+    if (typeof v.checkedBy !== "string" || v.checkedBy.trim() === "") {
+      errors.push("verification.checkedBy is missing or empty");
+    }
+    if (!isValidIsoDate(v.checkedOn)) {
+      errors.push("verification.checkedOn must be a date in the form YYYY-MM-DD");
+    }
+
+    const validEvidenceIds = new Set<string>();
+    if (!Array.isArray(v.evidence) || v.evidence.length === 0) {
+      errors.push("verification.evidence must be a non-empty array");
+    } else {
+      v.evidence.forEach((item, i) => {
+        if (!item || typeof item !== "object" || Array.isArray(item)) {
+          errors.push(`verification.evidence[${i}] is missing a string 'id'`);
+          return;
+        }
+        const ev = item as Record<string, unknown>;
+
+        if (typeof ev.id !== "string" || ev.id.trim() === "") {
+          errors.push(`verification.evidence[${i}] is missing a string 'id'`);
+        } else if (validEvidenceIds.has(ev.id)) {
+          errors.push(`Duplicate evidence id '${ev.id}' in 'verification.evidence'`);
+        } else {
+          validEvidenceIds.add(ev.id);
+        }
+
+        if (
+          typeof ev.type !== "string" ||
+          !(VALID_EVIDENCE_TYPES as readonly string[]).includes(ev.type)
+        ) {
+          errors.push(
+            `verification.evidence[${i}] has invalid 'type': ${String(ev.type)} (expected ${VALID_EVIDENCE_TYPES.join(" | ")})`,
+          );
+        }
+
+        const yearFrom = obj.yearFrom;
+        const yearTo = obj.yearTo;
+        if (
+          typeof ev.vehicleYear !== "number" ||
+          !Number.isInteger(ev.vehicleYear) ||
+          typeof yearFrom !== "number" ||
+          typeof yearTo !== "number" ||
+          ev.vehicleYear < yearFrom ||
+          ev.vehicleYear > yearTo
+        ) {
+          errors.push(
+            `verification.evidence[${i}] 'vehicleYear' must be an integer between ${String(yearFrom)} and ${String(yearTo)}`,
+          );
+        }
+
+        if (!isValidIsoDate(ev.receivedOn)) {
+          errors.push(
+            `verification.evidence[${i}] 'receivedOn' must be a date in the form YYYY-MM-DD`,
+          );
+        }
+
+        for (const field of ["heldBy", "pages"] as const) {
+          if (typeof ev[field] !== "string" || (ev[field] as string).trim() === "") {
+            errors.push(`verification.evidence[${i}] is missing '${field}'`);
+          }
+        }
+      });
+    }
+
+    const resultByServiceId = new Map<string, string>();
+    if (!Array.isArray(v.services)) {
+      errors.push("verification.services must be an array");
+    } else {
+      const seenVerifServiceIds = new Set<string>();
+
+      v.services.forEach((entry, i) => {
+        if (!entry || typeof entry !== "object" || Array.isArray(entry)) {
+          errors.push(`verification.services[${i}] references unknown service '${String(entry)}'`);
+          return;
+        }
+        const s = entry as Record<string, unknown>;
+        const serviceId = typeof s.serviceId === "string" ? s.serviceId : String(s.serviceId);
+
+        if (typeof s.serviceId !== "string" || !servicesById.has(s.serviceId)) {
+          errors.push(`verification.services[${i}] references unknown service '${serviceId}'`);
+        } else if (seenVerifServiceIds.has(s.serviceId)) {
+          errors.push(`Duplicate service '${s.serviceId}' in 'verification.services'`);
+        } else {
+          seenVerifServiceIds.add(s.serviceId);
+          if (typeof s.result === "string") {
+            resultByServiceId.set(s.serviceId, s.result);
+          }
+        }
+
+        const isValidResult =
+          typeof s.result === "string" &&
+          (VALID_VERIFICATION_RESULTS as readonly string[]).includes(s.result);
+        if (!isValidResult) {
+          errors.push(
+            `verification.services[${i}] (${serviceId}) has invalid 'result': ${String(s.result)}`,
+          );
+        }
+
+        if (s.result === "confirmed" || s.result === "corrected") {
+          const validIds =
+            Array.isArray(s.evidenceIds) &&
+            s.evidenceIds.length > 0 &&
+            s.evidenceIds.every((eid) => typeof eid === "string" && validEvidenceIds.has(eid));
+          if (!validIds) {
+            errors.push(
+              `verification.services[${i}] (${serviceId}) needs at least one known evidence id`,
+            );
+          }
+        } else if (s.result === "not-in-evidence") {
+          if (!Array.isArray(s.evidenceIds) || s.evidenceIds.length !== 0) {
+            errors.push(
+              `verification.services[${i}] (${serviceId}) must have empty 'evidenceIds' when the result is not-in-evidence`,
+            );
+          }
+        }
+
+        if (s.result === "corrected") {
+          if (!isValidPrevious(s.previous)) {
+            errors.push(
+              `verification.services[${i}] (${serviceId}) 'previous' must hold intervalKm, intervalMonths and firstAtKm`,
+            );
+          }
+        } else if (s.previous !== undefined) {
+          errors.push(
+            `verification.services[${i}] (${serviceId}) may have 'previous' only when the result is corrected`,
+          );
+        }
+
+        if (
+          (s.result === "confirmed" || s.result === "corrected") &&
+          typeof s.serviceId === "string" &&
+          servicesById.has(s.serviceId)
+        ) {
+          const svc = servicesById.get(s.serviceId)!;
+          if (svc.intervalKm === null && svc.intervalMonths === null) {
+            errors.push(
+              `verification.services[${i}] (${serviceId}) is ${s.result} but the service has no interval`,
+            );
+          }
+        }
+      });
+
+      for (const id of servicesById.keys()) {
+        if (!seenVerifServiceIds.has(id)) {
+          errors.push(`verification.services is missing service '${id}'`);
+        }
+      }
+    }
+
+    if (obj.verified === true) {
+      let hasAnyInterval = false;
+      for (const [id, svc] of servicesById.entries()) {
+        const hasInterval = svc.intervalKm !== null || svc.intervalMonths !== null;
+        if (hasInterval) {
+          hasAnyInterval = true;
+          const result = resultByServiceId.get(id);
+          if (result !== "confirmed" && result !== "corrected") {
+            errors.push(`'verified' is true but service '${id}' was not checked against evidence`);
+          }
+        }
+      }
+      if (!hasAnyInterval) {
+        errors.push("'verified' is true but no service has an interval");
+      }
+    }
   }
 
   return {

@@ -12,6 +12,14 @@ updates:
       # One PR for all small updates, so the team is not flooded with PRs.
       minor-and-patch:
         update-types: [minor, patch]
+    ignore:
+      # Major upgrades we decided not to take yet. Remove a line to get the PR again.
+      # NestJS 11 stays for the course project (all @nestjs packages move together).
+      - dependency-name: "@nestjs/*"
+        update-types: ["version-update:semver-major"]
+      # Vite 8 breaks the build and the end-to-end test; it needs a planned migration.
+      - dependency-name: "vite"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: github-actions
     directory: /

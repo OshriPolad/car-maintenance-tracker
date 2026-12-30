@@ -238,7 +238,7 @@
       "galgalimSweep": true,
       "type": "market price range (garage offers platform)",
       "title": "Galgalim service price list: price range per service step for יונדאי טוסון, model years 2017-2020 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type.",
-      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=22&modle=287&year=2020&gear=1",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=22&modle=287&year=2017&gear=1",
       "access": "opened in a browser by the lead (page text read by script)",
       "date": "2026-12-30"
     },
@@ -509,7 +509,7 @@
           "priceSource": "s9, s19",
           "totalMin": 296,
           "totalMax": 640,
-          "totalNote": "price multiplied by 4 plugs. The shop pages do not say whether the price is per plug or per set. Importer price lists read in December 2026 (Colmobil, Talcar, Delek) price single original plugs at about 105-300 NIS with VAT, so these figures are treated as per plug and multiplied by the number of plugs (estimate)."
+          "totalNote": "price multiplied by 4 plugs. The shop pages do not say whether the price is per plug or per set. Importer price lists read in December 2026 (Colmobil, Talcar, Delek) show plug prices of about 62-300 NIS with VAT per catalogue number, which we read as one plug, so these shop figures are treated as per plug and multiplied by the number of plugs. This is our assumption, not something the pages state."
         }
       ],
       "labourHours": {
@@ -536,7 +536,7 @@
       },
       "costMin": 386,
       "costMax": 1120,
-      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model. The plug total assumes the shop prices are per plug (the pages do not say).",
       "noteHe": "החלפה כל 165,000 ק\"מ במנוע 2.0, לפי ספר הרכב של היבואן (מהדורת 2015-2017)."
     },
     {
@@ -716,7 +716,7 @@
       "sourceId": "s24"
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), יונדאי טוסון, שנתונים 2017-2020 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), יונדאי טוסון, שנתונים 2017-2020 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 260,
       "priceMax": 1000,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -725,7 +725,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), יונדאי טוסון, שנתונים 2017-2020 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), יונדאי טוסון, שנתונים 2017-2020 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 250,
       "priceMax": 2500,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -734,7 +734,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), יונדאי טוסון, שנתונים 2017-2020 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), יונדאי טוסון, שנתונים 2017-2020 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 349,
       "priceMax": 2790,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -743,7 +743,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), יונדאי טוסון, שנתונים 2017-2020 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), יונדאי טוסון, שנתונים 2017-2020 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 450,
       "priceMax": 1999,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -752,7 +752,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 120,000 ק\"מ ומעלה (או שמונה שנים), יונדאי טוסון, שנתונים 2018-2019 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 120,000 ק\"מ ומעלה (או שמונה שנים), יונדאי טוסון, שנתונים 2018-2019 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 799,
       "priceMax": 999,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -785,7 +785,7 @@
       "sourceId": "s26"
     },
     {
-      "service": "ממוצע הצעות מחיר של מוסכים לטיפול קטן, יונדאי טוסון (כל השנתונים, ינואר 2025 - יוני 2026); מע\"מ לא מצוין",
+      "service": "ממוצע הצעות מחיר של מוסכים לטיפול קטן, יונדאי טוסון (שנתון ומנוע לא מצוינים; הצעות מינואר 2025 עד יוני 2026); מע\"מ לא מצוין",
       "price": 567,
       "priceMax": null,
       "provider": "ממוצע הצעות מחיר (bizportal)",

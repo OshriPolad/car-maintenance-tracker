@@ -187,7 +187,7 @@
       "type": "importer parts price list",
       "title": "Colmobil spare-parts price list for Hyundai (HYU.PDF, 495 pages; the page says the list is in force from 03.01.2024). Rows give catalogue number, description, price before VAT and availability; they do not name car models, so fit rests on the part number.",
       "url": "https://prodmedia.colmobil.co.il/spare-parts/HYU.PDF",
-      "access": "opened in a browser by the lead (PDF text read by position) on 2026-12-30; read once",
+      "access": "opened in a browser by the lead (PDF text read by position); each row used was read twice on 2026-12-30, both readings equal",
       "date": "2026-12-30"
     },
     {
@@ -233,7 +233,7 @@
           "priceMin": 32,
           "priceMax": 136.6,
           "priceSource": "s13, s15, s16, s12, s21",
-          "priceBasis": "per unit: 32 incl. VAT [s13]; 39 [s15]; 65, original, fit list names the hybrid and not this petrol car [s16]; 50-85 on a generic catalogue page titled Elantra 1600 2017 (engine not named, VAT not stated, low confidence) [s12] Checker: generic 'Elantra 1600' catalogue ladder, the same prices appear on the shop's pages for other models; not tied to this engine. Prices read December 2026: Colmobil (importer) parts price list: 115.76 before VAT as printed (136.60 with 18% VAT added by us), original, part number 26300-35505 (the importer's list does not name car models; fit rests on the part number) [s21]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged."
+          "priceBasis": "ESTIMATE: the importer price in this range is for a part number that is only a candidate for this car (see spec); the importer's list does not name car models. per unit: 32 incl. VAT [s13]; 39 [s15]; 65, original, fit list names the hybrid and not this petrol car [s16]; 50-85 on a generic catalogue page titled Elantra 1600 2017 (engine not named, VAT not stated, low confidence) [s12] Checker: generic 'Elantra 1600' catalogue ladder, the same prices appear on the shop's pages for other models; not tied to this engine. Prices read December 2026: Colmobil (importer) parts price list: 115.76 before VAT as printed (136.60 with 18% VAT added by us), original, part number 26300-35505 (the importer's list does not name car models; fit rests on the part number) [s21]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged."
         }
       ],
       "labourHours": {
@@ -417,7 +417,7 @@
           "priceBasis": "unknown (page does not say per plug or per set): 74 to 225; original 160; generic catalogue page titled Elantra 1600 2017 (engine not named, VAT not stated, low confidence) [s12]. OUTLIER: top is more than three times the bottom. Checker: generic 'Elantra 1600' catalogue ladder, the same prices appear on the shop's pages for other models; not tied to this engine.",
           "totalMin": 296,
           "totalMax": 900,
-          "totalNote": "price multiplied by 4 plugs. The shop pages do not say whether the price is per plug or per set. Importer price lists read in December 2026 (Colmobil, Talcar, Delek) price single original plugs at about 105-300 NIS with VAT, so these figures are treated as per plug and multiplied by the number of plugs (estimate)."
+          "totalNote": "price multiplied by 4 plugs. The shop pages do not say whether the price is per plug or per set. Importer price lists read in December 2026 (Colmobil, Talcar, Delek) show plug prices of about 62-300 NIS with VAT per catalogue number, which we read as one plug, so these shop figures are treated as per plug and multiplied by the number of plugs. This is our assumption, not something the pages state."
         }
       ],
       "labourHours": {
@@ -444,7 +444,7 @@
       },
       "costMin": 386,
       "costMax": 1380,
-      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model. The plug total assumes the shop prices are per plug (the pages do not say)."
     },
     {
       "id": "drive-belts",
@@ -537,7 +537,7 @@
       "sourceId": "s11"
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), יונדאי אלנטרה, שנתונים 2017-2020 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), יונדאי אלנטרה, שנתונים 2017-2020 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 240,
       "priceMax": 750,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -546,7 +546,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), יונדאי אלנטרה, שנתונים 2017-2020 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), יונדאי אלנטרה, שנתונים 2017-2020 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 299,
       "priceMax": 1000,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -555,7 +555,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), יונדאי אלנטרה, שנתונים 2017-2019 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), יונדאי אלנטרה, שנתונים 2017-2019 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 349,
       "priceMax": 880,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -564,7 +564,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), יונדאי אלנטרה, שנתונים 2017-2019 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), יונדאי אלנטרה, שנתונים 2017-2019 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 299,
       "priceMax": 1840,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -573,7 +573,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 120,000 ק\"מ ומעלה (או שמונה שנים), יונדאי אלנטרה, שנתונים 2017-2018 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 120,000 ק\"מ ומעלה (או שמונה שנים), יונדאי אלנטרה, שנתונים 2017-2018 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 349,
       "priceMax": 880,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",

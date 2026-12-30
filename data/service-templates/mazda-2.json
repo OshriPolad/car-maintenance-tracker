@@ -381,7 +381,7 @@
           "priceMin": 30,
           "priceMax": 186.22,
           "priceSource": "s10, s16",
-          "priceBasis": "per unit, aftermarket only. Prices read December 2026: Delek Motors (Mazda importer) parts price list: 186.22 incl. VAT, original, part number P501-13-3A0 (the importer's row is labelled Mazda 3 BM; parts catalogues list this number for the Mazda 2 DJ 1.5) [s16]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "priceBasis": "per unit, aftermarket only. Prices read December 2026: Delek Motors (Mazda importer) parts price list: 186.22 incl. VAT, original, part number P501-13-3A0 (the importer's row is labelled Mazda 3 BM; parts catalogues list this number for the Mazda 2 DJ 1.5) [s16]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged. ESTIMATE: the top of the range (186.22) is the importer's price for P501-13-3A0, which the importer describes as a Mazda 3 (BM) part marked multi-model; fit to the Mazda 2 is not confirmed.",
           "totalMin": 30,
           "totalMax": 186.22
         }
@@ -689,7 +689,7 @@
       "sourceId": "s22"
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), מאזדה 2, שנתונים 2017-2024 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), מאזדה 2, שנתונים 2017-2024 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 240,
       "priceMax": 850,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -698,7 +698,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), מאזדה 2, שנתונים 2017-2024 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), מאזדה 2, שנתונים 2017-2024 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 280,
       "priceMax": 1120,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -707,7 +707,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), מאזדה 2, שנתונים 2017-2021 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), מאזדה 2, שנתונים 2017-2021 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 349,
       "priceMax": 949,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -716,7 +716,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), מאזדה 2, שנתונים 2017-2019 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), מאזדה 2, שנתונים 2017-2019 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 299,
       "priceMax": 899,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",

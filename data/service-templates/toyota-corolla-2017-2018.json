@@ -461,11 +461,11 @@
           "spec": "Denso SC20HR11, Toyota 90919-01253, per a forum thread about a 2014 Corolla (s6); confirm against a parts catalogue.",
           "priceMin": 74,
           "priceMax": 225,
-          "priceBasis": "per unit or per set not stated (unknown). Generic catalogue: replacement 74, NGK 120, Denso 125, 'original' 160, Champion 225. OUTLIER: top is more than three times the bottom Importer (Union Motors) parts finder, read December 2026: 144.20 before VAT as printed (170.16 with 18% VAT added by us), original, part number 9091901275, per unit; the importer lists it for 'קורולה ידנית 2013', 'קורולה אוטומטית 2013' and 'קורולה 6 2016' [s20]. Earlier shop prices do not say whether they are per plug or per set, so no total is computed.",
+          "priceBasis": "per unit or per set not stated (unknown). Generic catalogue: replacement 74, NGK 120, Denso 125, 'original' 160, Champion 225. OUTLIER: top is more than three times the bottom Importer (Union Motors) parts finder, read December 2026: 144.20 before VAT as printed (170.16 with 18% VAT added by us), original, part number 9091901275, per unit; the importer lists it for 'קורולה ידנית 2013', 'קורולה אוטומטית 2013' and 'קורולה 6 2016' [s20]. The shop prices do not say whether they are per plug or per set; the total treats them as per plug (see totalNote).",
           "priceSource": "s9, s20",
           "totalMin": 296,
           "totalMax": 900,
-          "totalNote": "price multiplied by 4 plugs. The shop pages do not say whether the price is per plug or per set. Importer price lists read in December 2026 (Colmobil, Talcar, Delek) price single original plugs at about 105-300 NIS with VAT, so these figures are treated as per plug and multiplied by the number of plugs (estimate)."
+          "totalNote": "price multiplied by 4 plugs. The shop pages do not say whether the price is per plug or per set. Importer price lists read in December 2026 (Colmobil, Talcar, Delek) show plug prices of about 62-300 NIS with VAT per catalogue number, which we read as one plug, so these shop figures are treated as per plug and multiplied by the number of plugs. This is our assumption, not something the pages state."
         }
       ],
       "labourHours": {
@@ -494,7 +494,7 @@
       },
       "costMin": 386,
       "costMax": 1380,
-      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model. The plug total assumes the shop prices are per plug (the pages do not say)."
     },
     {
       "id": "coolant",
@@ -708,7 +708,7 @@
       "sourceId": "s12"
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), טויוטה קורולה, שנתונים 2017-2018 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), טויוטה קורולה, שנתונים 2017-2018 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 260,
       "priceMax": 950,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -717,7 +717,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), טויוטה קורולה, שנתונים 2017-2018 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), טויוטה קורולה, שנתונים 2017-2018 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 269,
       "priceMax": 900,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -726,7 +726,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 45,000 ק\"מ (או שלוש שנים), טויוטה קורולה, שנתונים 2017-2018 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 45,000 ק\"מ (או שלוש שנים), טויוטה קורולה, שנתונים 2017-2018 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 289,
       "priceMax": 1690,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -735,7 +735,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), טויוטה קורולה, שנתונים 2017-2018 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), טויוטה קורולה, שנתונים 2017-2018 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 349,
       "priceMax": 880,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -744,7 +744,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), טויוטה קורולה, שנתונים 2017-2018 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), טויוטה קורולה, שנתונים 2017-2018 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 299,
       "priceMax": 1840,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -753,7 +753,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טיפול 15,000 ק\"מ ראשון, טויוטה קורולה GLI 2014 (שנתון מוקדם מהקובץ) - הצעת מחיר טלפונית ממוסך מורשה טויוטה במרכז הארץ, לא כולל מע\"מ; 'החל מ-904 + 100 או 200 במקרה של בעיות'",
+      "service": "טיפול 15,000 ק\"מ ראשון, טויוטה קורולה GLI 2014 (שנתון מוקדם מהקובץ) - הצעת מחיר טלפונית ממוסך מורשה טויוטה במרכז הארץ, לא כולל מע\"מ; לדברי הכותב, החל מ-904 ועוד 100 או 200 במקרה של בעיות",
       "price": 904,
       "priceMax": null,
       "provider": "מוסך מורשה טויוטה (הצעת מחיר, דיווח בעלים בפורום)",
@@ -761,7 +761,7 @@
       "sourceId": "s24"
     },
     {
-      "service": "ממוצע הצעות מחיר של מוסכים לטיפול קטן, טויוטה קורולה (כל השנתונים, ינואר 2025 - יוני 2026); מע\"מ לא מצוין",
+      "service": "ממוצע הצעות מחיר של מוסכים לטיפול קטן, טויוטה קורולה (שנתון ומנוע לא מצוינים; הצעות מינואר 2025 עד יוני 2026); מע\"מ לא מצוין",
       "price": 548,
       "priceMax": null,
       "provider": "ממוצע הצעות מחיר (bizportal)",
@@ -769,7 +769,7 @@
       "sourceId": "s25"
     },
     {
-      "service": "ממוצע הצעות מחיר של מוסכים לטיפול גדול, טויוטה קורולה (כל השנתונים, ינואר 2025 - יוני 2026); מע\"מ לא מצוין",
+      "service": "ממוצע הצעות מחיר של מוסכים לטיפול גדול, טויוטה קורולה (שנתון ומנוע לא מצוינים; הצעות מינואר 2025 עד יוני 2026); מע\"מ לא מצוין",
       "price": 1133,
       "priceMax": null,
       "provider": "ממוצע הצעות מחיר (bizportal)",

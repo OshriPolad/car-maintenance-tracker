@@ -441,7 +441,7 @@
           "priceSource": "s9",
           "totalMin": 297,
           "totalMax": 297,
-          "totalNote": "price multiplied by 3 plugs. The shop pages do not say whether the price is per plug or per set. Importer price lists read in December 2026 (Colmobil, Talcar, Delek) price single original plugs at about 105-300 NIS with VAT, so these figures are treated as per plug and multiplied by the number of plugs (estimate)."
+          "totalNote": "price multiplied by 3 plugs. The shop pages do not say whether the price is per plug or per set. Importer price lists read in December 2026 (Colmobil, Talcar, Delek) show plug prices of about 62-300 NIS with VAT per catalogue number, which we read as one plug, so these shop figures are treated as per plug and multiplied by the number of plugs. This is our assumption, not something the pages state."
         }
       ],
       "labourHours": {
@@ -468,7 +468,7 @@
       },
       "costMin": 387,
       "costMax": 777,
-      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model. The plug total assumes the shop prices are per plug (the pages do not say)."
     },
     {
       "id": "brake-fluid",
@@ -737,7 +737,7 @@
       "sourceId": "s26"
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), סיאט איביזה, שנתונים 2017-2024 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), סיאט איביזה, שנתונים 2017-2024 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 250,
       "priceMax": 1000,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -746,7 +746,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), סיאט איביזה, שנתונים 2017-2024 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), סיאט איביזה, שנתונים 2017-2024 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 250,
       "priceMax": 2480,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -755,7 +755,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), סיאט איביזה, שנתונים 2017-2021 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), סיאט איביזה, שנתונים 2017-2021 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 350,
       "priceMax": 2900,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -764,7 +764,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), סיאט איביזה, שנתונים 2017-2021 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), סיאט איביזה, שנתונים 2017-2021 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 449,
       "priceMax": 2999,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -773,7 +773,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 120,000 ק\"מ ומעלה (או שמונה שנים), סיאט איביזה, שנתונים 2017-2019 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 120,000 ק\"מ ומעלה (או שמונה שנים), סיאט איביזה, שנתונים 2017-2019 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 499,
       "priceMax": 3700,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -782,7 +782,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "ממוצע משוקלל של הצעות מחיר ממוסכים לטיפול גדול (בדרך כלל 90 או 120 אלף ק\"מ, כולל מצתים ומסננים), סיאט איביזה (כל השנתונים, ינואר 2025 - יוני 2026); מע\"מ לא מצוין",
+      "service": "ממוצע משוקלל של הצעות מחיר ממוסכים לטיפול גדול (בדרך כלל 90 או 120 אלף ק\"מ, כולל מצתים ומסננים), סיאט איביזה (שנתון ומנוע לא מצוינים; הצעות מינואר 2025 עד יוני 2026); מע\"מ לא מצוין",
       "price": 1497,
       "priceMax": null,
       "provider": "ממוצע הצעות מחיר (mako, נתוני גלגלים)",

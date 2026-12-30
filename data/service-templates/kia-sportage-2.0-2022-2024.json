@@ -456,7 +456,7 @@
       "sourceIds": [
         "s1"
       ],
-      "notes": "Read from the importer's online manual page by table cell (2026-12-30): Smartstream G2.0 shares the row with G1.6 GDi; no mark at 30,000 and 60,000 km, inspect from 90,000 km and at every 30,000 km after (Europe table). Importer part: 25212-2JTA0 'רצועת מנוע,ספ22 מנוע2.0', 245.76 before VAT (Talcar price list, read twice 2026-12-30).",
+      "notes": "Read from Kia's Hebrew online manual (ownersmanual.kia.com, Sportage 2024 edition) by table cell on 2026-12-30: Smartstream G2.0 shares the row with G1.6 GDi; no mark at 30,000 and 60,000 km, inspect from 90,000 km and at every 30,000 km after (Europe table). Importer part for the Sportage 22 with the 2.0 engine: 25212-2JTA0, 245.76 before VAT (290.00 with 18% VAT added by us; Talcar price list, read twice 2026-12-30).",
       "noteHe": "הערכה: לפי הטבלה האירופית בספר הרכב. בטבלה לשאר העולם המרווח שונה, ולא נמצא מסמך שקובע איזו טבלה חלה בישראל.",
       "costNote": "Inspection done as part of the periodic visit; no separate price."
     }
@@ -499,7 +499,7 @@
       "note": "Generic"
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), קיה ספורטאג', שנתונים 2022-2023 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), קיה ספורטאג', שנתונים 2022-2023 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 349,
       "priceMax": 750,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -508,7 +508,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), קיה ספורטאג', שנתונים 2022-2024 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), קיה ספורטאג', שנתונים 2022-2024 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 350,
       "priceMax": 850,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",

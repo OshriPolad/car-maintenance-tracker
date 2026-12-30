@@ -137,7 +137,7 @@
       "type": "importer parts price list",
       "title": "Talcar price for 26300-35505 as recorded in the project's kia-niro.json (s15 there)",
       "url": "https://kia-israel.co.il/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F-%D7%97%D7%9C%D7%A4%D7%99%D7%9D",
-      "access": "not read in this run: copied from data/service-templates/kia-niro.json",
+      "access": "not read in this run: copied from data/service-templates/kia-niro.json; the rows behind the prices dated December 30 were read in a browser by the lead on 2026-12-30, twice, both readings equal",
       "date": "2026-12-25"
     },
     {
@@ -214,9 +214,9 @@
           "unit": "יחידה",
           "spec": "Part number 26300-35505 (s9: US catalogue, 2023 Niro 1.6 Kappa PE; hybrid not named)",
           "priceMin": 39,
-          "priceMax": 145.0,
+          "priceMax": 39,
           "priceSource": "s12, s13",
-          "priceBasis": "per unit. MK Motors 39, VAT and originality not stated, page names no model (s12). Talcar 122.88 before VAT, 145.00 with 18% VAT added by us; copied from kia-niro.json, not re-read (s13). OUTLIER: top is more than three times the bottom. The 145 importer figure was dropped from the range: copied from the first-generation file and not re-read (checker). Prices read December 2026: Talcar (Kia importer) parts price list: 122.88 before VAT as printed (145.00 with 18% VAT added by us), original, part number 26300-35505 (the importer's row names other models, not the Niro) [s13]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged."
+          "priceBasis": "per unit. MK Motors 39, VAT and originality not stated, page names no model (s12). Talcar 122.88 before VAT, 145.00 with 18% VAT added by us; copied from kia-niro.json, not re-read (s13). OUTLIER: top is more than three times the bottom. The 145 importer figure was dropped from the range: copied from the first-generation file and not re-read (checker). Re-read on 2026-12-30 (twice): the importer's row for 26300-35505 is 'מסנן שמן,סור,סרטו,ספ19ד,סיד19', 122.88 before VAT; it names other models and no oil-filter row names the Niro 22, so the figure stays out of the range."
         }
       ],
       "labourHours": {
@@ -240,14 +240,14 @@
       "cost": {
         "type": "estimated",
         "partsMin": 168,
-        "partsMax": 330,
+        "partsMax": 224,
         "independentMin": 408,
-        "independentMax": 770,
+        "independentMax": 664,
         "authorizedMin": 528,
-        "authorizedMax": 990
+        "authorizedMax": 884
       },
       "costMin": 408,
-      "costMax": 990,
+      "costMax": 884,
       "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model."
     },
     {
@@ -591,7 +591,7 @@
       "sourceId": "s4"
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), קיה נירו, שנתונים 2024-2025 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), קיה נירו, שנתונים 2024-2025 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 419,
       "priceMax": 600,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -600,7 +600,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), קיה נירו, שנתונים 2024; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), קיה נירו, שנתון 2024; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 400,
       "priceMax": 649,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -609,7 +609,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "ממוצע משוקלל של הצעות מחיר ממוסכים לטיפול גדול (בדרך כלל 90 או 120 אלף ק\"מ, כולל מצתים ומסננים), קיה נירו (כל השנתונים, ינואר 2025 - יוני 2026); מע\"מ לא מצוין",
+      "service": "ממוצע משוקלל של הצעות מחיר ממוסכים לטיפול גדול (בדרך כלל 90 או 120 אלף ק\"מ, כולל מצתים ומסננים), קיה נירו (שנתון ומנוע לא מצוינים; הצעות מינואר 2025 עד יוני 2026); מע\"מ לא מצוין",
       "price": 1105,
       "priceMax": null,
       "provider": "ממוצע הצעות מחיר (mako, נתוני גלגלים)",
@@ -628,15 +628,6 @@
   "checkedAgainstSources": "2026-12-26: independent checker (47 confirmed, 2 not supported, 1 could not open; corrected here). Manual read as text by agents only, not by the lead.",
   "importerPartPrices": [
     {
-      "part": "מסנן שמן",
-      "partNumber": "26300-35505",
-      "price": 145.0,
-      "priceWithoutVat": 122.88,
-      "original": true,
-      "sourceId": "s13",
-      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's row names other models, not the Niro"
-    },
-    {
       "part": "מסנן אוויר",
       "partNumber": "28113-AT100",
       "price": 268.0,
@@ -653,24 +644,6 @@
       "original": true,
       "sourceId": "s13",
       "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer calls it 'רצועת מנוע' and names the Niro/22PI"
-    },
-    {
-      "part": "מצת",
-      "partNumber": "18871-11075",
-      "price": 227.0,
-      "priceWithoutVat": 192.37,
-      "original": true,
-      "sourceId": "s13",
-      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer describes this number as a Carnival 3.5 plug, not a Niro plug"
-    },
-    {
-      "part": "מסנן מזגן",
-      "partNumber": "97133-N9100",
-      "price": 318.0,
-      "priceWithoutVat": 269.49,
-      "original": true,
-      "sourceId": "s13",
-      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer describes this number as a Sportage 22PI cabin filter"
     }
   ]
 }

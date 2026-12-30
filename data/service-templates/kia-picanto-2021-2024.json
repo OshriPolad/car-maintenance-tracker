@@ -183,7 +183,7 @@
       "type": "importer parts price list",
       "title": "Talcar (Kia importer) online parts price list: search by catalogue number or description; rows give number, suffix, description naming models in the importer's shorthand (פיק17 = Picanto 2017 on, נירו/19 = Niro, ספ16 = Sportage 2016 generation), price before VAT and stock",
       "url": "https://kia-israel.co.il/מחירון-חלפים",
-      "access": "opened in a browser by the lead; each row used was read twice on 2026-12-25",
+      "access": "opened in a browser by the lead; each row used was read twice on 2026-12-25; the rows behind the prices dated December 30 were read in a browser by the lead on 2026-12-30, twice, both readings equal",
       "date": "2026-12-25"
     },
     {
@@ -411,7 +411,7 @@
           "priceMin": 30,
           "priceMax": 290,
           "priceSource": "s8, s19, s22",
-          "priceBasis": "per unit; catalogue page. Prices read December 2026: Talcar (Kia importer) parts price list: 220.34 before VAT as printed (260.00 with 18% VAT added by us), original, part number 28113-G6000 (importer row names the Picanto from 2017; a change of filter for the 2021 engine is not excluded) [s19]; Shaked Parts: 30, VAT not stated, aftermarket (unbranded, 'פיקנטו 1.0 1.2 מ21') [s22]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged. Prices read December 2026: Talcar (Kia importer) parts price list: 176.27 before VAT as printed (208.00 with 18% VAT added by us), original, part number 28113-G6850 (importer row names the Picanto 21; the 28113-G6000 row already in the range names the Picanto 17) [s19]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "priceBasis": "per unit; catalogue page. Prices read December 2026: Talcar (Kia importer) parts price list: 176.27 before VAT as printed (208.00 with 18% VAT added by us), original, part number 28113-G6850 (importer row names the Picanto 21) [s19]; Shaked Parts: 30, VAT not stated, aftermarket (unbranded, 'פיקנטו 1.0 1.2 מ21') [s22]. Not in the range (the importer's row names the Picanto 17): Talcar: 220.34 before VAT (260.00 with 18% VAT added by us), original, part number 28113-G6000 [s19]. The top of the range (290) is the generic catalogue's 'original' figure. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
           "totalMin": 30,
           "totalMax": 290
         }
@@ -515,7 +515,7 @@
           "priceBasis": "Earlier catalogue prices (74-225, per plug or per set not stated) are no longer in the range. One seller only: the importer. Prices read December 2026: Talcar (Kia importer) parts price list: 194.92 before VAT as printed (230.01 with 18% VAT added by us), original, part number 18876-11092 (price per plug; importer row names the Picanto 21) [s19].",
           "totalMin": 920.04,
           "totalMax": 920.04,
-          "totalNote": "price per unit multiplied by 4"
+          "totalNote": "price multiplied by 4 plugs; the importer's list does not say per plug or per set, one catalogue number is read as one plug (our reading)"
         }
       ],
       "labourHours": {
@@ -700,7 +700,7 @@
       "sourceId": "s26"
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), קיה פיקנטו, שנתונים 2021-2025 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), קיה פיקנטו, שנתונים 2021-2025 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 280,
       "priceMax": 700,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -709,7 +709,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), קיה פיקנטו, שנתונים 2021-2024 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), קיה פיקנטו, שנתונים 2021-2024 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 320,
       "priceMax": 899,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -718,7 +718,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), קיה פיקנטו, שנתונים 2021-2022 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), קיה פיקנטו, שנתונים 2021-2022 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 849,
       "priceMax": 899,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -727,7 +727,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), קיה פיקנטו, שנתונים 2021; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), קיה פיקנטו, שנתון 2021; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 420,
       "priceMax": 699,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -736,7 +736,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "ממוצע הצעות מחיר של מוסכים לטיפול קטן, קיה פיקנטו (כל השנתונים, ינואר 2025 - יוני 2026); מע\"מ לא מצוין",
+      "service": "ממוצע הצעות מחיר של מוסכים לטיפול קטן, קיה פיקנטו (שנתון ומנוע לא מצוינים; הצעות מינואר 2025 עד יוני 2026); מע\"מ לא מצוין",
       "price": 545,
       "priceMax": null,
       "provider": "ממוצע הצעות מחיר (bizportal)",
@@ -747,7 +747,6 @@
   "missing": [
     "Confirmation from an Israeli Kia source that the Europe column applies",
     "Part prices confirmed for the newer engine",
-    "Spark plug price basis",
     "Brake fluid and coolant prices",
     "Any service price for this version",
     "Coolant: the importer's 2021 AMT manual prints the first change at 210,000 km, Kia's 2024 Hebrew online manual for the Picanto prints 180,000 km; which applies to which years is not settled",
@@ -773,15 +772,6 @@
       "original": true,
       "sourceId": "s19",
       "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer row names the Picanto from 2017"
-    },
-    {
-      "part": "מסנן אוויר",
-      "partNumber": "28113-G6000",
-      "price": 260.0,
-      "priceWithoutVat": 220.34,
-      "original": true,
-      "sourceId": "s19",
-      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer row names the Picanto from 2017; a change of filter for the 2021 engine is not excluded"
     },
     {
       "part": "מסנן אוויר",

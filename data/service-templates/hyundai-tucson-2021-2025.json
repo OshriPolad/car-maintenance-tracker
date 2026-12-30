@@ -205,7 +205,7 @@
       "type": "importer parts price list",
       "title": "Colmobil spare-parts price list for Hyundai (HYU.PDF, 495 pages; the page says the list is in force from 03.01.2024). Rows give catalogue number, description, price before VAT and availability; they do not name car models, so fit rests on the part number.",
       "url": "https://prodmedia.colmobil.co.il/spare-parts/HYU.PDF",
-      "access": "opened in a browser by the lead (PDF text read by position) on 2026-12-30; read once",
+      "access": "opened in a browser by the lead (PDF text read by position); each row used was read twice on 2026-12-30, both readings equal",
       "date": "2026-12-30"
     },
     {
@@ -258,7 +258,7 @@
           "spec": "Candidate number 26350-2M000 (filter element) from a US catalogue for 2022 Tucson TCI/GDI (s13); the page does not print '1.6', and fit to Israeli cars is not confirmed. Do NOT assume 26300-35505 (used on the older 2.0).",
           "priceMin": 120,
           "priceMax": 194.43,
-          "priceBasis": "unknown 120.00 on both pages; one names the NX4 1.6 T-GDi from 2021 (2M100), the other the 1.6 for 2022-2026 (2M000), and each lists the other number as an alternative; VAT not stated [s15]. Prices read December 2026: Colmobil (importer) parts price list: 164.77 before VAT as printed (194.43 with 18% VAT added by us), original, part number 26350-2M100 (listed as an oil-filter kit with sealing ring; 26350-2M000 carries the same price; Kia's importer lists 26350-2M100 for the Sportage 22 with the same 1.6 T-GDi engine) [s21].",
+          "priceBasis": "ESTIMATE: the importer price in this range is for a part number that is only a candidate for this car (see spec); the importer's list does not name car models. unknown 120.00 on both pages; one names the NX4 1.6 T-GDi from 2021 (2M100), the other the 1.6 for 2022-2026 (2M000), and each lists the other number as an alternative; VAT not stated [s15]. Prices read December 2026: Colmobil (importer) parts price list: 164.77 before VAT as printed (194.43 with 18% VAT added by us), original, part number 26350-2M100 (listed as an oil-filter kit with sealing ring; 26350-2M000 carries the same price; Kia's importer lists 26350-2M100 for the Sportage 22) [s21].",
           "priceSource": "s15, s21"
         }
       ],
@@ -310,7 +310,7 @@
           "spec": "Candidate number 97133-N9100 (US catalogue, 2022-2026 Tucson, s13); Israeli fit not confirmed.",
           "priceMin": 175,
           "priceMax": 277.18,
-          "priceBasis": "unknown 175 sale price (224 regular), aftermarket (MANN), in stock, VAT not stated; fit to engine G4FP from 11.2020 through a catalogue chain [s17]. Prices read December 2026: Colmobil (importer) parts price list: 234.90 before VAT as printed (277.18 with 18% VAT added by us), original, part number 97133-N9100 (the importer's list does not name car models; fit rests on the part number) [s21].",
+          "priceBasis": "ESTIMATE: the importer price in this range is for a part number that is only a candidate for this car (see spec); the importer's list does not name car models. unknown 175 sale price (224 regular), aftermarket (MANN), in stock, VAT not stated; fit to engine G4FP from 11.2020 through a catalogue chain [s17]. Prices read December 2026: Colmobil (importer) parts price list: 234.90 before VAT as printed (277.18 with 18% VAT added by us), original, part number 97133-N9100 (the importer's list does not name car models; fit rests on the part number) [s21].",
           "priceSource": "s17, s21"
         }
       ],
@@ -360,7 +360,7 @@
           "spec": "Candidate number 28113-N9000 (US catalogue lists it for the 2022-2026 Tucson GDI engine, not the turbo, s13). Fit to 1.6 T-GDi not confirmed.",
           "priceMin": 131.68,
           "priceMax": 196.89,
-          "priceBasis": "Prices read December 2026: Colmobil (importer) parts price list: 166.86 before VAT as printed (196.89 with 18% VAT added by us), original, part number 28113-N9000 (the importer's list does not name car models; fit rests on the part number) [s21]; Colmobil (importer) parts price list: 111.59 before VAT as printed (131.68 with 18% VAT added by us), aftermarket, part number H28113N9000 (the importer's own 'תואם מקור' (matching-quality) line for the same number) [s21].",
+          "priceBasis": "ESTIMATE: the importer price in this range is for a part number that is only a candidate for this car (see spec); the importer's list does not name car models. Prices read December 2026: Colmobil (importer) parts price list: 166.86 before VAT as printed (196.89 with 18% VAT added by us), original, part number 28113-N9000 (the importer's list does not name car models; fit rests on the part number) [s21]; Colmobil (importer) parts price list: 111.59 before VAT as printed (131.68 with 18% VAT added by us), aftermarket, part number H28113N9000 (the importer's own 'תואם מקור' (matching-quality) line for the same number) [s21].",
           "priceSource": "s21"
         }
       ],
@@ -458,7 +458,7 @@
           "spec": "4-cylinder engine. No part number for the 1.6 T-GDi NX4 found in an opened source.",
           "priceMin": 360,
           "priceMax": 360,
-          "priceBasis": "unknown 360 per SET of 4, original, in stock, VAT not stated [s16].  Not in the range (part number not confirmed for this car by a Hyundai source): Colmobil (importer) parts price list: 183.55 before VAT as printed (216.59 with 18% VAT added by us), original, part number 18875-08085 (price per plug; Kia's importer lists this number for the Sportage 22 with the same engine) [s21].",
+          "priceBasis": "unknown 360 per SET of 4, original, in stock, VAT not stated [s16].  Not in the range (part number not confirmed for this car by a Hyundai source): Colmobil (importer) parts price list: 183.55 before VAT as printed (216.59 with 18% VAT added by us), original, part number 18875-08085 (price per plug; Kia's importer lists this number for the Sportage 22) [s21].",
           "priceSource": "s16, s21",
           "totalMin": 360,
           "totalMax": 360,
@@ -670,7 +670,7 @@
       "note": "Manual gear was selected on the page; weak."
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), יונדאי טוסון, שנתונים 2021-2025 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), יונדאי טוסון, שנתונים 2021-2025 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 280,
       "priceMax": 850,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -679,7 +679,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), יונדאי טוסון, שנתונים 2021-2022 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), יונדאי טוסון, שנתונים 2021-2022 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 349,
       "priceMax": 899,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -688,7 +688,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), יונדאי טוסון, שנתונים 2021; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), יונדאי טוסון, שנתון 2021; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 899,
       "priceMax": 899,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -697,7 +697,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), יונדאי טוסון, שנתונים 2021-2022 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), יונדאי טוסון, שנתונים 2021-2022 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 590,
       "priceMax": 1700,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -706,7 +706,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "ממוצע הצעות מחיר של מוסכים לטיפול קטן, יונדאי טוסון (כל השנתונים, ינואר 2025 - יוני 2026); מע\"מ לא מצוין",
+      "service": "ממוצע הצעות מחיר של מוסכים לטיפול קטן, יונדאי טוסון (שנתון ומנוע לא מצוינים; הצעות מינואר 2025 עד יוני 2026); מע\"מ לא מצוין",
       "price": 567,
       "priceMax": null,
       "provider": "ממוצע הצעות מחיר (bizportal)",
@@ -759,15 +759,6 @@
       "original": false,
       "sourceId": "s21",
       "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's own 'תואם מקור' (matching-quality) line for the same number"
-    },
-    {
-      "part": "מצת",
-      "partNumber": "18875-08085",
-      "price": 216.59,
-      "priceWithoutVat": 183.55,
-      "original": true,
-      "sourceId": "s21",
-      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. price per plug; Kia's importer lists this number for the Sportage 22 with the same engine"
     }
   ]
 }

@@ -556,7 +556,7 @@
           "priceBasis": "unknown",
           "totalMin": 296,
           "totalMax": 900,
-          "totalNote": "price multiplied by 4 plugs. The shop pages do not say whether the price is per plug or per set. Importer price lists read in December 2026 (Colmobil, Talcar, Delek) price single original plugs at about 105-300 NIS with VAT, so these figures are treated as per plug and multiplied by the number of plugs (estimate)."
+          "totalNote": "price multiplied by 4 plugs. The shop pages do not say whether the price is per plug or per set. Importer price lists read in December 2026 (Colmobil, Talcar, Delek) show plug prices of about 62-300 NIS with VAT per catalogue number, which we read as one plug, so these shop figures are treated as per plug and multiplied by the number of plugs. This is our assumption, not something the pages state."
         }
       ],
       "labourHours": {
@@ -586,7 +586,7 @@
       },
       "costMin": 386,
       "costMax": 1380,
-      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model. The plug total assumes the shop prices are per plug (the pages do not say).",
       "noteHe": "החלפה כל 160,000 ק\"מ, לפי ספר הרכב של היבואן."
     },
     {
@@ -807,7 +807,7 @@
       "sourceId": "s32"
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), יונדאי i20, שנתונים 2017-2018 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), יונדאי i20, שנתונים 2017-2018 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 240,
       "priceMax": 700,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -816,7 +816,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), יונדאי i20, שנתונים 2017; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), יונדאי i20, שנתון 2017; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 270,
       "priceMax": 1500,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -825,7 +825,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), יונדאי i20, שנתונים 2017; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), יונדאי i20, שנתון 2017; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 349,
       "priceMax": 880,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -834,7 +834,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), יונדאי i20, שנתונים 2017; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), יונדאי i20, שנתון 2017; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 799,
       "priceMax": 1200,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",

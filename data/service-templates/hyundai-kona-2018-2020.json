@@ -123,7 +123,7 @@
       "type": "importer parts price list",
       "title": "Colmobil spare-parts price list for Hyundai (HYU.PDF, 495 pages, about 22,000 rows; the page says the list is in force from 03.01.2024). Rows give catalogue number, description, price before VAT and availability; they do not name car models, so fit to the car comes from the part number. Each row used was read twice by the lead on 2026-12-25",
       "url": "https://prodmedia.colmobil.co.il/spare-parts/HYU.PDF",
-      "access": "taken from a finished repository file, NOT reopened in this run",
+      "access": "taken from a finished repository file, NOT reopened in this run; the rows behind the prices dated December 30 were read in a browser by the lead on 2026-12-30, twice, both readings equal",
       "date": "2026-12-25"
     },
     {
@@ -295,7 +295,7 @@
           "priceMin": 22,
           "priceMax": 275.99,
           "priceSource": "s10, s12",
-          "priceBasis": "unit not stated; VAT not stated; current price (was 27). Prices read December 2026: Colmobil (importer) parts price list: 233.89 before VAT as printed (275.99 with 18% VAT added by us), original, part number 97133-D1000 (the importer's list does not name car models; fit rests on the part number) [s12]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged."
+          "priceBasis": "ESTIMATE: the importer price in this range is for a part number that is only a candidate for this car (see spec); the importer's list does not name car models. unit not stated; VAT not stated; current price (was 27). Prices read December 2026: Colmobil (importer) parts price list: 233.89 before VAT as printed (275.99 with 18% VAT added by us), original, part number 97133-D1000 (the importer's list does not name car models; fit rests on the part number) [s12]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged."
         }
       ],
       "labourHours": {
@@ -435,11 +435,14 @@
           "name": "מצת",
           "quantity": 4,
           "unit": "יחידה",
-          "spec": "US catalogue lists 18849-08080 for Kona 2018-2021 TCI/GDI and 18875-08085 for 2022-2026 TCI/GDI (engine size not named). No Israeli price found. Quantity 4 is from that catalogue's set-of-4 note",
-          "priceMin": null,
-          "priceMax": null,
+          "spec": "US catalogue lists 18849-08080 for Kona 2018-2021 TCI/GDI and 18875-08085 for 2022-2026 TCI/GDI (engine size not named). Quantity 4 is from that catalogue's set-of-4 note",
+          "priceMin": 210.43,
+          "priceMax": 216.59,
           "priceSource": "s12",
-          "priceBasis": "Not in the range (two candidate part numbers; the right one for this engine is not settled): Colmobil (importer) parts price list: 178.33 before VAT as printed (210.43 with 18% VAT added by us), original, part number 18849-08080 (price per plug) [s12]; Colmobil (importer) parts price list: 183.55 before VAT as printed (216.59 with 18% VAT added by us), original, part number 18875-08085 (price per plug) [s12]."
+          "priceBasis": "ESTIMATE: two candidate part numbers, the right one for this engine is not settled; both importer prices are used as the range. Prices read 2026-12-30: Colmobil (importer) parts price list: 178.33 before VAT as printed (210.43 with 18% VAT added by us), original, part number 18849-08080 (price per plug) [s12]; Colmobil (importer) parts price list: 183.55 before VAT as printed (216.59 with 18% VAT added by us), original, part number 18875-08085 (price per plug) [s12].",
+          "totalMin": 841.72,
+          "totalMax": 866.36,
+          "totalNote": "price multiplied by 4 plugs; the importer's list does not say per plug or per set, one catalogue number is read as one plug (our reading)"
         }
       ],
       "labourHours": {
@@ -455,7 +458,19 @@
         "s2",
         "s12"
       ],
-      "notes": "IMPORTER DOCUMENT [s22]: Spark plugs: replace every 75,000 km or 60 months. | Earlier notes: 75,000 km / 60 months in both manuals, Europe and except-Europe."
+      "notes": "IMPORTER DOCUMENT [s22]: Spark plugs: replace every 75,000 km or 60 months. | Earlier notes: 75,000 km / 60 months in both manuals, Europe and except-Europe.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 842,
+        "partsMax": 866,
+        "independentMin": 932,
+        "independentMax": 1186,
+        "authorizedMin": 977,
+        "authorizedMax": 1346
+      },
+      "costMin": 932,
+      "costMax": 1346,
+      "costNote": "Parts + labour, estimate."
     },
     {
       "id": "coolant",
@@ -573,7 +588,7 @@
       "sourceId": "s20"
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), יונדאי קונה, שנתונים 2018-2020 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), יונדאי קונה, שנתונים 2018-2020 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 280,
       "priceMax": 800,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -582,7 +597,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), יונדאי קונה, שנתונים 2018-2020 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), יונדאי קונה, שנתונים 2018-2020 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 280,
       "priceMax": 1350,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -591,7 +606,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), יונדאי קונה, שנתונים 2018-2020 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), יונדאי קונה, שנתונים 2018-2020 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 500,
       "priceMax": 849,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -600,7 +615,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), יונדאי קונה, שנתונים 2018-2020 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), יונדאי קונה, שנתונים 2018-2020 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 349,
       "priceMax": 1700,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -653,7 +668,7 @@
       "priceWithoutVat": 178.33,
       "original": true,
       "sourceId": "s12",
-      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. price per plug"
+      "note": "Candidate number for this car, not confirmed. Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. price per plug"
     },
     {
       "part": "מצת",
@@ -662,7 +677,7 @@
       "priceWithoutVat": 183.55,
       "original": true,
       "sourceId": "s12",
-      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. price per plug"
+      "note": "Candidate number for this car, not confirmed. Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. price per plug"
     }
   ]
 }

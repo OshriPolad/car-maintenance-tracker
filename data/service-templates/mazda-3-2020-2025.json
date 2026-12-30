@@ -180,7 +180,7 @@
       "type": "importer parts price list",
       "title": "Delek Motors parts price list (data as of 01.12.2026). Spark plug row carried over from the repository file mazda-3.json (read there twice on 2026-12-25); NOT re-read in this run",
       "url": "https://www.mazda.co.il/spare-price-list",
-      "access": "not opened for rows; carried over from mazda-3.json",
+      "access": "not opened for rows; carried over from mazda-3.json; the rows behind the prices dated December 30 were read in a browser by the lead on 2026-12-30, twice, both readings equal",
       "date": "2026-12-25"
     },
     {
@@ -248,7 +248,7 @@
           "priceMin": 59,
           "priceMax": 59.66,
           "priceSource": "s13, s19",
-          "priceBasis": "per unit; VAT not stated. Prices read December 2026: Delek Motors (Mazda importer) parts price list: 59.66 incl. VAT, original, part number PE01-14-302B (importer row '(12)6M+CX5 מסנן שמן מנוע', marked multi-model; fit to the 2020+ Mazda 3 2.0 is an estimate) [s19]."
+          "priceBasis": "per unit; VAT not stated. Prices read December 2026: Delek Motors (Mazda importer) parts price list: 59.66 incl. VAT, original, part number PE01-14-302B (importer row '#(12)6M+CX5 מסנן שמן מנוע', marked multi-model; fit to the 2020+ Mazda 3 2.0 is an estimate) [s19]."
         }
       ],
       "labourHours": {
@@ -268,7 +268,7 @@
         "s19",
         "s22"
       ],
-      "notes": "IMPORTER DOCUMENT [s22]: שמן מנוע and מסנן שמן מנוע: 'טיפול' (every service). Service is due at a dashboard message or 15,000 km or one year, whichever comes first. | Earlier notes: Interval: manual Israel table (s1) and Israeli spec sheet (s3); the garage (s9) confirms the content, not the km interval. Manual advises 10,000 km or less for severe use. 4.2 L with filter (s2). Delek list price for PE01-14-302B as recorded in mazda-3.json: 59.66 incl. VAT (not re-read).",
+      "notes": "IMPORTER DOCUMENT [s22]: שמן מנוע and מסנן שמן מנוע: the 'ביצוע כל' column reads 'טיפול' (every service). Service is due at a dashboard message or 15,000 km or one year, whichever comes first. | Earlier notes: Interval: manual Israel table (s1) and Israeli spec sheet (s3); the garage (s9) confirms the content, not the km interval. Manual advises 10,000 km or less for severe use. 4.2 L with filter (s2). Delek list price for PE01-14-302B as recorded in mazda-3.json: 59.66 incl. VAT (re-read twice on 2026-12-30).",
       "cost": {
         "type": "estimated",
         "partsMin": 249,
@@ -280,7 +280,7 @@
       },
       "costMin": 519,
       "costMax": 998,
-      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model."
+      "costNote": "Full visit: parts + labour. Labour time is the importer's standard time (service plan)."
     },
     {
       "id": "cabin-filter",
@@ -316,7 +316,7 @@
         "s19",
         "s22"
       ],
-      "notes": "IMPORTER DOCUMENT [s22]: מסנן אוויר למזגן: 'טיפול שני' (every second service, i.e. 30,000 km / 2 years). | Earlier notes: Israel table: replaced at the 2nd, 4th, 6th... service. CONFLICT with the previous generation only: the Mazda service sheet used in mazda-3.json says every 15,000 km, but it covers 2013-2019 and was not applied here. No original-part price for this generation.",
+      "notes": "IMPORTER DOCUMENT [s22]: מסנן אוויר למזגן: 'טיפול שני' (every second service, i.e. 30,000 km / 2 years). | Earlier notes: Israel table: replaced at the 2nd, 4th, 6th... service. CONFLICT with the previous generation only: the Mazda service sheet used in mazda-3.json says every 15,000 km, but it covers 2013-2019 and was not applied here.",
       "cost": {
         "type": "estimated",
         "partsMin": 42,
@@ -328,7 +328,7 @@
       },
       "costMin": 102,
       "costMax": 322,
-      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is the importer's standard time (service plan)."
     },
     {
       "id": "brake-fluid",
@@ -411,7 +411,7 @@
       },
       "costMin": 93,
       "costMax": 369,
-      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is the importer's standard time (service plan)."
     },
     {
       "id": "spark-plugs",
@@ -431,10 +431,10 @@
           "priceMin": 165.68,
           "priceMax": 165.68,
           "priceSource": "s19",
-          "priceBasis": "per unit (single plug), original, incl. VAT; carried over from mazda-3.json",
+          "priceBasis": "ESTIMATE: PE5R-18-110A is described by the importer as '#(13)M3+CX5+(13)M6 GJ מצת'; its fit to the 2020+ Mazda 3 2.0 is not confirmed (the only plug row that names the BP is the 2.5 L one). The older Mazda files use a set price from a shop instead. per unit (single plug), original, incl. VAT; carried over from mazda-3.json",
           "totalMin": 662.72,
           "totalMax": 662.72,
-          "totalNote": "price per plug multiplied by 4"
+          "totalNote": "price multiplied by 4 plugs; the importer's list does not say per plug or per set, one catalogue number is read as one plug (our reading)"
         }
       ],
       "labourHours": {
@@ -461,7 +461,7 @@
       },
       "costMin": 783,
       "costMax": 903,
-      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is the importer's standard time (service plan)."
     },
     {
       "id": "coolant",
@@ -511,7 +511,7 @@
       },
       "costMin": 560,
       "costMax": 790,
-      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is the importer's standard time (service plan)."
     },
     {
       "id": "fuel-filter",
@@ -531,7 +531,7 @@
           "priceMin": 626.76,
           "priceMax": 626.76,
           "priceSource": "s19",
-          "priceBasis": "One seller only: the importer. Prices read December 2026: Delek Motors (Mazda importer) parts price list: 626.76 incl. VAT, original, part number PAF1-13-ZE0 (importer row: '19 BP M3 גוף מסנן דלק (filter body unit)) [s19]."
+          "priceBasis": "One seller only: the importer. Prices read December 2026: Delek Motors (Mazda importer) parts price list: 626.76 incl. VAT, original, part number PAF1-13-ZE0 (importer row: '19 BP M3 גוף מסנן דלק (filter body unit)) [s19]. The importer also lists HF07-13-ZE1 '.5L M3 BP מסנן משאבת דלק' at 116.02 incl. VAT (a pump strainer, described for the 2.5 L); which part the 135,000 km job replaces is not settled, so this figure is an estimate."
         }
       ],
       "labourHours": {
@@ -613,7 +613,7 @@
       "sourceId": "s11"
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), מאזדה 3, שנתונים 2020-2024 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), מאזדה 3, שנתונים 2020-2024 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 280,
       "priceMax": 850,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -622,7 +622,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), מאזדה 3, שנתונים 2020-2022 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), מאזדה 3, שנתונים 2020-2022 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 333,
       "priceMax": 899,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -631,7 +631,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), מאזדה 3, שנתונים 2020; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), מאזדה 3, שנתון 2020; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 849,
       "priceMax": 849,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -640,7 +640,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), מאזדה 3, שנתונים 2020; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), מאזדה 3, שנתון 2020; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 949,
       "priceMax": 949,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",

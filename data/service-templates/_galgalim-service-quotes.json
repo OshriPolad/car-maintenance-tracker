@@ -91,14 +91,15 @@
     },
     "method": "Each page shows one line, 'טווח מחירים ₪<low> - ₪<high>', for the chosen step, make, model, year and gearbox. The site is a marketplace where garages send price offers ('זירת המסחר לטיפולים'); the page does not explain how the range is built.",
     "readOn": "2026-12-30",
-    "readBy": "the lead (Claude), in the browser; 712 pages for model years 2017-2025 plus 131 earlier ones, all read by script from the page text. A sample was read independently by research agents the same day and matched."
+    "readBy": "the lead (Claude), in the browser, by script from each page's text. The table keeps model years 2017-2025: 884 model / year / step cells were read, 529 show a range. Four of the ranges were compared with research agents' own readings from the same day and matched; the table as a whole was read once."
   },
   "limits": [
     "The page does not state VAT, what the service includes, the engine, or whether the garages are importer-authorized or independent.",
     "The gearbox choice does not change the range (automatic, manual and robotic pages showed the same figures in the cases compared); the range appears only when a gearbox is chosen.",
     "A range is the lowest and highest figure, not an average; some are a single figure (low = high), which suggests very few offers.",
     "No range is shown for many newer years and bigger steps (absent here).",
-    "Step names are the site's ('טיפול 15,000 ק\"מ (או שנה)' ... 'טיפול 120,000 ק\"מ ומעלה (או שמונה שנים)'), not each manufacturer's own step list; Toyota models serviced every 10,000 km have no separate step on the site."
+    "Step names are the site's ('טיפול 15,000 ק\"מ (או שנה)' ... 'טיפול 120,000 ק\"מ ומעלה (או שמונה שנים)'), not each manufacturer's own step list; Toyota models serviced every 10,000 km have no separate step on the site.",
+    "The 45,000 km step was read only for the three Toyota models and the Hyundai i10 2017-2018; the 75,000 and 105,000 km steps were not read. A missing step here means 'not read', not 'no range'."
   ],
   "unit": "NIS; [low, high] per step in thousand km",
   "byModel": {

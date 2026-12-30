@@ -280,7 +280,7 @@
           "priceMin": 50,
           "priceMax": 342.0,
           "priceSource": "s11, s12, s19",
-          "priceBasis": "per unit; LOREN 50; MANN 175 on sale, 224 regular; VAT not stated; pages list Sportage among cars from 2020, not NQ5 by name. OUTLIER: top is more than three times the bottom. No original part price. Prices read December 2026: Talcar (Kia importer) parts price list: 289.83 before VAT as printed (342.00 with 18% VAT added by us), original, part number 97133-R2000 (importer row names the Sportage 22) [s19]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged."
+          "priceBasis": "per unit; LOREN 50; MANN 175 on sale, 224 regular; VAT not stated; pages list Sportage among cars from 2020, not NQ5 by name. OUTLIER: top is more than three times the bottom.. Prices read December 2026: Talcar (Kia importer) parts price list: 289.83 before VAT as printed (342.00 with 18% VAT added by us), original, part number 97133-R2000 (importer row names the Sportage 22) [s19]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged."
         }
       ],
       "labourHours": {
@@ -428,7 +428,7 @@
           "priceBasis": "An earlier listing of 360 per set of 4 named the Tucson 1.6 turbo (weak fit) and is no longer in the range. One seller only: the importer. Prices read December 2026: Talcar (Kia importer) parts price list: 212.71 before VAT as printed (251.00 with 18% VAT added by us), original, part number 18875-08085 (price per plug; importer row: 'מצת,סורHEV,ספ22') [s19].",
           "totalMin": 1004.0,
           "totalMax": 1004.0,
-          "totalNote": "price per unit multiplied by 4"
+          "totalNote": "price multiplied by 4 plugs; the importer's list does not say per plug or per set, one catalogue number is read as one plug (our reading)"
         }
       ],
       "labourHours": {
@@ -530,7 +530,7 @@
       "note": "Generic: no generation, engine or VAT stated"
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), קיה ספורטאג', שנתונים 2022-2025 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), קיה ספורטאג', שנתונים 2022-2025 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 349,
       "priceMax": 750,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -539,7 +539,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), קיה ספורטאג', שנתונים 2022-2024 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), קיה ספורטאג', שנתונים 2022-2024 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 350,
       "priceMax": 850,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -552,7 +552,8 @@
     "An authorized-garage invoice or importer statement settling 15,000 or 10,000 km",
     "Prices for coolant; independent-shop prices for the air filter and spark plugs (only the importer's price is known)",
     "Drive belt interval",
-    "The 2.0 petrol and the hybrid have no file"
+    "The 2.0 petrol and the hybrid have no file",
+    "Facelift years: the importer's list has separate rows for 'ספ22PI' (air filter 28113-P0400, cabin filter 97133-N9100); which model years they cover is not settled"
   ],
   "status": "Schedule from the Europe table of Kia's Hebrew online manual, labelled as estimates: every non-Europe table gives 10,000 km for this engine and no Israeli source settles which applies; not verified.",
   "notes": "REGISTRY (read 2026-12-26): SPORTAGE with engine G4FP (1.6 turbo petrol) in 2022-2026. The same name also carries the 2.0 petrol (G4NL, 2022-2024), which led sales in 2022-2023 and would match this file, and a hybrid in 2025. 2022 may include previous-generation cars (G4FJ). | ENGINE CODES (2026-12-27): the file lists registry engine codes G4FP. A vehicle whose stored engine code is different gets no schedule from this file; a vehicle stored without a code still matches.",

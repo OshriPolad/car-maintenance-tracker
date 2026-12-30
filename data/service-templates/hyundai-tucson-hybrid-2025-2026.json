@@ -149,7 +149,7 @@
       "type": "importer parts price list",
       "title": "Colmobil spare-parts price list for Hyundai (HYU.PDF, 495 pages, about 22,000 rows; the page says the list is in force from 03.01.2024). Rows give catalogue number, description, price before VAT and availability; they do not name car models, so fit to the car comes from the part number. Each row used was read twice by the lead on 2026-12-25",
       "url": "https://prodmedia.colmobil.co.il/spare-parts/HYU.PDF",
-      "access": "not reopened in this round; taken from the project's hyundai-elantra.json (s15), originally: opened in a browser by the lead (PDF text read by position)",
+      "access": "not reopened in this round; taken from the project's hyundai-elantra.json (s15), originally: opened in a browser by the lead (PDF text read by position); the rows behind the prices dated December 30 were read in a browser by the lead on 2026-12-30, twice, both readings equal",
       "date": "2026-12-25"
     },
     {
@@ -286,11 +286,11 @@
           "name": "מסנן אוויר",
           "quantity": 1,
           "unit": "יחידה",
-          "spec": "US catalogue lists 28113-P0400 for the 2025 Tucson Hybrid (s11); not confirmed for Israeli cars. No Israeli price found",
+          "spec": "US catalogue lists 28113-P0400 for the 2025 Tucson Hybrid (s11); not confirmed for Israeli cars.",
           "priceMin": 196.89,
           "priceMax": 196.89,
           "priceSource": "s13",
-          "priceBasis": "One seller only: the importer. Prices read December 2026: Colmobil (importer) parts price list: 166.86 before VAT as printed (196.89 with 18% VAT added by us), original, part number 28113-P0400 (the importer's list does not name car models; fit rests on the part number) [s13]."
+          "priceBasis": "ESTIMATE: the importer price in this range is for a part number that is only a candidate for this car (see spec); the importer's list does not name car models. One seller only: the importer. Prices read December 2026: Colmobil (importer) parts price list: 166.86 before VAT as printed (196.89 with 18% VAT added by us), original, part number 28113-P0400 (the importer's list does not name car models; fit rests on the part number) [s13]."
         }
       ],
       "labourHours": {
@@ -396,14 +396,14 @@
           "name": "מצת",
           "quantity": 4,
           "unit": "יחידה",
-          "spec": "US catalogue lists 18875-08085 (4 needed) for 2025 Tucson TCI/GDI; it does not name the hybrid. No Israeli price found",
+          "spec": "US catalogue lists 18875-08085 (4 needed) for 2025 Tucson TCI/GDI; it does not name the hybrid.",
           "priceMin": 216.59,
           "priceMax": 216.59,
           "priceSource": "s13",
-          "priceBasis": "One seller only: the importer. Prices read December 2026: Colmobil (importer) parts price list: 183.55 before VAT as printed (216.59 with 18% VAT added by us), original, part number 18875-08085 (price per plug; the importer's list does not name car models; fit rests on the part number) [s13].",
+          "priceBasis": "ESTIMATE: the importer price in this range is for a part number that is only a candidate for this car (see spec); the importer's list does not name car models. One seller only: the importer. Prices read December 2026: Colmobil (importer) parts price list: 183.55 before VAT as printed (216.59 with 18% VAT added by us), original, part number 18875-08085 (price per plug; the importer's list does not name car models; fit rests on the part number) [s13].",
           "totalMin": 866.36,
           "totalMax": 866.36,
-          "totalNote": "price per unit multiplied by 4"
+          "totalNote": "price multiplied by 4 plugs; the importer's list does not say per plug or per set, one catalogue number is read as one plug (our reading)"
         }
       ],
       "labourHours": {
@@ -575,7 +575,7 @@
       "note": "Not Tucson-specific"
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), יונדאי טוסון, שנתונים 2025; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), יונדאי טוסון, שנתון 2025; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
       "price": 449,
       "priceMax": 850,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -584,7 +584,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "ממוצע הצעות מחיר של מוסכים לטיפול קטן, יונדאי טוסון (כל השנתונים, ינואר 2025 - יוני 2026); מע\"מ לא מצוין",
+      "service": "ממוצע הצעות מחיר של מוסכים לטיפול קטן, יונדאי טוסון (שנתון ומנוע לא מצוינים; הצעות מינואר 2025 עד יוני 2026); מע\"מ לא מצוין",
       "price": 567,
       "priceMax": null,
       "provider": "ממוצע הצעות מחיר (bizportal)",

@@ -205,6 +205,23 @@
       "url": "https://www.autostore.co.il/product/%D7%A9%D7%9E%D7%9F-motul-specific-508-00-509-00-0w20-5l/",
       "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
       "date": "read 2026-12"
+    },
+    {
+      "id": "s24",
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for סקודה אוקטביה, model years 2021-2025 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=30&modle=542&year=2025&gear=1",
+      "access": "opened in a browser by the lead (page text read by script)",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "s25",
+      "type": "press (averages of garage quotes)",
+      "title": "mako (22.10.2026), data attributed to Galgalim: weighted averages of garage quotes from January 2025 to June 2026 for a major service (usually 90,000 or 120,000 km, with spark plugs and filters), per model; VAT not stated; no model years or engines",
+      "url": "https://www.mako.co.il/finances-consumer/Article-ad11134cde261a1026.htm",
+      "access": "opened by a research agent and by an independent checker through page extracts (2026-12-30); not viewed in a browser by the lead",
+      "date": "2026-12-30"
     }
   ],
   "services": [
@@ -393,7 +410,10 @@
           "priceMin": 125,
           "priceMax": 125,
           "priceBasis": "unknown",
-          "priceSource": "s17"
+          "priceSource": "s17",
+          "totalMin": 500,
+          "totalMax": 500,
+          "totalNote": "price multiplied by 4 plugs. The shop pages do not say whether the price is per plug or per set. Importer price lists read in December 2026 (Colmobil, Talcar, Delek) price single original plugs at about 105-300 NIS with VAT, so these figures are treated as per plug and multiplied by the number of plugs (estimate)."
         }
       ],
       "labourHours": {
@@ -411,15 +431,15 @@
       "noteHe": "הערכה: לפי מקורות שאינם של היבואן. לא נמצא מסמך של היבואן לדגם זה, וייתכן שהמרווח בישראל שונה.",
       "cost": {
         "type": "estimated",
-        "partsMin": 125,
-        "partsMax": 125,
-        "independentMin": 215,
-        "independentMax": 445,
-        "authorizedMin": 260,
-        "authorizedMax": 605
+        "partsMin": 500,
+        "partsMax": 500,
+        "independentMin": 590,
+        "independentMax": 820,
+        "authorizedMin": 635,
+        "authorizedMax": 980
       },
-      "costMin": 215,
-      "costMax": 605,
+      "costMin": 590,
+      "costMax": 980,
       "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
@@ -532,6 +552,59 @@
       "provider": "galgalim price list",
       "date": "read 2026-12-25",
       "sourceId": "s1"
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), סקודה אוקטביה, שנתונים 2021-2025 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 319,
+      "priceMax": 850,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s24",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), סקודה אוקטביה, שנתונים 2021; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 379,
+      "priceMax": 890,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s24",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), סקודה אוקטביה, שנתונים 2021-2023 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 849,
+      "priceMax": 899,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s24",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), סקודה אוקטביה, שנתונים 2021; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 799,
+      "priceMax": 1750,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s24",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 120,000 ק\"מ ומעלה (או שמונה שנים), סקודה אוקטביה, שנתונים 2021; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 550,
+      "priceMax": 899,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s24",
+      "galgalimSweep": true
+    },
+    {
+      "service": "ממוצע משוקלל של הצעות מחיר ממוסכים לטיפול גדול (בדרך כלל 90 או 120 אלף ק\"מ, כולל מצתים ומסננים), סקודה אוקטביה (כל השנתונים, ינואר 2025 - יוני 2026); מע\"מ לא מצוין",
+      "price": 1574,
+      "priceMax": null,
+      "provider": "ממוצע הצעות מחיר (mako, נתוני גלגלים)",
+      "date": "2026-10-22",
+      "sourceId": "s25"
     }
   ],
   "missing": [

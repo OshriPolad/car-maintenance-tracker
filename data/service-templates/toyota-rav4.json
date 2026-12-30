@@ -221,6 +221,15 @@
       "url": "https://books.union-motors.co.il/app/api/files/1113/download",
       "access": "opened in the browser's PDF viewer by the lead and read from the page image; both halves read once at 150%",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s25",
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for טויוטה RAV 4, model years 2019-2025 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=9&modle=240&year=2025&gear=1",
+      "access": "opened in a browser by the lead (page text read by script)",
+      "date": "2026-12-30"
     }
   ],
   "services": [
@@ -649,6 +658,51 @@
       "provider": "AD Raanana; incl. labour and VAT; years and engine not named; filters, brake fluid and plugs are extra",
       "date": "2026-12",
       "sourceId": "s13"
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), טויוטה RAV 4, שנתונים 2019-2025 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 270,
+      "priceMax": 950,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s25",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), טויוטה RAV 4, שנתונים 2019-2025 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 280,
+      "priceMax": 1690,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s25",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 45,000 ק\"מ (או שלוש שנים), טויוטה RAV 4, שנתונים 2019-2022 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 333,
+      "priceMax": 1699,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s25",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), טויוטה RAV 4, שנתונים 2019-2021 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 399,
+      "priceMax": 1399,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s25",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), טויוטה RAV 4, שנתונים 2019-2021 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 799,
+      "priceMax": 1700,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s25",
+      "galgalimSweep": true
     }
   ],
   "missing": [

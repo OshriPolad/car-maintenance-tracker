@@ -169,3 +169,13 @@ how many parts got a price, what is missing, and anything you are unsure about.
 - **The Ministry of Transport registry settles engine codes.** `degem_manoa` showed that the Israeli petrol Outlander is a 4J11 car when foreign catalogues disagreed.
 - **Sale prices, out-of-stock rows and "unit not stated" are written down**, not silently used.
 - **Read importer rows twice** (two separate lookups) before recording them.
+
+## Lessons from the importer and service-price run (2026-12-30)
+
+- Importer part-price lists are the best price source and most need a browser, not a fetch tool. Talcar (Kia): a search by part of the description returns rows that name the model in the importer's shorthand ("ספ22 מנוע 2.0"), which settles part numbers that foreign catalogues get wrong. Delek (Mazda): the lookup also searches by name; prices include VAT. Colmobil: rows do not name models, so fit rests on the OEM number. Read every row twice.
+- A part number taken from a foreign catalogue is a lead. Check it against the importer's description before it enters a file: two Niro numbers turned out to be described by the importer as parts of other models.
+- Delek Motors publishes an official service plan per Mazda model and year range (mazda.co.il/service-plans): interval per item, standard labour times and fluid specs. Look for an equivalent page for every importer before using a manual's regional tables.
+- Whole-service prices per model are almost never published by importers or authorized garages. What exists: Galgalim price ranges per model, year and step (the range shows only when a gearbox is chosen; the gearbox does not change it), press averages of garage quotes, and owners' forum reports. Record forum figures as quote or paid, with the garage type only when the post states it.
+- Spark plug prices: when a page does not say per plug or per set, say so, and compare with the importer's single-plug price before computing a total. A four-plug service priced as one plug gives a total that is far too low.
+- Fetch tools return a summary, not the page. Any figure that will be published needs a second, independent read.
+

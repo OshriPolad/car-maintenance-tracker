@@ -216,6 +216,15 @@
       "url": "https://vparts.shop/shop/%D7%97%D7%9C%D7%A7%D7%99-%D7%97%D7%99%D7%9C%D7%95%D7%A3-%D7%9C%D7%A8%D7%9B%D7%91/%D7%9E%D7%A1%D7%A0%D7%A0%D7%99%D7%9D/%D7%9E%D7%A1%D7%A0%D7%A0%D7%99-%D7%A9%D7%9E%D7%9F/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%98%D7%95%D7%A1%D7%95%D7%9F-%D7%A7%D7%95%D7%A0%D7%94-%D7%9E-21/",
       "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
       "date": "read 2026-12"
+    },
+    {
+      "id": "s24",
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for יונדאי קונה, model years 2021-2022 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=22&modle=1110&year=2022&gear=1",
+      "access": "opened in a browser by the lead (page text read by script)",
+      "date": "2026-12-30"
     }
   ],
   "services": [
@@ -296,9 +305,9 @@
           "unit": "יחידה",
           "spec": "Aftermarket, title names Kona and Tucson from 2015, cross number 97133-D1000 [s10]; engine not stated, number not confirmed in a catalogue for Kona OS",
           "priceMin": 22,
-          "priceMax": 22,
-          "priceSource": "s10",
-          "priceBasis": "unit not stated; VAT not stated; current price (was 27)"
+          "priceMax": 275.99,
+          "priceSource": "s10, s12",
+          "priceBasis": "unit not stated; VAT not stated; current price (was 27). Prices read December 2026: Colmobil (importer) parts price list: 233.89 before VAT as printed (275.99 with 18% VAT added by us), original, part number 97133-D1000 (the importer's list does not name car models; fit rests on the part number) [s12]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged."
         }
       ],
       "labourHours": {
@@ -311,20 +320,21 @@
       "sourceIds": [
         "s22",
         "s1",
-        "s2"
+        "s2",
+        "s12"
       ],
       "notes": "IMPORTER DOCUMENT [s22]: Cabin air filter: R in every column. Changed from 30000 km / 24 months / first None in the research draft. | Earlier notes: Europe: replace in every 30,000 km column. Except-Europe: s1 every service column (15,000 km / 12 months); s2 every interval. The importer's HYBRID manual (other variant) uses 45,000 km. Importer's turbo manual not read. ",
       "cost": {
         "type": "estimated",
         "partsMin": 22,
-        "partsMax": 22,
+        "partsMax": 276,
         "independentMin": 82,
-        "independentMax": 182,
+        "independentMax": 436,
         "authorizedMin": 112,
-        "authorizedMax": 262
+        "authorizedMax": 516
       },
       "costMin": 82,
-      "costMax": 262,
+      "costMax": 516,
       "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
@@ -344,9 +354,9 @@
           "unit": "יחידה",
           "spec": "US catalogue gives 28113-F2000 for the 2018 Kona TCI/GDI; no Israeli price searched out by that number. Price is from a shop item named 'Elantra and Kona', no years or engine: low confidence",
           "priceMin": 30,
-          "priceMax": 30,
-          "priceSource": "s11",
-          "priceBasis": "unit not stated"
+          "priceMax": 221.51,
+          "priceSource": "s11, s12",
+          "priceBasis": "unit not stated. Prices read December 2026: Colmobil (importer) parts price list: 187.72 before VAT as printed (221.51 with 18% VAT added by us), original, part number 28113-F2000 (the importer's list does not name car models; fit rests on the part number) [s12]; Colmobil (importer) parts price list: 89.69 before VAT as printed (105.83 with 18% VAT added by us), aftermarket, part number H28113F2000 (the importer's own 'תואם מקור' (matching-quality) line for the same number) [s12]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged."
         }
       ],
       "labourHours": {
@@ -359,20 +369,21 @@
       "sourceIds": [
         "s22",
         "s1",
-        "s2"
+        "s2",
+        "s12"
       ],
       "notes": "IMPORTER DOCUMENT [s22]: Air filter: R in every column. Changed from 60000 km / 48 months / first None in the research draft. | Earlier notes: Europe: inspect at 30,000, replace at 60,000 km / 48 months, both manuals. Except-Europe: replace at 45,000 km / 36 months (Middle East: every interval per s2). The importer's hybrid manual replaces every 15,000 km, so the turbo importer table may differ from Europe.",
       "cost": {
         "type": "estimated",
         "partsMin": 30,
-        "partsMax": 30,
+        "partsMax": 222,
         "independentMin": 90,
-        "independentMax": 150,
+        "independentMax": 342,
         "authorizedMin": 120,
-        "authorizedMax": 210
+        "authorizedMax": 402
       },
       "costMin": 90,
-      "costMax": 210,
+      "costMax": 402,
       "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
@@ -439,8 +450,8 @@
           "spec": "US catalogue lists 18849-08080 for Kona 2018-2021 TCI/GDI and 18875-08085 for 2022-2026 TCI/GDI (engine size not named). No Israeli price found. Quantity 4 is from that catalogue's set-of-4 note",
           "priceMin": null,
           "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceSource": "s12",
+          "priceBasis": "Not in the range (two candidate part numbers; the right one for this engine is not settled): Colmobil (importer) parts price list: 178.33 before VAT as printed (210.43 with 18% VAT added by us), original, part number 18849-08080 (price per plug) [s12]; Colmobil (importer) parts price list: 183.55 before VAT as printed (216.59 with 18% VAT added by us), original, part number 18875-08085 (price per plug) [s12]."
         }
       ],
       "labourHours": {
@@ -453,7 +464,8 @@
       "sourceIds": [
         "s22",
         "s1",
-        "s2"
+        "s2",
+        "s12"
       ],
       "notes": "IMPORTER DOCUMENT [s22]: Spark plugs: replace every 75,000 km or 60 months. | Earlier notes: 75,000 km / 60 months in both manuals, Europe and except-Europe."
     },
@@ -571,6 +583,33 @@
       "provider": "Midrag",
       "date": "2026-12-04",
       "sourceId": "s20"
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), יונדאי קונה, שנתונים 2021-2022 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 299,
+      "priceMax": 750,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s24",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), יונדאי קונה, שנתונים 2021-2022 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 333,
+      "priceMax": 849,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s24",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), יונדאי קונה, שנתונים 2021-2022 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 550,
+      "priceMax": 949,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s24",
+      "galgalimSweep": true
     }
   ],
   "missing": [
@@ -581,5 +620,52 @@
   ],
   "notes": "REGISTRY (read 2026-12-26): KONA with engine G4FP, petrol, in 2021-2022; 2021 also has G4FJ cars (the earlier 177 hp engine), which this file would match too. | ENGINE CODES (2026-12-27): years 2021-2022 (were 2021-2022), registry engine codes G4FP. Registry: KONA G4FP in 2021-2022; 2021 also has G4FJ (the earlier engine), which gets no schedule from this file. The file name keeps its old years.",
   "status": "Schedule from the importer's Hebrew manual (read by the lead by text position); prices are shop estimates; not verified by a booklet or invoice.",
-  "checkedAgainstSources": "2026-12-25: independent checker went over the research draft; importer manual read by the lead only."
+  "checkedAgainstSources": "2026-12-25: independent checker went over the research draft; importer manual read by the lead only.",
+  "importerPartPrices": [
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "97133-D1000",
+      "price": 275.99,
+      "priceWithoutVat": 233.89,
+      "original": true,
+      "sourceId": "s12",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's list does not name car models; fit rests on the part number"
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "28113-F2000",
+      "price": 221.51,
+      "priceWithoutVat": 187.72,
+      "original": true,
+      "sourceId": "s12",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's list does not name car models; fit rests on the part number"
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "H28113F2000",
+      "price": 105.83,
+      "priceWithoutVat": 89.69,
+      "original": false,
+      "sourceId": "s12",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's own 'תואם מקור' (matching-quality) line for the same number"
+    },
+    {
+      "part": "מצת",
+      "partNumber": "18849-08080",
+      "price": 210.43,
+      "priceWithoutVat": 178.33,
+      "original": true,
+      "sourceId": "s12",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. price per plug"
+    },
+    {
+      "part": "מצת",
+      "partNumber": "18875-08085",
+      "price": 216.59,
+      "priceWithoutVat": 183.55,
+      "original": true,
+      "sourceId": "s12",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. price per plug"
+    }
+  ]
 }

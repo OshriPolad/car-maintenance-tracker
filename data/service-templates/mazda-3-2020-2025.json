@@ -25,7 +25,7 @@
     "km": 15000,
     "months": 12,
     "source": "s1",
-    "note": "Confirmed by the Israeli spec sheet (s3). Equal steps, whichever comes first. An importer-hosted spec sheet (api.mazda.co.il, print code 02.25) states 15,000 km or 12 months for the 2.0 (found by the checker)."
+    "note": "Confirmed by the Israeli spec sheet (s3). Equal steps, whichever comes first. An importer-hosted spec sheet (api.mazda.co.il, print code 02.25) states 15,000 km or 12 months for the 2.0 (found by the checker). The importer's service plan for the Mazda 3 from 2020 (s22) states: at a dashboard message or 15,000 km or one year, whichever comes first."
   },
   "collectedBy": "research agent",
   "collectedAt": "2026-12-25",
@@ -198,6 +198,23 @@
       "url": "https://www.justmotor.co.il/product/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-mazda-fl-22--1l",
       "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
       "date": "read 2026-12"
+    },
+    {
+      "id": "s22",
+      "type": "importer service plan",
+      "title": "Delek Motors (Mazda importer) official service plan, sheet 'MAZDA3, production year 2020 and later' (38646 _Mazda3_2020_And_Above.pdf). The importer's page 'תוכנית טיפול מותאמת לרכב שלך' links this one-page PDF on the importer's own SharePoint after the model and year range are chosen. The page states: service is due at a dashboard alert, after 15,000 km, or one year after the previous service, whichever comes first; information correct as of 24/11/2024. The sheet lists the interval per item, standard labour times ('שעתוני טיפולים') and fluid specifications. Direct link: https://delekmotorscoil.sharepoint.com/:b:/s/Techtrain/ESEJodI9CZ5IkBMfgv7OUsIB7ne1Z6AmFG4vtGtILgSoSQ",
+      "url": "https://www.mazda.co.il/service-plans",
+      "access": "opened in a browser by the lead on 2026-12-30; the one-page PDF's text was read by position",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "s23",
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for מאזדה 3, model years 2020-2024 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=11&modle=310&year=2024&gear=1",
+      "access": "opened in a browser by the lead (page text read by script)",
+      "date": "2026-12-30"
     }
   ],
   "services": [
@@ -217,7 +234,7 @@
           "name": "שמן מנוע",
           "quantity": 4.2,
           "unit": "ליטר",
-          "spec": "0W-20 (US edition of the 2021 manual: ILSAC GF-V or higher; the Israel-market grade page for BP was not opened). Shop listings do not print API/ILSAC ratings. | Grade not confirmed for Israel: 0W-20 is the US manual; the same page gives 5W-30 outside the US and Canada, and a 2023 Israeli forum quote used 5W-30. The price is for an unconfirmed grade.",
+          "spec": "IMPORTER PLAN [s22]: 5W-30, API SN Plus. | 0W-20 (US edition of the 2021 manual: ILSAC GF-V or higher; the Israel-market grade page for BP was not opened). Shop listings do not print API/ILSAC ratings. | Grade not confirmed for Israel: 0W-20 is the US manual; the same page gives 5W-30 outside the US and Canada, and a 2023 Israeli forum quote used 5W-30. The price is for an unconfirmed grade.",
           "priceMin": 190,
           "priceMax": 278,
           "priceSource": "s12",
@@ -229,18 +246,17 @@
           "unit": "יחידה",
           "spec": "PE01-14-302B; the shop lists it for Mazda 2.0 from 2013, not by the name Mazda 3 BP",
           "priceMin": 59,
-          "priceMax": 59,
-          "priceSource": "s13",
-          "priceBasis": "per unit; VAT not stated"
+          "priceMax": 59.66,
+          "priceSource": "s13, s19",
+          "priceBasis": "per unit; VAT not stated. Prices read December 2026: Delek Motors (Mazda importer) parts price list: 59.66 incl. VAT, original, part number PE01-14-302B (importer row '(12)6M+CX5 מסנן שמן מנוע', marked multi-model; fit to the 2020+ Mazda 3 2.0 is an estimate) [s19]."
         }
       ],
       "labourHours": {
-        "min": 0.8,
+        "min": 0.9,
         "max": 1.1,
-        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
-        "estimate": true
+        "origin": "Mazda importer service plan (s22), standard time for the whole periodic service: 0.9 to 1.1 h depending on the step (first to twelfth service)"
       },
-      "sourcesCount": 2,
+      "sourcesCount": 3,
       "sourceIds": [
         "s1",
         "s3",
@@ -248,20 +264,22 @@
         "s2",
         "s12",
         "s13",
-        "s18"
+        "s18",
+        "s19",
+        "s22"
       ],
-      "notes": "Interval: manual Israel table (s1) and Israeli spec sheet (s3); the garage (s9) confirms the content, not the km interval. Manual advises 10,000 km or less for severe use. 4.2 L with filter (s2). Delek list price for PE01-14-302B as recorded in mazda-3.json: 59.66 incl. VAT (not re-read).",
+      "notes": "IMPORTER DOCUMENT [s22]: שמן מנוע and מסנן שמן מנוע: 'טיפול' (every service). Service is due at a dashboard message or 15,000 km or one year, whichever comes first. | Earlier notes: Interval: manual Israel table (s1) and Israeli spec sheet (s3); the garage (s9) confirms the content, not the km interval. Manual advises 10,000 km or less for severe use. 4.2 L with filter (s2). Delek list price for PE01-14-302B as recorded in mazda-3.json: 59.66 incl. VAT (not re-read).",
       "cost": {
         "type": "estimated",
         "partsMin": 249,
-        "partsMax": 337,
-        "independentMin": 489,
-        "independentMax": 777,
-        "authorizedMin": 609,
-        "authorizedMax": 997
+        "partsMax": 338,
+        "independentMin": 519,
+        "independentMax": 778,
+        "authorizedMin": 654,
+        "authorizedMax": 998
       },
-      "costMin": 489,
-      "costMax": 997,
+      "costMin": 519,
+      "costMax": 998,
       "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model."
     },
     {
@@ -280,35 +298,36 @@
           "unit": "יחידה",
           "spec": "BDGF-61-J6X (MYO, aftermarket). The listing names Mazda 3 from 2021 and CX-30 from 2019; 2019-2020 Mazda 3 not named",
           "priceMin": 42,
-          "priceMax": 42,
-          "priceSource": "s16",
-          "priceBasis": "per unit, sale price (regular 53); VAT not stated"
+          "priceMax": 201.54,
+          "priceSource": "s16, s19",
+          "priceBasis": "per unit, sale price (regular 53); VAT not stated. Prices read December 2026: Delek Motors (Mazda importer) parts price list: 201.54 incl. VAT, original, part number BDGF-61-J6X (importer row: '19 M3 מסנן אוויר מזגן) [s19]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged."
         }
       ],
       "labourHours": {
         "min": 0.2,
-        "max": 0.4,
-        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
-        "estimate": true
+        "max": 0.2,
+        "origin": "Mazda importer service plan (s22), standard time 'מסנן מזגן'"
       },
-      "sourcesCount": 2,
+      "sourcesCount": 3,
       "sourceIds": [
         "s1",
         "s9",
-        "s16"
+        "s16",
+        "s19",
+        "s22"
       ],
-      "notes": "Israel table: replaced at the 2nd, 4th, 6th... service. CONFLICT with the previous generation only: the Mazda service sheet used in mazda-3.json says every 15,000 km, but it covers 2013-2019 and was not applied here. No original-part price for this generation.",
+      "notes": "IMPORTER DOCUMENT [s22]: מסנן אוויר למזגן: 'טיפול שני' (every second service, i.e. 30,000 km / 2 years). | Earlier notes: Israel table: replaced at the 2nd, 4th, 6th... service. CONFLICT with the previous generation only: the Mazda service sheet used in mazda-3.json says every 15,000 km, but it covers 2013-2019 and was not applied here. No original-part price for this generation.",
       "cost": {
         "type": "estimated",
         "partsMin": 42,
-        "partsMax": 42,
+        "partsMax": 202,
         "independentMin": 102,
-        "independentMax": 202,
+        "independentMax": 282,
         "authorizedMin": 132,
-        "authorizedMax": 282
+        "authorizedMax": 322
       },
       "costMin": 102,
-      "costMax": 282,
+      "costMax": 322,
       "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
@@ -334,16 +353,16 @@
       ],
       "labourHours": {
         "min": 0.4,
-        "max": 0.6,
-        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
-        "estimate": true
+        "max": 0.4,
+        "origin": "Mazda importer service plan (s22), standard time 'החלפת נוזל בלמים'"
       },
-      "sourcesCount": 2,
+      "sourcesCount": 3,
       "sourceIds": [
         "s1",
-        "s9"
+        "s9",
+        "s22"
       ],
-      "notes": "Israel table: every second service. Yearly under heavy brake use or very humid climate."
+      "notes": "IMPORTER DOCUMENT [s22]: נוזל בלמים: 'טיפול שני' (every second service, i.e. 30,000 km / 2 years). | Earlier notes: Israel table: every second service. Yearly under heavy brake use or very humid climate."
     },
     {
       "id": "air-filter",
@@ -362,35 +381,36 @@
           "spec": "Original number PAH9-13-3A0A (s20). Aftermarket: EUROMASTER PAH9133A0A/T (low), HENGST E2015L (high)",
           "priceMin": 33,
           "priceMax": 249,
-          "priceSource": "s14, s15",
-          "priceBasis": "per unit; VAT not stated. OUTLIER: top is more than three times the bottom"
+          "priceSource": "s14, s15, s19",
+          "priceBasis": "per unit; VAT not stated. OUTLIER: top is more than three times the bottom. Prices read December 2026: Delek Motors (Mazda importer) parts price list: 185.33 incl. VAT, original, part number PAH9-13-3A0A (importer row: BP '19 M3 מסנן אוויר) [s19]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged."
         }
       ],
       "labourHours": {
         "min": 0.2,
-        "max": 0.3,
-        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
-        "estimate": true
+        "max": 0.2,
+        "origin": "Mazda importer service plan (s22), standard time 'החלפת מסנן אויר'"
       },
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
         "s1",
         "s14",
         "s15",
-        "s20"
+        "s20",
+        "s19",
+        "s22"
       ],
-      "notes": "Israel table of the owner's manual: replacement at the 4th, 8th and 12th service (60,000 km / 48 months). The draft's 'first at 45,000' was a misread, corrected after three reads by the checker; the CX-30 Israel table reads the same. | Earlier notes: Israel table: replaced at the 3rd, 7th and 11th service, i.e. 45,000 / 105,000 / 165,000 km. This differs from the BM generation file (60,000 km steps). Replace more often in dust or sand.",
+      "notes": "IMPORTER DOCUMENT [s22]: מסנן אוויר למנוע: 'טיפול רביעי' (every fourth service, i.e. 60,000 km / 4 years). | Earlier notes: Israel table of the owner's manual: replacement at the 4th, 8th and 12th service (60,000 km / 48 months). The draft's 'first at 45,000' was a misread, corrected after three reads by the checker; the CX-30 Israel table reads the same. | Earlier notes: Israel table: replaced at the 3rd, 7th and 11th service, i.e. 45,000 / 105,000 / 165,000 km. This differs from the BM generation file (60,000 km steps). Replace more often in dust or sand.",
       "cost": {
         "type": "estimated",
         "partsMin": 33,
         "partsMax": 249,
         "independentMin": 93,
-        "independentMax": 369,
+        "independentMax": 329,
         "authorizedMin": 123,
-        "authorizedMax": 429
+        "authorizedMax": 369
       },
       "costMin": 93,
-      "costMax": 429,
+      "costMax": 369,
       "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
@@ -411,33 +431,36 @@
           "priceMin": 165.68,
           "priceMax": 165.68,
           "priceSource": "s19",
-          "priceBasis": "per unit (single plug), original, incl. VAT; carried over from mazda-3.json"
+          "priceBasis": "per unit (single plug), original, incl. VAT; carried over from mazda-3.json",
+          "totalMin": 662.72,
+          "totalMax": 662.72,
+          "totalNote": "price per plug multiplied by 4"
         }
       ],
       "labourHours": {
-        "min": 0.3,
-        "max": 0.8,
-        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
-        "estimate": true
+        "min": 0.4,
+        "max": 0.4,
+        "origin": "Mazda importer service plan (s22), standard time 'החלפת מצתים'"
       },
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
         "s1",
         "s17",
-        "s19"
+        "s19",
+        "s22"
       ],
-      "notes": "The manual gives km only for this row.",
+      "notes": "IMPORTER DOCUMENT [s22]: מצתים: '120,000 ק\"מ' (no time limit printed). | Earlier notes: The manual gives km only for this row.",
       "cost": {
         "type": "estimated",
-        "partsMin": 166,
-        "partsMax": 166,
-        "independentMin": 256,
-        "independentMax": 486,
-        "authorizedMin": 301,
-        "authorizedMax": 646
+        "partsMin": 663,
+        "partsMax": 663,
+        "independentMin": 783,
+        "independentMax": 823,
+        "authorizedMin": 843,
+        "authorizedMax": 903
       },
-      "costMin": 256,
-      "costMax": 646,
+      "costMin": 783,
+      "costMax": 903,
       "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
@@ -466,28 +489,28 @@
       ],
       "labourHours": {
         "min": 0.5,
-        "max": 0.6,
-        "origin": "ESTIMATE: the range of labour times sourced for this job on 19 other car services in this data set; not a source for this model",
-        "estimate": true
+        "max": 0.5,
+        "origin": "Mazda importer service plan (s22), standard time 'החלפת נוזל קירור'"
       },
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
         "s1",
         "s2",
-        "s21"
+        "s21",
+        "s22"
       ],
-      "notes": "First replacement at 195,000 km or 10 years (120 months), then every 90,000 km or 5 years.",
+      "notes": "IMPORTER DOCUMENT [s22]: נוזל קירור: '195,000 ק\"מ או 10 שנים ואז כל 90,000 ק\"מ או 5 שנים'. | Earlier notes: First replacement at 195,000 km or 10 years (120 months), then every 90,000 km or 5 years.",
       "cost": {
         "type": "estimated",
         "partsMin": 410,
         "partsMax": 490,
         "independentMin": 560,
-        "independentMax": 730,
+        "independentMax": 690,
         "authorizedMin": 635,
-        "authorizedMax": 850
+        "authorizedMax": 790
       },
       "costMin": 560,
-      "costMax": 850,
+      "costMax": 790,
       "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
@@ -505,23 +528,36 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceMin": 626.76,
+          "priceMax": 626.76,
+          "priceSource": "s19",
+          "priceBasis": "One seller only: the importer. Prices read December 2026: Delek Motors (Mazda importer) parts price list: 626.76 incl. VAT, original, part number PAF1-13-ZE0 (importer row: '19 BP M3 גוף מסנן דלק (filter body unit)) [s19]."
         }
       ],
       "labourHours": {
-        "min": 0.8,
+        "min": 0.9,
         "max": 0.9,
-        "origin": "ESTIMATE: the range of labour times sourced for this job on 4 other car services in this data set; not a source for this model",
-        "estimate": true
+        "origin": "Mazda importer service plan (s22), standard time 'החלפת מסנן דלק'"
       },
-      "sourcesCount": 1,
+      "sourcesCount": 2,
       "sourceIds": [
-        "s1"
+        "s1",
+        "s19",
+        "s22"
       ],
-      "notes": "Israel table, km only."
+      "notes": "IMPORTER DOCUMENT [s22]: מסנן דלק: '135,000 ק\"מ'. | Earlier notes: Israel table, km only.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 627,
+        "partsMax": 627,
+        "independentMin": 897,
+        "independentMax": 987,
+        "authorizedMin": 1032,
+        "authorizedMax": 1167
+      },
+      "costMin": 897,
+      "costMax": 1167,
+      "costNote": "Parts + labour, estimate."
     },
     {
       "id": "drive-belt",
@@ -536,9 +572,10 @@
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
-        "s1"
+        "s1",
+        "s22"
       ],
-      "notes": "Inspection only; no fixed replacement. Inspect at 10,000 km or less if driven mainly in very wet conditions.",
+      "notes": "IMPORTER DOCUMENT [s22]: The plan has no interval row for the belts; it only prints standard times for replacing the water-pump belt (0.4 h) and the alternator belt (0.3 h). | Earlier notes: Inspection only; no fixed replacement. Inspect at 10,000 km or less if driven mainly in very wet conditions.",
       "costNote": "Inspection done as part of the periodic visit; no separate price."
     }
   ],
@@ -574,6 +611,42 @@
       "provider": "galgalim",
       "date": "read 2026-12-25",
       "sourceId": "s11"
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), מאזדה 3, שנתונים 2020-2024 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 280,
+      "priceMax": 850,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s23",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), מאזדה 3, שנתונים 2020-2022 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 333,
+      "priceMax": 899,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s23",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), מאזדה 3, שנתונים 2020; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 849,
+      "priceMax": 849,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s23",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), מאזדה 3, שנתונים 2020; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 949,
+      "priceMax": 949,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s23",
+      "galgalimSweep": true
     }
   ],
   "importerPartPrices": [
@@ -584,15 +657,80 @@
       "original": true,
       "sourceId": "s19",
       "note": "single plug; carried over from mazda-3.json"
+    },
+    {
+      "part": "מסנן שמן",
+      "partNumber": "PE01-14-302B",
+      "price": 59.66,
+      "original": true,
+      "sourceId": "s19",
+      "note": "importer row '(12)6M+CX5 מסנן שמן מנוע', marked multi-model; fit to the 2020+ Mazda 3 2.0 is an estimate"
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "PAH9-13-3A0A",
+      "price": 185.33,
+      "original": true,
+      "sourceId": "s19",
+      "note": "importer row: BP '19 M3 מסנן אוויר"
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "BDGF-61-J6X",
+      "price": 201.54,
+      "original": true,
+      "sourceId": "s19",
+      "note": "importer row: '19 M3 מסנן אוויר מזגן"
+    },
+    {
+      "part": "מסנן דלק",
+      "partNumber": "PAF1-13-ZE0",
+      "price": 626.76,
+      "original": true,
+      "sourceId": "s19",
+      "note": "importer row: '19 BP M3 גוף מסנן דלק (filter body unit)"
     }
   ],
   "missing": [
-    "Delek Motors service plan or price list by km for this generation",
     "Oil grade for Israel; prices for brake fluid, coolant, fuel filter",
-    "Delek part prices re-read (spark plug and oil filter are carried over)",
-    "Model year 2019 (mixed generations) and 2026 (2.5 engine)"
+    "Model year 2019 (mixed generations) and 2026 (2.5 engine)",
+    "Importer price per service step (the service plan gives contents and standard times, not prices)",
+    "Engine oil price for the importer's grade (5W-30 API SN Plus); the oil price in the file comes from listings of another grade"
   ],
-  "status": "Schedule from the Israel table of Mazda's official owner's manual (read as text by agents and the checker); prices partly carried over; not verified by a booklet or invoice.",
+  "status": "Schedule matches the importer's (Delek Motors) official service plan for the Mazda 3 from 2020, read in a browser on 2026-12-30, and the Israel table of Mazda's owner's manual; labour times are the importer's standard times; prices are estimates; not verified by a booklet or invoice.",
   "notes": "Page contents were read through WebFetch extracts, not viewed directly. Months for the every-second-service rows are derived from the 15,000 km / 12 month visit grid. | REGISTRY (read 2026-12-26): 'MAZDA 3' / 'MAZDA3' with engine PE in 2019-2025; 2019 is mixed with the previous generation (P5 and PE) and is left out; 2026 cars carry engine PY (2.5) and are not covered.",
-  "checkedAgainstSources": "2026-12-26: independent checker (28 confirmed, 1 wrong, 2 not supported, 2 could not open; corrected here)."
+  "checkedAgainstSources": "2026-12-26: independent checker (28 confirmed, 1 wrong, 2 not supported, 2 could not open; corrected here).",
+  "importerStandardTimes": {
+    "sourceId": "s22",
+    "unit": "hours",
+    "note": "Standard labour times printed on the importer's service plan. 'serviceStepThousandKm' is the time for the whole periodic service at that step (first to twelfth service); 'jobs' are times for single replacements. Times only; the plan prints no prices.",
+    "serviceStepThousandKm": {
+      "15": 0.9,
+      "30": 1.0,
+      "45": 1.0,
+      "60": 1.0,
+      "75": 0.9,
+      "90": 1.1,
+      "105": 0.9,
+      "120": 1.0,
+      "135": 1.0,
+      "150": 1.0,
+      "165": 0.9,
+      "180": 1.1
+    },
+    "jobs": {
+      "fuel filter": 0.9,
+      "air filter": 0.2,
+      "coolant": 0.5,
+      "brake fluid": 0.4,
+      "spark plugs": 0.4,
+      "water-pump belt": 0.4,
+      "alternator belt": 0.3,
+      "cabin filter": 0.2,
+      "front brake pads": 0.4,
+      "front discs and pads": 0.5,
+      "rear brake pads": 0.5,
+      "rear discs and pads": 0.8
+    }
+  }
 }

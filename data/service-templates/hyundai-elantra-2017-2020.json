@@ -181,6 +181,23 @@
       "url": "https://www.otopoint.co.il/items/2755407-%D7%A9%D7%9E%D7%9F-%D7%92%D7%99%D7%A8-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%A7%D7%99%D7%94-SP4-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%A7%D7%99%D7%94-%D7%9E%D7%A7%D7%95%D7%A8%D7%99",
       "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
       "date": "read 2026-12"
+    },
+    {
+      "id": "s21",
+      "type": "importer parts price list",
+      "title": "Colmobil spare-parts price list for Hyundai (HYU.PDF, 495 pages; the page says the list is in force from 03.01.2024). Rows give catalogue number, description, price before VAT and availability; they do not name car models, so fit rests on the part number.",
+      "url": "https://prodmedia.colmobil.co.il/spare-parts/HYU.PDF",
+      "access": "opened in a browser by the lead (PDF text read by position) on 2026-12-30; read once",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "s22",
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for יונדאי אלנטרה, model years 2017-2020 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=22&modle=283&year=2020&gear=1",
+      "access": "opened in a browser by the lead (page text read by script)",
+      "date": "2026-12-30"
     }
   ],
   "services": [
@@ -214,9 +231,9 @@
           "unit": "יחידה",
           "spec": "Part 26300-35505; fit to the AD 1.6 MPI was not confirmed by an opened catalogue.",
           "priceMin": 32,
-          "priceMax": 85,
-          "priceSource": "s13, s15, s16, s12",
-          "priceBasis": "per unit: 32 incl. VAT [s13]; 39 [s15]; 65, original, fit list names the hybrid and not this petrol car [s16]; 50-85 on a generic catalogue page titled Elantra 1600 2017 (engine not named, VAT not stated, low confidence) [s12] Checker: generic 'Elantra 1600' catalogue ladder, the same prices appear on the shop's pages for other models; not tied to this engine."
+          "priceMax": 136.6,
+          "priceSource": "s13, s15, s16, s12, s21",
+          "priceBasis": "per unit: 32 incl. VAT [s13]; 39 [s15]; 65, original, fit list names the hybrid and not this petrol car [s16]; 50-85 on a generic catalogue page titled Elantra 1600 2017 (engine not named, VAT not stated, low confidence) [s12] Checker: generic 'Elantra 1600' catalogue ladder, the same prices appear on the shop's pages for other models; not tied to this engine. Prices read December 2026: Colmobil (importer) parts price list: 115.76 before VAT as printed (136.60 with 18% VAT added by us), original, part number 26300-35505 (the importer's list does not name car models; fit rests on the part number) [s21]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged."
         }
       ],
       "labourHours": {
@@ -232,20 +249,21 @@
         "s6",
         "s8",
         "s10",
-        "s19"
+        "s19",
+        "s21"
       ],
       "notes": "IMPORTER DOCUMENT [s18]: Engine oil and oil filter: R in every column. Severe use: 7,500 km / 6 months. | Earlier notes: s5/s6 give the 15,000 km / 12 month replacement; s10 agrees; s8 shows only the 15,000 step. Severe: 7,500 km / 6 months (Europe), 5,000 km / 6 months (except Europe, Middle East).",
       "cost": {
         "type": "estimated",
         "partsMin": 161,
-        "partsMax": 234,
+        "partsMax": 286,
         "independentMin": 401,
-        "independentMax": 674,
+        "independentMax": 726,
         "authorizedMin": 521,
-        "authorizedMax": 894
+        "authorizedMax": 946
       },
       "costMin": 401,
-      "costMax": 894,
+      "costMax": 946,
       "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model."
     },
     {
@@ -266,8 +284,8 @@
           "spec": "Foreign catalogue lists 28113-F2000 for the 2017 Elantra (US engines); not confirmed for the 1.6 MPI. Shaked shows a 30 NIS filter for 'Elantra and Kona' without years: not used.",
           "priceMin": 45,
           "priceMax": 290,
-          "priceSource": "s12",
-          "priceBasis": "per unit: 45 aftermarket to 290 original, generic catalogue page titled Elantra 1600 2017 (engine not named, VAT not stated, low confidence) [s12]. OUTLIER: top is more than three times the bottom. Checker: generic 'Elantra 1600' catalogue ladder, the same prices appear on the shop's pages for other models; not tied to this engine."
+          "priceSource": "s12, s21",
+          "priceBasis": "per unit: 45 aftermarket to 290 original, generic catalogue page titled Elantra 1600 2017 (engine not named, VAT not stated, low confidence) [s12]. OUTLIER: top is more than three times the bottom. Checker: generic 'Elantra 1600' catalogue ladder, the same prices appear on the shop's pages for other models; not tied to this engine. Prices read December 2026: Colmobil (importer) parts price list: 187.72 before VAT as printed (221.51 with 18% VAT added by us), original, part number 28113-F2000 (the importer's list does not name car models; fit rests on the part number) [s21]; Colmobil (importer) parts price list: 89.69 before VAT as printed (105.83 with 18% VAT added by us), aftermarket, part number H28113F2000 (the importer's own 'תואם מקור' (matching-quality) line for the same number) [s21]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged."
         }
       ],
       "labourHours": {
@@ -281,7 +299,8 @@
         "s18",
         "s6",
         "s7",
-        "s10"
+        "s10",
+        "s21"
       ],
       "notes": "IMPORTER DOCUMENT [s18]: Air filter: I I R I I R I I (replace at 45 and 90). | Earlier notes: Europe table: inspect, replace at 45,000 and 90,000 km; months (36) follow from the 15,000 km / 12 month columns. Replace more often in severe use. The except-Europe air filter row was not readable.",
       "cost": {
@@ -314,8 +333,8 @@
           "spec": "Foreign listings give 97133-F2000 for 2017-2020; not confirmed by an opened catalogue.",
           "priceMin": 60,
           "priceMax": 270,
-          "priceSource": "s12",
-          "priceBasis": "per unit: 60 aftermarket to 270 original, generic catalogue page titled Elantra 1600 2017 (engine not named, VAT not stated, low confidence) [s12]. OUTLIER: top is more than three times the bottom. Checker: generic 'Elantra 1600' catalogue ladder, the same prices appear on the shop's pages for other models; not tied to this engine."
+          "priceSource": "s12, s21",
+          "priceBasis": "per unit: 60 aftermarket to 270 original, generic catalogue page titled Elantra 1600 2017 (engine not named, VAT not stated, low confidence) [s12]. OUTLIER: top is more than three times the bottom. Checker: generic 'Elantra 1600' catalogue ladder, the same prices appear on the shop's pages for other models; not tied to this engine. Prices read December 2026: Colmobil (importer) parts price list: 202.50 before VAT as printed (238.95 with 18% VAT added by us), original, part number 97133-F2000 (the importer's list does not name car models; fit rests on the part number) [s21]; Colmobil (importer) parts price list: 97.20 before VAT as printed (114.70 with 18% VAT added by us), aftermarket, part number H97133F2000 (the importer's own 'תואם מקור' (matching-quality) line for the same number) [s21]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged."
         }
       ],
       "labourHours": {
@@ -328,7 +347,8 @@
       "sourceIds": [
         "s18",
         "s5",
-        "s11"
+        "s11",
+        "s21"
       ],
       "notes": "IMPORTER DOCUMENT [s18]: Climate control filter: R at 30, 60, 90, 120. | Earlier notes: UNCERTAIN: the Europe row shows four R marks in eight 15,000 km columns; the positions were lost in the flattened text, so 30,000 km / 24 months assumes every second column. The except-Europe row shows eight R marks (every 15,000 km / 12 months). s11 (garage, generation not stated) says every 2 years or 30,000 km.",
       "cost": {
@@ -394,7 +414,10 @@
           "priceMin": 74,
           "priceMax": 225,
           "priceSource": "s12",
-          "priceBasis": "unknown (page does not say per plug or per set): 74 to 225; original 160; generic catalogue page titled Elantra 1600 2017 (engine not named, VAT not stated, low confidence) [s12]. OUTLIER: top is more than three times the bottom. Checker: generic 'Elantra 1600' catalogue ladder, the same prices appear on the shop's pages for other models; not tied to this engine."
+          "priceBasis": "unknown (page does not say per plug or per set): 74 to 225; original 160; generic catalogue page titled Elantra 1600 2017 (engine not named, VAT not stated, low confidence) [s12]. OUTLIER: top is more than three times the bottom. Checker: generic 'Elantra 1600' catalogue ladder, the same prices appear on the shop's pages for other models; not tied to this engine.",
+          "totalMin": 296,
+          "totalMax": 900,
+          "totalNote": "price multiplied by 4 plugs. The shop pages do not say whether the price is per plug or per set. Importer price lists read in December 2026 (Colmobil, Talcar, Delek) price single original plugs at about 105-300 NIS with VAT, so these figures are treated as per plug and multiplied by the number of plugs (estimate)."
         }
       ],
       "labourHours": {
@@ -412,15 +435,15 @@
       "notes": "IMPORTER DOCUMENT [s18]: Spark plugs: replace every 165,000 km. | Earlier notes: Both Europe and except-Europe tables: replace every 165,000 km (three excerpts of one manual, counted once). CONFLICT: s10 says 60,000 km; an Israeli owner replaced them at 90,000 km [s8]. The manual is followed. Replace earlier in severe use.",
       "cost": {
         "type": "estimated",
-        "partsMin": 74,
-        "partsMax": 225,
-        "independentMin": 164,
-        "independentMax": 545,
-        "authorizedMin": 209,
-        "authorizedMax": 705
+        "partsMin": 296,
+        "partsMax": 900,
+        "independentMin": 386,
+        "independentMax": 1220,
+        "authorizedMin": 431,
+        "authorizedMax": 1380
       },
-      "costMin": 164,
-      "costMax": 705,
+      "costMin": 386,
+      "costMax": 1380,
       "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
@@ -512,6 +535,51 @@
       "provider": "A.D. Raanana (independent garage)",
       "date": "2026-12-25 (date page was read)",
       "sourceId": "s11"
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), יונדאי אלנטרה, שנתונים 2017-2020 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 240,
+      "priceMax": 750,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s22",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), יונדאי אלנטרה, שנתונים 2017-2020 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 299,
+      "priceMax": 1000,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s22",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), יונדאי אלנטרה, שנתונים 2017-2019 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 349,
+      "priceMax": 880,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s22",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), יונדאי אלנטרה, שנתונים 2017-2019 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 299,
+      "priceMax": 1840,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s22",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 120,000 ק\"מ ומעלה (או שמונה שנים), יונדאי אלנטרה, שנתונים 2017-2018 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 349,
+      "priceMax": 880,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s22",
+      "galgalimSweep": true
     }
   ],
   "missing": [
@@ -531,5 +599,52 @@
     ]
   },
   "notes": "REGISTRY (read 2026-12-26): ELANTRA with engine G4FG, petrol, in 2017-2020 (an LPG row exists for 2020).",
-  "checkedAgainstSources": "2026-12-25: independent checker (29 confirmed, 3 not supported; corrected here); importer manual read by the lead only."
+  "checkedAgainstSources": "2026-12-25: independent checker (29 confirmed, 3 not supported; corrected here); importer manual read by the lead only.",
+  "importerPartPrices": [
+    {
+      "part": "מסנן שמן",
+      "partNumber": "26300-35505",
+      "price": 136.6,
+      "priceWithoutVat": 115.76,
+      "original": true,
+      "sourceId": "s21",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's list does not name car models; fit rests on the part number"
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "28113-F2000",
+      "price": 221.51,
+      "priceWithoutVat": 187.72,
+      "original": true,
+      "sourceId": "s21",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's list does not name car models; fit rests on the part number"
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "H28113F2000",
+      "price": 105.83,
+      "priceWithoutVat": 89.69,
+      "original": false,
+      "sourceId": "s21",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's own 'תואם מקור' (matching-quality) line for the same number"
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "97133-F2000",
+      "price": 238.95,
+      "priceWithoutVat": 202.5,
+      "original": true,
+      "sourceId": "s21",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's list does not name car models; fit rests on the part number"
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "H97133F2000",
+      "price": 114.7,
+      "priceWithoutVat": 97.2,
+      "original": false,
+      "sourceId": "s21",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's own 'תואם מקור' (matching-quality) line for the same number"
+    }
+  ]
 }

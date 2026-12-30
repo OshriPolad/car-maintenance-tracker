@@ -286,6 +286,23 @@
       "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%A7%D7%99%D7%94-%D7%A4%D7%99%D7%A7%D7%A0%D7%98%D7%95/",
       "access": "opened by a research agent and re-opened by an independent checker (2026-12-25)",
       "date": "no date; read 2026-12"
+    },
+    {
+      "id": "s33",
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for קיה פיקנטו, model years 2017-2020 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=37&modle=847&year=2020&gear=1",
+      "access": "opened in a browser by the lead (page text read by script)",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "s34",
+      "type": "press (averages of garage quotes)",
+      "title": "bizportal (26.12.2026): averages of garage quotes from January 2025 to June 2026 for small and major services, per model; VAT not stated for the per-model figures; no model years or engines",
+      "url": "https://www.bizportal.co.il/car/news/article/20053666",
+      "access": "opened by a research agent and by an independent checker through page extracts (2026-12-30); not viewed in a browser by the lead",
+      "date": "2026-12-30"
     }
   ],
   "services": [
@@ -549,7 +566,10 @@
           "priceMin": 74,
           "priceMax": 225,
           "priceSource": "s8",
-          "priceBasis": "unknown: page does not say per plug or per set"
+          "priceBasis": "unknown: page does not say per plug or per set",
+          "totalMin": 296,
+          "totalMax": 900,
+          "totalNote": "price multiplied by 4 plugs. The shop pages do not say whether the price is per plug or per set. Importer price lists read in December 2026 (Colmobil, Talcar, Delek) price single original plugs at about 105-300 NIS with VAT, so these figures are treated as per plug and multiplied by the number of plugs (estimate)."
         }
       ],
       "labourHours": {
@@ -568,15 +588,15 @@
       "notes": "IMPORTER DOCUMENT [s29]: Kappa 1.2 MPI: 'החלפה כל 150,000 ק\"מ', no months printed (p. 8-13). | Earlier notes: 150,000 km with unleaded fuel in both the Europe and general columns; no time limit given. Quantity 4 assumes the 1.2 is a 4-cylinder (general knowledge; the opened sources only state 3 cylinders for the 1.0).",
       "cost": {
         "type": "estimated",
-        "partsMin": 74,
-        "partsMax": 225,
-        "independentMin": 164,
-        "independentMax": 545,
-        "authorizedMin": 209,
-        "authorizedMax": 705
+        "partsMin": 296,
+        "partsMax": 900,
+        "independentMin": 386,
+        "independentMax": 1220,
+        "authorizedMin": 431,
+        "authorizedMax": 1380
       },
-      "costMin": 164,
-      "costMax": 705,
+      "costMin": 386,
+      "costMax": 1380,
       "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
@@ -747,6 +767,59 @@
       "provider": "AD Raanana; incl. labour and VAT; air filter, cabin filter and brake fluid are extra",
       "date": "2026-12",
       "sourceId": "s32"
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), קיה פיקנטו, שנתונים 2017-2020 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 230,
+      "priceMax": 900,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s33",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), קיה פיקנטו, שנתונים 2017-2020 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 250,
+      "priceMax": 1500,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s33",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), קיה פיקנטו, שנתונים 2017-2020 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 349,
+      "priceMax": 2790,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s33",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), קיה פיקנטו, שנתונים 2017-2019 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 299,
+      "priceMax": 1840,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s33",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 120,000 ק\"מ ומעלה (או שמונה שנים), קיה פיקנטו, שנתונים 2017-2018 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 799,
+      "priceMax": 1500,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s33",
+      "galgalimSweep": true
+    },
+    {
+      "service": "ממוצע הצעות מחיר של מוסכים לטיפול קטן, קיה פיקנטו (כל השנתונים, ינואר 2025 - יוני 2026); מע\"מ לא מצוין",
+      "price": 545,
+      "priceMax": null,
+      "provider": "ממוצע הצעות מחיר (bizportal)",
+      "date": "2026-12-26",
+      "sourceId": "s34"
     }
   ],
   "missing": [

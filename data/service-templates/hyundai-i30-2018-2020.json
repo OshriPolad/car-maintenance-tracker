@@ -198,6 +198,23 @@
       "url": "https://www.justmotor.co.il/product/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-2-%D7%9C%D7%99%D7%98%D7%A8-%D7%A6%D7%91%D7%A2-%D7%90%D7%93%D7%95%D7%9D",
       "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
       "date": "read 2026-12"
+    },
+    {
+      "id": "s22",
+      "type": "importer parts price list",
+      "title": "Colmobil spare-parts price list for Hyundai (HYU.PDF, 495 pages; the page says the list is in force from 03.01.2024). Rows give catalogue number, description, price before VAT and availability; they do not name car models, so fit rests on the part number.",
+      "url": "https://prodmedia.colmobil.co.il/spare-parts/HYU.PDF",
+      "access": "opened in a browser by the lead (PDF text read by position) on 2026-12-30; read once",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "s23",
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for יונדאי i30, model years 2018-2020 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=22&modle=278&year=2020&gear=1",
+      "access": "opened in a browser by the lead (page text read by script)",
+      "date": "2026-12-30"
     }
   ],
   "services": [
@@ -228,9 +245,9 @@
           "unit": "יחידה",
           "spec": "OE 26300-35505 (s13). Importer price not read.",
           "priceMin": 32,
-          "priceMax": 32,
-          "priceSource": "s17",
-          "priceBasis": "per unit; original; incl. VAT; fit rests on part number (s13)"
+          "priceMax": 136.6,
+          "priceSource": "s17, s22",
+          "priceBasis": "per unit; original; incl. VAT; fit rests on part number (s13). Prices read December 2026: Colmobil (importer) parts price list: 115.76 before VAT as printed (136.60 with 18% VAT added by us), original, part number 26300-35505 (the importer's list does not name car models; fit rests on the part number) [s22]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged."
         }
       ],
       "labourHours": {
@@ -245,20 +262,21 @@
         "s12",
         "s13",
         "s17",
-        "s18"
+        "s18",
+        "s22"
       ],
       "notes": "1.4 T-GDI: every 15,000 km or 12 months in the Europe table (s1); s12 agrees. s2 confirms an Israeli 15,000 km service with oil and filter, standard time 0.9 h (the whole service). The outside-Europe table says 10,000 km / 6 months for T-GDI (s1); Israeli evidence (s2) fits the Europe figure.",
       "cost": {
         "type": "estimated",
         "partsMin": 161,
-        "partsMax": 161,
+        "partsMax": 266,
         "independentMin": 431,
-        "independentMax": 521,
+        "independentMax": 626,
         "authorizedMin": 566,
-        "authorizedMax": 701
+        "authorizedMax": 806
       },
       "costMin": 431,
-      "costMax": 701,
+      "costMax": 806,
       "costNote": "Full visit: parts + labour. Labour time from one Israeli long-term test (0.9 h). A real 15,000 km service at an authorized garage cost 734 NIS in that test."
     },
     {
@@ -275,10 +293,11 @@
           "name": "מסנן מזגן",
           "quantity": 1,
           "unit": "יחידה",
-          "spec": "OE 97133-F2000 / F2100 (s15). No Israeli price found for this car.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": ""
+          "spec": "OE 97133-F2000 / F2100 (s15).",
+          "priceMin": 114.7,
+          "priceMax": 238.95,
+          "priceSource": "s22",
+          "priceBasis": "Prices read December 2026: Colmobil (importer) parts price list: 202.50 before VAT as printed (238.95 with 18% VAT added by us), original, part number 97133-F2000 (the importer's list does not name car models; fit rests on the part number) [s22]; Colmobil (importer) parts price list: 97.20 before VAT as printed (114.70 with 18% VAT added by us), aftermarket, part number H97133F2000 (the importer's own 'תואם מקור' (matching-quality) line for the same number) [s22]."
         }
       ],
       "labourHours": {
@@ -290,10 +309,23 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s1",
-        "s15"
+        "s15",
+        "s22"
       ],
       "notes": "ESTIMATE: Europe table of the manufacturer's manual; sibling importer books suggest the Israeli table may differ for this row. | Read from the Finnish manual (s1) as text extracts, not page images. Europe table columns read as 30,000 km steps; the month header is uncertain (s1 extract shows 12..96, the English i30 2018 manual page extract shows 24..192). Replaced in every column. The outside-Europe table replaces it in every 15,000 km column. Low confidence; the importer may apply 15,000 km.",
-      "noteHe": "הערכה: לפי לוח התחזוקה האירופי של היצרן. ספר הרכב של היבואן לדגם זה לא נקרא, וייתכן שהמרווח בישראל שונה."
+      "noteHe": "הערכה: לפי לוח התחזוקה האירופי של היצרן. ספר הרכב של היבואן לדגם זה לא נקרא, וייתכן שהמרווח בישראל שונה.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 115,
+        "partsMax": 239,
+        "independentMin": 175,
+        "independentMax": 399,
+        "authorizedMin": 205,
+        "authorizedMax": 479
+      },
+      "costMin": 175,
+      "costMax": 479,
+      "costNote": "Parts + labour, estimate."
     },
     {
       "id": "air-filter",
@@ -310,10 +342,11 @@
           "name": "מסנן אוויר",
           "quantity": 1,
           "unit": "יחידה",
-          "spec": "OE 28113-F2000 (s14; the catalogue lists other numbers too). No Israeli price confirmed for this car.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": ""
+          "spec": "OE 28113-F2000 (s14; the catalogue lists other numbers too).",
+          "priceMin": 105.83,
+          "priceMax": 221.51,
+          "priceSource": "s22",
+          "priceBasis": "Prices read December 2026: Colmobil (importer) parts price list: 187.72 before VAT as printed (221.51 with 18% VAT added by us), original, part number 28113-F2000 (the importer's list does not name car models; fit rests on the part number) [s22]; Colmobil (importer) parts price list: 89.69 before VAT as printed (105.83 with 18% VAT added by us), aftermarket, part number H28113F2000 (the importer's own 'תואם מקור' (matching-quality) line for the same number) [s22]."
         }
       ],
       "labourHours": {
@@ -325,10 +358,23 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s1",
-        "s14"
+        "s14",
+        "s22"
       ],
       "notes": "ESTIMATE: Europe table of the manufacturer's manual; sibling importer books suggest the Israeli table may differ for this row. | Read from the Finnish manual (s1) as text extracts, not page images. Europe table columns read as 30,000 km steps; the month header is uncertain (s1 extract shows 12..96, the English i30 2018 manual page extract shows 24..192). Alternates inspect / replace, so replaced every 60,000 km. Conflicts: s12 says 45,000 km. Low confidence.",
-      "noteHe": "הערכה: לפי לוח התחזוקה האירופי של היצרן. ספר הרכב של היבואן לדגם זה לא נקרא, וייתכן שהמרווח בישראל שונה."
+      "noteHe": "הערכה: לפי לוח התחזוקה האירופי של היצרן. ספר הרכב של היבואן לדגם זה לא נקרא, וייתכן שהמרווח בישראל שונה.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 106,
+        "partsMax": 222,
+        "independentMin": 166,
+        "independentMax": 342,
+        "authorizedMin": 196,
+        "authorizedMax": 402
+      },
+      "costMin": 166,
+      "costMax": 402,
+      "costNote": "Parts + labour, estimate."
     },
     {
       "id": "brake-fluid",
@@ -393,9 +439,13 @@
           "quantity": 4,
           "unit": "יחידה",
           "spec": "OE 18868-08115 (s16). Price not read in this run.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": ""
+          "priceMin": 216.59,
+          "priceMax": 216.59,
+          "priceSource": "s22",
+          "priceBasis": "One seller only: the importer. Prices read December 2026: Colmobil (importer) parts price list: 183.55 before VAT as printed (216.59 with 18% VAT added by us), original, part number 18868-08115 (price per plug; the importer's list does not name car models; fit rests on the part number) [s22].",
+          "totalMin": 866.36,
+          "totalMax": 866.36,
+          "totalNote": "price per unit multiplied by 4"
         }
       ],
       "labourHours": {
@@ -408,9 +458,22 @@
       "sourceIds": [
         "s1",
         "s12",
-        "s16"
+        "s16",
+        "s22"
       ],
-      "notes": "T-GDI: 75,000 km or 60 months (s1); s12 agrees on km. WARNING: for the i20 1.0 T-GDi the Israeli importer's manual printed 160,000 km against 75,000 in foreign sources; check the importer's i30 manual."
+      "notes": "T-GDI: 75,000 km or 60 months (s1); s12 agrees on km. WARNING: for the i20 1.0 T-GDi the Israeli importer's manual printed 160,000 km against 75,000 in foreign sources; check the importer's i30 manual.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 866,
+        "partsMax": 866,
+        "independentMin": 956,
+        "independentMax": 1186,
+        "authorizedMin": 1001,
+        "authorizedMax": 1346
+      },
+      "costMin": 956,
+      "costMax": 1346,
+      "costNote": "Parts + labour, estimate."
     },
     {
       "id": "coolant",
@@ -529,6 +592,42 @@
       "provider": "eyalm.co.il",
       "date": "2020-11",
       "sourceId": "s11"
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), יונדאי i30, שנתונים 2018-2020 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 280,
+      "priceMax": 750,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s23",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), יונדאי i30, שנתונים 2018-2019 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 289,
+      "priceMax": 1250,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s23",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), יונדאי i30, שנתונים 2019; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 350,
+      "priceMax": 350,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s23",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 120,000 ק\"מ ומעלה (או שמונה שנים), יונדאי i30, שנתונים 2018; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 899,
+      "priceMax": 899,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s23",
+      "galgalimSweep": true
     }
   ],
   "missing": [
@@ -539,5 +638,61 @@
   ],
   "status": "Schedule from the manufacturer's Europe table, labelled as estimates: no importer document for this car was read; not verified by a booklet or invoice.",
   "notes": "REGISTRY (read 2026-12-26): I30 with engine G4LD, petrol, in 2018-2020; 2017 rows are G4FD (previous generation).",
-  "checkedAgainstSources": "2026-12-25: independent checker (45 confirmed, 1 wrong, 2 not supported; corrected here). No importer document read."
+  "checkedAgainstSources": "2026-12-25: independent checker (45 confirmed, 1 wrong, 2 not supported; corrected here). No importer document read.",
+  "importerPartPrices": [
+    {
+      "part": "מסנן שמן",
+      "partNumber": "26300-35505",
+      "price": 136.6,
+      "priceWithoutVat": 115.76,
+      "original": true,
+      "sourceId": "s22",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's list does not name car models; fit rests on the part number"
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "97133-F2000",
+      "price": 238.95,
+      "priceWithoutVat": 202.5,
+      "original": true,
+      "sourceId": "s22",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's list does not name car models; fit rests on the part number"
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "H97133F2000",
+      "price": 114.7,
+      "priceWithoutVat": 97.2,
+      "original": false,
+      "sourceId": "s22",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's own 'תואם מקור' (matching-quality) line for the same number"
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "28113-F2000",
+      "price": 221.51,
+      "priceWithoutVat": 187.72,
+      "original": true,
+      "sourceId": "s22",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's list does not name car models; fit rests on the part number"
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "H28113F2000",
+      "price": 105.83,
+      "priceWithoutVat": 89.69,
+      "original": false,
+      "sourceId": "s22",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's own 'תואם מקור' (matching-quality) line for the same number"
+    },
+    {
+      "part": "מצת",
+      "partNumber": "18868-08115",
+      "price": 216.59,
+      "priceWithoutVat": 183.55,
+      "original": true,
+      "sourceId": "s22",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. price per plug; the importer's list does not name car models; fit rests on the part number"
+    }
+  ]
 }

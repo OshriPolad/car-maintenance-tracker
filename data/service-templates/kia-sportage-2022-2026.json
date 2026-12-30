@@ -176,6 +176,23 @@
       "url": "https://www.justmotor.co.il/product/%D7%A1%D7%98-%D7%A4%D7%9C%D7%92%D7%99%D7%9D-%D7%9E%D7%A6%D7%AA%D7%99%D7%9D-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%98%D7%95%D7%A1%D7%95%D7%9F-16-%D7%98%D7%95%D7%A8%D7%91%D7%95-%D7%9E21-%D7%9E%D7%A7%D7%95%D7%A8%D7%99",
       "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
       "date": "read 2026-12"
+    },
+    {
+      "id": "s19",
+      "type": "importer parts price list",
+      "title": "Talcar spare-parts price lookup (search by catalogue number or by part of the description). The page states the prices are without VAT. Each row gives catalogue number, suffix, a description that names car models in the importer's shorthand, price and stock.",
+      "url": "https://kia-israel.co.il/מחירון-חלפים",
+      "access": "opened in a browser by the lead; each row used was read twice on 2026-12-30, both readings equal",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "s20",
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for קיה ספורטאג', model years 2022-2025 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=37&modle=674&year=2025&gear=1",
+      "access": "opened in a browser by the lead (page text read by script)",
+      "date": "2026-12-30"
     }
   ],
   "services": [
@@ -209,9 +226,9 @@
           "unit": "יחידה",
           "spec": "26350-2M100 (OEM cross-reference on the shop page)",
           "priceMin": 56,
-          "priceMax": 120,
-          "priceSource": "s10, s16",
-          "priceBasis": "per unit; VAT not stated; filter maker not named. Page names Sportage NQ5 from 2022, 1.6 turbo 56.00 incl. VAT, original, part number 26350-2M100; fit by number through the shop page that names the Sportage NQ5 1.6 turbo from 2022 (a US catalogue prints 26350-2M000 for this engine) [s16]."
+          "priceMax": 202.0,
+          "priceSource": "s10, s16, s19",
+          "priceBasis": "per unit; VAT not stated; filter maker not named. Page names Sportage NQ5 from 2022, 1.6 turbo 56.00 incl. VAT, original, part number 26350-2M100; fit by number through the shop page that names the Sportage NQ5 1.6 turbo from 2022 (a US catalogue prints 26350-2M000 for this engine) [s16]. Prices read December 2026: Talcar (Kia importer) parts price list: 171.19 before VAT as printed (202.00 with 18% VAT added by us), original, part number 26350-2M100 (importer row names the Sportage 22) [s19]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged."
         }
       ],
       "labourHours": {
@@ -227,21 +244,22 @@
         "s3",
         "s10",
         "s15",
-        "s16"
+        "s16",
+        "s19"
       ],
       "notes": "ESTIMATE: Europe table of the Kia manual; the non-Europe table differs for this row and no Israeli source settles which applies. Outside Europe: oil 10,000 km, spark plugs 70,000 km, brake fluid 45,000 km / 36 months, air filter 45,000 km (15,000 for the Middle East), cabin filter 15,000 km / 12 months. | Europe table: 15,000 km or 12 months; severe 7,500 km / 6 months. Outside-Europe table of the same manual: 10,000 km / 12 months; severe 5,000 km / 6 months. Which table Israeli dealers apply to this car is NOT established. The Talcar hybrid manual (s2) prints the same split, but is a different powertrain and is not counted.",
       "noteHe": "הערכה: לפי הטבלה האירופית בספר הרכב. בטבלה לשאר העולם המרווח שונה, ולא נמצא מסמך שקובע איזו טבלה חלה בישראל.",
       "cost": {
         "type": "estimated",
         "partsMin": 241,
-        "partsMax": 305,
+        "partsMax": 387,
         "independentMin": 481,
-        "independentMax": 745,
+        "independentMax": 827,
         "authorizedMin": 601,
-        "authorizedMax": 965
+        "authorizedMax": 1047
       },
       "costMin": 481,
-      "costMax": 965,
+      "costMax": 1047,
       "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model."
     },
     {
@@ -260,9 +278,9 @@
           "unit": "יחידה",
           "spec": "LOREN LCF6065 (low) / MANN CUK23024 (high), both carbon, aftermarket",
           "priceMin": 50,
-          "priceMax": 224,
-          "priceSource": "s11, s12",
-          "priceBasis": "per unit; LOREN 50; MANN 175 on sale, 224 regular; VAT not stated; pages list Sportage among cars from 2020, not NQ5 by name. OUTLIER: top is more than three times the bottom. No original part price."
+          "priceMax": 342.0,
+          "priceSource": "s11, s12, s19",
+          "priceBasis": "per unit; LOREN 50; MANN 175 on sale, 224 regular; VAT not stated; pages list Sportage among cars from 2020, not NQ5 by name. OUTLIER: top is more than three times the bottom. No original part price. Prices read December 2026: Talcar (Kia importer) parts price list: 289.83 before VAT as printed (342.00 with 18% VAT added by us), original, part number 97133-R2000 (importer row names the Sportage 22) [s19]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged."
         }
       ],
       "labourHours": {
@@ -275,21 +293,22 @@
       "sourceIds": [
         "s1",
         "s11",
-        "s12"
+        "s12",
+        "s19"
       ],
       "notes": "ESTIMATE: Europe table of the Kia manual; the non-Europe table differs for this row and no Israeli source settles which applies. Outside Europe: oil 10,000 km, spark plugs 70,000 km, brake fluid 45,000 km / 36 months, air filter 45,000 km (15,000 for the Middle East), cabin filter 15,000 km / 12 months. | Europe table: R in every column (30,000 km / 24 months).",
       "noteHe": "הערכה: לפי הטבלה האירופית בספר הרכב. בטבלה לשאר העולם המרווח שונה, ולא נמצא מסמך שקובע איזו טבלה חלה בישראל.",
       "cost": {
         "type": "estimated",
         "partsMin": 50,
-        "partsMax": 224,
+        "partsMax": 342,
         "independentMin": 110,
-        "independentMax": 384,
+        "independentMax": 502,
         "authorizedMin": 140,
-        "authorizedMax": 464
+        "authorizedMax": 582
       },
       "costMin": 110,
-      "costMax": 464,
+      "costMax": 582,
       "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
@@ -308,9 +327,10 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": ""
+          "priceMin": 285.01,
+          "priceMax": 285.01,
+          "priceSource": "s19",
+          "priceBasis": "One seller only: the importer. Prices read December 2026: Talcar (Kia importer) parts price list: 241.53 before VAT as printed (285.01 with 18% VAT added by us), original, part number 28113-N9000 (importer row names the Sportage 22) [s19]."
         }
       ],
       "labourHours": {
@@ -321,10 +341,23 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
-        "s1"
+        "s1",
+        "s19"
       ],
       "notes": "ESTIMATE: Europe table of the Kia manual; the non-Europe table differs for this row and no Israeli source settles which applies. Outside Europe: oil 10,000 km, spark plugs 70,000 km, brake fluid 45,000 km / 36 months, air filter 45,000 km (15,000 for the Middle East), cabin filter 15,000 km / 12 months. | Europe table read as I at 30,000 and R at 60,000, alternating. The text extraction of the hybrid manual (s2) read R I R I for the same columns (column alignment unreliable there); check both on the page. Replace more often in dusty conditions. Outside-Europe figure for petrol not read in this run.",
-      "noteHe": "הערכה: לפי הטבלה האירופית בספר הרכב. בטבלה לשאר העולם המרווח שונה, ולא נמצא מסמך שקובע איזו טבלה חלה בישראל."
+      "noteHe": "הערכה: לפי הטבלה האירופית בספר הרכב. בטבלה לשאר העולם המרווח שונה, ולא נמצא מסמך שקובע איזו טבלה חלה בישראל.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 285,
+        "partsMax": 285,
+        "independentMin": 345,
+        "independentMax": 405,
+        "authorizedMin": 375,
+        "authorizedMax": 465
+      },
+      "costMin": 345,
+      "costMax": 465,
+      "costNote": "Parts + labour, estimate."
     },
     {
       "id": "brake-fluid",
@@ -386,16 +419,16 @@
       "parts": [
         {
           "name": "מצת",
-          "quantity": 1,
-          "unit": "סט של 4",
+          "quantity": 4,
+          "unit": "יחידה",
           "spec": "Quantity follows from the 4-cylinder engine | quantity 4 inferred from the cylinder count",
-          "priceMin": 360,
-          "priceMax": 360,
-          "priceSource": "s18",
-          "priceBasis": "360 per SET of 4, original, VAT not shown. Weak fit: the page names the Tucson 1.6 turbo; a US catalogue lists the number for the 2023-2025 Sportage 1.6 [s18].",
-          "totalMin": 360,
-          "totalMax": 360,
-          "totalNote": "computed by us from the pack prices"
+          "priceMin": 251.0,
+          "priceMax": 251.0,
+          "priceSource": "s19",
+          "priceBasis": "An earlier listing of 360 per set of 4 named the Tucson 1.6 turbo (weak fit) and is no longer in the range. One seller only: the importer. Prices read December 2026: Talcar (Kia importer) parts price list: 212.71 before VAT as printed (251.00 with 18% VAT added by us), original, part number 18875-08085 (price per plug; importer row: 'מצת,סורHEV,ספ22') [s19].",
+          "totalMin": 1004.0,
+          "totalMax": 1004.0,
+          "totalNote": "price per unit multiplied by 4"
         }
       ],
       "labourHours": {
@@ -407,21 +440,22 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s1",
-        "s18"
+        "s18",
+        "s19"
       ],
       "notes": "ESTIMATE: Europe table of the Kia manual; the non-Europe table differs for this row and no Israeli source settles which applies. Outside Europe: oil 10,000 km, spark plugs 70,000 km, brake fluid 45,000 km / 36 months, air filter 45,000 km (15,000 for the Middle East), cabin filter 15,000 km / 12 months. | Europe table: every 75,000 km for the 1.6 T-GDi; no month figure recorded. Severe conditions: more often.",
       "noteHe": "הערכה: לפי הטבלה האירופית בספר הרכב. בטבלה לשאר העולם המרווח שונה, ולא נמצא מסמך שקובע איזו טבלה חלה בישראל.",
       "cost": {
         "type": "estimated",
-        "partsMin": 360,
-        "partsMax": 360,
-        "independentMin": 450,
-        "independentMax": 680,
-        "authorizedMin": 495,
-        "authorizedMax": 840
+        "partsMin": 1004,
+        "partsMax": 1004,
+        "independentMin": 1094,
+        "independentMax": 1324,
+        "authorizedMin": 1139,
+        "authorizedMax": 1484
       },
-      "costMin": 450,
-      "costMax": 840,
+      "costMin": 1094,
+      "costMax": 1484,
       "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
@@ -494,15 +528,71 @@
       "date": "",
       "sourceId": "s14",
       "note": "Generic: no generation, engine or VAT stated"
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), קיה ספורטאג', שנתונים 2022-2025 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 349,
+      "priceMax": 750,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s20",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), קיה ספורטאג', שנתונים 2022-2024 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 350,
+      "priceMax": 850,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s20",
+      "galgalimSweep": true
     }
   ],
   "missing": [
     "An authorized-garage invoice or importer statement settling 15,000 or 10,000 km",
-    "Prices for oil, air filter, spark plugs, brake fluid, coolant",
+    "Prices for coolant; independent-shop prices for the air filter and spark plugs (only the importer's price is known)",
     "Drive belt interval",
     "The 2.0 petrol and the hybrid have no file"
   ],
   "status": "Schedule from the Europe table of Kia's Hebrew online manual, labelled as estimates: every non-Europe table gives 10,000 km for this engine and no Israeli source settles which applies; not verified.",
   "notes": "REGISTRY (read 2026-12-26): SPORTAGE with engine G4FP (1.6 turbo petrol) in 2022-2026. The same name also carries the 2.0 petrol (G4NL, 2022-2024), which led sales in 2022-2023 and would match this file, and a hybrid in 2025. 2022 may include previous-generation cars (G4FJ). | ENGINE CODES (2026-12-27): the file lists registry engine codes G4FP. A vehicle whose stored engine code is different gets no schedule from this file; a vehicle stored without a code still matches.",
-  "checkedAgainstSources": "2026-12-26: independent checker (35 confirmed, 1 wrong, 3 not supported; corrected here). Manual read as text by agents only."
+  "checkedAgainstSources": "2026-12-26: independent checker (35 confirmed, 1 wrong, 3 not supported; corrected here). Manual read as text by agents only.",
+  "importerPartPrices": [
+    {
+      "part": "מסנן שמן",
+      "partNumber": "26350-2M100",
+      "price": 202.0,
+      "priceWithoutVat": 171.19,
+      "original": true,
+      "sourceId": "s19",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer row names the Sportage 22"
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "97133-R2000",
+      "price": 342.0,
+      "priceWithoutVat": 289.83,
+      "original": true,
+      "sourceId": "s19",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer row names the Sportage 22"
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "28113-N9000",
+      "price": 285.01,
+      "priceWithoutVat": 241.53,
+      "original": true,
+      "sourceId": "s19",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer row names the Sportage 22"
+    },
+    {
+      "part": "מצת",
+      "partNumber": "18875-08085",
+      "price": 251.0,
+      "priceWithoutVat": 212.71,
+      "original": true,
+      "sourceId": "s19",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. price per plug; importer row: 'מצת,סורHEV,ספ22'"
+    }
+  ]
 }

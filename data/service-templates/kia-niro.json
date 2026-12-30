@@ -228,6 +228,31 @@
       "url": "https://carsforum.co.il/topic/653440-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%90%D7%99%D7%95%D7%A0%D7%99%D7%A7-%D7%A7%D7%99%D7%94-%D7%A0%D7%99%D7%A8%D7%95-%D7%A2%D7%9C%D7%95%D7%AA-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%9E%D7%9E%D7%95%D7%A6%D7%A2%D7%AA/",
       "access": "opened by a research agent and re-opened by an independent checker (2026-12-25)",
       "date": "2019-01-21"
+    },
+    {
+      "id": "s25",
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for קיה נירו, model years 2017-2022 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=37&modle=1100&year=2022&gear=1",
+      "access": "opened in a browser by the lead (page text read by script)",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "s26",
+      "type": "press (long-term test, service at the importer's central garage)",
+      "title": "icar.co.il live blog, Kia Niro long-term test: 30,000 km service at Kia's central garage in Rishon LeZion on 23.04.2018; cost per the garage's quote; estimated and actual duration",
+      "url": "https://www.icar.co.il/%D7%9E%D7%91%D7%97%D7%A0%D7%99_%D7%A8%D7%9B%D7%91/Live_Blog:_%D7%A7%D7%99%D7%94_%D7%A0%D7%99%D7%A8%D7%95_%D7%91%D7%9E%D7%91%D7%97%D7%9F_%D7%90%D7%A8%D7%95%D7%9A_%D7%98%D7%95%D7%95%D7%97/",
+      "access": "opened by a research agent and by an independent checker through page extracts (2026-12-30); not viewed in a browser by the lead",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "s27",
+      "type": "press (averages of garage quotes)",
+      "title": "mako (22.10.2026), data attributed to Galgalim: weighted averages of garage quotes from January 2025 to June 2026 for a major service (usually 90,000 or 120,000 km, with spark plugs and filters), per model; VAT not stated; no model years or engines",
+      "url": "https://www.mako.co.il/finances-consumer/Article-ad11134cde261a1026.htm",
+      "access": "opened by a research agent and by an independent checker through page extracts (2026-12-30); not viewed in a browser by the lead",
+      "date": "2026-12-30"
     }
   ],
   "services": [
@@ -770,6 +795,67 @@
       "provider": "Authorized Kia dealer's list as copied by a forum member; whole visit, incl. VAT; 2019 or earlier",
       "date": "2019-01-21",
       "sourceId": "s24"
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), קיה נירו, שנתונים 2017-2022 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 270,
+      "priceMax": 990,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s25",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), קיה נירו, שנתונים 2017-2022 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 280,
+      "priceMax": 1690,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s25",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), קיה נירו, שנתונים 2017-2021 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 349,
+      "priceMax": 2790,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s25",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), קיה נירו, שנתונים 2017-2022 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 299,
+      "priceMax": 2790,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s25",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 120,000 ק\"מ ומעלה (או שמונה שנים), קיה נירו, שנתונים 2017-2022 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 349,
+      "priceMax": 2500,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s25",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טיפול 30,000 ק\"מ (הטיפול השני), קיה נירו היברידית במבחן ארוך טווח - עלות לפי הצעת המחיר של המוסך: שמן, מסנן שמן, נוזל בלמים, מסנן אוויר לפי הצורך; מע\"מ לא מצוין. המוסך העריך 3-4 שעות, בפועל שעה ו-45 דקות",
+      "price": 1059,
+      "priceMax": null,
+      "provider": "המוסך המרכזי של קיה בראשון לציון (מוסך היבואן)",
+      "date": "2018-04-23",
+      "sourceId": "s26"
+    },
+    {
+      "service": "ממוצע משוקלל של הצעות מחיר ממוסכים לטיפול גדול (בדרך כלל 90 או 120 אלף ק\"מ, כולל מצתים ומסננים), קיה נירו (כל השנתונים, ינואר 2025 - יוני 2026); מע\"מ לא מצוין",
+      "price": 1105,
+      "priceMax": null,
+      "provider": "ממוצע הצעות מחיר (mako, נתוני גלגלים)",
+      "date": "2026-10-22",
+      "sourceId": "s27"
     }
   ],
   "missing": [

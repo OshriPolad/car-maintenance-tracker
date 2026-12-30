@@ -205,6 +205,15 @@
       "url": "https://www.hyundaimotors.co.il/maintenance/",
       "access": "PDF opened in the browser; schedule pages (PDF p375-379) read by text position with pdf.js by the project lead (2026-12-25/26), column headers confirmed; no second reader",
       "date": "2020-2021 edition"
+    },
+    {
+      "id": "s23",
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for יונדאי i10, model years 2020-2024 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=22&modle=279&year=2024&gear=1",
+      "access": "opened in a browser by the lead (page text read by script)",
+      "date": "2026-12-30"
     }
   ],
   "services": [
@@ -237,11 +246,11 @@
           "unit": "יחידה",
           "spec": "26300-35505: listed as an OE reference for i10 AC3 1.2 G4LF by AUTODOC (s15); the Israeli shop pages do not list model years. Autostore 32 incl. VAT, original (s12); MK Motors 39, VAT not stated (s13); Harel 35, names i10, no years, different shop code (s14).",
           "priceMin": 32,
-          "priceMax": 39,
-          "priceSource": "s12, s13, s14",
-          "priceBasis": "per unit Fit of 26300-35505 to this engine is not proven: the catalogue list is pooled.",
+          "priceMax": 136.6,
+          "priceSource": "s12, s13, s14, s20",
+          "priceBasis": "per unit Fit of 26300-35505 to this engine is not proven: the catalogue list is pooled. Prices read December 2026: Colmobil (importer) parts price list: 115.76 before VAT as printed (136.60 with 18% VAT added by us), original, part number 26300-35505 (the importer's list does not name car models; fit rests on the part number) [s20]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
           "totalMin": 32,
-          "totalMax": 39
+          "totalMax": 136.6
         }
       ],
       "labourHours": {
@@ -260,20 +269,21 @@
         "s12",
         "s13",
         "s14",
-        "s15"
+        "s15",
+        "s20"
       ],
       "notes": "IMPORTER DOCUMENT [s22]: Engine oil, gasket and oil filter: R in every column. Severe use: every 7,500 km / 6 months. Changed from 20000 km / 12 months / first 15000 in the research draft. | Earlier notes: Europe table (s1): replace at every column, 20,000 km / 12 months. firstAtKm 15,000 comes only from an Israeli article that does not name the generation (s8); the Europe table's first column is 20,000. Hyundai Finland's importer page gives 15,000 km / 12 months (s10). Settle with the Israeli importer's manual.",
       "cost": {
         "type": "estimated",
         "partsMin": 262,
-        "partsMax": 269,
+        "partsMax": 367,
         "independentMin": 502,
-        "independentMax": 709,
+        "independentMax": 807,
         "authorizedMin": 622,
-        "authorizedMax": 929
+        "authorizedMax": 1027
       },
       "costMin": 502,
-      "costMax": 929,
+      "costMax": 1027,
       "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model."
     },
     {
@@ -341,11 +351,11 @@
           "unit": "יחידה",
           "spec": "Aftermarket, i10 2019/2020 onward: Ambil MYO 32 (sale, 40 before), cross-reference 28113-K7000, VAT not stated (s16); Topaz 40 incl. VAT (s17). No original price read.",
           "priceMin": 32,
-          "priceMax": 40,
-          "priceSource": "s16, s17",
-          "priceBasis": "per unit",
+          "priceMax": 241.19,
+          "priceSource": "s16, s17, s20",
+          "priceBasis": "per unit. Prices read December 2026: Colmobil (importer) parts price list: 204.40 before VAT as printed (241.19 with 18% VAT added by us), original, part number 28113-K7000 (the importer's list does not name car models; fit rests on the part number) [s20]; Colmobil (importer) parts price list: 89.69 before VAT as printed (105.83 with 18% VAT added by us), aftermarket, part number H28113K7000 (the importer's own 'תואם מקור' (matching-quality) line for the same number) [s20]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
           "totalMin": 32,
-          "totalMax": 40
+          "totalMax": 241.19
         }
       ],
       "labourHours": {
@@ -359,20 +369,21 @@
         "s22",
         "s1",
         "s16",
-        "s17"
+        "s17",
+        "s20"
       ],
       "notes": "IMPORTER DOCUMENT [s22]: Air filter: I I R I I R I I (replace at 45 and 90). Changed from 40000 km / 24 months / first None in the research draft. | Earlier notes: Europe table: inspect at 20,000 / 60,000 km, replace at 40,000 / 80,000 km (24 / 48 months).",
       "cost": {
         "type": "estimated",
         "partsMin": 32,
-        "partsMax": 40,
+        "partsMax": 241,
         "independentMin": 92,
-        "independentMax": 160,
+        "independentMax": 361,
         "authorizedMin": 122,
-        "authorizedMax": 220
+        "authorizedMax": 421
       },
       "costMin": 92,
-      "costMax": 220,
+      "costMax": 421,
       "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
@@ -587,6 +598,51 @@
       "provider": "AD Raanana garage",
       "date": "undated, opened 2026-12-25",
       "sourceId": "s9"
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), יונדאי i10, שנתונים 2020-2024 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 245,
+      "priceMax": 975,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s23",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), יונדאי i10, שנתונים 2020-2023 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 290,
+      "priceMax": 899,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s23",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), יונדאי i10, שנתונים 2020-2021 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 849,
+      "priceMax": 899,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s23",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), יונדאי i10, שנתונים 2020-2021 (הנמוך והגבוה ביותר מבין השנתונים); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 849,
+      "priceMax": 899,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s23",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 120,000 ק\"מ ומעלה (או שמונה שנים), יונדאי i10, שנתונים 2021; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 849,
+      "priceMax": 849,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s23",
+      "galgalimSweep": true
     }
   ],
   "importerPartPrices": [
@@ -598,6 +654,33 @@
       "original": true,
       "sourceId": "s20",
       "note": "Per plug; 18% VAT added by us. Fit to AC3 rests on a catalogue cross-reference only."
+    },
+    {
+      "part": "מסנן שמן",
+      "partNumber": "26300-35505",
+      "price": 136.6,
+      "priceWithoutVat": 115.76,
+      "original": true,
+      "sourceId": "s20",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's list does not name car models; fit rests on the part number"
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "28113-K7000",
+      "price": 241.19,
+      "priceWithoutVat": 204.4,
+      "original": true,
+      "sourceId": "s20",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's list does not name car models; fit rests on the part number"
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "H28113K7000",
+      "price": 105.83,
+      "priceWithoutVat": 89.69,
+      "original": false,
+      "sourceId": "s20",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's own 'תואם מקור' (matching-quality) line for the same number"
     }
   ],
   "missing": [

@@ -10,8 +10,13 @@
       "COROLLA SDN HSD",
       "COROLLA TS HSD",
       "COROLLA SDN HV",
-      "COROLLA HSD HB"
-    ]
+      "COROLLA HSD HB",
+      "COROLLA HB HSD",
+      "COROLLA HYBRID",
+      "COROLLA HEV",
+      "COROLLA TS"
+    ],
+    "note": "Names added on 2026-12-31 from registry counts (data.gov.il, model years 2019-2025, all with engine code 2ZR): COROLLA HB HSD (894 cars, sample model code ZWE211L), COROLLA HYBRID (569, ZWE219L), COROLLA HEV (181, ZWE219L), COROLLA TS (363, ZWE219). NOT added: plain 'COROLLA' - 2,455 cars with engine 2ZR are this hybrid (sample ZWE211L), but the same name also carries the 1ZR and M15A petrol cars, and the matcher has no per-name engine filter."
   },
   "vehicleType": "CAR",
   "yearFrom": 2019,
@@ -959,8 +964,9 @@
     "Labour hours: no source states them.",
     "Confirmation of the non-hybrid petrol engine sold in Israel in this generation.",
     "Oil filter part number confirmed for this car",
-    "Fuel filter: the importer's ZWE219 sheet [s36] replaces it at 75,000 and 150,000 km (60 / 120 months); the ZWE211 sheet has no fuel filter row. Not a service entry until it is clear which cars are ZWE219",
-    "Corolla 1.6 petrol 2019-2025 (ZRE210, 1ZR-FAE) is not covered by any file; the importer's sheets for it were read on 2026-12-31"
+    "Corolla 1.6 petrol 2019-2025 (ZRE210, 1ZR-FAE) is not covered by any file; the importer's sheets for it were read on 2026-12-31",
+    "Fuel filter: the importer's ZWE219 sheet replaces it at 75,000 and 150,000 km (60 / 120 months); the ZWE211 sheet has no fuel filter row. Registry model codes show ZWE219 on 2024-2025 cars and ZWE211 on 2021 cars (single samples); not a service entry because one file covers both",
+    "Registry name plain 'COROLLA' with engine 2ZR (2,455 hybrid cars, 2019-2025) gets no schedule; needs a per-name engine filter in the matcher"
   ],
   "status": "DRAFT - interval and per-item schedule from the importer's maintenance schedule (ZWE211, 2019 sheet)",
   "checkedAgainstSources": "2026-12-02",

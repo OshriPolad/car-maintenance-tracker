@@ -622,6 +622,51 @@
       "registryFuel": "בנזין",
       "engineCode": "G4FP",
       "expectedFile": "hyundai-tucson-2021-2025.json"
+    },
+    {
+      "make": "טויוטה אנגליה",
+      "model": "COROLLA HB HSD",
+      "year": 2021,
+      "registryFuel": "בנזין",
+      "engineCode": "2ZR",
+      "expectedFile": "toyota-corolla.json",
+      "why": "hatchback hybrid, model code ZWE211L (read 2026-12-31)"
+    },
+    {
+      "make": "טויוטה טורקיה",
+      "model": "COROLLA HEV",
+      "year": 2025,
+      "registryFuel": "בנזין",
+      "engineCode": "2ZR",
+      "expectedFile": "toyota-corolla.json",
+      "why": "hybrid sedan after the facelift, model code ZWE219L (read 2026-12-31)"
+    },
+    {
+      "make": "טויוטה אנגליה",
+      "model": "COROLLA HYBRID",
+      "year": 2024,
+      "registryFuel": "בנזין",
+      "engineCode": "2ZR",
+      "expectedFile": "toyota-corolla.json",
+      "why": "model code ZWE219L (read 2026-12-31)"
+    },
+    {
+      "make": "טויוטה אנגליה",
+      "model": "COROLLA TS",
+      "year": 2025,
+      "registryFuel": "בנזין",
+      "engineCode": "2ZR",
+      "expectedFile": "toyota-corolla.json",
+      "why": "Touring Sports hybrid, model code ZWE219 (read 2026-12-31)"
+    },
+    {
+      "make": "טויוטה טורקיה",
+      "model": "COROLLA SDN",
+      "year": 2020,
+      "registryFuel": "בנזין",
+      "engineCode": "1ZR",
+      "expectedFile": null,
+      "why": "1.6 petrol ZRE210 (2,820 cars 2019-2021); no file yet"
     }
   ]
 }

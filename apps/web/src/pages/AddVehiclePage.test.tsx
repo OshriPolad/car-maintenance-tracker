@@ -6,12 +6,21 @@ import type { PlateLookup } from "../lib/vehicles";
 import { renderWithProviders } from "../test/render";
 import AddVehiclePage from "./AddVehiclePage";
 
-const mocks = vi.hoisted(() => ({ lookupPlate: vi.fn(), createVehicle: vi.fn() }));
+const mocks = vi.hoisted(() => ({
+  lookupPlate: vi.fn(),
+  createVehicle: vi.fn(),
+  requestSchedule: vi.fn(),
+}));
 
-// Only the two network calls are replaced. The error messages stay real.
+// Only the network calls are replaced. The error messages stay real.
 vi.mock("../lib/vehicles", async (importOriginal) => {
   const actual = await importOriginal<typeof import("../lib/vehicles")>();
-  return { ...actual, lookupPlate: mocks.lookupPlate, createVehicle: mocks.createVehicle };
+  return {
+    ...actual,
+    lookupPlate: mocks.lookupPlate,
+    createVehicle: mocks.createVehicle,
+    requestSchedule: mocks.requestSchedule,
+  };
 });
 
 const FOUND: PlateLookup = {
@@ -56,6 +65,7 @@ describe("AddVehiclePage", () => {
   beforeEach(() => {
     mocks.lookupPlate.mockReset();
     mocks.createVehicle.mockReset();
+    mocks.requestSchedule.mockReset();
   });
 
   it("shows what was found and asks if it is the user's vehicle", async () => {
@@ -251,5 +261,86 @@ describe("AddVehiclePage", () => {
       await screen.findByText("אפשר לשמור עד 20 רכבים בחשבון. מחקו רכב כדי להוסיף חדש"),
     ).toBeTruthy();
     await waitFor(() => expect(screen.getByRole("link", { name: "לרכבים שלי" })).toBeTruthy());
+  });
+
+  it("W1: shows the schedule-available notice when hasSchedule is true", async () => {
+    mocks.lookupPlate.mockResolvedValue({ ...FOUND, hasSchedule: true });
+    renderPage();
+
+    search("22012602");
+
+    expect(
+      await screen.findByText("יש לנו תוכנית טיפולים לדגם הזה. אחרי השמירה נציג את הטיפול הבא."),
+    ).toBeTruthy();
+  });
+
+  it("W2: shows the no-schedule notice and keeps confirm enabled when hasSchedule is false", async () => {
+    mocks.lookupPlate.mockResolvedValue({ ...FOUND, hasSchedule: false });
+    renderPage();
+
+    search("22012602");
+
+    expect(
+      await screen.findByText(
+        "עדיין אין לנו תוכנית טיפולים לדגם הזה. אפשר לשמור את הרכב ולתעד טיפולים, אבל לא נוכל להציג את הטיפול הבא.",
+      ),
+    ).toBeTruthy();
+    expect(
+      (screen.getByRole("button", { name: "כן, זה הרכב שלי" }) as HTMLButtonElement).disabled,
+    ).toBe(false);
+  });
+
+  it("W3: shows neither schedule notice when hasSchedule is missing", async () => {
+    mocks.lookupPlate.mockResolvedValue(FOUND);
+    renderPage();
+
+    search("22012602");
+
+    expect(await screen.findByText("זה הרכב שלך?")).toBeTruthy();
+    expect(
+      screen.queryByText("יש לנו תוכנית טיפולים לדגם הזה. אחרי השמירה נציג את הטיפול הבא."),
+    ).toBeNull();
+    expect(
+      screen.queryByText(
+        "עדיין אין לנו תוכנית טיפולים לדגם הזה. אפשר לשמור את הרכב ולתעד טיפולים, אבל לא נוכל להציג את הטיפול הבא.",
+      ),
+    ).toBeNull();
+  });
+
+  it("W4: sends a schedule request and replaces the button with a thank-you message", async () => {
+    mocks.lookupPlate.mockResolvedValue({ ...FOUND, hasSchedule: false });
+    mocks.requestSchedule.mockResolvedValue(undefined);
+    renderPage();
+
+    search("22012602");
+    fireEvent.click(await screen.findByRole("button", { name: "בקשו שנוסיף את הדגם הזה" }));
+
+    expect(await screen.findByText("תודה, רשמנו את הבקשה.")).toBeTruthy();
+    expect(mocks.requestSchedule).toHaveBeenCalledTimes(1);
+    expect(mocks.requestSchedule.mock.calls[0]?.[0]).toBe("22012602");
+    expect(screen.queryByRole("button", { name: "בקשו שנוסיף את הדגם הזה" })).toBeNull();
+  });
+
+  it("W5: shows an error alert and keeps the button when requesting a schedule fails", async () => {
+    mocks.lookupPlate.mockResolvedValue({ ...FOUND, hasSchedule: false });
+    mocks.requestSchedule.mockRejectedValue(new ApiError("502", 502));
+    renderPage();
+
+    search("22012602");
+    fireEvent.click(await screen.findByRole("button", { name: "בקשו שנוסיף את הדגם הזה" }));
+
+    expect(await screen.findByText("לא הצלחנו לרשום את הבקשה. נסו שוב מאוחר יותר.")).toBeTruthy();
+    expect(screen.getByRole("alert")).toBeTruthy();
+    expect(screen.getByRole("button", { name: "בקשו שנוסיף את הדגם הזה" })).toBeTruthy();
+  });
+
+  it("W6: does not show the request-schedule button when hasSchedule is true", async () => {
+    mocks.lookupPlate.mockResolvedValue({ ...FOUND, hasSchedule: true });
+    renderPage();
+
+    search("22012602");
+
+    expect(await screen.findByText("זה הרכב שלך?")).toBeTruthy();
+    expect(screen.queryByRole("button", { name: "בקשו שנוסיף את הדגם הזה" })).toBeNull();
   });
 });

@@ -125,7 +125,7 @@
       "type": "importer parts price list",
       "title": "Colmobil spare-parts price list for Hyundai (HYU.PDF, 495 pages, about 22,000 rows; the page says the list is in force from 03.01.2024). Rows give catalogue number, description, price before VAT and availability; they do not name car models, so fit to the car comes from the part number. Each row used was read twice by the lead on 2026-12-25",
       "url": "https://prodmedia.colmobil.co.il/spare-parts/HYU.PDF",
-      "access": "not reopened in this round; taken from the project's hyundai-ioniq.json (s12), originally: opened in a browser by the lead (PDF text read by position)",
+      "access": "not reopened in this round; taken from the project's hyundai-ioniq.json (s12), originally: opened in a browser by the lead (PDF text read by position); the rows behind the prices dated December 30 were read in a browser by the lead on 2026-12-30, twice, both readings equal",
       "date": "2026-12-25"
     },
     {
@@ -199,6 +199,15 @@
       "url": "https://www.hyundaimotors.co.il/maintenance/",
       "access": "PDF opened in the browser from the importer's manuals page; the schedule pages are images, rendered and read from the page image by the project lead (2026-12-26), once; no second reader",
       "date": "2022 edition"
+    },
+    {
+      "id": "s20",
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for יונדאי קונה, model years 2020-2022 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=22&modle=1110&year=2022&gear=1",
+      "access": "opened in a browser by the lead (page text read by script)",
+      "date": "2026-12-30"
     }
   ],
   "services": [
@@ -495,11 +504,11 @@
           "name": "רצועת HSG",
           "quantity": 1,
           "unit": "יחידה",
-          "spec": "Price left empty. The Ioniq file has 25212-03HA0 (importer 606.48 with VAT added by us), but no opened page ties that number to the Kona hybrid",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "spec": "The Ioniq file has 25212-03HA0 (importer 606.48 with VAT added by us), but no opened page ties that number to the Kona hybrid",
+          "priceMin": 614.06,
+          "priceMax": 614.06,
+          "priceSource": "s10",
+          "priceBasis": "ESTIMATE: the importer price in this range is for a part number that is only a candidate for this car (see spec); the importer's list does not name car models. Part number 25212-03HA0: the only drive belt listed for this engine. No page calls it the HSG belt by name, so the match to this service is an estimate. One seller only: the importer. Prices read December 2026: Colmobil (importer) parts price list: 520.39 before VAT as printed (614.06 with 18% VAT added by us), original, part number 25212-03HA0 (listed as 'רצועת V למנוע'; the importer's list does not name car models; fit rests on the part number) [s10]."
         }
       ],
       "labourHours": {
@@ -511,9 +520,22 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s19",
-        "s1"
+        "s1",
+        "s10"
       ],
-      "notes": "IMPORTER DOCUMENT [s19]: HSG belt: inspect every 15,000 km or 12 months; replace every 105,000 km or 48 months. | Earlier notes: INTERIM: from the Europe table of the English OS HEV manual (s1). The importer's Hebrew manual 'קונה היברידית 2022' is to be read by the project lead and outranks this."
+      "notes": "IMPORTER DOCUMENT [s19]: HSG belt: inspect every 15,000 km or 12 months; replace every 105,000 km or 48 months. | Earlier notes: INTERIM: from the Europe table of the English OS HEV manual (s1). The importer's Hebrew manual 'קונה היברידית 2022' is to be read by the project lead and outranks this.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 614,
+        "partsMax": 614,
+        "independentMin": 854,
+        "independentMax": 1214,
+        "authorizedMin": 974,
+        "authorizedMax": 1514
+      },
+      "costMin": 854,
+      "costMax": 1514,
+      "costNote": "Parts + labour, estimate."
     },
     {
       "id": "coolant",
@@ -608,6 +630,42 @@
       "date": "see source",
       "sourceId": "s17",
       "note": "Starting price; Kona not named"
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), יונדאי קונה, שנתונים 2020-2022 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 280,
+      "priceMax": 800,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s20",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), יונדאי קונה, שנתונים 2020-2022 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 333,
+      "priceMax": 1000,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s20",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), יונדאי קונה, שנתונים 2020-2022 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 550,
+      "priceMax": 949,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s20",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), יונדאי קונה, שנתון 2020; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 899,
+      "priceMax": 899,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s20",
+      "galgalimSweep": true
     }
   ],
   "importerPartPrices": [
@@ -637,6 +695,15 @@
       "original": true,
       "sourceId": "s10",
       "note": "1 L; list names no models. From the project's earlier importer reading (hyundai-kona.json)"
+    },
+    {
+      "part": "רצועת HSG",
+      "partNumber": "25212-03HA0",
+      "price": 614.06,
+      "priceWithoutVat": 520.39,
+      "original": true,
+      "sourceId": "s10",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. listed as 'רצועת V למנוע'; the importer's list does not name car models; fit rests on the part number"
     }
   ],
   "missing": [

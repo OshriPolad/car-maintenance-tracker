@@ -232,6 +232,31 @@
       "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026",
       "access": "opened by a research agent and re-opened by an independent checker (2026-12-25)",
       "date": "2026-10"
+    },
+    {
+      "id": "s25",
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for יונדאי טוסון, model years 2017-2020 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=22&modle=287&year=2017&gear=1",
+      "access": "opened in a browser by the lead (page text read by script)",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "s26",
+      "type": "price-comparison platform guide",
+      "title": "queenoftheroad.co.il with Autority: Hyundai Tucson service guide, table for model years 2015-2019 with the 1.6 engine: km, parts included, price including VAT (12.01.2022)",
+      "url": "https://www.queenoftheroad.co.il/%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%9C%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%98%D7%95%D7%A1%D7%95%D7%9F-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%A9%D7%95%D7%98%D7%A4%D7%99%D7%9D-%D7%A2/",
+      "access": "opened by a research agent and by an independent checker through page extracts (2026-12-30); not viewed in a browser by the lead",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "s27",
+      "type": "press (averages of garage quotes)",
+      "title": "bizportal (26.12.2026): averages of garage quotes from January 2025 to June 2026 for small and major services, per model; VAT not stated for the per-model figures; no model years or engines",
+      "url": "https://www.bizportal.co.il/car/news/article/20053666",
+      "access": "opened by a research agent and by an independent checker through page extracts (2026-12-30); not viewed in a browser by the lead",
+      "date": "2026-12-30"
     }
   ],
   "services": [
@@ -481,7 +506,10 @@
           "priceMin": 74,
           "priceMax": 160,
           "priceBasis": "Not in the range (fit to this exact version not confirmed): Colmobil (importer) parts price list: 130.81 before VAT as printed (154.36 with 18% VAT added by us), original, part number 18846-11070 (price per plug; best-supported number for the 2.0 MPI, but no page prints 'MPI') [s19].",
-          "priceSource": "s9, s19"
+          "priceSource": "s9, s19",
+          "totalMin": 296,
+          "totalMax": 640,
+          "totalNote": "price multiplied by 4 plugs. The shop pages do not say whether the price is per plug or per set. Importer price lists read in December 2026 (Colmobil, Talcar, Delek) show plug prices of about 62-300 NIS with VAT per catalogue number, which we read as one plug, so these shop figures are treated as per plug and multiplied by the number of plugs. This is our assumption, not something the pages state."
         }
       ],
       "labourHours": {
@@ -499,16 +527,16 @@
       "notes": "Importer manual, 2015-2017 edition (s17, PDF p.544-547): 'replace every 150,000 km on the 1.6 engine and every 165,000 on the 2.0 engine' (no month value). The general-market manual copy (s3) gave 160,000 km / 120 months.",
       "cost": {
         "type": "estimated",
-        "partsMin": 74,
-        "partsMax": 160,
-        "independentMin": 164,
-        "independentMax": 480,
-        "authorizedMin": 209,
-        "authorizedMax": 640
+        "partsMin": 296,
+        "partsMax": 640,
+        "independentMin": 386,
+        "independentMax": 960,
+        "authorizedMin": 431,
+        "authorizedMax": 1120
       },
-      "costMin": 164,
-      "costMax": 640,
-      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "costMin": 386,
+      "costMax": 1120,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model. The plug total assumes the shop prices are per plug (the pages do not say).",
       "noteHe": "החלפה כל 165,000 ק\"מ במנוע 2.0, לפי ספר הרכב של היבואן (מהדורת 2015-2017)."
     },
     {
@@ -686,6 +714,83 @@
       "provider": "Galgalim average for the model, all years and versions together (hybrids included); VAT not stated",
       "date": "2026-10",
       "sourceId": "s24"
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), יונדאי טוסון, שנתונים 2017-2020 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 260,
+      "priceMax": 1000,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s25",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), יונדאי טוסון, שנתונים 2017-2020 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 250,
+      "priceMax": 2500,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s25",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), יונדאי טוסון, שנתונים 2017-2020 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 349,
+      "priceMax": 2790,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s25",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), יונדאי טוסון, שנתונים 2017-2020 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 450,
+      "priceMax": 1999,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s25",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 120,000 ק\"מ ומעלה (או שמונה שנים), יונדאי טוסון, שנתונים 2018-2019 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 799,
+      "priceMax": 999,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s25",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טיפול 15,000 ק\"מ, יונדאי טוסון 2015-2019 מנוע 1.6 (לא המנוע שבקובץ) - מחיר דרך פלטפורמת אוטוריטי כולל מע\"מ: שמן 5W30, מסנן שמן, מסנן מזגן, נוזל בלמים DOT4",
+      "price": 585,
+      "priceMax": null,
+      "provider": "אוטוריטי (פלטפורמת הזמנת טיפולים במוסכים)",
+      "date": "2022-01-12",
+      "sourceId": "s26"
+    },
+    {
+      "service": "טיפול 30,000 ק\"מ, יונדאי טוסון 2015-2019 מנוע 1.6 (לא המנוע שבקובץ) - מחיר דרך פלטפורמת אוטוריטי כולל מע\"מ: שמן 5W30, מסנן שמן, מסנן אוויר, מסנן מזגן, נוזל בלמים DOT4",
+      "price": 785,
+      "priceMax": null,
+      "provider": "אוטוריטי (פלטפורמת הזמנת טיפולים במוסכים)",
+      "date": "2022-01-12",
+      "sourceId": "s26"
+    },
+    {
+      "service": "טיפול 150,000 ק\"מ, יונדאי טוסון 2015-2019 מנוע 1.6 (לא המנוע שבקובץ) - מחיר דרך פלטפורמת אוטוריטי כולל מע\"מ: שמן 165, מסנן שמן מקורי 100, מסנן אוויר 150, מסנן מזגן 60, 4 מצתי אירידיום מקוריים 290, נוזל בלמים 30, עבודה 280",
+      "price": 1074,
+      "priceMax": null,
+      "provider": "אוטוריטי (פלטפורמת הזמנת טיפולים במוסכים)",
+      "date": "2022-01-12",
+      "sourceId": "s26"
+    },
+    {
+      "service": "ממוצע הצעות מחיר של מוסכים לטיפול קטן, יונדאי טוסון (שנתון ומנוע לא מצוינים; הצעות מינואר 2025 עד יוני 2026); מע\"מ לא מצוין",
+      "price": 567,
+      "priceMax": null,
+      "provider": "ממוצע הצעות מחיר (bizportal)",
+      "date": "2026-12-26",
+      "sourceId": "s27"
     }
   ],
   "missing": [

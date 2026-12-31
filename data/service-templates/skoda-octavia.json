@@ -261,6 +261,31 @@
       "url": "https://topazparts.co.il/product/%D7%A7%D7%99%D7%98-%D7%98%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%A1%D7%A7%D7%95%D7%93%D7%94-%D7%90%D7%95%D7%A7%D7%98%D7%91%D7%99%D7%94-1-2-1-4-tsi-%D7%9E-13-%D7%9E%D7%95%D7%AA%D7%92-skf/",
       "access": "opened by the independent checker through a page extract (2026-12-25); not viewed in a browser by the lead",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s30",
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for סקודה אוקטביה, model years 2017-2018 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=30&modle=542&year=2018&gear=1",
+      "access": "opened in a browser by the lead (page text read by script)",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "s31",
+      "type": "press (averages of garage quotes)",
+      "title": "mako (22.10.2026), data attributed to Galgalim: weighted averages of garage quotes from January 2025 to June 2026 for a major service (usually 90,000 or 120,000 km, with spark plugs and filters), per model; VAT not stated; no model years or engines",
+      "url": "https://www.mako.co.il/finances-consumer/Article-ad11134cde261a1026.htm",
+      "access": "opened by a research agent and by an independent checker through page extracts (2026-12-30); not viewed in a browser by the lead",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "s32",
+      "type": "press (used-car guide)",
+      "title": "auto.co.il used-car guide 'המשפחתית המושלמת, בפחות מ-60,000 שקל' (01.07.2024), Skoda Octavia section for model year 2017 and later, in the paragraph on the 1.2 and 1.4 engines: 'רצועת תזמון נדרשת להחלפה בכל 5 שנים/120,000 ק\"מ'. A press guide, not an importer document; it names no engine code",
+      "url": "https://www.auto.co.il/articles/test-drives/pre-owned-auto/137256/",
+      "access": "opened by a research agent and by an independent checker through page extracts (2026-12-30); not viewed in a browser by the lead",
+      "date": "2026-12-30"
     }
   ],
   "services": [
@@ -479,7 +504,10 @@
           "priceMin": 99,
           "priceMax": 149,
           "priceBasis": "Part numbers 04E905602 / 04E905612C. No seller states whether the price is per plug; four plugs per engine. The earlier range came from a generic catalogue site whose pages show the same items and prices for different cars, so it was removed. Prices read December 2026: Solo: 99, VAT not stated, aftermarket (Champion OE244; unit not stated) [s23]; Solo: 99.9, VAT not stated, aftermarket (NGK 93231; unit not stated) [s24]; MK Motors: 149, VAT not stated, original, part number 04E905612C (unit not stated) [s25].",
-          "priceSource": "s23, s24, s25"
+          "priceSource": "s23, s24, s25",
+          "totalMin": 396,
+          "totalMax": 596,
+          "totalNote": "price multiplied by 4 plugs. The shop pages do not say whether the price is per plug or per set. Importer price lists read in December 2026 (Colmobil, Talcar, Delek) show plug prices of about 62-300 NIS with VAT per catalogue number, which we read as one plug, so these shop figures are treated as per plug and multiplied by the number of plugs. This is our assumption, not something the pages state."
         }
       ],
       "labourHours": {
@@ -499,16 +527,16 @@
       "notes": "Skoda brochure: every 4 years (60,000 km) (s4). CompleteCar: 60,000 km / 48 months (s5). ERWIN data quoted on Briskoda for the Mk3 1.4 TSI is 37k miles / 4 years (s7, miles, consistent, not counted). Matches the 'larger service at 60,000 km' reported by Walla (s1).",
       "cost": {
         "type": "estimated",
-        "partsMin": 99,
-        "partsMax": 149,
-        "independentMin": 189,
-        "independentMax": 469,
-        "authorizedMin": 234,
-        "authorizedMax": 629
+        "partsMin": 396,
+        "partsMax": 596,
+        "independentMin": 486,
+        "independentMax": 916,
+        "authorizedMin": 531,
+        "authorizedMax": 1076
       },
-      "costMin": 189,
-      "costMax": 629,
-      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+      "costMin": 486,
+      "costMax": 1076,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model. The plug total assumes the shop prices are per plug (the pages do not say)."
     },
     {
       "id": "air-filter",
@@ -588,14 +616,15 @@
         "s5",
         "s9",
         "s28",
-        "s29"
+        "s29",
+        "s32"
       ],
-      "notes": "NO OFFICIAL INTERVAL FOUND. Second-hand reports of Skoda service data say inspect and replace on condition, with figures from 100,000 km to 240,000 km. The app should show this as 'ask your garage', not as a date. Engine having a belt is inferred from an Israeli page saying small engines use a belt.",
+      "notes": "PRESS, NOT USED AS THE INTERVAL [s32]: an Israeli press used-car guide (2024) says of the Octavia from 2017 with the 1.2 and 1.4 engines that the timing belt is replaced every 5 years / 120,000 km. Not an importer document and no engine code is named, and the file also covers 2013-2016, so the interval stays empty ('ask your garage'). | Earlier notes: no official interval was found; second-hand reports of Skoda service data say inspect and replace on condition, with figures from 100,000 km to 240,000 km. Engine having a belt is inferred from an Israeli page saying small engines use a belt.",
       "cost": null,
       "costMin": null,
       "costMax": null,
       "costNote": "Not computed: a part price or the interval is missing.",
-      "noteHe": "לא נמצא מרווח רשמי להחלפה. מומלץ לברר במוסך מורשה."
+      "noteHe": "לא נמצא מרווח רשמי להחלפה. מדריך רכב משומש בעיתונות (2024) מציין לאוקטביה משנת 2017 החלפה כל 5 שנים או 120,000 ק\"מ - זה לא מסמך יבואן. מומלץ לברר במוסך מורשה."
     },
     {
       "id": "dsg-oil",
@@ -666,6 +695,59 @@
       "provider": "AD Raanana (independent garage)",
       "date": "2026",
       "sourceId": "s12"
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), סקודה אוקטביה, שנתונים 2017-2018 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 280,
+      "priceMax": 990,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s30",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), סקודה אוקטביה, שנתונים 2017-2018 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 250,
+      "priceMax": 950,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s30",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), סקודה אוקטביה, שנתונים 2017-2018 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 350,
+      "priceMax": 2599,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s30",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), סקודה אוקטביה, שנתונים 2017-2018 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 329,
+      "priceMax": 2790,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s30",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 120,000 ק\"מ ומעלה (או שמונה שנים), סקודה אוקטביה, שנתונים 2017-2018 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 399,
+      "priceMax": 3700,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s30",
+      "galgalimSweep": true
+    },
+    {
+      "service": "ממוצע משוקלל של הצעות מחיר ממוסכים לטיפול גדול (בדרך כלל 90 או 120 אלף ק\"מ, כולל מצתים ומסננים), סקודה אוקטביה (שנתון ומנוע לא מצוינים; הצעות מינואר 2025 עד יוני 2026); מע\"מ לא מצוין",
+      "price": 1574,
+      "priceMax": null,
+      "provider": "ממוצע הצעות מחיר (mako, נתוני גלגלים)",
+      "date": "2026-10-22",
+      "sourceId": "s31"
     }
   ],
   "missing": [
@@ -674,7 +756,8 @@
     "Oil capacity confirmed for the 1.4 (4.0 L probable)",
     "What the 60,000 km service includes in Israel",
     "Model-specific part prices; spark plug price basis",
-    "Hebrew manual or service booklet"
+    "Hebrew manual or service booklet",
+    "Timing belt interval: only a press guide (5 years / 120,000 km, Octavia from 2017) was found; an importer document or invoice is needed"
   ],
   "status": "DRAFT - secondary items confirmed; Israeli interval from a press test of a different variant; timing belt interval unknown",
   "checkedAgainstSources": "2026-12-02"

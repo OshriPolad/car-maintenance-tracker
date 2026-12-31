@@ -153,6 +153,23 @@
       "url": "https://www.autodoc.parts/car-parts/oil-filter-10359/kia/sportage/sportage-v-nq5/145950-2-0-mpi",
       "access": "opened",
       "date": ""
+    },
+    {
+      "id": "s16",
+      "type": "importer parts price list",
+      "title": "Talcar spare-parts price lookup (search by catalogue number or by part of the description). The page states the prices are without VAT. Each row gives catalogue number, suffix, a description that names car models in the importer's shorthand, price and stock.",
+      "url": "https://kia-israel.co.il/מחירון-חלפים",
+      "access": "opened in a browser by the lead; each row used was read twice on 2026-12-30, both readings equal",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "s17",
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for קיה ספורטאג', model years 2022-2024 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=37&modle=674&year=2024&gear=1",
+      "access": "opened in a browser by the lead (page text read by script)",
+      "date": "2026-12-30"
     }
   ],
   "services": [
@@ -172,19 +189,23 @@
           "quantity": 4.3,
           "unit": "ליטר",
           "spec": "Drain and refill (s2). Middle East / North Africa list: 5W-30 ACEA A5/B5, or 0W-30 API SN PLUS/SP or ILSAC GF-6; elsewhere 0W-20 API SN PLUS/SP or GF-6; full synthetic. Israel is not named. | Grade unresolved: 5W-30 A5/B5 belongs to the Middle East list while the interval is the general one.",
-          "priceMin": null,
-          "priceMax": null,
+          "priceMin": 185,
+          "priceMax": 185,
           "priceSource": "s9, s10",
-          "priceBasis": "per pack: 129 for 4 L (Hyundai original, below the 4.3 L fill), 185 for 5 L (Castrol GTX A5/B5); by grade, not a listing for this car; VAT not stated"
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). 185 per 5 L pack (Castrol GTX A5/B5), which covers the 4.3 L fill; a 4 L pack at 129 is below the fill and is not in the range; VAT not stated. The grade itself is unresolved for Israel (see spec).",
+          "totalMin": 185,
+          "totalMax": 185,
+          "totalNote": "one 5 L pack covers the 4.3 L fill"
         },
         {
           "name": "מסנן שמן",
           "quantity": 1,
           "unit": "יחידה",
-          "spec": "26300-35505 / -35503 / -35504 (foreign catalogue s15, not confirmed by the importer). No Israeli price opened for this car.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": ""
+          "spec": "26350-2J001 (the importer's row for the Sportage 22 with the 2.0 engine)",
+          "priceMin": 211.0,
+          "priceMax": 211.0,
+          "priceSource": "s16",
+          "priceBasis": "Part number per the importer's list for the Sportage 22 with the 2.0 engine; the 26300-35505 family from a foreign catalogue is not what the importer lists. One seller only: the importer. Prices read December 2026: Talcar (Kia importer) parts price list: 178.81 before VAT as printed (211.00 with 18% VAT added by us), original, part number 26350-2J001 (importer row: 'מסנן שמן,ספ22 מנוע 2.0'; a second row, 26350-2J000 at 131.36, is out of stock) [s16]."
         }
       ],
       "labourHours": {
@@ -196,9 +217,22 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s1",
-        "s2"
+        "s2",
+        "s16"
       ],
-      "notes": "Engine oil by grade was found at 129-185 NIS per pack (s9, s10), but the oil filter has no price yet, so no price is shown for this service rather than a parts-only figure. | Europe table: 15,000 km or 12 months; severe 7,500 km / 6 months. Outside Europe: 10,000 km / 12 months; severe 7,500 km / 6 months in most regions, 5,000 km / 6 months in the Middle East list."
+      "notes": "Europe table: 15,000 km or 12 months; severe 7,500 km / 6 months. Outside Europe: 10,000 km / 12 months; severe 7,500 km / 6 months in most regions, 5,000 km / 6 months in the Middle East list.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 396,
+        "partsMax": 396,
+        "independentMin": 636,
+        "independentMax": 836,
+        "authorizedMin": 756,
+        "authorizedMax": 1056
+      },
+      "costMin": 636,
+      "costMax": 1056,
+      "costNote": "Parts + labour, estimate."
     },
     {
       "id": "cabin-filter",
@@ -216,9 +250,9 @@
           "unit": "יחידה",
           "spec": "LOREN LCF6065, carbon, aftermarket",
           "priceMin": 50,
-          "priceMax": 50,
-          "priceSource": "s12",
-          "priceBasis": "per unit; VAT not stated. An original 97133F2100 is listed at 181 by the same shop without years; fit to NQ5 not confirmed, not used."
+          "priceMax": 342.0,
+          "priceSource": "s12, s16",
+          "priceBasis": "per unit; VAT not stated. An original 97133F2100 is listed at 181 by the same shop without years; fit to NQ5 not confirmed, not used. Prices read December 2026: Talcar (Kia importer) parts price list: 289.83 before VAT as printed (342.00 with 18% VAT added by us), original, part number 97133-R2000 (importer row names the Sportage 22; engine not stated) [s16]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged."
         }
       ],
       "labourHours": {
@@ -229,21 +263,22 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
-        "s1"
+        "s1",
+        "s16"
       ],
       "notes": "ESTIMATE: Europe table; outside Europe: cabin filter 15,000 / 12, brake fluid 45,000 / 36, air filter 45,000 / 36, first drive belt inspection 30,000 km. | Europe: replace at every column (30,000 km / 24 months). Outside Europe: replace every 15,000 km / 12 months.",
       "noteHe": "הערכה: לפי הטבלה האירופית בספר הרכב. בטבלה לשאר העולם המרווח שונה, ולא נמצא מסמך שקובע איזו טבלה חלה בישראל.",
       "cost": {
         "type": "estimated",
         "partsMin": 50,
-        "partsMax": 50,
+        "partsMax": 342,
         "independentMin": 110,
-        "independentMax": 210,
+        "independentMax": 502,
         "authorizedMin": 140,
-        "authorizedMax": 290
+        "authorizedMax": 582
       },
       "costMin": 110,
-      "costMax": 290,
+      "costMax": 582,
       "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
@@ -262,9 +297,10 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": ""
+          "priceMin": 285.01,
+          "priceMax": 285.01,
+          "priceSource": "s16",
+          "priceBasis": "One seller only: the importer. Prices read December 2026: Talcar (Kia importer) parts price list: 241.53 before VAT as printed (285.01 with 18% VAT added by us), original, part number 28113-N9000 (importer row names the Sportage 22; engine not stated, so fit to the 2.0 is an estimate) [s16]."
         }
       ],
       "labourHours": {
@@ -275,10 +311,23 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
-        "s1"
+        "s1",
+        "s16"
       ],
       "notes": "ESTIMATE: Europe table; outside Europe: cabin filter 15,000 / 12, brake fluid 45,000 / 36, air filter 45,000 / 36, first drive belt inspection 30,000 km. | Europe: inspect at 30,000, replace at 60,000, alternating. Outside Europe: replace at 45,000 / 90,000; China, India and Middle East: replace every 15,000.",
-      "noteHe": "הערכה: לפי הטבלה האירופית בספר הרכב. בטבלה לשאר העולם המרווח שונה, ולא נמצא מסמך שקובע איזו טבלה חלה בישראל."
+      "noteHe": "הערכה: לפי הטבלה האירופית בספר הרכב. בטבלה לשאר העולם המרווח שונה, ולא נמצא מסמך שקובע איזו טבלה חלה בישראל.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 285,
+        "partsMax": 285,
+        "independentMin": 345,
+        "independentMax": 405,
+        "authorizedMin": 375,
+        "authorizedMax": 465
+      },
+      "costMin": 345,
+      "costMax": 465,
+      "costNote": "Parts + labour, estimate."
     },
     {
       "id": "brake-fluid",
@@ -407,7 +456,7 @@
       "sourceIds": [
         "s1"
       ],
-      "notes": "The marks sit on a row shared with another engine and the 2.0 cells are empty in the text extract; needs a page view (checker). | ESTIMATE: Europe table; outside Europe: cabin filter 15,000 / 12, brake fluid 45,000 / 36, air filter 45,000 / 36, first drive belt inspection 30,000 km. | Inspection only. Europe: first at 90,000 km (72 months by the column header), then every 30,000. Outside Europe: 30,000, 60,000, 90,000...",
+      "notes": "Read from Kia's Hebrew online manual (ownersmanual.kia.com, Sportage 2024 edition) by table cell on 2026-12-30: Smartstream G2.0 shares the row with G1.6 GDi; no mark at 30,000 and 60,000 km, inspect from 90,000 km and at every 30,000 km after (Europe table). Importer part for the Sportage 22 with the 2.0 engine: 25212-2JTA0, 245.76 before VAT (290.00 with 18% VAT added by us; Talcar price list, read twice 2026-12-30).",
       "noteHe": "הערכה: לפי הטבלה האירופית בספר הרכב. בטבלה לשאר העולם המרווח שונה, ולא נמצא מסמך שקובע איזו טבלה חלה בישראל.",
       "costNote": "Inspection done as part of the periodic visit; no separate price."
     }
@@ -448,15 +497,61 @@
       "date": "",
       "sourceId": "s14",
       "note": "Generic"
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), קיה ספורטאג', שנתונים 2022-2023 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 349,
+      "priceMax": 750,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s17",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), קיה ספורטאג', שנתונים 2022-2024 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 350,
+      "priceMax": 850,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s17",
+      "galgalimSweep": true
     }
   ],
   "missing": [
     "An authorized-garage invoice or importer statement settling the regional table",
-    "Prices for oil filter, air filter, spark plugs, coolant; spark plug quantity",
-    "Drive belt row read from the page",
+    "Prices for spark plugs and coolant; spark plug number and quantity; an independent-shop price for the oil filter and air filter (only the importer's price is known)",
     "Labour times from a source"
   ],
-  "status": "Schedule from the Europe table of Kia's Hebrew online manual; oil interval is the same in both tables; other rows labelled as estimates; not verified by a booklet or invoice.",
+  "status": "Schedule from the Europe table of Kia's Hebrew online manual; oil interval is the same in both tables; other rows labelled as estimates; not verified by a booklet or invoice; importer part prices for the oil filter, air and cabin filters and the drive-belt row were read on 2026-12-30.",
   "notes": "Automatic transmission fluid: no service under normal use in both tables; severe use every 90,000 km (read for Europe); 6.7 L SP4-M1 (s2). The 1.6 T-GDi and hybrid are separate (see the kia-sportage 2022-2026 draft). The manual page was read through a text extraction, not viewed as a page. | REGISTRY (read 2026-12-26): SPORTAGE with engine code G4NL (2.0) in 2022-2024, next to G4FP (1.6 turbo) in 2022-2026 under the same name. This file matches only a vehicle whose registry engine code is G4NL; a vehicle stored without an engine code gets the 1.6 turbo file.",
-  "checkedAgainstSources": "2026-12-26: independent checker (35 confirmed, 2 wrong, 2 not supported; corrected here). Manual read as text by agents only."
+  "checkedAgainstSources": "2026-12-26: independent checker (35 confirmed, 2 wrong, 2 not supported; corrected here). Manual read as text by agents only.",
+  "importerPartPrices": [
+    {
+      "part": "מסנן שמן",
+      "partNumber": "26350-2J001",
+      "price": 211.0,
+      "priceWithoutVat": 178.81,
+      "original": true,
+      "sourceId": "s16",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer row: 'מסנן שמן,ספ22 מנוע 2.0'; a second row, 26350-2J000 at 131.36, is out of stock"
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "97133-R2000",
+      "price": 342.0,
+      "priceWithoutVat": 289.83,
+      "original": true,
+      "sourceId": "s16",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer row names the Sportage 22; engine not stated"
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "28113-N9000",
+      "price": 285.01,
+      "priceWithoutVat": 241.53,
+      "original": true,
+      "sourceId": "s16",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer row names the Sportage 22; engine not stated, so fit to the 2.0 is an estimate"
+    }
+  ]
 }

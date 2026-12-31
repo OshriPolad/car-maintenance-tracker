@@ -261,6 +261,15 @@
       "url": "https://books.union-motors.co.il/app/api/files/301/download",
       "access": "opened in the browser's PDF viewer by the lead and read from the page image (text layer could not be extracted on this site); each half read once",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s30",
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for טויוטה יאריס, model years 2017-2017 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=9&modle=250&year=2017&gear=1",
+      "access": "opened in a browser by the lead (page text read by script)",
+      "date": "2026-12-30"
     }
   ],
   "services": [
@@ -673,6 +682,51 @@
       "date": "2020",
       "sourceId": "s22",
       "note": "Incl. labour and VAT"
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), טויוטה יאריס, שנתון 2017; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 260,
+      "priceMax": 723,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s30",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), טויוטה יאריס, שנתון 2017; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 289,
+      "priceMax": 1000,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s30",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 45,000 ק\"מ (או שלוש שנים), טויוטה יאריס, שנתון 2017; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 280,
+      "priceMax": 900,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s30",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), טויוטה יאריס, שנתון 2017; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 349,
+      "priceMax": 890,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s30",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), טויוטה יאריס, שנתון 2017; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 299,
+      "priceMax": 2500,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s30",
+      "galgalimSweep": true
     }
   ],
   "missing": [

@@ -245,6 +245,23 @@
       "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%94%D7%9B%D7%9C_%D7%A2%D7%9C_%D7%94%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A8%D7%9B%D7%91/%D7%9E%D7%93%D7%93_%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA_%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A9%D7%95%D7%9E%D7%A9_2026",
       "access": "opened by a research agent and re-opened by an independent checker (2026-12-25)",
       "date": "2026-10"
+    },
+    {
+      "id": "s28",
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for יונדאי i10, model years 2017-2019 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=22&modle=279&year=2019&gear=1",
+      "access": "opened in a browser by the lead (page text read by script)",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "s29",
+      "type": "press (long-term test with the importer's service price list)",
+      "title": "wheel.co.il long-term test of the Hyundai i10 1.2 automatic (01.07.2016): the importer supplied the model's service price list at its service centres; prices include labour, parts and VAT; excludes pads, discs, tyres, wipers",
+      "url": "https://wheel.co.il/%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i10-%D7%9E%D7%91%D7%97%D7%9F-%D7%90%D7%A8%D7%95%D7%9A-%D7%98%D7%95%D7%95%D7%97-%D7%9E%D7%97%D7%99%D7%A8%D7%99-%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D-%D7%95/",
+      "access": "opened by a research agent and by an independent checker through page extracts (2026-12-30); not viewed in a browser by the lead",
+      "date": "2026-12-30"
     }
   ],
   "services": [
@@ -644,6 +661,100 @@
       "provider": "Galgalim average for the model, all years and versions together (hybrids included); VAT not stated",
       "date": "2026-10",
       "sourceId": "s27"
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), יונדאי i10, שנתונים 2017-2019 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 240,
+      "priceMax": 790,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s28",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), יונדאי i10, שנתונים 2017-2019 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 250,
+      "priceMax": 1500,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s28",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 45,000 ק\"מ (או שלוש שנים), יונדאי i10, שנתונים 2017-2018 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 270,
+      "priceMax": 1000,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s28",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), יונדאי i10, שנתונים 2017-2019 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 349,
+      "priceMax": 1599,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s28",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), יונדאי i10, שנתונים 2017-2019 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 299,
+      "priceMax": 1900,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s28",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 120,000 ק\"מ ומעלה (או שמונה שנים), יונדאי i10, שנתונים 2017-2019 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 550,
+      "priceMax": 899,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s28",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טיפול 15,000 ק\"מ, יונדאי i10 1.2 אוטומטית - מחירון הטיפולים של היבואן במרכזי השירות שלו, כולל עבודה, חלפים ומע\"מ (לא כולל רפידות, צלחות, צמיגים ומגבים)",
+      "price": 609,
+      "priceMax": null,
+      "provider": "מרכזי השירות של היבואן (מחירון שמסר היבואן)",
+      "date": "2016-07-01",
+      "sourceId": "s29"
+    },
+    {
+      "service": "טיפול 35,000 ק\"מ, יונדאי i10 1.2 אוטומטית - מחירון הטיפולים של היבואן במרכזי השירות שלו, כולל עבודה, חלפים ומע\"מ (לא כולל רפידות, צלחות, צמיגים ומגבים)",
+      "price": 1291,
+      "priceMax": null,
+      "provider": "מרכזי השירות של היבואן (מחירון שמסר היבואן)",
+      "date": "2016-07-01",
+      "sourceId": "s29"
+    },
+    {
+      "service": "טיפול 55,000 ק\"מ, יונדאי i10 1.2 אוטומטית - מחירון הטיפולים של היבואן במרכזי השירות שלו, כולל עבודה, חלפים ומע\"מ (לא כולל רפידות, צלחות, צמיגים ומגבים)",
+      "price": 677,
+      "priceMax": null,
+      "provider": "מרכזי השירות של היבואן (מחירון שמסר היבואן)",
+      "date": "2016-07-01",
+      "sourceId": "s29"
+    },
+    {
+      "service": "טיפול 75,000 ק\"מ, יונדאי i10 1.2 אוטומטית - מחירון הטיפולים של היבואן במרכזי השירות שלו, כולל עבודה, חלפים ומע\"מ (לא כולל רפידות, צלחות, צמיגים ומגבים)",
+      "price": 1291,
+      "priceMax": null,
+      "provider": "מרכזי השירות של היבואן (מחירון שמסר היבואן)",
+      "date": "2016-07-01",
+      "sourceId": "s29"
+    },
+    {
+      "service": "טיפול 95,000 ק\"מ, יונדאי i10 1.2 אוטומטית - מחירון הטיפולים של היבואן במרכזי השירות שלו, כולל עבודה, חלפים ומע\"מ (לא כולל רפידות, צלחות, צמיגים ומגבים)",
+      "price": 745,
+      "priceMax": null,
+      "provider": "מרכזי השירות של היבואן (מחירון שמסר היבואן)",
+      "date": "2016-07-01",
+      "sourceId": "s29"
     }
   ],
   "missing": [

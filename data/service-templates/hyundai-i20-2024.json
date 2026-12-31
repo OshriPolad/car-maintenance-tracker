@@ -200,6 +200,15 @@
       "url": "https://www.hyundaimotors.co.il/maintenance/",
       "access": "PDF opened in the browser from the importer's manuals page; schedule pages read by text position with pdf.js by the project lead (2026-12-25/26), column headers 15-120 thousand km / 12-96 months confirmed; no second reader",
       "date": "2024 edition"
+    },
+    {
+      "id": "s15",
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for יונדאי i20, model years 2024-2024 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=22&modle=280&year=2024&gear=1",
+      "access": "opened in a browser by the lead (page text read by script)",
+      "date": "2026-12-30"
     }
   ],
   "services": [
@@ -560,6 +569,15 @@
       "provider": "ad-raanana.co.il",
       "date": "2026",
       "sourceId": "s7"
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), יונדאי i20, שנתון 2024; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 389,
+      "priceMax": 649,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s15",
+      "galgalimSweep": true
     }
   ],
   "missing": [

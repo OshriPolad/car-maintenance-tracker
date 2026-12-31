@@ -187,7 +187,7 @@
     {
       "id": "s19",
       "type": "official service specification sheet",
-      "title": "Mazda service specification sheet in Hebrew ('מפרט טיפולים Mazda'), sheet 'MAZDA CX-5', production year 2012 and later: interval per item, standard labour times ('שעתוני טיפולים') and fluid specifications. One-page PDF dated 28/10/2024, supplied by team member Daniel, who reports taking it from the manufacturer's site and an authorized garage; the sheet shows the Mazda logo but prints no issuer and no link was recorded. Read as a page image and compared with the PDF's text layer; not checked by an independent checker",
+      "title": "Mazda service specification sheet in Hebrew ('מפרט טיפולים Mazda'), sheet 'MAZDA CX-5', production year 2012 and later: interval per item, standard labour times ('שעתוני טיפולים') and fluid specifications. One-page PDF dated 28/10/2024, supplied by team member Daniel, who reports taking it from the manufacturer's site and an authorized garage; the sheet shows the Mazda logo but prints no issuer and no link was recorded. Read as a page image and compared with the PDF's text layer; not checked by an independent checker. Origin confirmed 2026-12-30: the same sheet (same items, intervals and standard times) is published by the importer, Delek Motors, through its service-plans page (s24)",
       "url": "",
       "access": "document supplied (PDF)",
       "date": "2026-12-24"
@@ -223,6 +223,23 @@
       "url": "https://www.solomycar.co.il/item/19609/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%9E%D7%96%D7%92%D7%9F-%D7%9E%D7%96%D7%93%D7%94-3-CX5-%D7%9E14-%D7%9E%D7%96%D7%93%D7%94-6-%D7%9E13",
       "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s24",
+      "type": "importer service plan",
+      "title": "Delek Motors (Mazda importer) official service plan, sheet 'MAZDA CX-5, production year 2012 and later' (38646 _Mazda_CX-5_2012_And_Above.pdf). The importer's page 'תוכנית טיפול מותאמת לרכב שלך' links this one-page PDF on the importer's own SharePoint after the model and year range are chosen. The page states: service is due at a dashboard alert, after 15,000 km, or one year after the previous service, whichever comes first; information correct as of 24/11/2024. The sheet lists the interval per item, standard labour times ('שעתוני טיפולים') and fluid specifications. Direct link: https://delekmotorscoil.sharepoint.com/:b:/s/Techtrain/EZE5m_k2Q69HldzGWxQc_DkBm9IFQTI7GQXksJJcxKBIFw",
+      "url": "https://www.mazda.co.il/service-plans",
+      "access": "opened in a browser by the lead on 2026-12-30; the one-page PDF's text was read by position",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "s25",
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for מאזדה CX-5, model years 2017-2025 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=11&modle=870&year=2025&gear=1",
+      "access": "opened in a browser by the lead (page text read by script)",
+      "date": "2026-12-30"
     }
   ],
   "services": [
@@ -276,7 +293,8 @@
         "s19",
         "s20",
         "s21",
-        "s22"
+        "s22",
+        "s24"
       ],
       "notes": "Israel table: replace at every 15,000 km / 12 months column (s1, s2 are two editions of the same manual, counted as one source). s4 confirms the 15,000 km / 1 year service interval for the 2nd generation in Israel. Severe conditions: every 10,000 km or less. Oil price range on s10: 5W-30 5 L packs from 140 (Prefix C2/C3) to 275 (Motul 8100 Power); s11 lists Motorcraft 5W-30 API SP / ILSAC GF-6, 4.73 L pack, at 119, described as suited to Mazda and Ford (no model named). No Israeli price found for the oil filter (s12 lists original / UNI / MANN oil filters for 'Mazda CX5' but shows no prices; its fitment years are 2012-2018). Service sheet (s19): service whenever the message appears on the instrument panel, or 15,000 km, or a year, whichever comes first; engine oil and oil filter at every service. Standard time for a periodic service: 1.0 h. Oil: 5W-30, ACEA A3/A5, API SL/SM.",
       "cost": {
@@ -338,7 +356,8 @@
         "s2",
         "s15",
         "s20",
-        "s23"
+        "s23",
+        "s24"
       ],
       "notes": "Service sheet (s19): cabin (air-conditioning) air filter every 15,000 km or a year; standard time 0.2 h. CONFLICT, recorded: the Mazda owner's manual's Israel table replaces it at the 24-month columns (30,000 km steps), which was the earlier value in this file. The Israeli service sheet is used (owner's decision, 2026-12-24); it is also the more cautious value. Earlier note: Israel table: replace at 24, 48, 72... months columns (30,000 km steps); item is marked 'if installed'. No Israeli price found. An authorized Mazda garage also says every 2 years or 30,000 km.",
       "cost": {
@@ -389,7 +408,8 @@
         "s1",
         "s2",
         "s19",
-        "s20"
+        "s20",
+        "s24"
       ],
       "notes": "Israel table: clean (C) at every 15,000 km / 12 months step, replace (R) at 60,000 / 120,000 / 180,000 km (48 / 96 / 144 months). Clean or replace more often in very dusty or sandy areas. Note: the Afula authorized garage's 'large service' (s9) includes an original air filter but gives no km step. No Israeli price found (s12 lists UNI / MANN / Knecht air filters without prices). Service sheet (s19): engine air filter every 60,000 km or 4 years if not earlier; standard time 0.2 h.",
       "cost": {
@@ -441,7 +461,8 @@
         "s2",
         "s9",
         "s15",
-        "s19"
+        "s19",
+        "s24"
       ],
       "notes": "Israel table: replace at the 24-month columns (which sit on 30,000 km steps), inspect at the other steps; replace every year with heavy brake use or extremely humid climate. s9 (authorized garage) confirms the time part only: brake fluid every two years, billed separately. No Israeli price found. Service sheet (s19): brake fluid every two years (no km figure printed); DOT4; standard time 0.4 h.",
       "cost": {
@@ -491,7 +512,8 @@
         "s2",
         "s4",
         "s19",
-        "s20"
+        "s20",
+        "s24"
       ],
       "notes": "Manual Israel table prints 120,000 km or 6 years (recorded here as 72 months); s4 states the same for the 2nd generation in Israel. No Israeli price found. Service sheet (s19): spark plugs every 120,000 km or 6 years; standard time 0.3 h.",
       "cost": {
@@ -538,7 +560,8 @@
         "s1",
         "s2",
         "s19",
-        "s20"
+        "s20",
+        "s24"
       ],
       "notes": "Israel table: replace every 135,000 km; no time interval printed. No Israeli price found. Service sheet (s19): fuel filter every 135,000 km; standard time 0.8 h.",
       "cost": {
@@ -585,7 +608,8 @@
       "sourceIds": [
         "s1",
         "s2",
-        "s19"
+        "s19",
+        "s24"
       ],
       "notes": "Israel table: first replacement at 195,000 km or 10 years, then every 90,000 km or 5 years (years recorded as 120 / 60 months; first-time limit is 120 months). Cooling system inspection every 24 months. Service sheet (s19): coolant at 195,000 km or 10 years, then every 90,000 km or 5 years; original green coolant, Mazda FL22; standard time 0.6 h.",
       "cost": null,
@@ -630,6 +654,51 @@
       "date": "2026-12-02",
       "sourceId": "s16",
       "note": "Labour, VAT, years and engine not stated"
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), מאזדה CX-5, שנתונים 2017-2025 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 200,
+      "priceMax": 990,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s25",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), מאזדה CX-5, שנתונים 2017-2024 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 289,
+      "priceMax": 1200,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s25",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), מאזדה CX-5, שנתונים 2017-2020 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 350,
+      "priceMax": 2790,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s25",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), מאזדה CX-5, שנתונים 2017-2020 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 299,
+      "priceMax": 1600,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s25",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 120,000 ק\"מ ומעלה (או שמונה שנים), מאזדה CX-5, שנתונים 2017-2021 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 550,
+      "priceMax": 1300,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s25",
+      "galgalimSweep": true
     }
   ],
   "missing": [
@@ -638,10 +707,9 @@
     "Part listings that state the 2017+ generation (most name 'CX5' without years; one kit states 2012-2023)",
     "Spark plug count in the priced set",
     "Manual editions after 2019 (2020-2025 assumed unchanged)",
-    "Importer price list by km step",
-    "Issuer and link of the Mazda service sheet (s19); an independent check of its reading"
+    "Importer price list by km step"
   ],
-  "status": "DRAFT - schedule confirmed against the CX-5 manual's Israel table (2017 and 2019 editions); needs a service-booklet check; cabin filter interval and labour times from the Mazda service sheet supplied by Daniel (2026-12-24)",
+  "status": "DRAFT - schedule confirmed against the CX-5 manual's Israel table (2017 and 2019 editions); needs a service-booklet check; cabin filter interval and labour times from the Mazda service sheet supplied by Daniel (2026-12-24); the sheet's origin confirmed as the importer's official service plan, read in a browser on 2026-12-30 (s24)",
   "checkedAgainstSources": "2026-12-24",
   "notes": "Labour times in this file are the standard times printed on the Mazda service sheet (s19), replacing the generic assumptions; costs were recomputed with the hourly rates in _pricing-assumptions.json. Other standard times on the sheet, not used by a service here: water-pump belt 0.3, alternator belt 0.3, front pads 0.4, front discs and pads 0.4, rear pads 0.5, rear discs and pads 0.5. Gearbox fluid on the sheet: blue fluid, Mazda FZ specification; transfer case and rear axle 80W-90 GL-5.",
   "importerPartPrices": [
@@ -685,5 +753,38 @@
       "sourceId": "s20",
       "note": "the importer calls it 'גוף מסנן דלק' (fuel filter body) and names the CX-5 4X2; no page names the 2.0 engine"
     }
-  ]
+  ],
+  "importerStandardTimes": {
+    "sourceId": "s24",
+    "unit": "hours",
+    "note": "Standard labour times printed on the importer's service plan. 'serviceStepThousandKm' is the time for the whole periodic service at that step (15,000 to 180,000 km); 'jobs' are times for single replacements. Times only; the plan prints no prices.",
+    "serviceStepThousandKm": {
+      "15": 1.0,
+      "30": 1.0,
+      "45": 1.0,
+      "60": 1.0,
+      "75": 1.0,
+      "90": 1.0,
+      "105": 1.0,
+      "120": 1.0,
+      "135": 1.0,
+      "150": 1.0,
+      "165": 1.0,
+      "180": 1.0
+    },
+    "jobs": {
+      "fuel filter": 0.8,
+      "air filter": 0.2,
+      "coolant": 0.6,
+      "brake fluid": 0.4,
+      "spark plugs": 0.3,
+      "water-pump belt": 0.3,
+      "alternator belt": 0.3,
+      "cabin filter": 0.2,
+      "front brake pads": 0.4,
+      "front discs and pads": 0.4,
+      "rear brake pads": 0.5,
+      "rear discs and pads": 0.5
+    }
+  }
 }

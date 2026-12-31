@@ -137,7 +137,7 @@
       "type": "importer parts price list",
       "title": "Talcar price for 26300-35505 as recorded in the project's kia-niro.json (s15 there)",
       "url": "https://kia-israel.co.il/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F-%D7%97%D7%9C%D7%A4%D7%99%D7%9D",
-      "access": "not read in this run: copied from data/service-templates/kia-niro.json",
+      "access": "not read in this run: copied from data/service-templates/kia-niro.json; the rows behind the prices dated December 30 were read in a browser by the lead on 2026-12-30, twice, both readings equal",
       "date": "2026-12-25"
     },
     {
@@ -163,6 +163,23 @@
       "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%9E%D7%A0%D7%99%D7%9D-%D7%95%D7%AA%D7%95%D7%A1%D7%A4%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A9%D7%9E%D7%9F-%D7%91%D7%9C%D7%9E%D7%99%D7%9D",
       "access": "opened",
       "date": "accessed 2026-12-25"
+    },
+    {
+      "id": "s17",
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for קיה נירו, model years 2024-2025 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=37&modle=1100&year=2025&gear=1",
+      "access": "opened in a browser by the lead (page text read by script)",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "s18",
+      "type": "press (averages of garage quotes)",
+      "title": "mako (22.10.2026), data attributed to Galgalim: weighted averages of garage quotes from January 2025 to June 2026 for a major service (usually 90,000 or 120,000 km, with spark plugs and filters), per model; VAT not stated; no model years or engines",
+      "url": "https://www.mako.co.il/finances-consumer/Article-ad11134cde261a1026.htm",
+      "access": "opened by a research agent and by an independent checker through page extracts (2026-12-30); not viewed in a browser by the lead",
+      "date": "2026-12-30"
     }
   ],
   "services": [
@@ -199,7 +216,7 @@
           "priceMin": 39,
           "priceMax": 39,
           "priceSource": "s12, s13",
-          "priceBasis": "per unit. MK Motors 39, VAT and originality not stated, page names no model (s12). Talcar 122.88 before VAT, 145.00 with 18% VAT added by us; copied from kia-niro.json, not re-read (s13). OUTLIER: top is more than three times the bottom. The 145 importer figure was dropped from the range: copied from the first-generation file and not re-read (checker)."
+          "priceBasis": "per unit. MK Motors 39, VAT and originality not stated, page names no model (s12). Talcar 122.88 before VAT, 145.00 with 18% VAT added by us; copied from kia-niro.json, not re-read (s13). OUTLIER: top is more than three times the bottom. The 145 importer figure was dropped from the range: copied from the first-generation file and not re-read (checker). Re-read on 2026-12-30 (twice): the importer's row for 26300-35505 is 'מסנן שמן,סור,סרטו,ספ19ד,סיד19', 122.88 before VAT; it names other models and no oil-filter row names the Niro 22, so the figure stays out of the range."
         }
       ],
       "labourHours": {
@@ -250,8 +267,8 @@
           "spec": "Part number 97133-N9100 (s9, US catalogue). No Israeli price found for this number.",
           "priceMin": null,
           "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceSource": "s13",
+          "priceBasis": "Not in the range (the part number, taken from a US catalogue, is described by the importer as a Sportage part): Talcar (Kia importer) parts price list: 269.49 before VAT as printed (318.00 with 18% VAT added by us), original, part number 97133-N9100 (the importer describes this number as a Sportage 22PI cabin filter) [s13]."
         }
       ],
       "labourHours": {
@@ -266,7 +283,8 @@
         "s2",
         "s3",
         "s4",
-        "s9"
+        "s9",
+        "s13"
       ],
       "notes": "ESTIMATE: Europe table of the Kia manual; the non-Europe table differs for this row and no Israeli source settles which applies. | Europe table: R in every 24-month / 30,000 km column. Non-Europe table: R in every 12-month / 15,000 km column. s4 says every 2 years or 30,000 km (generation not named).",
       "noteHe": "הערכה: לפי הטבלה האירופית בספר הרכב. בטבלה לשאר העולם המרווח שונה, ולא נמצא מסמך שקובע איזו טבלה חלה בישראל."
@@ -386,11 +404,11 @@
           "name": "מסנן אוויר",
           "quantity": 1,
           "unit": "יחידה",
-          "spec": "Part number 28113-AT100 (s9, US catalogue). No Israeli price found.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "spec": "Part number 28113-AT100 (s9, US catalogue).",
+          "priceMin": 268.0,
+          "priceMax": 268.0,
+          "priceSource": "s13",
+          "priceBasis": "One seller only: the importer. Prices read December 2026: Talcar (Kia importer) parts price list: 227.12 before VAT as printed (268.00 with 18% VAT added by us), original, part number 28113-AT100 (importer row names the Niro 22PI) [s13]."
         }
       ],
       "labourHours": {
@@ -404,10 +422,23 @@
         "s1",
         "s2",
         "s3",
-        "s9"
+        "s9",
+        "s13"
       ],
       "notes": "Checker: the English manuals (2023-2025) read I, R, I, R (inspect at 30,000, replace at 60,000); the Hebrew PDF extracts in reverse order because of right-to-left text. | ESTIMATE: Europe table of the Kia manual; the non-Europe table differs for this row and no Israeli source settles which applies. | Europe: inspect at 30,000, replace at 60,000 km / 48 months, alternating (s2, s3 columns I R I R). The Hebrew PDF's extracted text reads 'R I R I', most likely right-to-left order; CHECK against the page image (p. 8-10). Non-Europe: replace at 45,000 / 90,000; China, India, Middle East: every 15,000 km.",
-      "noteHe": "הערכה: לפי הטבלה האירופית בספר הרכב. בטבלה לשאר העולם המרווח שונה, ולא נמצא מסמך שקובע איזו טבלה חלה בישראל."
+      "noteHe": "הערכה: לפי הטבלה האירופית בספר הרכב. בטבלה לשאר העולם המרווח שונה, ולא נמצא מסמך שקובע איזו טבלה חלה בישראל.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 268,
+        "partsMax": 268,
+        "independentMin": 328,
+        "independentMax": 388,
+        "authorizedMin": 358,
+        "authorizedMax": 448
+      },
+      "costMin": 328,
+      "costMax": 448,
+      "costNote": "Parts + labour, estimate."
     },
     {
       "id": "hsg-belt",
@@ -424,11 +455,11 @@
           "name": "רצועת HSG",
           "quantity": 1,
           "unit": "יחידה",
-          "spec": "s9 lists one drive belt for the 2023 Niro 1.6, 25212-08HA0, without calling it the HSG belt; fit to this job not confirmed. No Israeli price found.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "spec": "s9 lists one drive belt for the 2023 Niro 1.6, 25212-08HA0, without calling it the HSG belt; fit to this job not confirmed.",
+          "priceMin": 380.0,
+          "priceMax": 380.0,
+          "priceSource": "s13",
+          "priceBasis": "Part number 25212-08HA0: the only drive belt listed for this engine. No page calls it the HSG belt by name, so the match to this service is an estimate. One seller only: the importer. Prices read December 2026: Talcar (Kia importer) parts price list: 322.03 before VAT as printed (380.00 with 18% VAT added by us), original, part number 25212-08HA0 (the importer calls it 'רצועת מנוע' and names the Niro/22PI) [s13]."
         }
       ],
       "labourHours": {
@@ -441,9 +472,22 @@
       "sourceIds": [
         "s1",
         "s2",
-        "s3"
+        "s3",
+        "s13"
       ],
-      "notes": "Europe and standard non-Europe: inspect every 15,000 km / 12 months, replace every 105,000 km / 48 months. Middle East and some other regions: inspect every 10,000 km, replace at 100,000 km / 48 months."
+      "notes": "Europe and standard non-Europe: inspect every 15,000 km / 12 months, replace every 105,000 km / 48 months. Middle East and some other regions: inspect every 10,000 km, replace at 100,000 km / 48 months.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 380,
+        "partsMax": 380,
+        "independentMin": 620,
+        "independentMax": 980,
+        "authorizedMin": 740,
+        "authorizedMax": 1280
+      },
+      "costMin": 620,
+      "costMax": 1280,
+      "costNote": "Parts + labour, estimate."
     },
     {
       "id": "spark-plugs",
@@ -462,8 +506,8 @@
           "spec": "Part number 18871-11075, 4 per car (s9, US catalogue). No Israeli price found.",
           "priceMin": null,
           "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "priceSource": "s13",
+          "priceBasis": "Not in the range (the part number, taken from a US catalogue, is contradicted by the importer's description): Talcar (Kia importer) parts price list: 192.37 before VAT as printed (227.00 with 18% VAT added by us), original, part number 18871-11075 (the importer describes this number as a Carnival 3.5 plug, not a Niro plug) [s13]."
         }
       ],
       "labourHours": {
@@ -477,7 +521,8 @@
         "s1",
         "s2",
         "s3",
-        "s9"
+        "s9",
+        "s13"
       ],
       "notes": "Every 150,000 km in both tables; no month figure read."
     },
@@ -544,15 +589,61 @@
       "provider": "ad-raanana.co.il - independent garage, Ra'anana (incl. VAT; generation and engine not named)",
       "date": "accessed 2026-12-25",
       "sourceId": "s4"
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), קיה נירו, שנתונים 2024-2025 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 419,
+      "priceMax": 600,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s17",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), קיה נירו, שנתון 2024; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 400,
+      "priceMax": 649,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s17",
+      "galgalimSweep": true
+    },
+    {
+      "service": "ממוצע משוקלל של הצעות מחיר ממוסכים לטיפול גדול (בדרך כלל 90 או 120 אלף ק\"מ, כולל מצתים ומסננים), קיה נירו (שנתון ומנוע לא מצוינים; הצעות מינואר 2025 עד יוני 2026); מע\"מ לא מצוין",
+      "price": 1105,
+      "priceMax": null,
+      "provider": "ממוצע הצעות מחיר (mako, נתוני גלגלים)",
+      "date": "2026-10-22",
+      "sourceId": "s18"
     }
   ],
   "missing": [
     "An authorized-garage invoice or importer statement settling the regional table",
-    "Prices for air filter, cabin filter, spark plugs, HSG belt, coolant",
+    "Prices for cabin filter, spark plugs, coolant; the right spark plug and cabin filter numbers (the US-catalogue numbers are described by the importer as parts of other models)",
     "Authorized-garage prices per service step",
     "A page-image read of the manual's schedule"
   ],
   "notes": "REGISTRY (read 2026-12-26): 'NIRO HEV' with engine G4LL in 2024-2026 (G4LM also in 2026) and 'NIRO' G4LL in 2024-2025. Plug-in, EV and Niro Plus have other names or fuel types and are not covered. The second-generation hybrid reached Israel in May 2024; 2023 has no hybrid of this generation.",
   "status": "Schedule from the Europe table of the Hebrew manual on the importer's media host; which regional table applies in Israel is not settled; not verified by a booklet or invoice.",
-  "checkedAgainstSources": "2026-12-26: independent checker (47 confirmed, 2 not supported, 1 could not open; corrected here). Manual read as text by agents only, not by the lead."
+  "checkedAgainstSources": "2026-12-26: independent checker (47 confirmed, 2 not supported, 1 could not open; corrected here). Manual read as text by agents only, not by the lead.",
+  "importerPartPrices": [
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "28113-AT100",
+      "price": 268.0,
+      "priceWithoutVat": 227.12,
+      "original": true,
+      "sourceId": "s13",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer row names the Niro 22PI"
+    },
+    {
+      "part": "רצועת HSG",
+      "partNumber": "25212-08HA0",
+      "price": 380.0,
+      "priceWithoutVat": 322.03,
+      "original": true,
+      "sourceId": "s13",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer calls it 'רצועת מנוע' and names the Niro/22PI"
+    }
+  ]
 }

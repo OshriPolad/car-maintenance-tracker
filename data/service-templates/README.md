@@ -87,8 +87,11 @@ The folder now holds 27 files: 26 for the 25 most common vehicles in Israel (19 
 | `services[].cost` | Estimated cost (cars only): parts + labour, separately for independent and authorized garages. See `_pricing-assumptions.json` |
 | `realServicePrices` | Real Israeli prices found (garage price lists, importer tables, press), with date and source |
 | `importerPartPrices` | Official importer part prices where found |
+| `importerStandardTimes` | Standard labour times printed on an importer's service plan (hours per service step and per job), where the importer publishes one |
 | `missing` | What is still not known |
 
 Rules: do not edit intervals or prices by hand or with AI. A value changes only with a service-booklet photo, an invoice or an importer document, and the source is added to `sources`.
+
+Shared files (names start with `_`, not loaded into the app): `_pricing-assumptions.json` (hourly rates and labour-time assumptions), `_community-prices.json` (prices customers reported on Midrag), `_galgalim-service-quotes.json` (price ranges per model, year and service step shown on Galgalim), `_registry-samples.json` (registry rows used by the matching tests).
 
 How the data was collected and checked: see `docs/data-collection-method.md`.

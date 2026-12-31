@@ -145,5 +145,30 @@
       "HSG belt replacement": "0.8-1.5 h",
       "gearbox fluid drain and fill": "0.8-1.5 h"
     }
+  },
+  "importerStandardTimes": {
+    "note": "Standard labour times published by an Israeli importer. Delek Motors (Mazda) prints them on its official service plans (https://www.mazda.co.il/service-plans, read in a browser on 2026-12-30). They are the only importer-published times found; the per-file copies are in each Mazda file's 'importerStandardTimes'. No other car importer checked in this run (Colmobil, Talcar, Union Motors, Champion Motors) publishes standard times; price lists per service step were found only for older models (a 2016 Hyundai i10 list supplied to the press) and for Kymco scooters.",
+    "wholeServiceHours": {
+      "Mazda 2 (2015+)": "0.8 at every step",
+      "Mazda 3 (2013-2019)": "1.1; 1.4 at 45,000 / 90,000 / 135,000 / 180,000 km",
+      "Mazda 3 (2020+)": "0.9-1.1 by step",
+      "Mazda 3 (2025+, 2.5)": "1.1 / 1.4 / 1.1 / 1.5 repeating from 15,000 km",
+      "Mazda CX-5 (2012+)": "1.0 at every step",
+      "Mazda CX-5 (2025+, 2.5)": "1.2 / 1.5 / 1.2 / 1.6 repeating from 15,000 km"
+    },
+    "jobHours": {
+      "air filter": "0.2",
+      "cabin filter": "0.2",
+      "brake fluid": "0.4",
+      "spark plugs": "0.3-0.4 (0.9 on the CX-5 2025+ sheet)",
+      "coolant": "0.5-0.7",
+      "fuel filter": "0.8-0.9 (0.3 'in a service' on the CX-5 2025+ sheet)",
+      "water-pump or alternator belt": "0.3-0.5",
+      "front brake pads": "0.4",
+      "front discs and pads": "0.4-0.7",
+      "rear brake pads": "0.4-0.5",
+      "rear discs and pads": "0.5-0.8"
+    },
+    "againstTheAssumptions": "Single jobs: the add-on assumptions sit inside or just above these importer times; brake fluid is assumed at 0.6 h against the importer's 0.4 h. Whole service: the base visit assumption (0.8-1.1 h) matches the Mazda 2, CX-5 and Mazda 3 2020+ sheets, but the importer's times reach 1.4 h at some steps of the Mazda 3 2013-2019 and 1.5-1.6 h on the 2025+ sheets."
   }
 }

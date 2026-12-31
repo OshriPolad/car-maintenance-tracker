@@ -199,6 +199,31 @@
       "url": "https://www.otopoint.co.il/items/8574717-%D7%A9%D7%9E%D7%9F-%D7%92%D7%99%D7%A8-HYUNDAI-MTF-DCTF-70W-SINTHETIC-1L-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-original-",
       "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
       "date": "read 2026-12"
+    },
+    {
+      "id": "s21",
+      "type": "importer parts price list",
+      "title": "Colmobil spare-parts price list for Hyundai (HYU.PDF, 495 pages; the page says the list is in force from 03.01.2024). Rows give catalogue number, description, price before VAT and availability; they do not name car models, so fit rests on the part number.",
+      "url": "https://prodmedia.colmobil.co.il/spare-parts/HYU.PDF",
+      "access": "opened in a browser by the lead (PDF text read by position); each row used was read twice on 2026-12-30, both readings equal",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "s22",
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for יונדאי טוסון, model years 2021-2025 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=22&modle=287&year=2025&gear=1",
+      "access": "opened in a browser by the lead (page text read by script)",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "s23",
+      "type": "press (averages of garage quotes)",
+      "title": "bizportal (26.12.2026): averages of garage quotes from January 2025 to June 2026 for small and major services, per model; VAT not stated for the per-model figures; no model years or engines",
+      "url": "https://www.bizportal.co.il/car/news/article/20053666",
+      "access": "opened by a research agent and by an independent checker through page extracts (2026-12-30); not viewed in a browser by the lead",
+      "date": "2026-12-30"
     }
   ],
   "services": [
@@ -232,9 +257,9 @@
           "unit": "יחידה",
           "spec": "Candidate number 26350-2M000 (filter element) from a US catalogue for 2022 Tucson TCI/GDI (s13); the page does not print '1.6', and fit to Israeli cars is not confirmed. Do NOT assume 26300-35505 (used on the older 2.0).",
           "priceMin": 120,
-          "priceMax": 120,
-          "priceBasis": "unknown 120.00 on both pages; one names the NX4 1.6 T-GDi from 2021 (2M100), the other the 1.6 for 2022-2026 (2M000), and each lists the other number as an alternative; VAT not stated [s15].",
-          "priceSource": "s15"
+          "priceMax": 194.43,
+          "priceBasis": "ESTIMATE: the importer price in this range is for a part number that is only a candidate for this car (see spec); the importer's list does not name car models. unknown 120.00 on both pages; one names the NX4 1.6 T-GDi from 2021 (2M100), the other the 1.6 for 2022-2026 (2M000), and each lists the other number as an alternative; VAT not stated [s15]. Prices read December 2026: Colmobil (importer) parts price list: 164.77 before VAT as printed (194.43 with 18% VAT added by us), original, part number 26350-2M100 (listed as an oil-filter kit with sealing ring; 26350-2M000 carries the same price; Kia's importer lists 26350-2M100 for the Sportage 22) [s21].",
+          "priceSource": "s15, s21"
         }
       ],
       "labourHours": {
@@ -251,20 +276,21 @@
         "s7",
         "s13",
         "s14",
-        "s15"
+        "s15",
+        "s21"
       ],
       "notes": "Europe schedule (s1, s2): every 15,000 km or 12 months. Israeli garages state the same for Tucson, not specific to the model year (s6, s7). s1 and s2 are two editions of the same manufacturer schedule. Severe use, except Europe: every 5,000 km or 6 months (s4). The except-Europe normal oil row was not read. The importer's manual for this generation was not read.",
       "cost": {
         "type": "estimated",
         "partsMin": 299,
-        "partsMax": 299,
+        "partsMax": 373,
         "independentMin": 539,
-        "independentMax": 739,
+        "independentMax": 813,
         "authorizedMin": 659,
-        "authorizedMax": 959
+        "authorizedMax": 1033
       },
       "costMin": 539,
-      "costMax": 959,
+      "costMax": 1033,
       "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model."
     },
     {
@@ -283,9 +309,9 @@
           "unit": "יחידה",
           "spec": "Candidate number 97133-N9100 (US catalogue, 2022-2026 Tucson, s13); Israeli fit not confirmed.",
           "priceMin": 175,
-          "priceMax": 224,
-          "priceBasis": "unknown 175 sale price (224 regular), aftermarket (MANN), in stock, VAT not stated; fit to engine G4FP from 11.2020 through a catalogue chain [s17].",
-          "priceSource": "s17"
+          "priceMax": 277.18,
+          "priceBasis": "ESTIMATE: the importer price in this range is for a part number that is only a candidate for this car (see spec); the importer's list does not name car models. unknown 175 sale price (224 regular), aftermarket (MANN), in stock, VAT not stated; fit to engine G4FP from 11.2020 through a catalogue chain [s17]. Prices read December 2026: Colmobil (importer) parts price list: 234.90 before VAT as printed (277.18 with 18% VAT added by us), original, part number 97133-N9100 (the importer's list does not name car models; fit rests on the part number) [s21].",
+          "priceSource": "s17, s21"
         }
       ],
       "labourHours": {
@@ -298,21 +324,22 @@
       "sourceIds": [
         "s1",
         "s2",
-        "s17"
+        "s17",
+        "s21"
       ],
       "notes": "ESTIMATE: Europe table of the manufacturer's manual; sibling importer books suggest the Israeli table may differ for this row. | Replace in every column of the Europe table (30,000 km / 24 months steps). The older importer manual for the previous generation said 15,000 km; not carried over.",
       "noteHe": "הערכה: לפי לוח התחזוקה האירופי של היצרן. ספר הרכב של היבואן לדגם זה לא נקרא, וייתכן שהמרווח בישראל שונה.",
       "cost": {
         "type": "estimated",
         "partsMin": 175,
-        "partsMax": 224,
+        "partsMax": 277,
         "independentMin": 235,
-        "independentMax": 384,
+        "independentMax": 437,
         "authorizedMin": 265,
-        "authorizedMax": 464
+        "authorizedMax": 517
       },
       "costMin": 235,
-      "costMax": 464,
+      "costMax": 517,
       "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
@@ -331,10 +358,10 @@
           "quantity": 1,
           "unit": "יחידה",
           "spec": "Candidate number 28113-N9000 (US catalogue lists it for the 2022-2026 Tucson GDI engine, not the turbo, s13). Fit to 1.6 T-GDi not confirmed.",
-          "priceMin": null,
-          "priceMax": null,
-          "priceBasis": "unknown",
-          "priceSource": ""
+          "priceMin": 131.68,
+          "priceMax": 196.89,
+          "priceBasis": "ESTIMATE: the importer price in this range is for a part number that is only a candidate for this car (see spec); the importer's list does not name car models. Prices read December 2026: Colmobil (importer) parts price list: 166.86 before VAT as printed (196.89 with 18% VAT added by us), original, part number 28113-N9000 (the importer's list does not name car models; fit rests on the part number) [s21]; Colmobil (importer) parts price list: 111.59 before VAT as printed (131.68 with 18% VAT added by us), aftermarket, part number H28113N9000 (the importer's own 'תואם מקור' (matching-quality) line for the same number) [s21].",
+          "priceSource": "s21"
         }
       ],
       "labourHours": {
@@ -346,10 +373,23 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s1",
-        "s2"
+        "s2",
+        "s21"
       ],
       "notes": "ESTIMATE: Europe table of the manufacturer's manual; sibling importer books suggest the Israeli table may differ for this row. | Europe table alternates inspect / replace on 30,000 km columns, inspect first (Estonian text reads K V K V...), so replacement every 60,000 km / 48 months. Read from text, not from page images: verify. Except Europe (s3): replace at 36 and 72 months (45,000 / 90,000 km); Middle East list: every 12 months. No Israeli evidence which column garages apply.",
-      "noteHe": "הערכה: לפי לוח התחזוקה האירופי של היצרן. ספר הרכב של היבואן לדגם זה לא נקרא, וייתכן שהמרווח בישראל שונה."
+      "noteHe": "הערכה: לפי לוח התחזוקה האירופי של היצרן. ספר הרכב של היבואן לדגם זה לא נקרא, וייתכן שהמרווח בישראל שונה.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 132,
+        "partsMax": 197,
+        "independentMin": 192,
+        "independentMax": 317,
+        "authorizedMin": 222,
+        "authorizedMax": 377
+      },
+      "costMin": 192,
+      "costMax": 377,
+      "costNote": "Parts + labour, estimate."
     },
     {
       "id": "brake-fluid",
@@ -418,8 +458,8 @@
           "spec": "4-cylinder engine. No part number for the 1.6 T-GDi NX4 found in an opened source.",
           "priceMin": 360,
           "priceMax": 360,
-          "priceBasis": "unknown 360 per SET of 4, original, in stock, VAT not stated [s16].",
-          "priceSource": "s16",
+          "priceBasis": "unknown 360 per SET of 4, original, in stock, VAT not stated [s16].  Not in the range (part number not confirmed for this car by a Hyundai source): Colmobil (importer) parts price list: 183.55 before VAT as printed (216.59 with 18% VAT added by us), original, part number 18875-08085 (price per plug; Kia's importer lists this number for the Sportage 22) [s21].",
+          "priceSource": "s16, s21",
           "totalMin": 360,
           "totalMax": 360,
           "totalNote": "computed by us from the pack prices"
@@ -436,7 +476,8 @@
         "s1",
         "s2",
         "s3",
-        "s16"
+        "s16",
+        "s21"
       ],
       "notes": "Conflict between editions outside Europe: 75,000 km (2025 edition) and 70,000 km (2023 edition); the Europe table says 75,000 km / 60 months. | 1.6 T-GDi: every 75,000 km (Europe adds 60 months). Same distance in the except-Europe page.",
       "cost": {
@@ -627,6 +668,50 @@
       "date": "2026-12-25 (page viewed)",
       "sourceId": "s8",
       "note": "Manual gear was selected on the page; weak."
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), יונדאי טוסון, שנתונים 2021-2025 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 280,
+      "priceMax": 850,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s22",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), יונדאי טוסון, שנתונים 2021-2022 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 349,
+      "priceMax": 899,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s22",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), יונדאי טוסון, שנתון 2021; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 899,
+      "priceMax": 899,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s22",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), יונדאי טוסון, שנתונים 2021-2022 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 590,
+      "priceMax": 1700,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s22",
+      "galgalimSweep": true
+    },
+    {
+      "service": "ממוצע הצעות מחיר של מוסכים לטיפול קטן, יונדאי טוסון (שנתון ומנוע לא מצוינים; הצעות מינואר 2025 עד יוני 2026); מע\"מ לא מצוין",
+      "price": 567,
+      "priceMax": null,
+      "provider": "ממוצע הצעות מחיר (bizportal)",
+      "date": "2026-12-26",
+      "sourceId": "s23"
     }
   ],
   "missing": [
@@ -637,5 +722,43 @@
   ],
   "status": "Schedule from the manufacturer's Europe table, labelled as estimates: no importer document for this car was read; not verified by a booklet or invoice.",
   "notes": "REGISTRY (read 2026-12-26): TUCSON with engine G4FP (1.6 turbo petrol) in 2021-2026. The same registry name also carries the 2.0 petrol (G4NL, 2021-2024) and a diesel (2021-2022); a 2.0 petrol car would match this file although its schedule may differ. Hybrids are 'TUCSON HYBRID'. 2021 may include previous-generation cars. | ENGINE CODES (2026-12-27): the file lists registry engine codes G4FP. A vehicle whose stored engine code is different gets no schedule from this file; a vehicle stored without a code still matches. | ENGINE CODES (2026-12-27): years 2021-2026 (were 2021-2025), registry engine codes G4FP. Registry: TUCSON G4FP in 2021-2026. 2026 was left out before because hybrids lead that year; they carry another registry name. The file name keeps its old years.",
-  "checkedAgainstSources": "2026-12-25: independent checker (38 confirmed, 1 wrong, 1 not supported; corrected here). No importer document read."
+  "checkedAgainstSources": "2026-12-25: independent checker (38 confirmed, 1 wrong, 1 not supported; corrected here). No importer document read.",
+  "importerPartPrices": [
+    {
+      "part": "מסנן שמן",
+      "partNumber": "26350-2M100",
+      "price": 194.43,
+      "priceWithoutVat": 164.77,
+      "original": true,
+      "sourceId": "s21",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. listed as an oil-filter kit with sealing ring; 26350-2M000 carries the same price; Kia's importer lists 26350-2M100 for the Sportage 22 with the same 1.6 T-GDi engine"
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "97133-N9100",
+      "price": 277.18,
+      "priceWithoutVat": 234.9,
+      "original": true,
+      "sourceId": "s21",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's list does not name car models; fit rests on the part number"
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "28113-N9000",
+      "price": 196.89,
+      "priceWithoutVat": 166.86,
+      "original": true,
+      "sourceId": "s21",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's list does not name car models; fit rests on the part number"
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "H28113N9000",
+      "price": 131.68,
+      "priceWithoutVat": 111.59,
+      "original": false,
+      "sourceId": "s21",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's own 'תואם מקור' (matching-quality) line for the same number"
+    }
+  ]
 }

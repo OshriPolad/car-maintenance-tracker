@@ -183,7 +183,7 @@
       "type": "importer parts price list",
       "title": "Talcar (Kia importer) online parts price list: search by catalogue number or description; rows give number, suffix, description naming models in the importer's shorthand (פיק17 = Picanto 2017 on, נירו/19 = Niro, ספ16 = Sportage 2016 generation), price before VAT and stock",
       "url": "https://kia-israel.co.il/מחירון-חלפים",
-      "access": "opened in a browser by the lead; each row used was read twice on 2026-12-25",
+      "access": "opened in a browser by the lead; each row used was read twice on 2026-12-25; the rows behind the prices dated December 30 were read in a browser by the lead on 2026-12-30, twice, both readings equal",
       "date": "2026-12-25"
     },
     {
@@ -249,6 +249,23 @@
       "url": "https://www.auto.co.il/articles/car-news/local-news/137514/",
       "access": "opened by a research agent through page extracts (2026-12-26); not checked independently",
       "date": "2024-09-23"
+    },
+    {
+      "id": "s28",
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for קיה פיקנטו, model years 2021-2025 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=37&modle=847&year=2025&gear=1",
+      "access": "opened in a browser by the lead (page text read by script)",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "s29",
+      "type": "press (averages of garage quotes)",
+      "title": "bizportal (26.12.2026): averages of garage quotes from January 2025 to June 2026 for small and major services, per model; VAT not stated for the per-model figures; no model years or engines",
+      "url": "https://www.bizportal.co.il/car/news/article/20053666",
+      "access": "opened by a research agent and by an independent checker through page extracts (2026-12-30); not viewed in a browser by the lead",
+      "date": "2026-12-30"
     }
   ],
   "services": [
@@ -394,7 +411,7 @@
           "priceMin": 30,
           "priceMax": 290,
           "priceSource": "s8, s19, s22",
-          "priceBasis": "per unit; catalogue page. Prices read December 2026: Talcar (Kia importer) parts price list: 220.34 before VAT as printed (260.00 with 18% VAT added by us), original, part number 28113-G6000 (importer row names the Picanto from 2017; a change of filter for the 2021 engine is not excluded) [s19]; Shaked Parts: 30, VAT not stated, aftermarket (unbranded, 'פיקנטו 1.0 1.2 מ21') [s22]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "priceBasis": "per unit; catalogue page. Prices read December 2026: Talcar (Kia importer) parts price list: 176.27 before VAT as printed (208.00 with 18% VAT added by us), original, part number 28113-G6850 (importer row names the Picanto 21) [s19]; Shaked Parts: 30, VAT not stated, aftermarket (unbranded, 'פיקנטו 1.0 1.2 מ21') [s22]. Not in the range (the importer's row names the Picanto 17): Talcar: 220.34 before VAT (260.00 with 18% VAT added by us), original, part number 28113-G6000 [s19]. The top of the range (290) is the generic catalogue's 'original' figure. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
           "totalMin": 30,
           "totalMax": 290
         }
@@ -492,10 +509,13 @@
           "quantity": 4,
           "unit": "יחידה",
           "spec": "Generic 74, Bosch 78, NGK 120, Denso 125, original 160, Champion 225. The shop page does not say whether the price is per plug or per set.",
-          "priceMin": 74,
-          "priceMax": 225,
-          "priceSource": "s8",
-          "priceBasis": "unknown: page does not say per plug or per set"
+          "priceMin": 230.01,
+          "priceMax": 230.01,
+          "priceSource": "s19",
+          "priceBasis": "Earlier catalogue prices (74-225, per plug or per set not stated) are no longer in the range. One seller only: the importer. Prices read December 2026: Talcar (Kia importer) parts price list: 194.92 before VAT as printed (230.01 with 18% VAT added by us), original, part number 18876-11092 (price per plug; importer row names the Picanto 21) [s19].",
+          "totalMin": 920.04,
+          "totalMax": 920.04,
+          "totalNote": "price multiplied by 4 plugs; the importer's list does not say per plug or per set, one catalogue number is read as one plug (our reading)"
         }
       ],
       "labourHours": {
@@ -509,20 +529,21 @@
         "s25",
         "s1",
         "s2",
-        "s3"
+        "s3",
+        "s19"
       ],
       "notes": "IMPORTER DOCUMENT [s25]: Smartstream G1.2: 'החלף כל 150,000 ק\"מ', no months printed (p. 8-16). | Earlier notes: 150,000 km with unleaded fuel in both the Europe and general columns; no time limit given. Quantity 4 assumes the 1.2 is a 4-cylinder (general knowledge; the opened sources only state 3 cylinders for the 1.0).",
       "cost": {
         "type": "estimated",
-        "partsMin": 74,
-        "partsMax": 225,
-        "independentMin": 164,
-        "independentMax": 545,
-        "authorizedMin": 209,
-        "authorizedMax": 705
+        "partsMin": 920,
+        "partsMax": 920,
+        "independentMin": 1010,
+        "independentMax": 1240,
+        "authorizedMin": 1055,
+        "authorizedMax": 1400
       },
-      "costMin": 164,
-      "costMax": 705,
+      "costMin": 1010,
+      "costMax": 1400,
       "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
     },
     {
@@ -677,14 +698,59 @@
       "provider": "AD Raanana, price for model 2021 and newer; incl. labour and VAT; filters and brake fluid are extra",
       "date": "2026-12",
       "sourceId": "s26"
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), קיה פיקנטו, שנתונים 2021-2025 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 280,
+      "priceMax": 700,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s28",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), קיה פיקנטו, שנתונים 2021-2024 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 320,
+      "priceMax": 899,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s28",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), קיה פיקנטו, שנתונים 2021-2022 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 849,
+      "priceMax": 899,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s28",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), קיה פיקנטו, שנתון 2021; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 420,
+      "priceMax": 699,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s28",
+      "galgalimSweep": true
+    },
+    {
+      "service": "ממוצע הצעות מחיר של מוסכים לטיפול קטן, קיה פיקנטו (שנתון ומנוע לא מצוינים; הצעות מינואר 2025 עד יוני 2026); מע\"מ לא מצוין",
+      "price": 545,
+      "priceMax": null,
+      "provider": "ממוצע הצעות מחיר (bizportal)",
+      "date": "2026-12-26",
+      "sourceId": "s29"
     }
   ],
   "missing": [
     "Confirmation from an Israeli Kia source that the Europe column applies",
     "Part prices confirmed for the newer engine",
-    "Spark plug price basis",
     "Brake fluid and coolant prices",
-    "Any service price for this version"
+    "Any service price for this version",
+    "Coolant: the importer's 2021 AMT manual prints the first change at 210,000 km, Kia's 2024 Hebrew online manual for the Picanto prints 180,000 km; which applies to which years is not settled",
+    "Which air filter fits which years: the importer lists 28113-G6000 for the Picanto 17 and 28113-G6850 for the Picanto 21"
   ],
   "status": "DRAFT - Europe-column schedule for the newer engine; single source per item",
   "checkedAgainstSources": "2026-12-02",
@@ -709,12 +775,21 @@
     },
     {
       "part": "מסנן אוויר",
-      "partNumber": "28113-G6000",
-      "price": 260.0,
-      "priceWithoutVat": 220.34,
+      "partNumber": "28113-G6850",
+      "price": 208.0,
+      "priceWithoutVat": 176.27,
       "original": true,
       "sourceId": "s19",
-      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer row names the Picanto from 2017; a change of filter for the 2021 engine is not excluded"
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer row names the Picanto 21; the 28113-G6000 row already in the range names the Picanto 17"
+    },
+    {
+      "part": "מצת",
+      "partNumber": "18876-11092",
+      "price": 230.01,
+      "priceWithoutVat": 194.92,
+      "original": true,
+      "sourceId": "s19",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. price per plug; importer row names the Picanto 21"
     }
   ],
   "notes": "YEARS (2026-12-26): extended from 2024 to 2025. The facelifted 2025 car keeps the 1.2 engine and gearbox [s27], and the registry shows PICANTO with engine G4LF in 2024-2026. 2026 is left out: from June 2026 a 1.0 three-cylinder (registry code G3LG) is sold under the same name. The schedule was not re-read for the facelift; the file name keeps '2021-2024'. | ENGINE CODES (2026-12-27): years 2021-2026 (were 2021-2025), registry engine codes G4LF. Registry: PICANTO G4LF in 2021-2026; 2021 also has G4LA (previous generation) and 2026 also has G3LG (the new 1.0), which now get no schedule from this file. The file name keeps its old years."

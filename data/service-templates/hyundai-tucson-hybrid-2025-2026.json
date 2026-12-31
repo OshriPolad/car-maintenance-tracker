@@ -149,7 +149,7 @@
       "type": "importer parts price list",
       "title": "Colmobil spare-parts price list for Hyundai (HYU.PDF, 495 pages, about 22,000 rows; the page says the list is in force from 03.01.2024). Rows give catalogue number, description, price before VAT and availability; they do not name car models, so fit to the car comes from the part number. Each row used was read twice by the lead on 2026-12-25",
       "url": "https://prodmedia.colmobil.co.il/spare-parts/HYU.PDF",
-      "access": "not reopened in this round; taken from the project's hyundai-elantra.json (s15), originally: opened in a browser by the lead (PDF text read by position)",
+      "access": "not reopened in this round; taken from the project's hyundai-elantra.json (s15), originally: opened in a browser by the lead (PDF text read by position); the rows behind the prices dated December 30 were read in a browser by the lead on 2026-12-30, twice, both readings equal",
       "date": "2026-12-25"
     },
     {
@@ -191,6 +191,23 @@
       "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/113136",
       "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead",
       "date": "read 2026-12"
+    },
+    {
+      "id": "s19",
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for יונדאי טוסון, model years 2025-2025 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=22&modle=287&year=2025&gear=1",
+      "access": "opened in a browser by the lead (page text read by script)",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "s20",
+      "type": "press (averages of garage quotes)",
+      "title": "bizportal (26.12.2026): averages of garage quotes from January 2025 to June 2026 for small and major services, per model; VAT not stated for the per-model figures; no model years or engines",
+      "url": "https://www.bizportal.co.il/car/news/article/20053666",
+      "access": "opened by a research agent and by an independent checker through page extracts (2026-12-30); not viewed in a browser by the lead",
+      "date": "2026-12-30"
     }
   ],
   "services": [
@@ -224,9 +241,9 @@
           "unit": "יחידה",
           "spec": "VPARTS titles name Tucson from 21 / from 22 and the fitment list includes Hybrid; 263502M000 and 263502M100, 120 NIS each (s7, s8). The catalogue page for the G4FT hybrid lists both numbers (s9)",
           "priceMin": 120,
-          "priceMax": 120,
-          "priceSource": "s7, s8",
-          "priceBasis": "per unit"
+          "priceMax": 194.43,
+          "priceSource": "s7, s8, s13",
+          "priceBasis": "per unit. Prices read December 2026: Colmobil (importer) parts price list: 164.77 before VAT as printed (194.43 with 18% VAT added by us), original, part number 26350-2M100 (listed as an oil-filter kit with sealing ring; 26350-2M000 carries the same price) [s13]."
         }
       ],
       "labourHours": {
@@ -238,20 +255,21 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s1",
-        "s18"
+        "s18",
+        "s13"
       ],
       "notes": "Colmobil Hebrew owner's manual Tucson hybrid 2025, read by the project lead (s1). Oil and filter replaced at every column.",
       "cost": {
         "type": "estimated",
         "partsMin": 299,
-        "partsMax": 299,
+        "partsMax": 373,
         "independentMin": 539,
-        "independentMax": 739,
+        "independentMax": 813,
         "authorizedMin": 659,
-        "authorizedMax": 959
+        "authorizedMax": 1033
       },
       "costMin": 539,
-      "costMax": 959,
+      "costMax": 1033,
       "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model."
     },
     {
@@ -268,11 +286,11 @@
           "name": "מסנן אוויר",
           "quantity": 1,
           "unit": "יחידה",
-          "spec": "US catalogue lists 28113-P0400 for the 2025 Tucson Hybrid (s11); not confirmed for Israeli cars. No Israeli price found",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "spec": "US catalogue lists 28113-P0400 for the 2025 Tucson Hybrid (s11); not confirmed for Israeli cars.",
+          "priceMin": 196.89,
+          "priceMax": 196.89,
+          "priceSource": "s13",
+          "priceBasis": "ESTIMATE: the importer price in this range is for a part number that is only a candidate for this car (see spec); the importer's list does not name car models. One seller only: the importer. Prices read December 2026: Colmobil (importer) parts price list: 166.86 before VAT as printed (196.89 with 18% VAT added by us), original, part number 28113-P0400 (the importer's list does not name car models; fit rests on the part number) [s13]."
         }
       ],
       "labourHours": {
@@ -283,9 +301,22 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
-        "s1"
+        "s1",
+        "s13"
       ],
-      "notes": "Colmobil Hebrew owner's manual Tucson hybrid 2025, read by the project lead (s1). Replaced at every column."
+      "notes": "Colmobil Hebrew owner's manual Tucson hybrid 2025, read by the project lead (s1). Replaced at every column.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 197,
+        "partsMax": 197,
+        "independentMin": 257,
+        "independentMax": 317,
+        "authorizedMin": 287,
+        "authorizedMax": 377
+      },
+      "costMin": 257,
+      "costMax": 377,
+      "costNote": "Parts + labour, estimate."
     },
     {
       "id": "cabin-filter",
@@ -365,11 +396,14 @@
           "name": "מצת",
           "quantity": 4,
           "unit": "יחידה",
-          "spec": "US catalogue lists 18875-08085 (4 needed) for 2025 Tucson TCI/GDI; it does not name the hybrid. No Israeli price found",
-          "priceMin": null,
-          "priceMax": null,
-          "priceSource": "",
-          "priceBasis": "unknown"
+          "spec": "US catalogue lists 18875-08085 (4 needed) for 2025 Tucson TCI/GDI; it does not name the hybrid.",
+          "priceMin": 216.59,
+          "priceMax": 216.59,
+          "priceSource": "s13",
+          "priceBasis": "ESTIMATE: the importer price in this range is for a part number that is only a candidate for this car (see spec); the importer's list does not name car models. One seller only: the importer. Prices read December 2026: Colmobil (importer) parts price list: 183.55 before VAT as printed (216.59 with 18% VAT added by us), original, part number 18875-08085 (price per plug; the importer's list does not name car models; fit rests on the part number) [s13].",
+          "totalMin": 866.36,
+          "totalMax": 866.36,
+          "totalNote": "price multiplied by 4 plugs; the importer's list does not say per plug or per set, one catalogue number is read as one plug (our reading)"
         }
       ],
       "labourHours": {
@@ -380,10 +414,23 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
-        "s1"
+        "s1",
+        "s13"
       ],
       "notes": "IMPORTER DOCUMENT [s1]: the table prints R in the 75,000 and 120,000 km columns only (confirmed from the page image). Recorded as first at 75,000 km and again 45,000 km later, exactly as printed; the table ends at 120,000 km and gives no further step. | Colmobil Hebrew owner's manual Tucson hybrid 2025, read by the project lead (s1). NEEDS VISUAL CHECK: replacement marks were read at the 5th and 8th columns (75,000 km / 60 months and 120,000 km / 96 months) by text position. These are not equal steps, so no repeat interval is recorded; check the page image.",
-      "noteHe": "לפי ספר הרכב של היבואן: החלפה ב-75,000 ק\"מ וב-120,000 ק\"מ. הטבלה מסתיימת ב-120,000 ק\"מ."
+      "noteHe": "לפי ספר הרכב של היבואן: החלפה ב-75,000 ק\"מ וב-120,000 ק\"מ. הטבלה מסתיימת ב-120,000 ק\"מ.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 866,
+        "partsMax": 866,
+        "independentMin": 956,
+        "independentMax": 1186,
+        "authorizedMin": 1001,
+        "authorizedMax": 1346
+      },
+      "costMin": 956,
+      "costMax": 1346,
+      "costNote": "Parts + labour, estimate."
     },
     {
       "id": "hsg-belt",
@@ -526,6 +573,23 @@
       "date": "2026-12-04",
       "sourceId": "s14",
       "note": "Not Tucson-specific"
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), יונדאי טוסון, שנתון 2025; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 449,
+      "priceMax": 850,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s19",
+      "galgalimSweep": true
+    },
+    {
+      "service": "ממוצע הצעות מחיר של מוסכים לטיפול קטן, יונדאי טוסון (שנתון ומנוע לא מצוינים; הצעות מינואר 2025 עד יוני 2026); מע\"מ לא מצוין",
+      "price": 567,
+      "priceMax": null,
+      "provider": "ממוצע הצעות מחיר (bizportal)",
+      "date": "2026-12-26",
+      "sourceId": "s20"
     }
   ],
   "importerPartPrices": [
@@ -546,6 +610,33 @@
       "original": true,
       "sourceId": "s13",
       "note": "1 L; names no models"
+    },
+    {
+      "part": "מסנן שמן",
+      "partNumber": "26350-2M100",
+      "price": 194.43,
+      "priceWithoutVat": 164.77,
+      "original": true,
+      "sourceId": "s13",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. listed as an oil-filter kit with sealing ring; 26350-2M000 carries the same price"
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "28113-P0400",
+      "price": 196.89,
+      "priceWithoutVat": 166.86,
+      "original": true,
+      "sourceId": "s13",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's list does not name car models; fit rests on the part number"
+    },
+    {
+      "part": "מצת",
+      "partNumber": "18875-08085",
+      "price": 216.59,
+      "priceWithoutVat": 183.55,
+      "original": true,
+      "sourceId": "s13",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. price per plug; the importer's list does not name car models; fit rests on the part number"
     }
   ],
   "missing": [

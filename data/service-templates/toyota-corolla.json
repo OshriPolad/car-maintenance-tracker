@@ -289,6 +289,31 @@
       "url": "https://www.ynet.co.il/articles/0,7340,L-5705749,00.html",
       "access": "opened by a research agent and re-opened by an independent checker (2026-12-25)",
       "date": "2020-04-08"
+    },
+    {
+      "id": "s33",
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for טויוטה קורולה, model years 2019-2025 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=9&modle=264&year=2025&gear=1",
+      "access": "opened in a browser by the lead (page text read by script)",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "s34",
+      "type": "forum (owner's report)",
+      "title": "carsforum: Toyota Corolla hybrid 2019 at 150,000 km - quote from an authorized Toyota garage and an offer from a mechanic in the owner's moshav (27.09.2025)",
+      "url": "https://carsforum.co.il/topic/746795-%D7%94%D7%AA%D7%99%D7%99%D7%A2%D7%A6%D7%95%D7%AA-%D7%91%D7%A0%D7%95%D7%92%D7%A2-%D7%9C%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%91%D7%98%D7%95%D7%99%D7%95%D7%98%D7%90/",
+      "access": "opened by a research agent and by an independent checker through page extracts (2026-12-30); not viewed in a browser by the lead",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "s35",
+      "type": "press (averages of garage quotes)",
+      "title": "bizportal (26.12.2026): averages of garage quotes from January 2025 to June 2026 for small and major services, per model; VAT not stated for the per-model figures; no model years or engines",
+      "url": "https://www.bizportal.co.il/car/news/article/20053666",
+      "access": "opened by a research agent and by an independent checker through page extracts (2026-12-30); not viewed in a browser by the lead",
+      "date": "2026-12-30"
     }
   ],
   "services": [
@@ -821,6 +846,92 @@
       "provider": "Cumulative total printed by ynet, attributed to the importer's service department; VAT not stated; not to be divided per visit",
       "date": "2020-04-08",
       "sourceId": "s32"
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), טויוטה קורולה, שנתונים 2019-2025 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 280,
+      "priceMax": 840,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s33",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), טויוטה קורולה, שנתונים 2019-2024 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 280,
+      "priceMax": 990,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s33",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 45,000 ק\"מ (או שלוש שנים), טויוטה קורולה, שנתונים 2019-2022 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 320,
+      "priceMax": 950,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s33",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), טויוטה קורולה, שנתונים 2019-2021 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 500,
+      "priceMax": 2790,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s33",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), טויוטה קורולה, שנתונים 2019-2022 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 490,
+      "priceMax": 1700,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s33",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 120,000 ק\"מ ומעלה (או שמונה שנים), טויוטה קורולה, שנתונים 2019-2023 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 549,
+      "priceMax": 2400,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s33",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טיפול ב-150,000 ק\"מ, טויוטה קורולה היברידית 2019 - הצעת מחיר ממוסך מורשה טויוטה ('סביב 2000'); תכולה ומע\"מ לא מצוינים",
+      "price": 2000,
+      "priceMax": null,
+      "provider": "מוסך מורשה טויוטה (הצעת מחיר, דיווח בעלים בפורום)",
+      "date": "2025-09-27",
+      "sourceId": "s34"
+    },
+    {
+      "service": "טיפול ב-150,000 ק\"מ, טויוטה קורולה היברידית 2019 - הצעה ממכונאי במושב של בעל הרכב (מול הצעת המוסך המורשה, כ-2,000); תכולה ומע\"מ לא מצוינים",
+      "price": 700,
+      "priceMax": null,
+      "provider": "מכונאי במושב (הצעה, דיווח בעלים בפורום)",
+      "date": "2025-09-27",
+      "sourceId": "s34"
+    },
+    {
+      "service": "ממוצע הצעות מחיר של מוסכים לטיפול קטן, טויוטה קורולה (שנתון ומנוע לא מצוינים; הצעות מינואר 2025 עד יוני 2026); מע\"מ לא מצוין",
+      "price": 548,
+      "priceMax": null,
+      "provider": "ממוצע הצעות מחיר (bizportal)",
+      "date": "2026-12-26",
+      "sourceId": "s35"
+    },
+    {
+      "service": "ממוצע הצעות מחיר של מוסכים לטיפול גדול, טויוטה קורולה (שנתון ומנוע לא מצוינים; הצעות מינואר 2025 עד יוני 2026); מע\"מ לא מצוין",
+      "price": 1133,
+      "priceMax": null,
+      "provider": "ממוצע הצעות מחיר (bizportal)",
+      "date": "2026-12-26",
+      "sourceId": "s35"
     }
   ],
   "missing": [

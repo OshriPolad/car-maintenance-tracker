@@ -237,6 +237,23 @@
       "url": "https://vagisrael.co.il/dsg-il",
       "access": "opened by a research agent and re-opened by an independent checker (2026-12-25)",
       "date": "no date; read 2026-12"
+    },
+    {
+      "id": "s27",
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for סיאט איביזה, model years 2017-2024 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=28&modle=514&year=2024&gear=1",
+      "access": "opened in a browser by the lead (page text read by script)",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "s28",
+      "type": "press (averages of garage quotes)",
+      "title": "mako (22.10.2026), data attributed to Galgalim: weighted averages of garage quotes from January 2025 to June 2026 for a major service (usually 90,000 or 120,000 km, with spark plugs and filters), per model; VAT not stated; no model years or engines",
+      "url": "https://www.mako.co.il/finances-consumer/Article-ad11134cde261a1026.htm",
+      "access": "opened by a research agent and by an independent checker through page extracts (2026-12-30); not viewed in a browser by the lead",
+      "date": "2026-12-30"
     }
   ],
   "services": [
@@ -421,7 +438,10 @@
           "priceMin": 99,
           "priceMax": 99,
           "priceBasis": "unknown",
-          "priceSource": "s9"
+          "priceSource": "s9",
+          "totalMin": 297,
+          "totalMax": 297,
+          "totalNote": "price multiplied by 3 plugs. The shop pages do not say whether the price is per plug or per set. Importer price lists read in December 2026 (Colmobil, Talcar, Delek) show plug prices of about 62-300 NIS with VAT per catalogue number, which we read as one plug, so these shop figures are treated as per plug and multiplied by the number of plugs. This is our assumption, not something the pages state."
         }
       ],
       "labourHours": {
@@ -439,16 +459,16 @@
       "notes": "ISRAELI BASIS: importer (Champion Motors) service table published by auto.co.il with Engie, 16.09.2016 (s2): 15,000 km oil + oil filter; 30,000 km adds air filter and cabin filter; 60,000 km adds spark plugs; by km or once a year. The table is for the PREVIOUS generation Ibiza (same 1.0 TSI engine family from 2015); not confirmed for 2017+. Earlier value from the sister model (Arona, third-party schedule): 60,000 km / 48 months (agrees).",
       "cost": {
         "type": "estimated",
-        "partsMin": 99,
-        "partsMax": 99,
-        "independentMin": 189,
-        "independentMax": 419,
-        "authorizedMin": 234,
-        "authorizedMax": 579
+        "partsMin": 297,
+        "partsMax": 297,
+        "independentMin": 387,
+        "independentMax": 617,
+        "authorizedMin": 432,
+        "authorizedMax": 777
       },
-      "costMin": 189,
-      "costMax": 579,
-      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+      "costMin": 387,
+      "costMax": 777,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model. The plug total assumes the shop prices are per plug (the pages do not say)."
     },
     {
       "id": "brake-fluid",
@@ -715,6 +735,59 @@
       "provider": "VAG Israel, one independent garage; incl. oil, labour and consumables; VAT not stated; names the DQ200 gearbox, not the car. The 60,000 km interval on that page is the garage's own recommendation and is NOT used.",
       "date": "2026-12",
       "sourceId": "s26"
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), סיאט איביזה, שנתונים 2017-2024 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 250,
+      "priceMax": 1000,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s27",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), סיאט איביזה, שנתונים 2017-2024 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 250,
+      "priceMax": 2480,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s27",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), סיאט איביזה, שנתונים 2017-2021 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 350,
+      "priceMax": 2900,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s27",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), סיאט איביזה, שנתונים 2017-2021 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 449,
+      "priceMax": 2999,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s27",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 120,000 ק\"מ ומעלה (או שמונה שנים), סיאט איביזה, שנתונים 2017-2019 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 499,
+      "priceMax": 3700,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s27",
+      "galgalimSweep": true
+    },
+    {
+      "service": "ממוצע משוקלל של הצעות מחיר ממוסכים לטיפול גדול (בדרך כלל 90 או 120 אלף ק\"מ, כולל מצתים ומסננים), סיאט איביזה (שנתון ומנוע לא מצוינים; הצעות מינואר 2025 עד יוני 2026); מע\"מ לא מצוין",
+      "price": 1497,
+      "priceMax": null,
+      "provider": "ממוצע הצעות מחיר (mako, נתוני גלגלים)",
+      "date": "2026-10-22",
+      "sourceId": "s28"
     }
   ],
   "missing": [

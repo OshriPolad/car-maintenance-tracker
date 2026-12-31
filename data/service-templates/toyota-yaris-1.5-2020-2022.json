@@ -12,17 +12,17 @@
       "M15A"
     ],
     "engineCodeRequired": true,
-    "note": "Registry (data.gov.il, read 2026-12-31): plain 'YARIS' with engine M15A: 2,973 cars of model years 2020-2022, model code MXPA11 in the samples [s10]. The file stops at 2022 because from 2023 the same name and engine code also carry the hybrid (MXPH11) and the matcher cannot tell them apart."
+    "note": "Registry (data.gov.il, read 2026-12-31, re-checked 2027-01-01): plain 'YARIS' with engine M15A, by model code: 2020: 266 petrol (MXPA11) / 0 hybrid (MXPH11); 2021: 2,010 / 0; 2022: 696 / 1; 2023: 93 / 2; 2024: 3 / 7; 2025: 0 / 225; 2026: 0 / 171 [s10]. The file stops at 2022: from 2023 the same name and engine code increasingly carry the hybrid, the matcher cannot tell them apart, and the importer attaches a different sheet (July 2023) to those years. One 2022 hybrid is caught by this file."
   },
   "vehicleType": "CAR",
   "yearFrom": 2020,
   "yearTo": 2022,
   "engine": {
     "fuelType": "PETROL",
-    "displacementCc": 1490,
+    "displacementCc": null,
     "engineCode": "M15A-FKS",
     "transmission": "CVT automatic",
-    "note": "4th generation (XP210, model code MXPA11) 1.5 petrol. Engine code is printed on the importer's maintenance sheets [s1, s2]; the displacement is taken from toyota-yaris-hybrid-2021-2026.json (same M15A engine family) and the gearbox from the sheet's CVT row. Registered in Israel as plain 'YARIS' [s10]."
+    "note": "Model code MXPA11, 1.5 petrol. Engine code is printed on the importer's maintenance sheets [s1, s2]; the displacement in cc is not printed there and is left empty; the gearbox comes from the sheet's CVT row. Registered in Israel as plain 'YARIS' [s10]."
   },
   "israelInterval": {
     "firstAtKm": 15000,
@@ -34,7 +34,7 @@
   "collectedBy": "Oshri (with Claude; importer documents read by the lead)",
   "collectedAt": "2026-12-31",
   "verified": false,
-  "notes": "Built on 2026-12-31 from the importer's own maintenance sheets and parts price list. Not researched by an agent and not re-checked by an independent checker. Vacuum pump: the sheet says 'replace every 200,000 km'; recorded here, not a service entry.",
+  "notes": "Built on 2026-12-31 from the importer's own maintenance sheets and parts price list. Not researched by an agent. Re-checked by an independent checker on 2027-01-01: schedule, fluids, importer parts, registry counts and arithmetic confirmed; the copied shop prices could not be opened. Vacuum pump: the sheet says 'replace every 200,000 km'; recorded here, not a service entry.",
   "sources": [
     {
       "id": "s1",
@@ -47,7 +47,7 @@
     {
       "id": "s2",
       "type": "importer document",
-      "title": "Union Motors (Toyota importer) maintenance sheet 'לוח אחזקה - Yaris GAS MXPA11', engine M15A-FKS, new layout dated July 2023; listed for 'Yaris' 2023-2025. Differs from the 2020 sheet: air-conditioning filter replaced at every service, fuel filter at 120,000 km / 96 months, spark plugs at 90,000 km / 72 months. For 2021-2023 the books app's 'Yaris' entry opens the Yaris Cross sheet instead.",
+      "title": "Union Motors (Toyota importer) maintenance sheet 'לוח אחזקה - Yaris GAS MXPA11', engine M15A-FKS, new layout dated July 2023; listed for 'Yaris' 2023-2025. Differs from the 2020 sheet: air-conditioning filter replaced at every service, fuel filter at 120,000 km / 96 months, spark plugs at 90,000 km / 72 months. Its fluids table also differs: CVT fluid 8.1 L, coolant 5.1 L, and 5W-20 added to the oil grades. For 2021-2023 the books app's 'Yaris' entry opens the Yaris Cross sheet instead.",
       "url": "https://books.union-motors.co.il/app/api/files/1192/download",
       "access": "PDF bytes fetched on the importer's site; text layer read with pdf.js by coordinates by the lead on 2026-12-31 (read once)",
       "date": "2023-07"
@@ -112,9 +112,9 @@
     {
       "id": "s10",
       "type": "government registry",
-      "title": "Ministry of Transport vehicle registry (data.gov.il): plain 'YARIS' with engine code M15A: 266 cars of 2020, 2,010 of 2021, 697 of 2022 (model code MXPA11 in the samples), then 95 of 2023, 10 of 2024, 225 of 2025, where the samples also show the hybrid's code MXPH11",
+      "title": "Ministry of Transport vehicle registry (data.gov.il): plain 'YARIS' with engine code M15A, by model code: 2020: 266 petrol (MXPA11) / 0 hybrid (MXPH11); 2021: 2,010 / 0; 2022: 696 / 1; 2023: 93 / 2; 2024: 3 / 7; 2025: 0 / 225; 2026: 0 / 171",
       "url": "https://data.gov.il/dataset/private-and-commercial-vehicles/resource/053cea08-09bc-40ec-8f7a-156f0677aff3",
-      "access": "datastore API queried in a browser by the lead on 2026-12-31 (counts by model name, engine code and year; model codes from distinct samples)",
+      "access": "datastore API queried in a browser by the lead on 2026-12-31 (counts by model name, engine code and year; model codes from distinct samples); counts and the per-year model-code split re-read by an independent checker on 2027-01-01",
       "date": "2026-12-31"
     },
     {
@@ -122,7 +122,7 @@
       "type": "foreign parts listing (fitment lead only)",
       "title": "eBay UK seller listing: 'Genuine Toyota Yaris oil filter MXPA11 2020 to 2022, OEM part 90915-YZZM3'. Used only as the lead for the oil filter number; no price taken.",
       "url": "https://www.ebay.com/itm/165320460521",
-      "access": "search result title and text read on 2026-12-31; page not opened",
+      "access": "search result title and text read by the lead on 2026-12-31; the same item opened by an independent checker through ebay.de on 2027-01-01 (title as quoted; the description lists MXPA11 / M15A-FKS 2020-2022)",
       "date": "2026-12-31"
     },
     {
@@ -169,7 +169,7 @@
           "spec": "IMPORTER SHEET [s1]: 3.4 L; 0W-16, 0W-20 or 5W-30.",
           "priceMin": 150,
           "priceMax": 199,
-          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per pack of 0W-16: 150 for a 4 L pack, 199 for a 5 L pack, VAT not stated [s4]; one pack covers the 3.4 L fill. Copied from toyota-yaris-hybrid-2021-2026.json, not reopened.",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per pack of 0W-16: 150 for a 4 L pack, 199 for a 5 L pack, VAT not stated [s4]; one pack covers the 3.4 L fill. Copied from toyota-yaris-hybrid-2021-2026.json, not reopened. Not in the range: the one importer oil row that names 'YARIS 2020 GAS' is 08880-84081 ('0W16-AFE', 1 L bottle), 260.86 before VAT (307.81 with VAT) [s3]; four bottles for the 3.4 L fill would be about 1,231, more than six times the shop pack, so it is cited and not used for the estimate.",
           "priceSource": "s4",
           "totalMin": 150,
           "totalMax": 199
@@ -188,7 +188,7 @@
       "labourHours": {
         "min": 0.8,
         "max": 1.1,
-        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 19 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
         "estimate": true
       },
       "sourcesCount": 1,
@@ -200,7 +200,7 @@
         "s5",
         "s11"
       ],
-      "notes": "IMPORTER DOCUMENT [s1]: engine oil and oil filter: 'בהופעת התראת החלפת שמן / לאחר 15,000 ק\"מ / לאחר 12 חודשים (הקודם)' - when the car's oil-change alert appears, or after 15,000 km, or after 12 months, whichever comes first. Severe use: 7,500 km / 6 months. The July 2023 sheet [s2] replaces both every 15,000 km / 12 months.",
+      "notes": "IMPORTER DOCUMENT [s1]: engine oil and oil filter: 'בהופעת התראת החלפת שמן / לאחר 15000ק\"מ / לאחר 12 חודשים (הקודם)' - when the car's oil-change alert appears, or after 15,000 km, or after 12 months, whichever comes first. Severe use: 7,500 km / 6 months. The July 2023 sheet [s2] replaces both every 15,000 km / 12 months.",
       "cost": {
         "type": "estimated",
         "partsMin": 235,
@@ -212,7 +212,7 @@
       },
       "costMin": 475,
       "costMax": 995,
-      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model. The oil filter price is an estimate.",
+      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model. The oil price is a by-grade estimate and the oil filter price is an estimate.",
       "noteHe": "מרווח לפי לוח האחזקה של היבואן (או כשמופיעה התראת החלפת שמן ברכב). מחיר מסנן השמן הוא הערכה."
     },
     {
@@ -238,7 +238,7 @@
       "labourHours": {
         "min": 0.2,
         "max": 0.4,
-        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 18 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
         "estimate": true
       },
       "sourcesCount": 1,
@@ -276,7 +276,7 @@
       "labourHours": {
         "min": 0.4,
         "max": 0.6,
-        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 13 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
         "estimate": true
       },
       "sourcesCount": 1,
@@ -324,7 +324,7 @@
       "labourHours": {
         "min": 0.2,
         "max": 0.3,
-        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 15 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
         "estimate": true
       },
       "sourcesCount": 1,
@@ -367,13 +367,13 @@
           "priceSource": "s3",
           "totalMin": 597.63,
           "totalMax": 597.63,
-          "totalNote": "price per plug multiplied by 3 plugs; the quantity follows toyota-yaris-hybrid-2021-2026.json (same M15A engine family, three cylinders per its sources), the sheet prints no quantity"
+          "totalNote": "ESTIMATE of quantity: price per plug multiplied by 3 plugs. The quantity follows toyota-yaris-hybrid-2021-2026.json (same M15A engine family); no source opened for this car (sheet, parts row, registry) states the number of plugs."
         }
       ],
       "labourHours": {
         "min": 0.3,
         "max": 0.8,
-        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 5 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
         "estimate": true
       },
       "sourcesCount": 1,
@@ -394,7 +394,8 @@
       },
       "costMin": 688,
       "costMax": 1078,
-      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model. The number of plugs (3) is not confirmed for this car.",
+      "noteHe": "מרווח לפי לוח האחזקה של היבואן. המחיר הוא הערכה: מחיר היבואן למצת כפול 3; מספר המצתים לא אומת לרכב זה."
     },
     {
       "id": "coolant",
@@ -423,7 +424,7 @@
       "labourHours": {
         "min": 0.5,
         "max": 0.6,
-        "origin": "ESTIMATE: the range of labour times sourced for this job on 19 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 3 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
         "estimate": true
       },
       "sourcesCount": 1,
@@ -464,14 +465,14 @@
           "spec": "Toyota 77103-K0030",
           "priceMin": 454.7,
           "priceMax": 454.7,
-          "priceBasis": "Per unit. Union Motors (Toyota importer) parts finder, read 2026-12-31: 385.34 before VAT as printed (454.70 with 18% VAT added by us), original, part number 77103-K0030 ('מסנן דלק'); the importer lists it for 'YARIS 2020 GAS' [s3].",
+          "priceBasis": "Per unit. Union Motors (Toyota importer) parts finder, read 2026-12-31: 385.34 before VAT as printed (454.70 with 18% VAT added by us), original, part number 77103-K0030 ('מסנן דלק'); the importer lists it for 'YARIS 2020 GAS' and 'CHR 2024' [s3].",
           "priceSource": "s3"
         }
       ],
       "labourHours": {
         "min": 0.8,
         "max": 0.9,
-        "origin": "ESTIMATE: the range of labour times sourced for this job on 4 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 3 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
         "estimate": true
       },
       "sourcesCount": 1,
@@ -596,18 +597,19 @@
     }
   ],
   "missing": [
-    "Independent checker pass (the file was built and read by the lead only)",
     "Oil filter: an Israeli source for the part number (the price is an estimate)",
     "Cabin filter price",
     "Aftermarket prices for air filter, spark plugs, fuel filter",
     "Cabin filter, spark plug and coolant months (the 2020 sheet prints none)",
-    "Model years 2023-2025 of the petrol car (about 100 cars share the name and engine code with the hybrid)",
+    "Model years 2023-2026 under the plain name 'YARIS' with engine M15A match no file: 96 petrol cars (93 of them 2023) and 405 hybrids",
     "Real service prices for the petrol car specifically (Galgalim ranges do not separate petrol from hybrid)",
     "Vacuum pump (200,000 km): part and price",
     "Labour hours: no source states them",
     "Hebrew owner's manual",
-    "A service booklet or invoice"
+    "A service booklet or invoice",
+    "Copied shop prices (oil, oil filter 85, brake fluid, coolant) could not be re-opened by the checker",
+    "Number of spark plugs and engine displacement from a source for this car"
   ],
   "status": "Schedule from the importer's own maintenance sheets (2020 edition read twice, 2023 edition once); part prices from the importer's list; the oil filter price is a labelled estimate; no cabin filter price; not verified by a booklet or invoice.",
-  "checkedAgainstSources": "2026-12-31: importer sheet rows read twice by the lead (text layer and page image); importer part prices read twice; no independent checker."
+  "checkedAgainstSources": "2027-01-01: independent checker re-read sheets 686 and 1192, the importer parts rows and the registry (all confirmed; 3 claims not supported by a source and now labelled; 8 copied shop pages could not be opened)."
 }

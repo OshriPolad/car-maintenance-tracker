@@ -16,7 +16,7 @@
       "COROLLA HEV",
       "COROLLA TS"
     ],
-    "note": "Names added on 2026-12-31 from registry counts (data.gov.il, model years 2019-2025, all with engine code 2ZR): COROLLA HB HSD (894 cars, sample model code ZWE211L), COROLLA HYBRID (569, ZWE219L), COROLLA HEV (181, ZWE219L), COROLLA TS (363, ZWE219). NOT added: plain 'COROLLA' - 2,455 cars with engine 2ZR are this hybrid (sample ZWE211L), but the same name also carries the 1ZR and M15A petrol cars, and the matcher has no per-name engine filter."
+    "note": "Names added on 2026-12-31 from registry counts (data.gov.il, model years 2019-2025, all with engine code 2ZR): COROLLA HB HSD (894 cars, sample model code ZWE211L), COROLLA HYBRID (569; ZWE211L to 2022, ZWE219L from 2023), COROLLA HEV (181, ZWE219L), COROLLA TS (363, ZWE219). NOT added: plain 'COROLLA' - 2,455 cars with engine 2ZR are this hybrid (sample ZWE211L), but the same name also carries the 1ZR and M15A petrol cars, and the matcher has no per-name engine filter."
   },
   "vehicleType": "CAR",
   "yearFrom": 2019,
@@ -323,7 +323,7 @@
     {
       "id": "s36",
       "type": "importer maintenance schedule (Hebrew, Union Motors)",
-      "title": "Union Motors (Toyota importer) maintenance sheet 'Corolla Hybrid ZWE219' (2ZR-FXE), new layout; listed in the importer's books app for year 2023 next to the ZWE211 sheet (which is listed for every year 2019-2025). Differs from the ZWE211 sheet: fuel filter replaced at 75,000 and 150,000 km (60 / 120 months), air-conditioning filter at every service, engine and hybrid coolant repeat every 75,000 km, transmission fluid inspected every 30,000 km, fluid: e-Transaxle Fluid TE 3 L. Found through the importer's manuals finder (books.union-motors.co.il).",
+      "title": "Union Motors (Toyota importer) maintenance sheet 'Corolla Hybrid ZWE219' (2ZR-FXE), new layout; listed in the importer's books app for year 2023 next to the ZWE211 sheet (which is listed for every year 2019-2025). Differs from the ZWE211 sheet: fuel filter replaced at 75,000 and 150,000 km (60 / 120 months), air-conditioning filter at every service, engine and hybrid coolant repeat every 75,000 km, transmission fluid inspected every 30,000 km, fluid: e-Transaxle Fluid TE 3 L, hybrid battery filter cleaned every 30,000 km. Found through the importer's manuals finder (books.union-motors.co.il).",
       "url": "https://books.union-motors.co.il/app/api/files/998/download",
       "access": "PDF bytes fetched on the importer's site; text layer read with pdf.js by coordinates (marks mapped to the km columns by position) by the lead on 2026-12-31; the rows that changed data were read a second time from the rendered image",
       "date": "2026-12-31"
@@ -936,9 +936,11 @@
     "Labour hours: no source states them.",
     "Confirmation of the non-hybrid petrol engine sold in Israel in this generation.",
     "Oil filter part number confirmed for this car",
-    "Fuel filter: the importer's ZWE219 sheet replaces it at 75,000 and 150,000 km (60 / 120 months); the ZWE211 sheet has no fuel filter row. Registry model codes show ZWE219 on 2024-2025 cars and ZWE211 on 2021 cars (single samples); not a service entry because one file covers both Importer price for the hybrid's fuel filter: 77103-K0040, 615.94 before VAT, listed for 'COROLLA 2019 SED H' (read 2026-12-31)",
     "Registry name plain 'COROLLA' with engine 2ZR (2,455 hybrid cars, 2019-2025) gets no schedule; needs a per-name engine filter in the matcher",
-    "Corolla 1.5 petrol (engine M15A, registered 2021-2024 as 'COROLLA SEDAN' / 'COROLLA', about 1,770 cars) has no file and no importer sheet was found for it"
+    "Corolla 1.5 petrol (engine M15A, registered 2021-2024 as 'COROLLA SEDAN' / 'COROLLA', about 1,770 cars) has no file and no importer sheet was found for it",
+    "Fuel filter: the importer's ZWE219 sheet replaces it at 75,000 and 150,000 km (60 / 120 months); the ZWE211 sheet has no fuel filter row. Importer price: 77103-K0040, 615.94 before VAT, listed for 'COROLLA 2019 SED H'. Not a service entry because one file covers both model codes",
+    "Registry model codes (checked 2027-01-01): ZWE211L only up to 2022; 2023: 441 ZWE211L and 4,762 ZWE219L; 2024-2026 only ZWE219. About 10,500 cars of 2023-2026 therefore follow the newer sheet (fuel filter, cabin filter every service, transmission inspection every 30,000 km) while this file gives the ZWE211 schedule",
+    "9 'COROLLA HYBRID' cars (2022-2023, make טויוטה יפן) carry model code ZVW51L, which is not a Corolla code, and match this file"
   ],
   "status": "DRAFT - interval and per-item schedule from the importer's maintenance schedule (ZWE211, 2019 sheet)",
   "checkedAgainstSources": "2026-12-02",

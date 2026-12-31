@@ -11,7 +11,7 @@
     "engineCodes": [
       "1ZR"
     ],
-    "note": "Registry (data.gov.il, read 2026-12-31): 'COROLLA SDN' with engine 1ZR: 2,820 cars of model years 2019-2021 [s14]. Plain 'COROLLA' with 1ZR (35 cars, 2019-2020) is not matched: that name also carries the hybrid. engineCodeRequired: a car entered without an engine code is not matched to this file (it keeps matching the hybrid file as before).",
+    "note": "Registry (data.gov.il, read 2026-12-31, re-checked 2027-01-01): 'COROLLA SDN' of model years 2019-2021 is always engine 1ZR, model code ZRE210L: 2,820 cars [s14]; no other engine uses the name. engineCodeRequired stays on: without it a car typed in by hand as Toyota Corolla with no engine code would get this file AND the hybrid file together; the cost is that a 'COROLLA SDN' saved without an engine code matches no file. Plain 'COROLLA' with 1ZR (35 cars) is not matched: 34 of them (2019) are the previous generation (ZRE181L), only the single 2020 car is ZRE210L, and that name also carries the hybrid.",
     "engineCodeRequired": true
   },
   "vehicleType": "CAR",
@@ -19,10 +19,10 @@
   "yearTo": 2021,
   "engine": {
     "fuelType": "PETROL",
-    "displacementCc": 1598,
+    "displacementCc": null,
     "engineCode": "1ZR-FAE",
     "transmission": "CVT automatic",
-    "note": "12th generation (E210, model code ZRE210) sedan, 1.6 petrol. Engine code and '1600' are printed on the importer's maintenance sheets [s1, s2]; the displacement in cc and the gearbox type are taken from the previous-generation file (same engine code) and the sheet's CVT row. Registered in Israel in model years 2019-2021 [s14]. The 1.5 petrol (engine M15A, registered 2021-2024 as 'COROLLA SEDAN' / 'COROLLA') is a different engine and is NOT covered."
+    "note": "12th generation (E210, model code ZRE210) sedan, 1.6 petrol. Engine code and '1600' are printed on the importer's maintenance sheets [s1, s2]; the sheets print '(1600)' and no exact displacement, so it is left empty; the gearbox type comes from the sheet's CVT row. Registered in Israel in model years 2019-2021 [s14]. The 1.5 petrol (engine M15A, registered 2021-2024 as 'COROLLA SEDAN' / 'COROLLA') is a different engine and is NOT covered."
   },
   "israelInterval": {
     "firstAtKm": 15000,
@@ -34,13 +34,13 @@
   "collectedBy": "Oshri (with Claude; importer documents read by the lead)",
   "collectedAt": "2026-12-31",
   "verified": false,
-  "notes": "Built on 2026-12-31 from the importer's own maintenance sheets and parts price list. Not researched by an agent and not re-checked by an independent checker. Vacuum pump: the sheet says 'replace every 195,000 km or 10 years'; recorded here, not a service entry.",
+  "notes": "Built on 2026-12-31 from the importer's own maintenance sheets and parts price list. Not researched by an agent. Re-checked by an independent checker on 2027-01-01: every interval, quantity, part number, importer price, registry count and cost block confirmed; the copied shop prices could not be opened. Vacuum pump: the sheet says 'replace every 195,000 km or 10 years'; recorded here, not a service entry.",
   "sources": [
     {
       "type": "importer document",
       "title": "Union Motors (Toyota importer) maintenance sheet 'לוח אחזקה - קורולה בנזין ZRE210', engine 1ZR-FAE (1600), dated 28.07.2020; the importer's books app lists it for the model 'Corolla Sedan', years 2020-2025",
       "url": "https://books.union-motors.co.il/app/api/files/1157/download",
-      "access": "PDF bytes fetched on the importer's site; text layer read with pdf.js by coordinates (marks mapped to the km columns by position) and read a second time from the rendered page image, by the lead on 2026-12-31",
+      "access": "PDF bytes fetched on the importer's site; text layer read with pdf.js by coordinates (marks mapped to the km columns by position) and read a second time from the rendered page image, by the lead on 2026-12-31; re-read by an independent checker on 2027-01-01",
       "date": "2020-07-28",
       "id": "s1"
     },
@@ -48,7 +48,7 @@
       "type": "importer document",
       "title": "Union Motors (Toyota importer) maintenance sheet 'לוח אחזקה - קורולה בנזין ZRE210', engine 1ZR-FAE (1600), dated 19.03.2019; listed for 'Corolla Sedan' 2019. Same rows as the 2020 sheet, except that no fuel filter row was found on it",
       "url": "https://books.union-motors.co.il/app/api/files/629/download",
-      "access": "PDF bytes fetched on the importer's site; text layer read with pdf.js by coordinates by the lead on 2026-12-31 (read once)",
+      "access": "PDF bytes fetched on the importer's site; text layer read with pdf.js by coordinates by the lead on 2026-12-31 (read once); re-read by an independent checker on 2027-01-01",
       "date": "2019-03-19",
       "id": "s2"
     },
@@ -56,7 +56,7 @@
       "type": "importer price list",
       "title": "Union Motors (Toyota importer) online parts finder: each item gives code, description, price before VAT, stock and the models the importer says it fits. The 2019 petrol sedan appears as 'COROLLA 2019 SED G' (the hybrid as 'COROLLA 2019 SED H')",
       "url": "https://online.toyota.co.il/toyota/parts/",
-      "access": "search endpoint of the page queried in a browser by the lead on 2026-12-31; every row used was read twice (a targeted query and a full-catalogue query)",
+      "access": "search endpoint of the page queried in a browser by the lead on 2026-12-31; every row used was read twice (a targeted query and a full-catalogue query); re-read by an independent checker on 2027-01-01",
       "date": "2026-12-31",
       "id": "s3"
     },
@@ -145,7 +145,7 @@
       "type": "government registry",
       "title": "Ministry of Transport vehicle registry (data.gov.il): 'COROLLA SDN' with engine code 1ZR: 1,617 cars of 2019, 1,059 of 2020, 144 of 2021, none later; plain 'COROLLA' with 1ZR: 34 of 2019, 1 of 2020",
       "url": "https://data.gov.il/dataset/private-and-commercial-vehicles/resource/053cea08-09bc-40ec-8f7a-156f0677aff3",
-      "access": "datastore API queried in a browser by the lead on 2026-12-31 (counts by model name, engine code and year)",
+      "access": "datastore API queried in a browser by the lead on 2026-12-31 (counts by model name, engine code and year); re-read by an independent checker on 2027-01-01",
       "date": "2026-12-31",
       "id": "s14"
     }
@@ -181,14 +181,14 @@
           "spec": "Toyota 04152-YZZA6: the shop's fitment list names Corolla 1.6 2009-2021 [s4].",
           "priceMin": 39,
           "priceMax": 135.7,
-          "priceBasis": "Per unit. Shop: 39, VAT not stated; fitment list names Corolla 1.6 2009-2021 [s4]. Union Motors (Toyota importer) parts finder, read 2026-12-31: 115.00 before VAT as printed (135.70 with 18% VAT added by us), original, part number 04152-YZZA6 ('מסנן שמן'); the importer lists it for 'COROLLA ATM 2009', 'אוריס 2013' and others [s3]. ESTIMATE for the top of the range: the importer's row for this number names the 1.6 Corolla of 2009 and the Auris 2013 (same engine family), not the 2019 sedan; no oil filter row names 'COROLLA 2019 SED G'.",
+          "priceBasis": "Per unit. Shop: 39, VAT not stated; fitment list names Corolla 1.6 2009-2021 [s4]. Union Motors (Toyota importer) parts finder, read 2026-12-31: 115.00 before VAT as printed (135.70 with 18% VAT added by us), original, part number 04152-YZZA6 ('מסנן שמן'); the importer lists it for 'COROLLA ATM 2009', 'אוריס 2013' and others [s3]. ESTIMATE for the top of the range: the importer's row for this number names 'COROLLA ATM 2009', 'אוריס 2013' and other models (the labels give no engine size), not the 2019 sedan; a second importer oil filter, 90915-YZZM3, also 115.00, names the hybrid sedan and the hatchback but not this car, so the filter type is not settled; no oil filter row names 'COROLLA 2019 SED G'.",
           "priceSource": "s4, s3"
         }
       ],
       "labourHours": {
         "min": 0.8,
         "max": 1.1,
-        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 19 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
         "estimate": true
       },
       "sourcesCount": 1,
@@ -212,7 +212,7 @@
       },
       "costMin": 459,
       "costMax": 1074,
-      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model."
+      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model. The oil price is a by-grade estimate; the top of the oil filter range is an estimate."
     },
     {
       "id": "cabin-filter",
@@ -238,7 +238,7 @@
       "labourHours": {
         "min": 0.2,
         "max": 0.4,
-        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 18 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
         "estimate": true
       },
       "sourcesCount": 1,
@@ -285,7 +285,7 @@
       "labourHours": {
         "min": 0.4,
         "max": 0.6,
-        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 13 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
         "estimate": true
       },
       "sourcesCount": 1,
@@ -334,7 +334,7 @@
       "labourHours": {
         "min": 0.2,
         "max": 0.3,
-        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 15 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
         "estimate": true
       },
       "sourcesCount": 1,
@@ -384,7 +384,7 @@
       "labourHours": {
         "min": 0.3,
         "max": 0.8,
-        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 5 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
         "estimate": true
       },
       "sourcesCount": 1,
@@ -405,7 +405,7 @@
       },
       "costMin": 771,
       "costMax": 1161,
-      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model. The number of plugs (4) is an assumption; the sheet prints none.",
       "noteHe": "מרווח ההחלפה לפי לוח האחזקה של היבואן. המחיר הוא הערכה: מחיר היבואן למצת של הקורולה 1.6 הקודמת (אותו מנוע), כפול 4."
     },
     {
@@ -435,7 +435,7 @@
       "labourHours": {
         "min": 0.5,
         "max": 0.6,
-        "origin": "ESTIMATE: the range of labour times sourced for this job on 19 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 3 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
         "estimate": true
       },
       "sourcesCount": 1,
@@ -484,7 +484,7 @@
       "labourHours": {
         "min": 0.8,
         "max": 0.9,
-        "origin": "ESTIMATE: the range of labour times sourced for this job on 4 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 3 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
         "estimate": true
       },
       "sourcesCount": 1,
@@ -545,7 +545,7 @@
         "s1",
         "s2"
       ],
-      "notes": "IMPORTER DOCUMENT [s1, s2]: CVT fluid (with differential): regular use I (inspect) at 60,000 and 120,000 km ('48 : I'); no replacement in regular use. Severe use: inspect at 45,000 and 135,000 km, replace at 90,000 km ('36 : I, 72 : R'). The fluids table prints 'Toyota Genuine ATF WS' on the automatic gearbox line with no quantity.",
+      "notes": "IMPORTER DOCUMENT [s1, s2]: CVT fluid (with differential): regular use I (inspect) at 60,000 and 120,000 km ('48 : I'); no replacement in regular use. Severe use: inspect at 45,000 and 135,000 km, replace at 90,000 km ('36 : I, 72 : R'). The fluids table prints 'Toyota Genuine ATF WS' on a line headed automatic gearbox (not CVT), with no quantity.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -610,7 +610,6 @@
     }
   ],
   "missing": [
-    "Independent checker pass (the file was built and read by the lead only)",
     "Oil filter and spark plug rows that name this car in the importer's list (both prices are estimates from the same-engine earlier Corolla)",
     "Aftermarket prices for air filter, cabin filter, fuel filter",
     "Cabin filter, spark plug and coolant months (the sheet prints none)",
@@ -618,10 +617,13 @@
     "Vacuum pump (195,000 km / 10 years): part and price",
     "Labour hours: no source states them",
     "Hebrew owner's manual",
-    "A service booklet or invoice"
+    "A service booklet or invoice",
+    "Copied shop prices (oil, oil filter 39, brake fluid, coolant) could not be re-opened by the checker",
+    "Exact engine displacement and the number of spark plugs from a source for this car",
+    "The single 2020 car registered as plain 'COROLLA' with engine 1ZR is not matched"
   ],
-  "status": "Schedule from the importer's own maintenance sheets (2019 and 2020 editions; the 2020 one read twice); part prices from the importer's list; oil filter and spark plug prices are labelled estimates; not verified by a booklet or invoice.",
-  "checkedAgainstSources": "2026-12-31: importer sheet rows read twice by the lead (text layer and page image); importer part prices read twice; no independent checker.",
+  "status": "Schedule from the importer's own maintenance sheets (2019 and 2020 editions; both read twice and re-read by an independent checker); part prices from the importer's list; oil filter and spark plug prices are labelled estimates; not verified by a booklet or invoice.",
+  "checkedAgainstSources": "2027-01-01: independent checker re-read sheets 1157 and 629, the importer parts rows and the registry (all intervals, prices, counts and cost blocks confirmed; 1 matching note wrong and corrected; 9 copied shop pages could not be opened).",
   "importerPartPrices": [
     {
       "part": "מסנן אוויר",

@@ -6,23 +6,24 @@
       "טויוטה"
     ],
     "models": [
-      "YARIS HYBRID"
+      "YARIS HYBRID",
+      "TOYOTA YARIS HY"
     ],
     "engineCodes": [
       "1NZ"
     ],
     "engineCodeRequired": true,
-    "note": "Registry (data.gov.il, read 2026-12-31): 'YARIS HYBRID' with engine 1NZ, model code NHP130: 9,752 cars of model years 2012-2021 [s8]. The engine code is required so that the 2020+ car (engine M15A) keeps its own file."
+    "note": "Registry (data.gov.il, read 2026-12-31): 'YARIS HYBRID' with engine 1NZ, model code NHP130: 9,752 cars of model years 2012-2021, plus 11 cars of 2016 registered as 'TOYOTA YARIS HY' [s8]. The engine code is required so that the 2020+ car (engine M15A) keeps its own file."
   },
   "vehicleType": "CAR",
   "yearFrom": 2012,
   "yearTo": 2021,
   "engine": {
     "fuelType": "HYBRID",
-    "displacementCc": null,
+    "displacementCc": 1497,
     "engineCode": "1NZ-FXE",
     "transmission": "e-CVT (hybrid transaxle)",
-    "note": "3rd generation (XP130) hybrid, registry model code NHP130. Engine code is printed on the importer's maintenance sheet [s1]; displacement is not printed there and was not sourced. Registered in Israel in model years 2012-2021 [s8]."
+    "note": "Hybrid, registry model code NHP130. Engine code is printed on the importer's maintenance sheet [s1]; displacement 1,497 cc from the Ministry of Transport model-specification data [s12]. Registered in Israel in model years 2012-2021 [s8]."
   },
   "israelInterval": {
     "firstAtKm": 15000,
@@ -34,22 +35,22 @@
   "collectedBy": "Oshri (with Claude; importer documents read by the lead)",
   "collectedAt": "2026-12-31",
   "verified": false,
-  "notes": "Built on 2026-12-31 from the importer's own maintenance sheet and parts price list. Not researched by an agent and not re-checked by an independent checker. The sheet is titled 2011-2017 and the importer attaches it to model years 2017-2019; the same car (NHP130, 1NZ) is registered through 2021, so 2020-2021 rest on the same sheet by model code.",
+  "notes": "Built on 2026-12-31 from the importer's own maintenance sheet and parts price list. Not researched by an agent. Re-checked by an independent checker on 2027-01-01: every interval, part number, importer price and cost block confirmed; the copied shop prices could not be opened. The sheet is titled 2011-2017 and the importer attaches it to model years 2012-2019; the same car (NHP130, 1NZ) is registered through 2021 (1,629 cars of 2020-2021), and those two years rest on this sheet by model code.",
   "sources": [
     {
       "id": "s1",
       "type": "importer document",
-      "title": "Union Motors (Toyota importer) maintenance sheet 'לוח אחזקה - יאריס היברידי 2011-2017', engine 1NZ-FXE, dated 7/25/2017; the importer's books app lists it for the model 'Yaris Hybrid', years 2017, 2018 and 2019",
+      "title": "Union Motors (Toyota importer) maintenance sheet 'לוח אחזקה - יאריס היברידי 2011-2017', engine 1NZ-FXE, dated 7/25/2017; the importer's books app attaches it to the model 'Yaris Hybrid' for every year 2012-2019 (2020 and 2021 open the M15A-FXE sheets)",
       "url": "https://books.union-motors.co.il/app/api/files/592/download",
-      "access": "PDF bytes fetched on the importer's site; text layer read with pdf.js by coordinates (marks mapped to the km columns by position) and read a second time from the rendered page image, by the lead on 2026-12-31 (the air-conditioning filter row was read from the text layer only)",
+      "access": "PDF bytes fetched on the importer's site; text layer read with pdf.js by coordinates (marks mapped to the km columns by position) and read a second time from the rendered page image, by the lead on 2026-12-31; every row re-read by an independent checker on 2027-01-01 (text layer and page image)",
       "date": "2017-07-25"
     },
     {
       "id": "s2",
       "type": "importer price list",
-      "title": "Union Motors (Toyota importer) online parts finder: each item gives code, description, price before VAT, stock and the models the importer says it fits. This car appears as 'יאריס היברידית' and 'יאריס היברידית 6/2014' (the 2020+ car is 'YARIS 2020 HYBRID').",
+      "title": "Union Motors (Toyota importer) online parts finder: each item gives code, description, price before VAT, stock and the models the importer says it fits. This car appears as 'יאריס היברידית', 'יאריס היברידית 6/2014' and 'יאריס היברידית 2017' (the 2020+ car is 'YARIS 2020 HYBRID').",
       "url": "https://online.toyota.co.il/toyota/parts/",
-      "access": "search endpoint of the page queried in a browser by the lead on 2026-12-31; every row used was read twice (a targeted query and a full-catalogue query)",
+      "access": "search endpoint of the page queried in a browser by the lead on 2026-12-31; every row used was read twice (a targeted query and a full-catalogue query); rows re-queried by an independent checker on 2027-01-01",
       "date": "2026-12-31"
     },
     {
@@ -57,7 +58,7 @@
       "type": "Israeli parts shop (price)",
       "title": "Autohitech: Toyota original 5W-30 SN (08880-83714), 4 L",
       "url": "https://www.autostore.co.il/product/%D7%A9%D7%9E%D7%9F-toyota-5w30-1l/",
-      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead; copied from toyota-yaris-2018-2019.json, not reopened",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead; copied from toyota-yaris-2018-2019.json, not reopened; NOTE from the independent check (2027-01-01): the title names one shop and the URL another, and the page could not be opened",
       "date": "read 2026-12"
     },
     {
@@ -96,9 +97,9 @@
     {
       "id": "s8",
       "type": "government registry",
-      "title": "Ministry of Transport vehicle registry (data.gov.il): 'YARIS HYBRID' with engine code 1NZ (model code NHP130): 236 cars of 2012, 811 of 2013, 560 of 2014, 623 of 2015, 839 of 2016, 1,554 of 2017, 1,786 of 2018, 1,714 of 2019, 1,602 of 2020, 27 of 2021",
+      "title": "Ministry of Transport vehicle registry (data.gov.il): 'YARIS HYBRID' with engine code 1NZ (model code NHP130): 236 cars of 2012, 811 of 2013, 560 of 2014, 623 of 2015, 839 of 2016, 1,554 of 2017, 1,786 of 2018, 1,714 of 2019, 1,602 of 2020, 27 of 2021. Another name, 'TOYOTA YARIS HY' (11 cars of 2016, engine 1NZ, same model code), found by the checker",
       "url": "https://data.gov.il/dataset/private-and-commercial-vehicles/resource/053cea08-09bc-40ec-8f7a-156f0677aff3",
-      "access": "datastore API queried in a browser by the lead on 2026-12-31 (counts by model name, engine code and year)",
+      "access": "datastore API queried in a browser by the lead on 2026-12-31 (counts by model name, engine code and year); counts re-read by an independent checker on 2027-01-01",
       "date": "2026-12-31"
     },
     {
@@ -124,6 +125,14 @@
       "url": "https://autohitech.co.il/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-dot4",
       "access": "not opened in this run; copied from toyota-corolla.json (read there 2026-12-25); copied from toyota-corolla-2017-2018.json, not reopened",
       "date": "2026-12-25"
+    },
+    {
+      "id": "s12",
+      "type": "government registry (model specifications)",
+      "title": "Ministry of Transport model-specification dataset (data.gov.il): 1,497 cc on all 85 rows for model codes NHP130L-*, model years 2012-2021",
+      "url": "https://data.gov.il/dataset/degem-rechev-wltp/resource/142afde2-6228-49f9-8a29-9b6c3a0cbe40",
+      "access": "datastore API read by an independent checker on 2027-01-01; not opened by the lead",
+      "date": "2027-01-01"
     }
   ],
   "services": [
@@ -145,7 +154,7 @@
           "spec": "IMPORTER SHEET [s1]: 3.7 L, API SL/SM/SN, part 08880-83389; no viscosity printed.",
           "priceMin": 180,
           "priceMax": 180,
-          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). 180 per 4 L pack of Toyota original 5W-30 SN, which covers the 3.7 L fill; VAT not stated [s3]. Copied from toyota-yaris-2018-2019.json (whose notes tie part 08880-83389 to Toyota 5W-30), not reopened.",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). 180 per 4 L pack of Toyota original 5W-30 SN (part 08880-83714, not the sheet's 08880-83389), which covers the 3.7 L fill; VAT not stated [s3]. Copied from toyota-yaris-2018-2019.json, not reopened; the sheet prints no viscosity.",
           "priceSource": "s3",
           "totalMin": 180,
           "totalMax": 180
@@ -157,14 +166,14 @@
           "spec": "Part number for this car not found: no oil filter row in the importer's list names the Yaris hybrid.",
           "priceMin": 135.7,
           "priceMax": 135.7,
-          "priceBasis": "ESTIMATE by price class, not a listing for this car: the importer's original oil filters for the Yaris and Corolla of these years all cost 115.00 before VAT (135.70 with 18% VAT added by us): 04152-YZZA7 ('יאריס 2012'), 04152-YZZA6, 90915-YZZM3 [s2].",
+          "priceBasis": "ESTIMATE by price class, not a listing for this car: the importer's original oil filters that were checked (Yaris 2012, Corolla 2009 and 2019 labels) all cost 115.00 before VAT (135.70 with 18% VAT added by us): 04152-YZZA7 ('יאריס 2012'), 04152-YZZA6, 90915-YZZM3 [s2].",
           "priceSource": "s2"
         }
       ],
       "labourHours": {
         "min": 0.8,
         "max": 1.1,
-        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 19 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
         "estimate": true
       },
       "sourcesCount": 1,
@@ -185,7 +194,7 @@
       },
       "costMin": 556,
       "costMax": 976,
-      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model. The oil filter price is an estimate by price class.",
+      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model. The oil price is a by-grade estimate and the oil filter price is an estimate by price class.",
       "noteHe": "מרווח לפי לוח האחזקה של היבואן. מחיר מסנן השמן הוא הערכה לפי מחירי מסנני השמן המקוריים של היבואן לדגמים דומים."
     },
     {
@@ -212,7 +221,7 @@
       "labourHours": {
         "min": 0.2,
         "max": 0.4,
-        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 18 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
         "estimate": true
       },
       "sourcesCount": 1,
@@ -220,7 +229,7 @@
         "s1",
         "s2"
       ],
-      "notes": "IMPORTER DOCUMENT [s1]: air-conditioning filter: C (clean) at 15,000, 45,000 ... km, R (replace) at 30,000, 60,000, 90,000, 120,000, 150,000 km; the row prints no months. This row was read from the text layer only (once).",
+      "notes": "IMPORTER DOCUMENT [s1]: air-conditioning filter: C (clean) at 15,000, 45,000 ... km, R (replace) at 30,000, 60,000, 90,000, 120,000, 150,000 km; the row prints no months. Row confirmed by the independent checker (text and image).",
       "cost": {
         "type": "estimated",
         "partsMin": 221,
@@ -258,7 +267,7 @@
       "labourHours": {
         "min": 0.4,
         "max": 0.6,
-        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 13 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
         "estimate": true
       },
       "sourcesCount": 1,
@@ -306,7 +315,7 @@
       "labourHours": {
         "min": 0.2,
         "max": 0.3,
-        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 15 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
         "estimate": true
       },
       "sourcesCount": 1,
@@ -342,7 +351,7 @@
           "name": "מצת",
           "quantity": 4,
           "unit": "יחידה",
-          "spec": "Two importer numbers: 90919-01265 ('יאריס היברידית') and 90919-01275 ('יאריס היברידית 6/2014'). Which one a given car takes is not stated.",
+          "spec": "Two importer numbers: 90919-01265 (label 'יאריס היברידית') and 90919-01275 (label 'יאריס היברידית 6/2014'). The labels differ by date; which one a given car takes is not stated beyond the label.",
           "priceMin": 170.16,
           "priceMax": 192.03,
           "priceBasis": "Per plug. Union Motors (Toyota importer) parts finder, read 2026-12-31: 144.20 before VAT as printed (170.16 with 18% VAT added by us), original, part number 90919-01275 ('מצת'); the importer lists it for 'יאריס היברידית 6/2014' [s2]; 90919-01265: 162.74 before VAT (192.03 with VAT), listed for 'יאריס היברידית'.",
@@ -355,7 +364,7 @@
       "labourHours": {
         "min": 0.3,
         "max": 0.8,
-        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 5 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
         "estimate": true
       },
       "sourcesCount": 1,
@@ -401,7 +410,7 @@
       "labourHours": {
         "min": 0.5,
         "max": 0.6,
-        "origin": "ESTIMATE: the range of labour times sourced for this job on 19 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 3 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
         "estimate": true
       },
       "sourcesCount": 1,
@@ -449,7 +458,7 @@
       "labourHours": {
         "min": 0.5,
         "max": 0.6,
-        "origin": "ESTIMATE: the range of labour times sourced for this job on 19 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 3 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
         "estimate": true
       },
       "sourcesCount": 1,
@@ -497,7 +506,7 @@
       "labourHours": {
         "min": 0.8,
         "max": 0.9,
-        "origin": "ESTIMATE: the range of labour times sourced for this job on 4 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 3 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
         "estimate": true
       },
       "sourcesCount": 1,
@@ -611,7 +620,7 @@
       "galgalimSweep": true
     },
     {
-      "service": "טווח מחירים באתר גלגלים לטיפול 120,000 ק\"מ ומעלה (או שמונה שנים), טויוטה יאריס, שנתונים 2018-2020 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע (בנזין או היברידי) וסוג המוסך לא מצוינים",
+      "service": "טווח מחירים באתר גלגלים לטיפול 120,000 ק\"מ ומעלה (או שמונה שנים), טויוטה יאריס, שנתונים 2018, 2020 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע (בנזין או היברידי) וסוג המוסך לא מצוינים",
       "price": 380,
       "priceMax": 1500,
       "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
@@ -621,18 +630,20 @@
     }
   ],
   "missing": [
-    "Independent checker pass (the file was built and read by the lead only)",
     "Oil filter part number and price for this car (the price is an estimate by class)",
     "Whether the fuel filter service replaces the whole assembly",
     "Aftermarket prices for air filter, cabin filter, spark plugs",
-    "Cabin filter, spark plug and coolant months (the sheet prints none); the cabin filter row was read once",
-    "Engine displacement and oil viscosity from an official source",
+    "Cabin filter, spark plug and coolant months (the sheet prints none)",
     "Inverter coolant quantity",
     "Real service prices for the hybrid specifically (Galgalim ranges do not separate petrol from hybrid) and for 2012-2016",
-    "Hybrid battery filter: no row on this sheet",
     "Labour hours: no source states them",
-    "A service booklet or invoice"
+    "A service booklet or invoice",
+    "Oil viscosity from an official source",
+    "Hybrid battery filter: no row on the sheet; the importer's list has G923G-52020 ('רשת למפוח מצבר היברידי', 144.53 before VAT, label 'יאריס היברידית 6/2014') with no schedule",
+    "Copied shop prices (oil, brake fluid, coolant) could not be re-opened by the checker",
+    "9 cars of 2017 with the same model code are registered with engine code 2ZR and match no file",
+    "A car saved without an engine code gets no file (2012-2019) or the newer car's file (2020-2021)"
   ],
-  "status": "Schedule from the importer's own maintenance sheet (read twice); part prices from the importer's list; oil filter and fuel filter prices are labelled estimates; not verified by a booklet or invoice.",
-  "checkedAgainstSources": "2026-12-31: importer sheet rows read twice by the lead (text layer and page image); importer part prices read twice; no independent checker."
+  "status": "Schedule from the importer's own maintenance sheet (read twice by the lead and re-read by an independent checker); part prices from the importer's list; oil filter and fuel filter prices are labelled estimates; not verified by a booklet or invoice.",
+  "checkedAgainstSources": "2027-01-01: independent checker re-read sheet 592, the importer parts rows and the registry (all intervals, prices and cost blocks confirmed; 1 claim wrong and corrected: the sheet is attached to 2012-2019; 7 copied shop pages could not be opened)."
 }

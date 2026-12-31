@@ -784,7 +784,8 @@
     "Prices for oil filter, air filter, cabin filter, spark plugs",
     "Real service prices for this car (the one on file is a general Yaris package)",
     "Which model code the Israeli hatchback hybrid carries",
-    "The 1.5 petrol version sold alongside is not covered"
+    "The 1.5 petrol version sold alongside is not covered",
+    "Hybrids registered as plain 'YARIS' with engine M15A from 2023 (model code MXPH11) are not matched to this file: the name and engine code are shared with the petrol car"
   ],
   "status": "Schedule from the importer's own maintenance sheets for 2020, 2021 and 2023-2025 (all three read in full; changed rows read twice); prices mostly missing; not verified by a booklet or invoice.",
   "checkedAgainstSources": "2026-12-25: independent checker (33 confirmed, 1 wrong, 1 not supported, 1 could not open; corrected here); importer sheet read by the lead only."

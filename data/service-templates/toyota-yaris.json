@@ -7,7 +7,11 @@
     ],
     "models": [
       "YARIS"
-    ]
+    ],
+    "engineCodes": [
+      "1NR"
+    ],
+    "note": "Engine code added 2026-12-31: every 'YARIS' of 2011-2016 in the registry has engine 1NR; in 2017 the name also carries the 1.5 (2NR, 1,838 cars), which now goes to toyota-yaris-2018-2019.json."
   },
   "vehicleType": "CAR",
   "yearFrom": 2011,

@@ -1,0 +1,613 @@
+{
+  "make": "Toyota",
+  "model": "Yaris",
+  "registry": {
+    "makes": [
+      "טויוטה"
+    ],
+    "models": [
+      "YARIS"
+    ],
+    "engineCodes": [
+      "M15A"
+    ],
+    "engineCodeRequired": true,
+    "note": "Registry (data.gov.il, read 2026-12-31): plain 'YARIS' with engine M15A: 2,973 cars of model years 2020-2022, model code MXPA11 in the samples [s10]. The file stops at 2022 because from 2023 the same name and engine code also carry the hybrid (MXPH11) and the matcher cannot tell them apart."
+  },
+  "vehicleType": "CAR",
+  "yearFrom": 2020,
+  "yearTo": 2022,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 1490,
+    "engineCode": "M15A-FKS",
+    "transmission": "CVT automatic",
+    "note": "4th generation (XP210, model code MXPA11) 1.5 petrol. Engine code is printed on the importer's maintenance sheets [s1, s2]; the displacement is taken from toyota-yaris-hybrid-2021-2026.json (same M15A engine family) and the gearbox from the sheet's CVT row. Registered in Israel as plain 'YARIS' [s10]."
+  },
+  "israelInterval": {
+    "firstAtKm": 15000,
+    "km": 15000,
+    "months": 12,
+    "source": "s1",
+    "note": "Importer maintenance sheet for the Yaris 2020 MXPA11: every column is 15,000 km; oil at the car's alert, 15,000 km or 12 months [s1]."
+  },
+  "collectedBy": "Oshri (with Claude; importer documents read by the lead)",
+  "collectedAt": "2026-12-31",
+  "verified": false,
+  "notes": "Built on 2026-12-31 from the importer's own maintenance sheets and parts price list. Not researched by an agent and not re-checked by an independent checker. Vacuum pump: the sheet says 'replace every 200,000 km'; recorded here, not a service entry.",
+  "sources": [
+    {
+      "id": "s1",
+      "type": "importer document",
+      "title": "Union Motors (Toyota importer) maintenance sheet 'לוח אחזקה - יאריס 2020 MXPA11', engine M15A-FKS, dated 04.11.2020; the importer's books app lists it for the model 'Yaris', year 2020",
+      "url": "https://books.union-motors.co.il/app/api/files/686/download",
+      "access": "PDF bytes fetched on the importer's site; text layer read with pdf.js by coordinates (marks mapped to the km columns by position) and read a second time from the rendered page image, by the lead on 2026-12-31",
+      "date": "2020-11-04"
+    },
+    {
+      "id": "s2",
+      "type": "importer document",
+      "title": "Union Motors (Toyota importer) maintenance sheet 'לוח אחזקה - Yaris GAS MXPA11', engine M15A-FKS, new layout dated July 2023; listed for 'Yaris' 2023-2025. Differs from the 2020 sheet: air-conditioning filter replaced at every service, fuel filter at 120,000 km / 96 months, spark plugs at 90,000 km / 72 months. For 2021-2023 the books app's 'Yaris' entry opens the Yaris Cross sheet instead.",
+      "url": "https://books.union-motors.co.il/app/api/files/1192/download",
+      "access": "PDF bytes fetched on the importer's site; text layer read with pdf.js by coordinates by the lead on 2026-12-31 (read once)",
+      "date": "2023-07"
+    },
+    {
+      "id": "s3",
+      "type": "importer price list",
+      "title": "Union Motors (Toyota importer) online parts finder: each item gives code, description, price before VAT, stock and the models the importer says it fits. This car appears as 'YARIS 2020 GAS' (the hybrid as 'YARIS 2020 HYBRID').",
+      "url": "https://online.toyota.co.il/toyota/parts/",
+      "access": "search endpoint of the page queried in a browser by the lead on 2026-12-31; every row used was read twice (a targeted query and a full-catalogue query)",
+      "date": "2026-12-31"
+    },
+    {
+      "id": "s4",
+      "type": "parts shop",
+      "title": "Autostore 0W-16 engine oil category",
+      "url": "https://www.autostore.co.il/product-category/%D7%A9%D7%9E%D7%A0%D7%99-%D7%9E%D7%A0%D7%95%D7%A2/%D7%A9%D7%9E%D7%A0%D7%99-%D7%9E%D7%A0%D7%95%D7%A2-0w16/",
+      "access": "opened; copied from toyota-yaris-hybrid-2021-2026.json, not reopened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s5",
+      "type": "Israeli parts shop (price)",
+      "title": "Autohitech: oil filter 90915-YZZM3, Yaris hybrid 2021-2022",
+      "url": "https://autohitech.co.il/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%99%D7%90%D7%A8%D7%99%D7%A1-%D7%94%D7%99%D7%91%D7%99%D7%A8%D7%93-1.5-2021-2022",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead; copied from toyota-yaris-hybrid-2021-2026.json, not reopened",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s6",
+      "type": "Israeli parts shop (price page)",
+      "title": "Otopoint: Toyota Super Long Life 50 coolant, 5 L",
+      "url": "https://www.otopoint.co.il/items/9472574-%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%90%D7%93%D7%95%D7%9D-TOYOTA-SUPER-LONG-LIFE-50-COOLANT-5L-original-",
+      "access": "not opened in this run; copied from toyota-corolla.json (read there 2026-12-25); copied from toyota-corolla-2017-2018.json, not reopened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s7",
+      "type": "Israeli parts shop (price page)",
+      "title": "BM Group: Toyota Super Long Life coolant, 5 L, incl. VAT, sale price 190 (regular 240)",
+      "url": "https://bmgroup.co.il/product/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-super-long-life-5l/",
+      "access": "not opened in this run; copied from toyota-corolla.json (read there 2026-12-25); copied from toyota-corolla-2017-2018.json, not reopened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s8",
+      "type": "Israeli parts shop (price page)",
+      "title": "Just Motor: original Toyota Super Long Life coolant, 5 L",
+      "url": "https://www.justmotor.co.il/product/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-super-long-life",
+      "access": "not opened in this run; copied from toyota-corolla.json (read there 2026-12-25); copied from toyota-corolla-2017-2018.json, not reopened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s9",
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for טויוטה יאריס, model years 2020-2022 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type, so the ranges cover petrol and hybrid together.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=9&modle=250&year=2021&gear=1",
+      "access": "opened in a browser by the lead (page text read by script) on 2026-12-30",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "s10",
+      "type": "government registry",
+      "title": "Ministry of Transport vehicle registry (data.gov.il): plain 'YARIS' with engine code M15A: 266 cars of 2020, 2,010 of 2021, 697 of 2022 (model code MXPA11 in the samples), then 95 of 2023, 10 of 2024, 225 of 2025, where the samples also show the hybrid's code MXPH11",
+      "url": "https://data.gov.il/dataset/private-and-commercial-vehicles/resource/053cea08-09bc-40ec-8f7a-156f0677aff3",
+      "access": "datastore API queried in a browser by the lead on 2026-12-31 (counts by model name, engine code and year; model codes from distinct samples)",
+      "date": "2026-12-31"
+    },
+    {
+      "id": "s11",
+      "type": "foreign parts listing (fitment lead only)",
+      "title": "eBay UK seller listing: 'Genuine Toyota Yaris oil filter MXPA11 2020 to 2022, OEM part 90915-YZZM3'. Used only as the lead for the oil filter number; no price taken.",
+      "url": "https://www.ebay.com/itm/165320460521",
+      "access": "search result title and text read on 2026-12-31; page not opened",
+      "date": "2026-12-31"
+    },
+    {
+      "id": "s12",
+      "type": "Israeli parts shop (price page)",
+      "title": "Otopoint: Brembo DOT 4 brake fluid, 500 ml",
+      "url": "https://www.otopoint.co.il/items/7956255-%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-DOT-4-brembo-%D7%91%D7%A8%D7%9E%D7%91%D7%95",
+      "access": "not opened in this run; copied from toyota-corolla.json (read there 2026-12-25); copied from toyota-corolla-2017-2018.json, not reopened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s13",
+      "type": "Israeli parts shop (price page)",
+      "title": "MK Motors brake-fluid page: Liqui Moly DOT4 500 ml and Motul DOT 3 & 4 500 ml",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%9E%D7%A0%D7%99%D7%9D-%D7%95%D7%AA%D7%95%D7%A1%D7%A4%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A9%D7%9E%D7%9F-%D7%91%D7%9C%D7%9E%D7%99%D7%9D",
+      "access": "not opened in this run; copied from toyota-corolla.json (read there 2026-12-25); copied from toyota-corolla-2017-2018.json, not reopened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s14",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autohitech: Brembo DOT4 brake fluid, 500 ml",
+      "url": "https://autohitech.co.il/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-dot4",
+      "access": "not opened in this run; copied from toyota-corolla.json (read there 2026-12-25); copied from toyota-corolla-2017-2018.json, not reopened",
+      "date": "2026-12-25"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 3.4,
+          "unit": "ליטר",
+          "spec": "IMPORTER SHEET [s1]: 3.4 L; 0W-16, 0W-20 or 5W-30.",
+          "priceMin": 150,
+          "priceMax": 199,
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per pack of 0W-16: 150 for a 4 L pack, 199 for a 5 L pack, VAT not stated [s4]; one pack covers the 3.4 L fill. Copied from toyota-yaris-hybrid-2021-2026.json, not reopened.",
+          "priceSource": "s4",
+          "totalMin": 150,
+          "totalMax": 199
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Candidate number Toyota 90915-YZZM3 (a foreign seller lists it for the Yaris MXPA11 2020-2022 [s11]); not confirmed by an Israeli source.",
+          "priceMin": 85,
+          "priceMax": 135.7,
+          "priceBasis": "ESTIMATE: no oil filter row names 'YARIS 2020 GAS' and no Israeli listing names the petrol car. Shop: 85, VAT not stated, on a page titled for the Yaris hybrid 2021-2022 [s5]. Union Motors (Toyota importer) parts finder, read 2026-12-31: 115.00 before VAT as printed (135.70 with 18% VAT added by us), original, part number 90915-YZZM3 ('מסנן שמן'); the importer lists it for 'COROLLA 2019 SED H' and other models, not this car [s3].",
+          "priceSource": "s5, s3"
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s11"
+      ],
+      "notes": "IMPORTER DOCUMENT [s1]: engine oil and oil filter: 'בהופעת התראת החלפת שמן / לאחר 15,000 ק\"מ / לאחר 12 חודשים (הקודם)' - when the car's oil-change alert appears, or after 15,000 km, or after 12 months, whichever comes first. Severe use: 7,500 km / 6 months. The July 2023 sheet [s2] replaces both every 15,000 km / 12 months.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 235,
+        "partsMax": 335,
+        "independentMin": 475,
+        "independentMax": 775,
+        "authorizedMin": 595,
+        "authorizedMax": 995
+      },
+      "costMin": 475,
+      "costMax": 995,
+      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model. The oil filter price is an estimate.",
+      "noteHe": "מרווח לפי לוח האחזקה של היבואן (או כשמופיעה התראת החלפת שמן ברכב). מחיר מסנן השמן הוא הערכה."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן",
+      "intervalKm": 30000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "No cabin filter row in the importer's list names 'YARIS 2020 GAS'.",
+          "priceMin": null,
+          "priceMax": null,
+          "priceBasis": "unknown"
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.4,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "notes": "IMPORTER DOCUMENT [s1]: air-conditioning filter: I at 15,000, 45,000 ... km, R at 30,000, 60,000, 90,000, 120,000, 150,000 km; the row prints no months. The July 2023 sheet [s2] replaces it at every service (15,000 km / 12 months). No price found.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "noteHe": "לפי לוח האחזקה של היבואן: החלפה כל 30,000 ק\"מ. עדיין אין מחיר."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "בקבוק 500 מ\"ל",
+          "spec": "IMPORTER SHEET [s1]: DOT3 / DOT4 (08823-80111, 08823-80112); no quantity.",
+          "priceMin": 30,
+          "priceMax": 35,
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 500 ml bottle, generic DOT 4. Copied from toyota-corolla-2017-2018.json, not reopened.",
+          "priceSource": "s12, s13, s14"
+        }
+      ],
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s12",
+        "s13",
+        "s14"
+      ],
+      "notes": "IMPORTER DOCUMENT [s1]: brake fluid: I at 15,000, 45,000 ... km, R at 30,000, 60,000, 90,000, 120,000, 150,000 km ('12 : I, 24 : R').",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 30,
+        "partsMax": 35,
+        "independentMin": 150,
+        "independentMax": 275,
+        "authorizedMin": 210,
+        "authorizedMax": 395
+      },
+      "costMin": 150,
+      "costMax": 395,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר מנוע",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן אוויר"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Toyota 17801-K0020",
+          "priceMin": 224.96,
+          "priceMax": 224.96,
+          "priceBasis": "Per unit. Union Motors (Toyota importer) parts finder, read 2026-12-31: 190.64 before VAT as printed (224.96 with 18% VAT added by us), original, part number 17801-K0020 ('מסנן אוויר'); the importer lists it for 'YARIS 2020 GAS' [s3]. Original part only.",
+          "priceSource": "s3"
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s3"
+      ],
+      "notes": "IMPORTER DOCUMENT [s1]: air filter: regular use R at 60,000 and 120,000 km ('24 : I, 48 : R'). Severe use: inspect every 7,500 km, replace every 60,000 km.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 225,
+        "partsMax": 225,
+        "independentMin": 285,
+        "independentMax": 345,
+        "authorizedMin": 315,
+        "authorizedMax": 405
+      },
+      "costMin": 285,
+      "costMax": 405,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 90000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 3,
+          "unit": "יחידה",
+          "spec": "Toyota 90919-01301",
+          "priceMin": 199.21,
+          "priceMax": 199.21,
+          "priceBasis": "Per plug. Union Motors (Toyota importer) parts finder, read 2026-12-31: 168.82 before VAT as printed (199.21 with 18% VAT added by us), original, part number 90919-01301 ('מצת'); the importer lists it for 'YARIS 2020 GAS' and 'YARIS 2020 HYBRID' [s3].",
+          "priceSource": "s3",
+          "totalMin": 597.63,
+          "totalMax": 597.63,
+          "totalNote": "price per plug multiplied by 3 plugs; the quantity follows toyota-yaris-hybrid-2021-2026.json (same M15A engine family, three cylinders per its sources), the sheet prints no quantity"
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "notes": "IMPORTER DOCUMENT [s1]: spark plugs: 'החלף כל 90.000 ק\"מ'; no months on the 2020 sheet. The July 2023 sheet [s2] puts the replacement at 90,000 km / 72 months.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 598,
+        "partsMax": 598,
+        "independentMin": 688,
+        "independentMax": 918,
+        "authorizedMin": 733,
+        "authorizedMax": 1078
+      },
+      "costMin": 688,
+      "costMax": 1078,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור מנוע",
+      "intervalKm": 75000,
+      "intervalMonths": null,
+      "firstAtKm": 150000,
+      "actions": [
+        "החלפת נוזל קירור מנוע"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור (Toyota Super Long Life Coolant)",
+          "quantity": 5.04,
+          "unit": "ליטר",
+          "spec": "IMPORTER SHEET [s1]: SLLC, 5.04 L.",
+          "priceMin": 165,
+          "priceMax": 219,
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 5 L pack; two packs counted because the circuit holds 5.04 L. Copied from toyota-corolla-2017-2018.json, not reopened: 165 [s6], 190 sale price [s7], 219 original [s8].",
+          "priceSource": "s6, s7, s8",
+          "totalMin": 330,
+          "totalMax": 438,
+          "totalNote": "price per pack multiplied by 2"
+        }
+      ],
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 19 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "notes": "IMPORTER DOCUMENT [s1]: 'החלפה ראשונה לאחר 150,000 ק\"מ ומאז מידי 75,000 ק\"מ'; inspected every 30,000 km.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 330,
+        "partsMax": 438,
+        "independentMin": 480,
+        "independentMax": 678,
+        "authorizedMin": 555,
+        "authorizedMax": 798
+      },
+      "costMin": 480,
+      "costMax": 798,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "fuel-filter",
+      "name": "החלפת מסנן דלק",
+      "intervalKm": 120000,
+      "intervalMonths": 144,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן דלק"
+      ],
+      "parts": [
+        {
+          "name": "מסנן דלק",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Toyota 77103-K0030",
+          "priceMin": 454.7,
+          "priceMax": 454.7,
+          "priceBasis": "Per unit. Union Motors (Toyota importer) parts finder, read 2026-12-31: 385.34 before VAT as printed (454.70 with 18% VAT added by us), original, part number 77103-K0030 ('מסנן דלק'); the importer lists it for 'YARIS 2020 GAS' [s3].",
+          "priceSource": "s3"
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 0.9,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 4 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "notes": "IMPORTER DOCUMENT [s1]: fuel filter: R at 120,000 km, '144 : R'. The July 2023 sheet [s2] says 120,000 km / 96 months.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 455,
+        "partsMax": 455,
+        "independentMin": 695,
+        "independentMax": 815,
+        "authorizedMin": 815,
+        "authorizedMax": 995
+      },
+      "costMin": 695,
+      "costMax": 995,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "drive-belt",
+      "name": "בדיקת רצועת הינע",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": 105000,
+      "actions": [
+        "בדיקת רצועת הינע"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s3"
+      ],
+      "notes": "IMPORTER DOCUMENT [s1]: drive belt: first inspection after 105,000 km (or 72 months), then every 15,000 km (or 12 months). Inspection only. The importer's belt for this car (90916-W2050) costs 502.97 before VAT [s3]; no replacement interval is given.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    },
+    {
+      "id": "cvt-fluid-inspection",
+      "name": "בדיקת נוזל תיבת ההילוכים הרציפה (CVT)",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת נוזל תיבת הילוכים (ללא החלפה מתוכננת בשימוש רגיל)"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "IMPORTER DOCUMENT [s1]: CVT fluid (with front differential): regular use I (inspect) at 30,000, 60,000, 90,000, 120,000, 150,000 km ('24 : I'); no replacement in regular use. Severe use: inspect every 30,000 km, replace every 60,000 km ('24 : I, 48 : R'). Fluid: Toyota genuine CVT fluid FE, 8.44 L (08886-81390).",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Inspection done as part of the periodic visit; no separate price.",
+      "noteHe": "לפי לוח האחזקה של היבואן: בדיקה בלבד כל 30,000 ק\"מ או שנתיים. בתנאי שימוש קשים מחליפים כל 60,000 ק\"מ."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), טויוטה יאריס, שנתונים 2020-2022 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע (בנזין או היברידי) וסוג המוסך לא מצוינים",
+      "price": 280,
+      "priceMax": 800,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s9",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), טויוטה יאריס, שנתונים 2020-2021 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע (בנזין או היברידי) וסוג המוסך לא מצוינים",
+      "price": 320,
+      "priceMax": 849,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s9",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 45,000 ק\"מ (או שלוש שנים), טויוטה יאריס, שנתונים 2020-2021 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע (בנזין או היברידי) וסוג המוסך לא מצוינים",
+      "price": 333,
+      "priceMax": 1170,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s9",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), טויוטה יאריס, שנתונים 2021-2022 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע (בנזין או היברידי) וסוג המוסך לא מצוינים",
+      "price": 500,
+      "priceMax": 949,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s9",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), טויוטה יאריס, שנתונים 2020-2021 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע (בנזין או היברידי) וסוג המוסך לא מצוינים",
+      "price": 799,
+      "priceMax": 899,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s9",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 120,000 ק\"מ ומעלה (או שמונה שנים), טויוטה יאריס, שנתונים 2020 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע (בנזין או היברידי) וסוג המוסך לא מצוינים",
+      "price": 380,
+      "priceMax": 380,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s9",
+      "galgalimSweep": true
+    }
+  ],
+  "missing": [
+    "Independent checker pass (the file was built and read by the lead only)",
+    "Oil filter: an Israeli source for the part number (the price is an estimate)",
+    "Cabin filter price",
+    "Aftermarket prices for air filter, spark plugs, fuel filter",
+    "Cabin filter, spark plug and coolant months (the 2020 sheet prints none)",
+    "Model years 2023-2025 of the petrol car (about 100 cars share the name and engine code with the hybrid)",
+    "Real service prices for the petrol car specifically (Galgalim ranges do not separate petrol from hybrid)",
+    "Vacuum pump (200,000 km): part and price",
+    "Labour hours: no source states them",
+    "Hebrew owner's manual",
+    "A service booklet or invoice"
+  ],
+  "status": "Schedule from the importer's own maintenance sheets (2020 edition read twice, 2023 edition once); part prices from the importer's list; the oil filter price is a labelled estimate; no cabin filter price; not verified by a booklet or invoice.",
+  "checkedAgainstSources": "2026-12-31: importer sheet rows read twice by the lead (text layer and page image); importer part prices read twice; no independent checker."
+}

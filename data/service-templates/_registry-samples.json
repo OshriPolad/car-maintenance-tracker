@@ -581,7 +581,7 @@
       "year": 2020,
       "registryFuel": "בנזין",
       "engineCode": "M15A",
-      "expectedFile": null
+      "expectedFile": "toyota-yaris-1.5-2020-2022.json"
     },
     {
       "make": "טויוטה טורקיה",
@@ -589,7 +589,7 @@
       "year": 2020,
       "registryFuel": "בנזין",
       "engineCode": "1NZ",
-      "expectedFile": null
+      "expectedFile": "toyota-yaris-hybrid-2012-2021.json"
     },
     {
       "make": "טויוטה טורקיה",
@@ -675,6 +675,40 @@
       "registryFuel": "בנזין",
       "expectedFile": null,
       "why": "the petrol file requires an engine code"
+    },
+    {
+      "make": "טויוטה צרפת",
+      "model": "YARIS",
+      "year": 2017,
+      "registryFuel": "בנזין",
+      "engineCode": "2NR",
+      "expectedFile": "toyota-yaris-2018-2019.json",
+      "why": "1,838 cars of 2017 carry the 1.5 engine"
+    },
+    {
+      "make": "טויוטה צרפת",
+      "model": "YARIS",
+      "year": 2017,
+      "registryFuel": "בנזין",
+      "engineCode": "1NR",
+      "expectedFile": "toyota-yaris.json"
+    },
+    {
+      "make": "טויוטה צרפת",
+      "model": "YARIS HYBRID",
+      "year": 2015,
+      "registryFuel": "בנזין",
+      "engineCode": "1NZ",
+      "expectedFile": "toyota-yaris-hybrid-2012-2021.json"
+    },
+    {
+      "make": "טויוטה טורקיה",
+      "model": "YARIS",
+      "year": 2024,
+      "registryFuel": "בנזין",
+      "engineCode": "M15A",
+      "expectedFile": null,
+      "why": "from 2023 plain YARIS with M15A is petrol or hybrid; no file"
     }
   ]
 }

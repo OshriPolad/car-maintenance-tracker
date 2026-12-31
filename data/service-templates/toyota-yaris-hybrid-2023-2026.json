@@ -14,7 +14,7 @@
     ]
   },
   "vehicleType": "CAR",
-  "yearFrom": 2020,
+  "yearFrom": 2023,
   "yearTo": 2026,
   "engine": {
     "fuelType": "HYBRID",
@@ -27,13 +27,13 @@
     "firstAtKm": null,
     "km": 15000,
     "months": 12,
-    "source": "s23",
-    "note": "Importer maintenance sheets for the Yaris Hybrid 2020, 2021 and 2023-2025: every column is 15,000 km / 12 months [s23, s27, s28]."
+    "source": "s28",
+    "note": "Importer maintenance sheet for the Yaris Hybrid, June 2023: every column is 15,000 km / 12 months [s28]."
   },
   "collectedBy": "research agent",
   "collectedAt": "2026-12-25",
   "verified": false,
-  "notes": "DRAFT. The Union Motors maintenance sheet for Yaris Hybrid (books.union-motors.co.il, model id 19 per project notes) could not be fetched and must be opened by hand; all per-item intervals except oil are from a generic New Zealand schedule. | REGISTRY (read 2026-12-26): 'YARIS HYBRID' with engine M15A in 2020-2026; in 2020 the same name also carries the old-generation 1NZ hybrid, so the file starts at 2021 (the importer sheet is also dated 2021). The petrol 'YARIS' M15A is a different registry name and is not matched. | ENGINE CODES (2026-12-27): years 2020-2026 (were 2021-2026), registry engine codes M15A, M15AFXE. Registry: YARIS HYBRID M15A from 2020 (M15AFXE in 2026); 2020 also has 1NZ (the previous generation hybrid), which gets no schedule from this file. The file name keeps its old years.",
+  "notes": "DRAFT. The Union Motors maintenance sheet for Yaris Hybrid (books.union-motors.co.il, model id 19 per project notes) could not be fetched and must be opened by hand; all per-item intervals except oil are from a generic New Zealand schedule. | REGISTRY (read 2026-12-26): 'YARIS HYBRID' with engine M15A in 2020-2026; in 2020 the same name also carries the old-generation 1NZ hybrid, so the file starts at 2021 (the importer sheet is also dated 2021). The petrol 'YARIS' M15A is a different registry name and is not matched. | ENGINE CODES (2026-12-27): years 2020-2026 (were 2021-2026), registry engine codes M15A, M15AFXE. Registry: YARIS HYBRID M15A from 2020 (M15AFXE in 2026); 2020 also has 1NZ (the previous generation hybrid), which gets no schedule from this file. The file name keeps its old years. | SPLIT 2027-01-01: created from toyota-yaris-hybrid-2020-2022.json for model years 2023-2026. Prices and sources are carried over unchanged; intervals follow the June 2023 sheet. The importer attaches that sheet to 2023-2025; 2026 rests on it until a newer sheet appears. Fluids on this sheet: oil 3.6 L, ATF WS 2.6 L, coolant 5.1 L, hybrid coolant 1.3 L.",
   "sources": [
     {
       "id": "s1",
@@ -308,7 +308,7 @@
         "s5",
         "s25"
       ],
-      "notes": "IMPORTER DOCUMENT [s23]: Oil and oil filter: R in every column (12 : R). Severe use: every 7,500 km. | Earlier notes: 15,000 km / 12 months: importer general rule (s1, Yaris not named) and NZ hybrid schedule (s2). s5 gives 12 months / 10,000 miles, third party, not counted.",
+      "notes": "SPLIT 2027-01-01: this file was split at model year 2023 because the importer changed the maintenance sheet; this half (2023-2026) follows the June 2023 sheet [s28], whose columns carry km AND months (whichever comes first) | IMPORTER DOCUMENT [s23]: Oil and oil filter: R in every column (12 : R). Severe use: every 7,500 km. | Earlier notes: 15,000 km / 12 months: importer general rule (s1, Yaris not named) and NZ hybrid schedule (s2). s5 gives 12 months / 10,000 miles, third party, not counted.",
       "cost": {
         "type": "estimated",
         "partsMin": 235,
@@ -355,7 +355,7 @@
         "s2",
         "s3"
       ],
-      "notes": "IMPORTER DOCUMENT [s23]: Brake fluid: R at 30/60/90/120/150 (12 : I, 24 : R). | Earlier notes: Toyota NZ generic petrol-hybrid schedule (s2), not Yaris-specific and not Israeli; the Union Motors Yaris Hybrid sheet was not opened and outranks it. 30,000 km / 2 years. s5 says every 2-3 years (not counted).",
+      "notes": "SPLIT 2027-01-01: this file was split at model year 2023 because the importer changed the maintenance sheet; this half (2023-2026) follows the June 2023 sheet [s28], whose columns carry km AND months (whichever comes first) | IMPORTER DOCUMENT [s23]: Brake fluid: R at 30/60/90/120/150 (12 : I, 24 : R). | Earlier notes: Toyota NZ generic petrol-hybrid schedule (s2), not Yaris-specific and not Israeli; the Union Motors Yaris Hybrid sheet was not opened and outranks it. 30,000 km / 2 years. s5 says every 2-3 years (not counted).",
       "cost": {
         "type": "estimated",
         "partsMin": 30,
@@ -403,7 +403,7 @@
         "s2",
         "s24"
       ],
-      "notes": "IMPORTER DOCUMENT [s23]: Air filter: R at 60 and 120 (24 : I, 48 : R). The draft's 75,000 / 60 came from a New Zealand sheet that does not name the Yaris. Changed from 75000 km / 60 months / first None in the research draft. | Earlier notes: Toyota NZ generic petrol-hybrid schedule (s2), not Yaris-specific and not Israeli; the Union Motors Yaris Hybrid sheet was not opened and outranks it. Inspect every service, replace at 75,000 km / 5 years, sooner in dust. WARNING: the importer's Corolla Hybrid sheet (sister model, in toyota-corolla.json) says 60,000 km / 48 months, so the Yaris sheet may well differ from this value.",
+      "notes": "SPLIT 2027-01-01: this file was split at model year 2023 because the importer changed the maintenance sheet; this half (2023-2026) follows the June 2023 sheet [s28], whose columns carry km AND months (whichever comes first) | IMPORTER DOCUMENT [s23]: Air filter: R at 60 and 120 (24 : I, 48 : R). The draft's 75,000 / 60 came from a New Zealand sheet that does not name the Yaris. Changed from 75000 km / 60 months / first None in the research draft. | Earlier notes: Toyota NZ generic petrol-hybrid schedule (s2), not Yaris-specific and not Israeli; the Union Motors Yaris Hybrid sheet was not opened and outranks it. Inspect every service, replace at 75,000 km / 5 years, sooner in dust. WARNING: the importer's Corolla Hybrid sheet (sister model, in toyota-corolla.json) says 60,000 km / 48 months, so the Yaris sheet may well differ from this value.",
       "cost": {
         "type": "estimated",
         "partsMin": 232,
@@ -420,8 +420,8 @@
     {
       "id": "cabin-filter",
       "name": "החלפת מסנן מזגן (מסנן אבקנים)",
-      "intervalKm": 30000,
-      "intervalMonths": null,
+      "intervalKm": 15000,
+      "intervalMonths": 12,
       "firstAtKm": null,
       "actions": [
         "החלפת מסנן מזגן"
@@ -446,8 +446,8 @@
         "s28",
         "s2"
       ],
-      "notes": "IMPORTER DOCUMENT [s23, s27]: 2020 and 2021 sheets: air-conditioning filter I (inspect) at 15,000, 45,000, 75,000 ... km and R (replace) at 30,000, 60,000, 90,000, 120,000, 150,000 km; the row prints no months. The June 2023 sheet [s28] (cars from 2023) replaces it at EVERY service (15,000 km / 12 months), regular and carbon filter alike. Recorded: 30,000 km (the earlier sheets); months left empty because the row prints none. Changed from no interval. | Earlier notes: No fixed interval found: NZ schedule inspects it and replaces when needed.",
-      "noteHe": "לפי לוח האחזקה של היבואן: החלפה כל 30,000 ק\"מ (בדיקה בכל טיפול). ברכבים משנת 2023 הלוח המעודכן מחליף את המסנן בכל טיפול (15,000 ק\"מ או שנה)."
+      "notes": "SPLIT 2027-01-01: this file was split at model year 2023 because the importer changed the maintenance sheet; this half (2023-2026) follows the June 2023 sheet [s28], whose columns carry km AND months (whichever comes first): air-conditioning filter replaced at EVERY service, regular and carbon filter alike (was 30000 km / None months / first None in the combined file). | IMPORTER DOCUMENT [s23, s27]: 2020 and 2021 sheets: air-conditioning filter I (inspect) at 15,000, 45,000, 75,000 ... km and R (replace) at 30,000, 60,000, 90,000, 120,000, 150,000 km; the row prints no months. The June 2023 sheet [s28] (cars from 2023) replaces it at EVERY service (15,000 km / 12 months), regular and carbon filter alike. Recorded: 30,000 km (the earlier sheets); months left empty because the row prints none. Changed from no interval. | Earlier notes: No fixed interval found: NZ schedule inspects it and replaces when needed.",
+      "noteHe": "לפי לוח האחזקה המעודכן של היבואן (2023 ואילך): החלפה בכל טיפול, כל 15,000 ק\"מ או שנה."
     },
     {
       "id": "spark-plugs",
@@ -489,7 +489,7 @@
         "s28",
         "s27"
       ],
-      "notes": "IMPORTER DOCUMENT [s28]: the June 2023 sheet replaces the spark plugs at the 90,000 km / 72 months column; months now come from the importer (the 2020 and 2021 sheets print km only). | IMPORTER DOCUMENT [s23]: Spark plugs: every 90,000 km. Months are not on the importer sheet (72 came from the New Zealand sheet). Changed from 90000 km / 72 months / first None in the research draft. | Earlier notes: Toyota NZ generic petrol-hybrid schedule (s2), not Yaris-specific and not Israeli; the Union Motors Yaris Hybrid sheet was not opened and outranks it. Plugs are in the schedule group done at 90,000 km / 6 years. s5 says 90-100 thousand km (unofficial, not counted).",
+      "notes": "SPLIT 2027-01-01: this file was split at model year 2023 because the importer changed the maintenance sheet; this half (2023-2026) follows the June 2023 sheet [s28], whose columns carry km AND months (whichever comes first): spark plugs replaced at the 90,000 km / 72 months column (was 90000 km / 72 months / first None in the combined file). | IMPORTER DOCUMENT [s28]: the June 2023 sheet replaces the spark plugs at the 90,000 km / 72 months column; months now come from the importer (the 2020 and 2021 sheets print km only). | IMPORTER DOCUMENT [s23]: Spark plugs: every 90,000 km. Months are not on the importer sheet (72 came from the New Zealand sheet). Changed from 90000 km / 72 months / first None in the research draft. | Earlier notes: Toyota NZ generic petrol-hybrid schedule (s2), not Yaris-specific and not Israeli; the Union Motors Yaris Hybrid sheet was not opened and outranks it. Plugs are in the schedule group done at 90,000 km / 6 years. s5 says 90-100 thousand km (unofficial, not counted).",
       "cost": {
         "type": "estimated",
         "partsMin": 598,
@@ -538,7 +538,7 @@
         "s27",
         "s28"
       ],
-      "notes": "Second read 2026-12-31: same figures on the 2020 [s27], 2021 [s23] and June 2023 [s28] sheets. | IMPORTER DOCUMENT [s23]: Engine coolant: first replacement after 150,000 km, then every 75,000 km. | Earlier notes: Toyota NZ generic petrol-hybrid schedule (s2), not Yaris-specific and not Israeli; the Union Motors Yaris Hybrid sheet was not opened and outranks it. First at 150,000 km, then every 75,000 km. The importer's Corolla sheet says then every 90,000 km.",
+      "notes": "SPLIT 2027-01-01: this file was split at model year 2023 because the importer changed the maintenance sheet; this half (2023-2026) follows the June 2023 sheet [s28], whose columns carry km AND months (whichever comes first): engine coolant replaced at the 150,000 km column, then every 75,000 km (was 75000 km / None months / first 150000 in the combined file). | Second read 2026-12-31: same figures on the 2020 [s27], 2021 [s23] and June 2023 [s28] sheets. | IMPORTER DOCUMENT [s23]: Engine coolant: first replacement after 150,000 km, then every 75,000 km. | Earlier notes: Toyota NZ generic petrol-hybrid schedule (s2), not Yaris-specific and not Israeli; the Union Motors Yaris Hybrid sheet was not opened and outranks it. First at 150,000 km, then every 75,000 km. The importer's Corolla sheet says then every 90,000 km.",
       "cost": {
         "type": "estimated",
         "partsMin": 165,
@@ -587,7 +587,7 @@
         "s27",
         "s28"
       ],
-      "notes": "Second read 2026-12-31: same figures on the 2020 [s27], 2021 [s23] and June 2023 [s28] sheets. | IMPORTER DOCUMENT [s23]: Hybrid system coolant: first replacement after 240,000 km, then every 75,000 km. The draft had 150,000 for the first change. Changed from 75000 km / None months / first 150000 in the research draft. | Earlier notes: Toyota NZ generic petrol-hybrid schedule (s2), not Yaris-specific and not Israeli; the Union Motors Yaris Hybrid sheet was not opened and outranks it. First at 150,000 km, then every 75,000 km. The importer's Corolla sheet differs (first at 240,000 km, then 90,000), so treat as low confidence.",
+      "notes": "SPLIT 2027-01-01: this file was split at model year 2023 because the importer changed the maintenance sheet; this half (2023-2026) follows the June 2023 sheet [s28], whose columns carry km AND months (whichever comes first): hybrid system coolant first after 240,000 km, then every 75,000 km (was 75000 km / None months / first 240000 in the combined file). | Second read 2026-12-31: same figures on the 2020 [s27], 2021 [s23] and June 2023 [s28] sheets. | IMPORTER DOCUMENT [s23]: Hybrid system coolant: first replacement after 240,000 km, then every 75,000 km. The draft had 150,000 for the first change. Changed from 75000 km / None months / first 150000 in the research draft. | Earlier notes: Toyota NZ generic petrol-hybrid schedule (s2), not Yaris-specific and not Israeli; the Union Motors Yaris Hybrid sheet was not opened and outranks it. First at 150,000 km, then every 75,000 km. The importer's Corolla sheet differs (first at 240,000 km, then 90,000), so treat as low confidence.",
       "cost": {
         "type": "estimated",
         "partsMin": 165,
@@ -620,7 +620,7 @@
         "s2",
         "s3"
       ],
-      "notes": "IMPORTER DOCUMENT [s23, s27, s28]: transaxle fluid (with front differential): regular use I (inspect) at 30,000, 60,000, 90,000, 120,000, 150,000 km ('24 : I'); no replacement in regular use. Severe use: inspect every 30,000 km, replace every 60,000 km ('24 : I, 48 : R'; the 2023 sheet says 60,000 km or four years). The interval recorded here is the INSPECTION; changed from no interval. The fluid price is kept for information only. | Earlier notes: No interval: the importer sheet gives replacement only for severe use (inspect every 30,000 km, replace every 60,000 km) [s23]; 90,000 km / 72 months came from a New Zealand sheet only. | Toyota NZ generic petrol-hybrid schedule (s2), not Yaris-specific and not Israeli; the Union Motors Yaris Hybrid sheet was not opened and outranks it. NZ lists replacement at 90,000 km / 6 years. The importer's Corolla sheet is inspect-only in regular use. | Fluid (information only, removed from the parts list because this entry is an inspection): IMPORTER SHEETS [s23, s27, s28]: Toyota Genuine ATF WS, 2.6 L (part numbers 08886-81210 / 08886-80803 on the 2020 and 2021 sheets).; shop price recorded earlier: 140 per 1 L bottle incl. VAT [s20].",
+      "notes": "SPLIT 2027-01-01: this file was split at model year 2023 because the importer changed the maintenance sheet; this half (2023-2026) follows the June 2023 sheet [s28], whose columns carry km AND months (whichever comes first): transmission fluid inspected every 30,000 km / 24 months; severe use: replace every 60,000 km or four years (was 30000 km / 24 months / first None in the combined file). | IMPORTER DOCUMENT [s23, s27, s28]: transaxle fluid (with front differential): regular use I (inspect) at 30,000, 60,000, 90,000, 120,000, 150,000 km ('24 : I'); no replacement in regular use. Severe use: inspect every 30,000 km, replace every 60,000 km ('24 : I, 48 : R'; the 2023 sheet says 60,000 km or four years). The interval recorded here is the INSPECTION; changed from no interval. The fluid price is kept for information only. | Earlier notes: No interval: the importer sheet gives replacement only for severe use (inspect every 30,000 km, replace every 60,000 km) [s23]; 90,000 km / 72 months came from a New Zealand sheet only. | Toyota NZ generic petrol-hybrid schedule (s2), not Yaris-specific and not Israeli; the Union Motors Yaris Hybrid sheet was not opened and outranks it. NZ lists replacement at 90,000 km / 6 years. The importer's Corolla sheet is inspect-only in regular use. | Fluid (information only, removed from the parts list because this entry is an inspection): IMPORTER SHEETS [s23, s27, s28]: Toyota Genuine ATF WS, 2.6 L (part numbers 08886-81210 / 08886-80803 on the 2020 and 2021 sheets).; shop price recorded earlier: 140 per 1 L bottle incl. VAT [s20].",
       "noteHe": "לפי לוח האחזקה של היבואן: בדיקה בלבד כל 30,000 ק\"מ או שנתיים. אין החלפה קבועה בשימוש רגיל; בתנאי שימוש קשים מחליפים כל 60,000 ק\"מ.",
       "costNote": "Inspection done as part of the periodic visit; no separate price."
     },
@@ -628,7 +628,7 @@
       "id": "hv-battery-filter",
       "name": "ניקוי מסנן אוויר של הסוללה ההיברידית",
       "intervalKm": 30000,
-      "intervalMonths": null,
+      "intervalMonths": 24,
       "firstAtKm": null,
       "actions": [
         "ניקוי מסנן האוויר של הסוללה ההיברידית"
@@ -658,7 +658,7 @@
         "s27",
         "s28"
       ],
-      "notes": "Second read 2026-12-31: confirmed on the 2021 sheet; the June 2023 sheet [s28] also cleans at 30,000 km and inspects in between. The 2020 sheet [s27] prints the same (C at 30,000, 60,000 ...; corrected 2027-01-01 after the independent check: an earlier note here said the 2020 sheet had the opposite phase, which was a misreading). | IMPORTER DOCUMENT [s23]: Hybrid battery air filter: C (clean) at 30/60/90/120/150, inspected at the other visits. Cleaning, not replacement. Changed from 30000 km / 24 months / first None in the research draft. | Earlier notes: Toyota NZ generic petrol-hybrid schedule (s2), not Yaris-specific and not Israeli; the Union Motors Yaris Hybrid sheet was not opened and outranks it. Cleaning item: inspect at every service, clean every 30,000 km / 2 years. The importer's Corolla sheet cleans it every 15,000 km.",
+      "notes": "SPLIT 2027-01-01: this file was split at model year 2023 because the importer changed the maintenance sheet; this half (2023-2026) follows the June 2023 sheet [s28], whose columns carry km AND months (whichever comes first): hybrid battery air filter inspected at 15,000 km steps and cleaned at 30,000, 60,000 ... km (24 months) (was 30000 km / None months / first None in the combined file). | Second read 2026-12-31: confirmed on the 2021 sheet; the June 2023 sheet [s28] also cleans at 30,000 km and inspects in between. The 2020 sheet [s27] prints the same (C at 30,000, 60,000 ...; corrected 2027-01-01 after the independent check: an earlier note here said the 2020 sheet had the opposite phase, which was a misreading). | IMPORTER DOCUMENT [s23]: Hybrid battery air filter: C (clean) at 30/60/90/120/150, inspected at the other visits. Cleaning, not replacement. Changed from 30000 km / 24 months / first None in the research draft. | Earlier notes: Toyota NZ generic petrol-hybrid schedule (s2), not Yaris-specific and not Israeli; the Union Motors Yaris Hybrid sheet was not opened and outranks it. Cleaning item: inspect at every service, clean every 30,000 km / 2 years. The importer's Corolla sheet cleans it every 15,000 km.",
       "cost": {
         "type": "estimated",
         "partsMin": 38,
@@ -676,7 +676,7 @@
       "id": "fuel-filter",
       "name": "החלפת מסנן דלק",
       "intervalKm": 120000,
-      "intervalMonths": 144,
+      "intervalMonths": 96,
       "firstAtKm": null,
       "actions": [
         "החלפת מסנן דלק"
@@ -706,7 +706,7 @@
         "s27",
         "s28"
       ],
-      "notes": "IMPORTER DOCUMENT [s23, s27]: row labelled 'מסנן דלק' (fuel filter): R at 120,000 km, '144 : R' (label now read in full on both the 2020 and 2021 sheets; no longer an estimate). The June 2023 sheet [s28] replaces it at 120,000 km / 96 months. | Earlier notes: IMPORTER DOCUMENT [s23]: One row with R at 120 only (144 : R); identified as the fuel filter by its position, the label was cut. Estimate.",
+      "notes": "SPLIT 2027-01-01: this file was split at model year 2023 because the importer changed the maintenance sheet; this half (2023-2026) follows the June 2023 sheet [s28], whose columns carry km AND months (whichever comes first): fuel filter replaced at the 120,000 km / 96 months column (was 120000 km / 144 months / first None in the combined file). | IMPORTER DOCUMENT [s23, s27]: row labelled 'מסנן דלק' (fuel filter): R at 120,000 km, '144 : R' (label now read in full on both the 2020 and 2021 sheets; no longer an estimate). The June 2023 sheet [s28] replaces it at 120,000 km / 96 months. | Earlier notes: IMPORTER DOCUMENT [s23]: One row with R at 120 only (144 : R); identified as the fuel filter by its position, the label was cut. Estimate.",
       "cost": {
         "type": "estimated",
         "partsMin": 721,
@@ -719,7 +719,7 @@
       "costMin": 961,
       "costMax": 1261,
       "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
-      "noteHe": "לפי לוח האחזקה של היבואן: החלפה ב-120,000 ק\"מ או 12 שנים; ברכבים משנת 2023 הלוח המעודכן קובע 120,000 ק\"מ או 8 שנים."
+      "noteHe": "לפי לוח האחזקה המעודכן של היבואן (2023 ואילך): החלפה ב-120,000 ק\"מ או 8 שנים."
     }
   ],
   "realServicePrices": [
@@ -788,12 +788,13 @@
   ],
   "missing": [
     "Hebrew owner's manual; a second reader (not the lead) for the importer sheets",
-    "Cabin filter: months (the 2020 and 2021 sheets print none); cars from 2023 are on a 15,000 km replacement per the newer sheet and this file records one value",
     "Prices for oil filter, air filter, cabin filter, spark plugs",
     "Real service prices for this car (the one on file is a general Yaris package)",
     "The 1.5 petrol version sold alongside is not covered",
-    "Hybrids registered as plain 'YARIS' with engine M15A from 2023 (model code MXPH11) are not matched to this file: the name and engine code are shared with the petrol car"
+    "Hybrids registered as plain 'YARIS' with engine M15A from 2023 (model code MXPH11) are not matched to this file: the name and engine code are shared with the petrol car",
+    "Model year 2026: no sheet attached yet in the importer's books app",
+    "Part prices were collected for the 2020 car; not re-checked for 2023+"
   ],
-  "status": "Schedule from the importer's own maintenance sheets for 2020, 2021 and 2023-2025 (all three read in full; changed rows read twice); prices mostly missing; not verified by a booklet or invoice.",
+  "status": "Schedule from the importer's own maintenance sheet of June 2023, attached to 2023-2025 (read in full by the lead, changed rows re-read by an independent checker); prices mostly missing; not verified by a booklet or invoice.",
   "checkedAgainstSources": "2026-12-25: independent checker (33 confirmed, 1 wrong, 1 not supported, 1 could not open; corrected here); importer sheet read by the lead only. | 2027-01-01: the rows changed on 2026-12-31 (cabin filter, transaxle, plugs, fuel filter, coolants, battery filter) re-read on sheets 691, 788 and 1205 by an independent checker: confirmed, one note corrected."
 }

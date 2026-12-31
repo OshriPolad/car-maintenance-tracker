@@ -65,7 +65,7 @@
       "type": "parts shop",
       "title": "Autostore 0W-16 engine oil category",
       "url": "https://www.autostore.co.il/product-category/%D7%A9%D7%9E%D7%A0%D7%99-%D7%9E%D7%A0%D7%95%D7%A2/%D7%A9%D7%9E%D7%A0%D7%99-%D7%9E%D7%A0%D7%95%D7%A2-0w16/",
-      "access": "opened; copied from toyota-yaris-hybrid-2021-2026.json, not reopened",
+      "access": "opened; copied from toyota-yaris-hybrid-2020-2022.json, not reopened",
       "date": "2026-12-25"
     },
     {
@@ -73,7 +73,7 @@
       "type": "Israeli parts shop (price)",
       "title": "Autohitech: oil filter 90915-YZZM3, Yaris hybrid 2021-2022",
       "url": "https://autohitech.co.il/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%99%D7%90%D7%A8%D7%99%D7%A1-%D7%94%D7%99%D7%91%D7%99%D7%A8%D7%93-1.5-2021-2022",
-      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead; copied from toyota-yaris-hybrid-2021-2026.json, not reopened",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead; copied from toyota-yaris-hybrid-2020-2022.json, not reopened",
       "date": "read 2026-12"
     },
     {
@@ -169,7 +169,7 @@
           "spec": "IMPORTER SHEET [s1]: 3.4 L; 0W-16, 0W-20 or 5W-30.",
           "priceMin": 150,
           "priceMax": 199,
-          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per pack of 0W-16: 150 for a 4 L pack, 199 for a 5 L pack, VAT not stated [s4]; one pack covers the 3.4 L fill. Copied from toyota-yaris-hybrid-2021-2026.json, not reopened. Not in the range: the one importer oil row that names 'YARIS 2020 GAS' is 08880-84081 ('0W16-AFE', 1 L bottle), 260.86 before VAT (307.81 with VAT) [s3]; four bottles for the 3.4 L fill would be about 1,231, more than six times the shop pack, so it is cited and not used for the estimate.",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per pack of 0W-16: 150 for a 4 L pack, 199 for a 5 L pack, VAT not stated [s4]; one pack covers the 3.4 L fill. Copied from toyota-yaris-hybrid-2020-2022.json, not reopened. Not in the range: the one importer oil row that names 'YARIS 2020 GAS' is 08880-84081 ('0W16-AFE', 1 L bottle), 260.86 before VAT (307.81 with VAT) [s3]; four bottles for the 3.4 L fill would be about 1,231, more than six times the shop pack, so it is cited and not used for the estimate.",
           "priceSource": "s4",
           "totalMin": 150,
           "totalMax": 199
@@ -367,7 +367,7 @@
           "priceSource": "s3",
           "totalMin": 597.63,
           "totalMax": 597.63,
-          "totalNote": "ESTIMATE of quantity: price per plug multiplied by 3 plugs. The quantity follows toyota-yaris-hybrid-2021-2026.json (same M15A engine family); no source opened for this car (sheet, parts row, registry) states the number of plugs."
+          "totalNote": "ESTIMATE of quantity: price per plug multiplied by 3 plugs. The quantity follows toyota-yaris-hybrid-2020-2022.json (same M15A engine family); no source opened for this car (sheet, parts row, registry) states the number of plugs."
         }
       ],
       "labourHours": {

@@ -597,7 +597,7 @@
       "year": 2020,
       "registryFuel": "בנזין",
       "engineCode": "M15A",
-      "expectedFile": "toyota-yaris-hybrid-2021-2026.json"
+      "expectedFile": "toyota-yaris-hybrid-2020-2022.json"
     },
     {
       "make": "יונדאי טורקיה",
@@ -638,7 +638,7 @@
       "year": 2025,
       "registryFuel": "בנזין",
       "engineCode": "2ZR",
-      "expectedFile": "toyota-corolla.json",
+      "expectedFile": "toyota-corolla-2023-2026.json",
       "why": "hybrid sedan after the facelift, model code ZWE219L (read 2026-12-31)"
     },
     {
@@ -647,7 +647,7 @@
       "year": 2024,
       "registryFuel": "בנזין",
       "engineCode": "2ZR",
-      "expectedFile": "toyota-corolla.json",
+      "expectedFile": "toyota-corolla-2023-2026.json",
       "why": "model code ZWE219L (read 2026-12-31)"
     },
     {
@@ -656,7 +656,7 @@
       "year": 2025,
       "registryFuel": "בנזין",
       "engineCode": "2ZR",
-      "expectedFile": "toyota-corolla.json",
+      "expectedFile": "toyota-corolla-2023-2026.json",
       "why": "Touring Sports hybrid, model code ZWE219 (read 2026-12-31)"
     },
     {
@@ -718,6 +718,59 @@
       "engineCode": "1NZ",
       "expectedFile": "toyota-yaris-hybrid-2012-2021.json",
       "why": "11 cars of 2016 carry this name (found by the checker)"
+    },
+    {
+      "make": "טויוטה טורקיה",
+      "model": "COROLLA SDN HSD",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "engineCode": "2ZR",
+      "expectedFile": "toyota-corolla.json",
+      "why": "ZWE211, last year of the older importer sheet"
+    },
+    {
+      "make": "טויוטה טורקיה",
+      "model": "COROLLA SDN HSD",
+      "year": 2023,
+      "registryFuel": "בנזין",
+      "engineCode": "2ZR",
+      "expectedFile": "toyota-corolla-2023-2026.json",
+      "why": "split at 2023: ZWE219 sheet"
+    },
+    {
+      "make": "טויוטה צרפת",
+      "model": "YARIS HYBRID",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "engineCode": "M15A",
+      "expectedFile": "toyota-yaris-hybrid-2020-2022.json"
+    },
+    {
+      "make": "טויוטה צרפת",
+      "model": "YARIS HYBRID",
+      "year": 2024,
+      "registryFuel": "בנזין",
+      "engineCode": "M15A",
+      "expectedFile": "toyota-yaris-hybrid-2023-2026.json",
+      "why": "split at 2023: June 2023 sheet"
+    },
+    {
+      "make": "טויוטה יפן",
+      "model": "RAV 4 HYBRID",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "engineCode": "A25A",
+      "expectedFile": "toyota-rav4.json",
+      "why": "4,931 cars of 2022 under this name; older importer sheet"
+    },
+    {
+      "make": "טויוטה יפן",
+      "model": "RAV4 HYBRID",
+      "year": 2024,
+      "registryFuel": "בנזין",
+      "engineCode": "A25A",
+      "expectedFile": "toyota-rav4-2023-2025.json",
+      "why": "split at 2023: July 2023 sheet"
     }
   ]
 }

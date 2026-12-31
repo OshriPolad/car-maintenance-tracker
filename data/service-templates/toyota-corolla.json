@@ -20,7 +20,7 @@
   },
   "vehicleType": "CAR",
   "yearFrom": 2019,
-  "yearTo": 2026,
+  "yearTo": 2022,
   "engine": {
     "fuelType": "HYBRID",
     "displacementCc": 1798,
@@ -37,7 +37,7 @@
   "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
   "collectedAt": "2026-12-02",
   "verified": false,
-  "notes": "IMPORTANT: no maintenance schedule specific to the E210 Corolla was found. Per-item intervals come from (a) Toyota NZ's official generic petrol-hybrid schedule, which uses the same 15,000 km / 1 year base as Israel, (b) Toyota Europe's official schedule for the Auris Hybrid, which has the same 2ZR-FXE engine but is the previous model, and (c) an Israeli garage's Corolla hybrid service page. Where these disagree the conflict is described in the item's notes. PRICE BASIS: priceMin/priceMax are for the full quantity listed in the part (not per unit); unit prices are given in the notes. Prices are shop list prices as shown on 2026-12-02; VAT inclusion is stated only where the shop states it.",
+  "notes": "IMPORTANT: no maintenance schedule specific to the E210 Corolla was found. Per-item intervals come from (a) Toyota NZ's official generic petrol-hybrid schedule, which uses the same 15,000 km / 1 year base as Israel, (b) Toyota Europe's official schedule for the Auris Hybrid, which has the same 2ZR-FXE engine but is the previous model, and (c) an Israeli garage's Corolla hybrid service page. Where these disagree the conflict is described in the item's notes. PRICE BASIS: priceMin/priceMax are for the full quantity listed in the part (not per unit); unit prices are given in the notes. Prices are shop list prices as shown on 2026-12-02; VAT inclusion is stated only where the shop states it. | SPLIT 2027-01-01: model years 2023-2026 moved to toyota-corolla-2023-2026.json. Registry model codes: ZWE211L only up to 2022; 2023: 441 ZWE211L and 4,762 ZWE219L; 2024-2026 only ZWE219. The 441 ZWE211L cars of 2023 now get the ZWE219 schedule.",
   "sources": [
     {
       "id": "s1",
@@ -382,7 +382,7 @@
         "s6",
         "s16"
       ],
-      "notes": "IMPORTER DOCUMENT [s31]: Engine oil and oil filter: R in every column (15,000 ... 150,000 km), months note '12 : R'. Severe use: every 7,500 km / 6 months. | Earlier notes: Interval: importer states 15,000 km or one year, whichever first (s1); same in Toyota NZ hybrid schedule (s3), Toyota Europe schedule for the same engine (s2) and an Israeli lube shop (s6). Capacity 4.2 L with filter (3.9 L without) and grades from the Corolla manual (s4), capacity also in s7. Oil price: min = one 5 L can of Castrol Magnatec 0W-16 Hybrid at 209 NIS (s9; Liqui Moly 0W-16 5 L is 229 NIS, out of stock, s15); max = 5 x 1 L Toyota genuine 0W-16 at 70 NIS each (sale price, regular 99, shown as unavailable, s10). Oil filter: s8 lists 70.56 (labelled TOY04152YZZA6) to 124.25 (Mahle OX416D1); the page does not state fitment years, so that 04152-YZZA6 is the correct element for the E210 hybrid is NOT confirmed by an opened source.",
+      "notes": "SPLIT 2027-01-01: this file was split at model year 2023 because the importer changed the maintenance sheet; this half (2019-2022) follows the ZWE211 sheet [s31]; cars from 2023 (ZWE219) are in toyota-corolla-2023-2026.json | IMPORTER DOCUMENT [s31]: Engine oil and oil filter: R in every column (15,000 ... 150,000 km), months note '12 : R'. Severe use: every 7,500 km / 6 months. | Earlier notes: Interval: importer states 15,000 km or one year, whichever first (s1); same in Toyota NZ hybrid schedule (s3), Toyota Europe schedule for the same engine (s2) and an Israeli lube shop (s6). Capacity 4.2 L with filter (3.9 L without) and grades from the Corolla manual (s4), capacity also in s7. Oil price: min = one 5 L can of Castrol Magnatec 0W-16 Hybrid at 209 NIS (s9; Liqui Moly 0W-16 5 L is 229 NIS, out of stock, s15); max = 5 x 1 L Toyota genuine 0W-16 at 70 NIS each (sale price, regular 99, shown as unavailable, s10). Oil filter: s8 lists 70.56 (labelled TOY04152YZZA6) to 124.25 (Mahle OX416D1); the page does not state fitment years, so that 04152-YZZA6 is the correct element for the E210 hybrid is NOT confirmed by an opened source.",
       "cost": {
         "type": "estimated",
         "partsMin": 345,
@@ -433,7 +433,7 @@
         "s17",
         "s36"
       ],
-      "notes": "ZWE219 sheet [s36] (listed for 2023): replaces the air-conditioning filter at every service (15,000 km / 12 months). | IMPORTER DOCUMENT [s31]: Air-conditioning filter: regular use R at 30,000, 60,000, 90,000, 120,000, 150,000 km; severe use R at every visit. | Earlier notes: 30,000 km / 2 years comes only from the Israeli garage page (s5). Toyota NZ (s3) says inspect at every service and replace when needed, with no fixed interval. No E210-specific official figure found. Price: one aftermarket listing at 60 NIS, brand not shown; no original-part price found.",
+      "notes": "SPLIT 2027-01-01: this file was split at model year 2023 because the importer changed the maintenance sheet; this half (2019-2022) follows the ZWE211 sheet [s31]; cars from 2023 (ZWE219) are in toyota-corolla-2023-2026.json | ZWE219 sheet [s36] (listed for 2023): replaces the air-conditioning filter at every service (15,000 km / 12 months). | IMPORTER DOCUMENT [s31]: Air-conditioning filter: regular use R at 30,000, 60,000, 90,000, 120,000, 150,000 km; severe use R at every visit. | Earlier notes: 30,000 km / 2 years comes only from the Israeli garage page (s5). Toyota NZ (s3) says inspect at every service and replace when needed, with no fixed interval. No E210-specific official figure found. Price: one aftermarket listing at 60 NIS, brand not shown; no original-part price found.",
       "cost": {
         "type": "estimated",
         "partsMin": 22,
@@ -483,7 +483,7 @@
         "s16",
         "s18"
       ],
-      "notes": "IMPORTER DOCUMENT [s31]: Air filter: regular use I at every visit and R at 60,000 and 120,000 km, months note '24 : I, 48 : R'. Severe use: inspect every 7,500 km, replace every 60,000 km (or 48 months). Changed from 75000 km / 60 months, which came from other markets' documents. | Earlier notes: Toyota's generic petrol-hybrid schedule for New Zealand: replace at 75,000 km / 5 years. Not specific to this generation. The earlier 60,000 km / 48 months figure was not supported by a source and was removed.",
+      "notes": "SPLIT 2027-01-01: this file was split at model year 2023 because the importer changed the maintenance sheet; this half (2019-2022) follows the ZWE211 sheet [s31]; cars from 2023 (ZWE219) are in toyota-corolla-2023-2026.json | IMPORTER DOCUMENT [s31]: Air filter: regular use I at every visit and R at 60,000 and 120,000 km, months note '24 : I, 48 : R'. Severe use: inspect every 7,500 km, replace every 60,000 km (or 48 months). Changed from 75000 km / 60 months, which came from other markets' documents. | Earlier notes: Toyota's generic petrol-hybrid schedule for New Zealand: replace at 75,000 km / 5 years. Not specific to this generation. The earlier 60,000 km / 48 months figure was not supported by a source and was removed.",
       "cost": {
         "type": "estimated",
         "partsMin": 24,
@@ -537,7 +537,7 @@
         "s23",
         "s24"
       ],
-      "notes": "IMPORTER DOCUMENT [s31]: Brake fluid: R at 30,000, 60,000, 90,000, 120,000, 150,000 km, months note '24 : R'. | Earlier notes: Every 2 years in the Toyota Europe schedule (s2), every 30,000 km / 2 years in Toyota NZ (s3) and at the Israeli garage (s5). Fluid spec from s7. Quantity and Israeli price not found. Months confirmed by 3 sources, km by 2.",
+      "notes": "SPLIT 2027-01-01: this file was split at model year 2023 because the importer changed the maintenance sheet; this half (2019-2022) follows the ZWE211 sheet [s31]; cars from 2023 (ZWE219) are in toyota-corolla-2023-2026.json | IMPORTER DOCUMENT [s31]: Brake fluid: R at 30,000, 60,000, 90,000, 120,000, 150,000 km, months note '24 : R'. | Earlier notes: Every 2 years in the Toyota Europe schedule (s2), every 30,000 km / 2 years in Toyota NZ (s3) and at the Israeli garage (s5). Fluid spec from s7. Quantity and Israeli price not found. Months confirmed by 3 sources, km by 2.",
       "cost": {
         "type": "estimated",
         "partsMin": 30,
@@ -589,7 +589,7 @@
         "s19",
         "s20"
       ],
-      "notes": "IMPORTER DOCUMENT [s31]: 'החלפה מדי 90,000 ק\"מ'. No months printed on the sheet; the 72 months in the file comes from the earlier source. | Earlier notes: 90,000 km from Toyota NZ hybrid schedule (s3). The Toyota Europe Auris document (s2) appears to show 90,000 km too but the extracted text was unclear, so it is not counted. US-market schedules use a much longer interval and were not used. Price: single listing at 149 NIS per plug (x4 = 596), Denso brand, listed as fitting Corolla Hybrid from 2019; no second price found, so min = max.",
+      "notes": "SPLIT 2027-01-01: this file was split at model year 2023 because the importer changed the maintenance sheet; this half (2019-2022) follows the ZWE211 sheet [s31]; cars from 2023 (ZWE219) are in toyota-corolla-2023-2026.json | IMPORTER DOCUMENT [s31]: 'החלפה מדי 90,000 ק\"מ'. No months printed on the sheet; the 72 months in the file comes from the earlier source. | Earlier notes: 90,000 km from Toyota NZ hybrid schedule (s3). The Toyota Europe Auris document (s2) appears to show 90,000 km too but the extracted text was unclear, so it is not counted. US-market schedules use a much longer interval and were not used. Price: single listing at 149 NIS per plug (x4 = 596), Denso brand, listed as fitting Corolla Hybrid from 2019; no second price found, so min = max.",
       "cost": {
         "type": "estimated",
         "partsMin": 392,
@@ -644,7 +644,7 @@
         "s27",
         "s36"
       ],
-      "notes": "ZWE219 sheet [s36] (listed for 2023): repeats every 75,000 km after the first replacement at 150,000 km (this file records 90,000 from the ZWE211 sheet). | IMPORTER DOCUMENT [s31]: 'החלפה ראשונה ב 150,000 ק\"מ ומאז כל 90,000 ק\"מ'; inspected every 30,000 km. | Earlier notes: First replacement at 150,000 km (2 sources; one adds 10 years). After that: 90,000 km per Toyota Europe's schedule for the previous model, 75,000 km per Toyota New Zealand. Conflict unresolved; 90,000 recorded.",
+      "notes": "SPLIT 2027-01-01: this file was split at model year 2023 because the importer changed the maintenance sheet; this half (2019-2022) follows the ZWE211 sheet [s31]; cars from 2023 (ZWE219) are in toyota-corolla-2023-2026.json | ZWE219 sheet [s36] (listed for 2023): repeats every 75,000 km after the first replacement at 150,000 km (this file records 90,000 from the ZWE211 sheet). | IMPORTER DOCUMENT [s31]: 'החלפה ראשונה ב 150,000 ק\"מ ומאז כל 90,000 ק\"מ'; inspected every 30,000 km. | Earlier notes: First replacement at 150,000 km (2 sources; one adds 10 years). After that: 90,000 km per Toyota Europe's schedule for the previous model, 75,000 km per Toyota New Zealand. Conflict unresolved; 90,000 recorded.",
       "cost": {
         "type": "estimated",
         "partsMin": 330,
@@ -699,7 +699,7 @@
         "s27",
         "s36"
       ],
-      "notes": "ZWE219 sheet [s36] (listed for 2023): first after 240,000 km, then every 75,000 km (ZWE211 sheet: then every 90,000 km). | IMPORTER DOCUMENT [s31]: Hybrid system coolant: 'החלפה ראשונה ב 240,000 ק\"מ ומאז כל 90,000 ק\"מ'; inspected every 30,000 km. Changed from None km / None months, (no interval was recorded before). | Earlier notes: Left null because sources disagree and the European text was not readable with confidence: Toyota NZ (s3) says first at 150,000 km then every 75,000 km; Toyota Europe Auris documents gave different, unclear first-replacement figures. Capacity from s7.",
+      "notes": "SPLIT 2027-01-01: this file was split at model year 2023 because the importer changed the maintenance sheet; this half (2019-2022) follows the ZWE211 sheet [s31]; cars from 2023 (ZWE219) are in toyota-corolla-2023-2026.json | ZWE219 sheet [s36] (listed for 2023): first after 240,000 km, then every 75,000 km (ZWE211 sheet: then every 90,000 km). | IMPORTER DOCUMENT [s31]: Hybrid system coolant: 'החלפה ראשונה ב 240,000 ק\"מ ומאז כל 90,000 ק\"מ'; inspected every 30,000 km. Changed from None km / None months, (no interval was recorded before). | Earlier notes: Left null because sources disagree and the European text was not readable with confidence: Toyota NZ (s3) says first at 150,000 km then every 75,000 km; Toyota Europe Auris documents gave different, unclear first-replacement figures. Capacity from s7.",
       "cost": {
         "type": "estimated",
         "partsMin": 165,
@@ -736,7 +736,7 @@
         "s30",
         "s36"
       ],
-      "notes": "Changed 2026-12-31: this entry is the importer's INSPECTION (every 60,000 km / 48 months), so the parts list, labour time and the 600-1460 cost of a fluid change were removed; they made an inspection look like a paid replacement. Fluid, for information: Toyota ATF WS up to model year 2022; from 2023: 3.0 L Toyota e-Transaxle Fluid TE; shop prices recorded earlier: Price by fluid grade, not a listing for this car (estimate). ATF WS applies up to model year 2022 only; from 2023 the car takes e-Transaxle Fluid TE, for which no Israeli price was found. Per bottle of about 1 L; four bottles for 3.6 L. Prices read December 2026: Autostore: 90 incl. VAT, original (946 ml, out of stock) [s28]; Topaz Parts: 140 incl. VAT, original or aftermarket not stated (1 L) [s29]. Not in the range (4 L pack): Otopoint: 349, VAT not stated, original (original Toyota ATF WS, 4 L pack) [s30].. | ZWE219 sheet [s36] (listed for 2023): inspects the fluid every 30,000 km; severe use: replace every 60,000 km or four years; fluid Toyota Genuine e-Transaxle Fluid TE, 3 L. | IMPORTER DOCUMENT [s31]: Hybrid transaxle fluid (with differential): regular use I (inspect) at 60,000 and 120,000 km, months note '48 : I'; no replacement in regular use. Severe use: inspect at 45,000 and 135,000 km, replace at 90,000 km ('36 : I, 72 : R'). Changed from None km / None months, (no interval was recorded before). | Earlier notes: Toyota New Zealand lists replacement at 90,000 km / 6 years. The European document could not be read for this row. Interval left empty until an Israeli source confirms.",
+      "notes": "SPLIT 2027-01-01: this file was split at model year 2023 because the importer changed the maintenance sheet; this half (2019-2022) follows the ZWE211 sheet [s31]; cars from 2023 (ZWE219) are in toyota-corolla-2023-2026.json | Changed 2026-12-31: this entry is the importer's INSPECTION (every 60,000 km / 48 months), so the parts list, labour time and the 600-1460 cost of a fluid change were removed; they made an inspection look like a paid replacement. Fluid, for information: Toyota ATF WS up to model year 2022; from 2023: 3.0 L Toyota e-Transaxle Fluid TE; shop prices recorded earlier: Price by fluid grade, not a listing for this car (estimate). ATF WS applies up to model year 2022 only; from 2023 the car takes e-Transaxle Fluid TE, for which no Israeli price was found. Per bottle of about 1 L; four bottles for 3.6 L. Prices read December 2026: Autostore: 90 incl. VAT, original (946 ml, out of stock) [s28]; Topaz Parts: 140 incl. VAT, original or aftermarket not stated (1 L) [s29]. Not in the range (4 L pack): Otopoint: 349, VAT not stated, original (original Toyota ATF WS, 4 L pack) [s30].. | ZWE219 sheet [s36] (listed for 2023): inspects the fluid every 30,000 km; severe use: replace every 60,000 km or four years; fluid Toyota Genuine e-Transaxle Fluid TE, 3 L. | IMPORTER DOCUMENT [s31]: Hybrid transaxle fluid (with differential): regular use I (inspect) at 60,000 and 120,000 km, months note '48 : I'; no replacement in regular use. Severe use: inspect at 45,000 and 135,000 km, replace at 90,000 km ('36 : I, 72 : R'). Changed from None km / None months, (no interval was recorded before). | Earlier notes: Toyota New Zealand lists replacement at 90,000 km / 6 years. The European document could not be read for this row. Interval left empty until an Israeli source confirms.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -779,7 +779,7 @@
         "s3",
         "s2"
       ],
-      "notes": "IMPORTER DOCUMENT [s31]: Hybrid battery air filter: C (clean) in every column, i.e. cleaned at every service (15,000 km). Changed from 30000 km / 24 months, which came from other markets' documents. | Earlier notes: This is a clean/inspect item, not a scheduled replacement: Toyota NZ (s3) says inspect every 15,000 km and clean every 30,000 km; Toyota Europe (s2) lists cleaning every 15,000 km for severe use only. The part is only needed if damaged. Prices: 55 NIS incl. VAT (s13, regular 60) and 66 NIS sale / 120 regular (s12); s12 also lists an original filter for 2023+ at 109 NIS.",
+      "notes": "SPLIT 2027-01-01: this file was split at model year 2023 because the importer changed the maintenance sheet; this half (2019-2022) follows the ZWE211 sheet [s31]; cars from 2023 (ZWE219) are in toyota-corolla-2023-2026.json | IMPORTER DOCUMENT [s31]: Hybrid battery air filter: C (clean) in every column, i.e. cleaned at every service (15,000 km). Changed from 30000 km / 24 months, which came from other markets' documents. | Earlier notes: This is a clean/inspect item, not a scheduled replacement: Toyota NZ (s3) says inspect every 15,000 km and clean every 30,000 km; Toyota Europe (s2) lists cleaning every 15,000 km for severe use only. The part is only needed if damaged. Prices: 55 NIS incl. VAT (s13, regular 60) and 66 NIS sale / 120 regular (s12); s12 also lists an original filter for 2023+ at 109 NIS.",
       "cost": {
         "type": "estimated",
         "partsMin": 55,
@@ -938,11 +938,9 @@
     "Oil filter part number confirmed for this car",
     "Registry name plain 'COROLLA' with engine 2ZR (2,455 hybrid cars, 2019-2025) gets no schedule; needs a per-name engine filter in the matcher",
     "Corolla 1.5 petrol (engine M15A, registered 2021-2024 as 'COROLLA SEDAN' / 'COROLLA', about 1,770 cars) has no file and no importer sheet was found for it",
-    "Fuel filter: the importer's ZWE219 sheet replaces it at 75,000 and 150,000 km (60 / 120 months); the ZWE211 sheet has no fuel filter row. Importer price: 77103-K0040, 615.94 before VAT, listed for 'COROLLA 2019 SED H'. Not a service entry because one file covers both model codes",
-    "Registry model codes (checked 2027-01-01): ZWE211L only up to 2022; 2023: 441 ZWE211L and 4,762 ZWE219L; 2024-2026 only ZWE219. About 10,500 cars of 2023-2026 therefore follow the newer sheet (fuel filter, cabin filter every service, transmission inspection every 30,000 km) while this file gives the ZWE211 schedule",
     "9 'COROLLA HYBRID' cars (2022-2023, make טויוטה יפן) carry model code ZVW51L, which is not a Corolla code, and match this file"
   ],
-  "status": "DRAFT - interval and per-item schedule from the importer's maintenance schedule (ZWE211, 2019 sheet)",
+  "status": "DRAFT - interval and per-item schedule from the importer's maintenance schedule (ZWE211, 2019 sheet); covers 2019-2022 after the split of 2027-01-01",
   "checkedAgainstSources": "2026-12-02",
   "importerPartPrices": [
     {

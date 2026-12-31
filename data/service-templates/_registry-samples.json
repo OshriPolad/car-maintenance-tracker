@@ -665,8 +665,16 @@
       "year": 2020,
       "registryFuel": "בנזין",
       "engineCode": "1ZR",
+      "expectedFile": "toyota-corolla-1.6-2019-2021.json",
+      "why": "1.6 petrol ZRE210 (2,820 cars 2019-2021)"
+    },
+    {
+      "make": "טויוטה טורקיה",
+      "model": "COROLLA SDN",
+      "year": 2020,
+      "registryFuel": "בנזין",
       "expectedFile": null,
-      "why": "1.6 petrol ZRE210 (2,820 cars 2019-2021); no file yet"
+      "why": "the petrol file requires an engine code"
     }
   ]
 }

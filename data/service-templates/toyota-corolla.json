@@ -716,35 +716,15 @@
     },
     {
       "id": "transaxle-fluid",
-      "name": "שמן תיבת הילוכים היברידית (e-CVT)",
+      "name": "בדיקת שמן תיבת ההילוכים ההיברידית (e-CVT)",
       "intervalKm": 60000,
       "intervalMonths": 48,
       "firstAtKm": null,
       "actions": [
-        "בדיקת נזילות",
-        "החלפה מומלצת בלבד לפי חלק מהמקורות"
+        "בדיקת שמן תיבה (ללא החלפה מתוכננת בשימוש רגיל)"
       ],
-      "parts": [
-        {
-          "name": "שמן תיבה",
-          "quantity": 3.6,
-          "unit": "ליטר",
-          "spec": "Toyota ATF WS up to model year 2022; from 2023: 3.0 L Toyota e-Transaxle Fluid TE",
-          "priceMin": 90,
-          "priceMax": 140,
-          "priceSource": "s28, s29, s30",
-          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). ATF WS applies up to model year 2022 only; from 2023 the car takes e-Transaxle Fluid TE, for which no Israeli price was found. Per bottle of about 1 L; four bottles for 3.6 L. Prices read December 2026: Autostore: 90 incl. VAT, original (946 ml, out of stock) [s28]; Topaz Parts: 140 incl. VAT, original or aftermarket not stated (1 L) [s29]. Not in the range (4 L pack): Otopoint: 349, VAT not stated, original (original Toyota ATF WS, 4 L pack) [s30].",
-          "totalMin": 360,
-          "totalMax": 560,
-          "totalNote": "price per unit multiplied by 4"
-        }
-      ],
-      "labourHours": {
-        "min": 0.8,
-        "max": 1.5,
-        "origin": "ESTIMATE by the project lead, no source: gearbox fluid drain and fill; wide range on purpose",
-        "estimate": true
-      },
+      "parts": [],
+      "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
         "s31",
@@ -756,19 +736,11 @@
         "s30",
         "s36"
       ],
-      "notes": "ZWE219 sheet [s36] (listed for 2023): inspects the fluid every 30,000 km; severe use: replace every 60,000 km or four years; fluid Toyota Genuine e-Transaxle Fluid TE, 3 L. | IMPORTER DOCUMENT [s31]: Hybrid transaxle fluid (with differential): regular use I (inspect) at 60,000 and 120,000 km, months note '48 : I'; no replacement in regular use. Severe use: inspect at 45,000 and 135,000 km, replace at 90,000 km ('36 : I, 72 : R'). Changed from None km / None months, (no interval was recorded before). | Earlier notes: Toyota New Zealand lists replacement at 90,000 km / 6 years. The European document could not be read for this row. Interval left empty until an Israeli source confirms.",
-      "cost": {
-        "type": "estimated",
-        "partsMin": 360,
-        "partsMax": 560,
-        "independentMin": 600,
-        "independentMax": 1160,
-        "authorizedMin": 720,
-        "authorizedMax": 1460
-      },
-      "costMin": 600,
-      "costMax": 1460,
-      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "notes": "Changed 2026-12-31: this entry is the importer's INSPECTION (every 60,000 km / 48 months), so the parts list, labour time and the 600-1460 cost of a fluid change were removed; they made an inspection look like a paid replacement. Fluid, for information: Toyota ATF WS up to model year 2022; from 2023: 3.0 L Toyota e-Transaxle Fluid TE; shop prices recorded earlier: Price by fluid grade, not a listing for this car (estimate). ATF WS applies up to model year 2022 only; from 2023 the car takes e-Transaxle Fluid TE, for which no Israeli price was found. Per bottle of about 1 L; four bottles for 3.6 L. Prices read December 2026: Autostore: 90 incl. VAT, original (946 ml, out of stock) [s28]; Topaz Parts: 140 incl. VAT, original or aftermarket not stated (1 L) [s29]. Not in the range (4 L pack): Otopoint: 349, VAT not stated, original (original Toyota ATF WS, 4 L pack) [s30].. | ZWE219 sheet [s36] (listed for 2023): inspects the fluid every 30,000 km; severe use: replace every 60,000 km or four years; fluid Toyota Genuine e-Transaxle Fluid TE, 3 L. | IMPORTER DOCUMENT [s31]: Hybrid transaxle fluid (with differential): regular use I (inspect) at 60,000 and 120,000 km, months note '48 : I'; no replacement in regular use. Severe use: inspect at 45,000 and 135,000 km, replace at 90,000 km ('36 : I, 72 : R'). Changed from None km / None months, (no interval was recorded before). | Earlier notes: Toyota New Zealand lists replacement at 90,000 km / 6 years. The European document could not be read for this row. Interval left empty until an Israeli source confirms.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Inspection done as part of the periodic visit; no separate price.",
       "noteHe": "לפי לוח האחזקה של היבואן: בדיקה בלבד כל 60,000 ק\"מ או 4 שנים. בתנאים קשים: החלפה ב-90,000 ק\"מ."
     },
     {
@@ -964,9 +936,9 @@
     "Labour hours: no source states them.",
     "Confirmation of the non-hybrid petrol engine sold in Israel in this generation.",
     "Oil filter part number confirmed for this car",
-    "Corolla 1.6 petrol 2019-2025 (ZRE210, 1ZR-FAE) is not covered by any file; the importer's sheets for it were read on 2026-12-31",
-    "Fuel filter: the importer's ZWE219 sheet replaces it at 75,000 and 150,000 km (60 / 120 months); the ZWE211 sheet has no fuel filter row. Registry model codes show ZWE219 on 2024-2025 cars and ZWE211 on 2021 cars (single samples); not a service entry because one file covers both",
-    "Registry name plain 'COROLLA' with engine 2ZR (2,455 hybrid cars, 2019-2025) gets no schedule; needs a per-name engine filter in the matcher"
+    "Fuel filter: the importer's ZWE219 sheet replaces it at 75,000 and 150,000 km (60 / 120 months); the ZWE211 sheet has no fuel filter row. Registry model codes show ZWE219 on 2024-2025 cars and ZWE211 on 2021 cars (single samples); not a service entry because one file covers both Importer price for the hybrid's fuel filter: 77103-K0040, 615.94 before VAT, listed for 'COROLLA 2019 SED H' (read 2026-12-31)",
+    "Registry name plain 'COROLLA' with engine 2ZR (2,455 hybrid cars, 2019-2025) gets no schedule; needs a per-name engine filter in the matcher",
+    "Corolla 1.5 petrol (engine M15A, registered 2021-2024 as 'COROLLA SEDAN' / 'COROLLA', about 1,770 cars) has no file and no importer sheet was found for it"
   ],
   "status": "DRAFT - interval and per-item schedule from the importer's maintenance schedule (ZWE211, 2019 sheet)",
   "checkedAgainstSources": "2026-12-02",

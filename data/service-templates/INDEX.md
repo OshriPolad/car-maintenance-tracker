@@ -44,7 +44,8 @@ Collected 2026-12-02. A file is `"verified": true` only after every interval in 
 | `sym-joyride-125.json` | SYM Joyride S 125 | 2017-2026 | 1,000 then every 5,000 km | 9/10 | - | 196-4161 (12) | DRAFT |
 | `sym-maxsym-tl-508.json` | SYM Maxsym TL 508 | 2021-2026 | not found (manufacturer manual: 1,000 then every 5,000 km oil, 10,000 km inspections) | 17/17 | - | none | DRAFT |
 | `toyota-corolla-2017-2018.json` | Toyota Corolla 1.6 petrol | 2017-2018 | 15,000 km (importer's maintenance sheet) | 9/9 (2 inspections or cleaning) | 459-796 | 579-1016 | 260-1840 (17) | DRAFT |
-| `toyota-corolla.json` | Toyota Corolla | 2019-2026 | 15,000 km | 7/9 | 585-926 | 705-1146 | 280-2790 (14) | DRAFT |
+| `toyota-corolla-1.6-2019-2021.json` | Toyota Corolla 1.6 petrol (ZRE210) | 2019-2021 | 15,000 km (importer's maintenance sheets 2019 and 2020) | 9/9 (2 inspections) | 459-854 | 579-1074 | 280-2790 (6, Galgalim ranges, petrol and hybrid together) | DRAFT |
+| `toyota-corolla.json` | Toyota Corolla | 2019-2026 | 15,000 km | 9/9 (1 inspection) | 585-926 | 705-1146 | 280-2790 (14) | DRAFT |
 | `toyota-rav4-2017-2018.json` | Toyota RAV4 Hybrid (2AR-FXE) | 2017-2018 | 15,000 km (importer's maintenance sheet) | 10/10 (2 inspections or cleaning) | 501-701 | 621-921 | 289-1700 (6) | DRAFT |
 | `toyota-rav4.json` | Toyota RAV4 | 2019-2025 | 15,000 km | 9/9 (1 inspection) | 515-904 | 635-1124 | 270-1700 (8) | DRAFT |
 | `toyota-yaris-2018-2019.json` | Toyota Yaris 1.5 petrol | 2018-2020 | 15,000 km (importer's maintenance sheet) | 9/9 (2 inspections or cleaning) | 556-756 | 676-976 | 250-1500 (7) | DRAFT |

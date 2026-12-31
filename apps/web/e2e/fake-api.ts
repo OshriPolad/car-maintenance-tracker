@@ -260,7 +260,7 @@ export async function installFakeApi(page: Page): Promise<FakeApi> {
       if (!isAuthorized(route)) {
         return fulfillJson(route, 401, { message: "Unauthorized" });
       }
-      return fulfillJson(route, 200, LOOKUP_FIXTURE);
+      return fulfillJson(route, 200, { ...LOOKUP_FIXTURE, hasSchedule: true });
     }
 
     // 8. GET /vehicles/lookup/<anything else> (auth)

@@ -25,6 +25,7 @@ import {
   LOOKUP_ERROR_MESSAGES,
   createVehicle,
   lookupPlate,
+  requestSchedule,
   type PlateLookup,
 } from "../lib/vehicles";
 
@@ -127,10 +128,44 @@ function ConfirmStep({
   onConfirm: () => void;
   onReject: () => void;
 }) {
+  const request = useMutation({ mutationFn: requestSchedule });
+
   return (
     <Card className="space-y-4">
       <h2 className="text-lg font-semibold">זה הרכב שלך?</h2>
       <VehicleDetails found={found} />
+      {found.hasSchedule === true && (
+        <p className="rounded-lg bg-emerald-50 p-3 text-sm text-emerald-800">
+          יש לנו תוכנית טיפולים לדגם הזה. אחרי השמירה נציג את הטיפול הבא.
+        </p>
+      )}
+      {found.hasSchedule === false && (
+        <div className="space-y-2">
+          <p role="status" className="rounded-lg bg-amber-50 p-3 text-sm text-amber-900">
+            עדיין אין לנו תוכנית טיפולים לדגם הזה. אפשר לשמור את הרכב ולתעד טיפולים, אבל לא נוכל
+            להציג את הטיפול הבא.
+          </p>
+          {request.isSuccess ? (
+            <p className="text-sm text-slate-600">תודה, רשמנו את הבקשה.</p>
+          ) : (
+            <>
+              <Button
+                variant="secondary"
+                loading={request.isPending}
+                onClick={() => request.mutate(found.plate)}
+                className="w-full"
+              >
+                בקשו שנוסיף את הדגם הזה
+              </Button>
+              {request.isError && (
+                <p role="alert" className="text-sm text-red-700">
+                  לא הצלחנו לרשום את הבקשה. נסו שוב מאוחר יותר.
+                </p>
+              )}
+            </>
+          )}
+        </div>
+      )}
       <div className="flex flex-col gap-2 sm:flex-row">
         <Button onClick={onConfirm} className="flex-1">
           כן, זה הרכב שלי

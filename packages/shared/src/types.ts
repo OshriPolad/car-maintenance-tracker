@@ -190,4 +190,6 @@ export interface VehicleLookupResult {
   testValidUntil: string | null;
   /** Registry engine code (degem_manoa); absent when the registry has none. */
   engineCode?: string;
+  /** true when a service schedule in the app matches this vehicle. Set by the lookup endpoint. */
+  hasSchedule?: boolean;
 }

@@ -15,6 +15,11 @@ export function lookupPlate(plate: string): Promise<PlateLookup> {
   return apiGet<PlateLookup>(`/vehicles/lookup/${encodeURIComponent(plate)}`);
 }
 
+/** Asks the app to add a service schedule for this vehicle's model. */
+export function requestSchedule(plate: string): Promise<void> {
+  return apiPost<void>(`/vehicles/lookup/${encodeURIComponent(plate)}/request-schedule`, undefined);
+}
+
 /** Saves the vehicle for the logged-in user. The API looks the plate up again itself. */
 export function createVehicle(request: CreateVehicleRequest): Promise<VehicleResponse> {
   return apiPost<VehicleResponse>("/vehicles", request);

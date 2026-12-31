@@ -259,7 +259,7 @@
       "type": "importer maintenance schedule (Hebrew, Union Motors)",
       "title": "Union Motors (Toyota importer) one-page maintenance schedule 'לוח אחזקה - יאריס 2011-2017' (engine 1NR-FE), dated 3/20/2016. Found through the importer's manuals finder (toyota.co.il > ספרי רכב ואחזקה, app books.union-motors.co.il).",
       "url": "https://books.union-motors.co.il/app/api/files/301/download",
-      "access": "opened in the browser's PDF viewer by the lead and read from the page image (text layer could not be extracted on this site); each half read once",
+      "access": "opened in the browser's PDF viewer by the lead and read from the page image (text layer could not be extracted on this site); each half read once; read again in full on 2026-12-31: PDF bytes fetched on the importer's site; text layer read with pdf.js by coordinates (marks mapped to the km columns by position) by the lead on 2026-12-31; the rows that changed data were read a second time from the rendered image",
       "date": "2026-12-25"
     },
     {
@@ -326,7 +326,7 @@
         "s23",
         "s8"
       ],
-      "notes": "IMPORTER DOCUMENT [s29]: Engine oil and oil filter: R in every column, months note '12 : R'. Severe use: every 7,500 km / 6 months. | Earlier notes: s1 and s2 (importer) give 15,000 km or 1 year. s3 footnote: replace oil and filter after 12 months or 15,000 km even if the maintenance reminder has not appeared; severe use every 6 months. s5 gives 12 months / 15,000 km. The Dutch hybrid sheet (s4) also runs on 15,000 km steps but is the hybrid variant and is not counted.",
+      "notes": "IMPORTER DOCUMENT [s29], fluids table read 2026-12-31: engine oil 3.4 L, API SL/SM/SN. | IMPORTER DOCUMENT [s29]: Engine oil and oil filter: R in every column, months note '12 : R'. Severe use: every 7,500 km / 6 months. | Earlier notes: s1 and s2 (importer) give 15,000 km or 1 year. s3 footnote: replace oil and filter after 12 months or 15,000 km even if the maintenance reminder has not appeared; severe use every 6 months. s5 gives 12 months / 15,000 km. The Dutch hybrid sheet (s4) also runs on 15,000 km steps but is the hybrid variant and is not counted.",
       "cost": {
         "type": "estimated",
         "partsMin": 230,
@@ -600,7 +600,7 @@
       "id": "transmission-fluid",
       "name": "נוזל תיבת הילוכים רציפה (CVT) - בדיקה",
       "intervalKm": 30000,
-      "intervalMonths": null,
+      "intervalMonths": 24,
       "firstAtKm": null,
       "actions": [
         "בדיקת נוזל תיבת הילוכים"
@@ -629,12 +629,63 @@
         "s27",
         "s28"
       ],
-      "notes": "IMPORTER DOCUMENT [s29]: CVT fluid (and front differential): regular use I (inspect) at 30,000, 60,000, 90,000, 120,000, 150,000 km; no replacement in regular use. Severe use: inspect every 30,000 km, replace every 60,000 km. The months note of this row was not read. Changed from None km / None months, (no interval was recorded before). | Earlier notes: No confirmed replacement interval. s3 contains inspection lines for transmission fluid (normal use every 48 months; severe use shorter, with a 72-month replacement), but the rows were scrambled and could not be tied to the Yaris CVT. Left null.",
+      "notes": "IMPORTER DOCUMENT [s29]: CVT fluid (and front differential): regular use I (inspect) at 30,000, 60,000, 90,000, 120,000, 150,000 km; no replacement in regular use. Severe use: inspect every 30,000 km, replace every 60,000 km. Months note read on 2026-12-31: '24 : I' (regular), '24 : I, 48 : R' (severe). Changed from None km / None months, (no interval was recorded before). | Earlier notes: No confirmed replacement interval. s3 contains inspection lines for transmission fluid (normal use every 48 months; severe use shorter, with a 72-month replacement), but the rows were scrambled and could not be tied to the Yaris CVT. Left null.",
       "cost": null,
       "costMin": null,
       "costMax": null,
       "costNote": "Inspection done as part of the periodic visit; no separate price.",
       "noteHe": "לפי לוח האחזקה של היבואן: בדיקה בלבד כל 30,000 ק\"מ. בתנאים קשים: החלפה כל 60,000 ק\"מ."
+    },
+    {
+      "id": "fuel-filter",
+      "name": "החלפת מסנן דלק",
+      "intervalKm": 120000,
+      "intervalMonths": 144,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן דלק"
+      ],
+      "parts": [
+        {
+          "name": "מסנן דלק",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": null,
+          "priceMin": null,
+          "priceMax": null
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s29"
+      ],
+      "notes": "IMPORTER DOCUMENT [s29]: Fuel filter: R at 120,000 km, '144 : R'. Read twice on 2026-12-31 (text layer and page image). No part price and no labour time sourced.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "noteHe": "לפי לוח האחזקה של היבואן: החלפה כל 120,000 ק\"מ או 12 שנים. עדיין אין מחיר."
+    },
+    {
+      "id": "drive-belt",
+      "name": "בדיקת רצועת הינע",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": 105000,
+      "actions": [
+        "בדיקת רצועת הינע"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s29"
+      ],
+      "notes": "IMPORTER DOCUMENT [s29]: Drive belt: first inspection after 105,000 km (or 72 months), then every 15,000 km (or 12 months). Inspection only. Read twice on 2026-12-31 (text layer and page image).",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
     }
   ],
   "realServicePrices": [
@@ -730,9 +781,9 @@
     }
   ],
   "missing": [
-    "Oil grade and capacity from the owner's manual",
     "Coolant and gearbox fluid prices",
-    "Months for the CVT fluid inspection (row note not read)"
+    "Fuel filter: part price and labour time",
+    "Oil viscosity grade (the importer sheet gives 3.4 L and API SL/SM/SN, no viscosity)"
   ],
   "status": "DRAFT - interval and per-item schedule from the importer's maintenance schedule (Yaris 2011-2017, 1NR-FE)",
   "checkedAgainstSources": "2026-12-02",

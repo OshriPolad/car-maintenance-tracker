@@ -179,3 +179,11 @@ how many parts got a price, what is missing, and anything you are unsure about.
 - Spark plug prices: when a page does not say per plug or per set, say so, and compare with the importer's single-plug price before computing a total. A four-plug service priced as one plug gives a total that is far too low.
 - Fetch tools return a summary, not the page. Any figure that will be published needs a second, independent read.
 
+
+## Lessons from the full read of the Toyota importer sheets (2026-12-31)
+
+- The importer's manuals finder has a plain API (`/app/api/models?brand=toyota`, `/app/api/models/<id>/years`, `/app/api/search?modelId=<id>&year=<y>`). List every year of a model and group the files by hash before reading: most years share one file, and the list shows exactly which sheet the importer attaches to which model year.
+- The sheets do have a text layer. Fetch the PDF bytes and read them with pdf.js by coordinates; map each mark to the km column by its x position. Reading from the page image is the second reading, not the first.
+- One model can have three editions of the sheet (Yaris Hybrid: 2020, 2021, 2023). The 2023 layout changes real intervals (air-conditioning filter at every service, fuel filter months, coolant repeat). Record every edition in the notes and say which one the file's value follows.
+- A file listed under one model can be another model's sheet (the "Yaris" entry for 2021-2023 opens the Yaris Cross sheet). Read the title line of every sheet before using it.
+- An inspection-only row gets an inspection entry with no parts, so no part price can look like a service price.

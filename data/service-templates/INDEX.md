@@ -46,10 +46,10 @@ Collected 2026-12-02. A file is `"verified": true` only after every interval in 
 | `toyota-corolla-2017-2018.json` | Toyota Corolla 1.6 petrol | 2017-2018 | 15,000 km (importer's maintenance sheet) | 9/9 (2 inspections or cleaning) | 459-796 | 579-1016 | 260-1840 (17) | DRAFT |
 | `toyota-corolla.json` | Toyota Corolla | 2019-2026 | 15,000 km | 7/9 | 585-926 | 705-1146 | 280-2790 (14) | DRAFT |
 | `toyota-rav4-2017-2018.json` | Toyota RAV4 Hybrid (2AR-FXE) | 2017-2018 | 15,000 km (importer's maintenance sheet) | 10/10 (2 inspections or cleaning) | 501-701 | 621-921 | 289-1700 (6) | DRAFT |
-| `toyota-rav4.json` | Toyota RAV4 | 2019-2025 | 15,000 km | 8/8 | 515-904 | 635-1124 | 270-1700 (8) | DRAFT |
+| `toyota-rav4.json` | Toyota RAV4 | 2019-2025 | 15,000 km | 9/9 (1 inspection) | 515-904 | 635-1124 | 270-1700 (8) | DRAFT |
 | `toyota-yaris-2018-2019.json` | Toyota Yaris 1.5 petrol | 2018-2020 | 15,000 km (importer's maintenance sheet) | 9/9 (2 inspections or cleaning) | 556-756 | 676-976 | 250-1500 (7) | DRAFT |
-| `toyota-yaris-hybrid-2021-2026.json` | Toyota Yaris Hybrid | 2020-2026 | 15,000 km (importer's 2021 maintenance sheet) | 8/10 (1 inspections or cleaning) | 475-724 | 595-944 | 280-1170 (7) | DRAFT |
-| `toyota-yaris.json` | Toyota Yaris | 2011-2017 | 15,000 km | 4/7 | 470-854 | 590-1074 | 179-2500 (10) | DRAFT |
+| `toyota-yaris-hybrid-2021-2026.json` | Toyota Yaris Hybrid | 2020-2026 | 15,000 km (importer's 2020, 2021 and 2023 maintenance sheets) | 10/10 (2 inspections or cleaning) | 475-724 | 595-944 | 280-1170 (7) | DRAFT |
+| `toyota-yaris.json` | Toyota Yaris | 2011-2017 | 15,000 km | 9/9 (2 inspections) | 470-854 | 590-1074 | 179-2500 (10) | DRAFT |
 | `yamaha-tmax.json` | Yamaha TMAX 560 (XP560) | 2020-2024 | not found | 12/12 | - | 430-12341 (14) | DRAFT |
 | `yamaha-xmax-300.json` | Yamaha XMAX 300 | 2017-2026 | 1,000 then every 5,000 km | 10/11 | - | 285-2340 (5) | DRAFT |
 

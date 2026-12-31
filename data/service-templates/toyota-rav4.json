@@ -217,9 +217,9 @@
     {
       "id": "s24",
       "type": "importer maintenance schedule (Hebrew, Union Motors)",
-      "title": "Union Motors (Toyota importer) one-page maintenance schedule 'לוח אחזקה - RAV4 HV' dated July 2023 (AXAH## / AXAL##, A25A-FXS), listed for model years 2024 onward. New layout. Differs from the 2019-2023 sheet in two places: the air-conditioning filter is replaced at every service, and both coolants repeat every 75,000 km.",
+      "title": "Union Motors (Toyota importer) one-page maintenance schedule 'לוח אחזקה - RAV4 HV' dated July 2023 (AXAH## / AXAL##, A25A-FXS), listed for model years 2024 onward. New layout. Differs from the 2019-2023 sheet in two places: the air-conditioning filter is replaced at every service, and both coolants repeat every 75,000 km. Third difference found on 2026-12-31: a fuel filter row (replace at 120,000 km / 96 months) that the 2019-2023 sheet does not have. The books app lists this sheet for 2023, 2024 and 2025, and the earlier sheet for 2020-2023.",
       "url": "https://books.union-motors.co.il/app/api/files/1113/download",
-      "access": "opened in the browser's PDF viewer by the lead and read from the page image; both halves read once at 150%",
+      "access": "opened in the browser's PDF viewer by the lead and read from the page image; both halves read once at 150%; read again in full on 2026-12-31: PDF bytes fetched on the importer's site; text layer read with pdf.js by coordinates (marks mapped to the km columns by position) by the lead on 2026-12-31; the rows that changed data were read a second time from the rendered image",
       "date": "2026-12-25"
     },
     {
@@ -631,6 +631,36 @@
       "costMin": null,
       "costMax": null,
       "costNote": "Inspection done as part of the periodic visit; no separate price."
+    },
+    {
+      "id": "fuel-filter",
+      "name": "החלפת מסנן דלק",
+      "intervalKm": 120000,
+      "intervalMonths": 96,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן דלק"
+      ],
+      "parts": [
+        {
+          "name": "מסנן דלק",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": null,
+          "priceMin": null,
+          "priceMax": null
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s24"
+      ],
+      "notes": "IMPORTER DOCUMENT [s24]: July 2023 sheet (listed for 2023-2025): fuel filter replaced at the 120,000 km / 96 months column. Read twice on 2026-12-31 (text layer and page image). The 2019-2023 sheet [s23] has NO fuel filter row, so for cars of 2019-2022 this entry rests on the newer sheet only. No part price and no labour time sourced.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "noteHe": "לפי לוח האחזקה המעודכן של היבואן (2023 ואילך): החלפה ב-120,000 ק\"מ או 8 שנים. בלוח של 2019-2022 הפריט לא מופיע. עדיין אין מחיר."
     }
   ],
   "realServicePrices": [
@@ -710,7 +740,9 @@
     "Spark plug price basis",
     "Coolant prices",
     "Hybrid battery filter: a third-party source lists cleaning every 2 years / 30,000 km (original filter 98-110 NIS); not yet a service entry",
-    "Drive belt: the Dutch sheet lists an inspection first at 105,000 km or 6 years"
+    "Drive belt: the Dutch sheet lists an inspection first at 105,000 km or 6 years",
+    "Fuel filter: part price and labour time; whether it applies to 2019-2022 cars (only the July 2023 sheet lists it)",
+    "Model year 2019: the importer's books app lists the older 2AR-FXE sheet for the 2019 hybrid and the AXAH52/54 sheet from 2020"
   ],
   "status": "DRAFT - interval and per-item schedule confirmed by the importer's two maintenance sheets (2019-2023 and July 2023)",
   "checkedAgainstSources": "2026-12-02",

@@ -314,6 +314,14 @@
       "url": "https://www.bizportal.co.il/car/news/article/20053666",
       "access": "opened by a research agent and by an independent checker through page extracts (2026-12-30); not viewed in a browser by the lead",
       "date": "2026-12-30"
+    },
+    {
+      "id": "s36",
+      "type": "importer maintenance schedule (Hebrew, Union Motors)",
+      "title": "Union Motors (Toyota importer) maintenance sheet 'Corolla Hybrid ZWE219' (2ZR-FXE), new layout; listed in the importer's books app for year 2023 next to the ZWE211 sheet (which is listed for every year 2019-2025). Differs from the ZWE211 sheet: fuel filter replaced at 75,000 and 150,000 km (60 / 120 months), air-conditioning filter at every service, engine and hybrid coolant repeat every 75,000 km, transmission fluid inspected every 30,000 km, fluid: e-Transaxle Fluid TE 3 L. Found through the importer's manuals finder (books.union-motors.co.il).",
+      "url": "https://books.union-motors.co.il/app/api/files/998/download",
+      "access": "PDF bytes fetched on the importer's site; text layer read with pdf.js by coordinates (marks mapped to the km columns by position) by the lead on 2026-12-31; the rows that changed data were read a second time from the rendered image",
+      "date": "2026-12-31"
     }
   ],
   "services": [
@@ -417,9 +425,10 @@
         "s5",
         "s3",
         "s16",
-        "s17"
+        "s17",
+        "s36"
       ],
-      "notes": "IMPORTER DOCUMENT [s31]: Air-conditioning filter: regular use R at 30,000, 60,000, 90,000, 120,000, 150,000 km; severe use R at every visit. | Earlier notes: 30,000 km / 2 years comes only from the Israeli garage page (s5). Toyota NZ (s3) says inspect at every service and replace when needed, with no fixed interval. No E210-specific official figure found. Price: one aftermarket listing at 60 NIS, brand not shown; no original-part price found.",
+      "notes": "ZWE219 sheet [s36] (listed for 2023): replaces the air-conditioning filter at every service (15,000 km / 12 months). | IMPORTER DOCUMENT [s31]: Air-conditioning filter: regular use R at 30,000, 60,000, 90,000, 120,000, 150,000 km; severe use R at every visit. | Earlier notes: 30,000 km / 2 years comes only from the Israeli garage page (s5). Toyota NZ (s3) says inspect at every service and replace when needed, with no fixed interval. No E210-specific official figure found. Price: one aftermarket listing at 60 NIS, brand not shown; no original-part price found.",
       "cost": {
         "type": "estimated",
         "partsMin": 22,
@@ -627,9 +636,10 @@
         "s7",
         "s25",
         "s26",
-        "s27"
+        "s27",
+        "s36"
       ],
-      "notes": "IMPORTER DOCUMENT [s31]: 'החלפה ראשונה ב 150,000 ק\"מ ומאז כל 90,000 ק\"מ'; inspected every 30,000 km. | Earlier notes: First replacement at 150,000 km (2 sources; one adds 10 years). After that: 90,000 km per Toyota Europe's schedule for the previous model, 75,000 km per Toyota New Zealand. Conflict unresolved; 90,000 recorded.",
+      "notes": "ZWE219 sheet [s36] (listed for 2023): repeats every 75,000 km after the first replacement at 150,000 km (this file records 90,000 from the ZWE211 sheet). | IMPORTER DOCUMENT [s31]: 'החלפה ראשונה ב 150,000 ק\"מ ומאז כל 90,000 ק\"מ'; inspected every 30,000 km. | Earlier notes: First replacement at 150,000 km (2 sources; one adds 10 years). After that: 90,000 km per Toyota Europe's schedule for the previous model, 75,000 km per Toyota New Zealand. Conflict unresolved; 90,000 recorded.",
       "cost": {
         "type": "estimated",
         "partsMin": 330,
@@ -681,9 +691,10 @@
         "s7",
         "s25",
         "s26",
-        "s27"
+        "s27",
+        "s36"
       ],
-      "notes": "IMPORTER DOCUMENT [s31]: Hybrid system coolant: 'החלפה ראשונה ב 240,000 ק\"מ ומאז כל 90,000 ק\"מ'; inspected every 30,000 km. Changed from None km / None months, (no interval was recorded before). | Earlier notes: Left null because sources disagree and the European text was not readable with confidence: Toyota NZ (s3) says first at 150,000 km then every 75,000 km; Toyota Europe Auris documents gave different, unclear first-replacement figures. Capacity from s7.",
+      "notes": "ZWE219 sheet [s36] (listed for 2023): first after 240,000 km, then every 75,000 km (ZWE211 sheet: then every 90,000 km). | IMPORTER DOCUMENT [s31]: Hybrid system coolant: 'החלפה ראשונה ב 240,000 ק\"מ ומאז כל 90,000 ק\"מ'; inspected every 30,000 km. Changed from None km / None months, (no interval was recorded before). | Earlier notes: Left null because sources disagree and the European text was not readable with confidence: Toyota NZ (s3) says first at 150,000 km then every 75,000 km; Toyota Europe Auris documents gave different, unclear first-replacement figures. Capacity from s7.",
       "cost": {
         "type": "estimated",
         "partsMin": 165,
@@ -737,9 +748,10 @@
         "s7",
         "s28",
         "s29",
-        "s30"
+        "s30",
+        "s36"
       ],
-      "notes": "IMPORTER DOCUMENT [s31]: Hybrid transaxle fluid (with differential): regular use I (inspect) at 60,000 and 120,000 km, months note '48 : I'; no replacement in regular use. Severe use: inspect at 45,000 and 135,000 km, replace at 90,000 km ('36 : I, 72 : R'). Changed from None km / None months, (no interval was recorded before). | Earlier notes: Toyota New Zealand lists replacement at 90,000 km / 6 years. The European document could not be read for this row. Interval left empty until an Israeli source confirms.",
+      "notes": "ZWE219 sheet [s36] (listed for 2023): inspects the fluid every 30,000 km; severe use: replace every 60,000 km or four years; fluid Toyota Genuine e-Transaxle Fluid TE, 3 L. | IMPORTER DOCUMENT [s31]: Hybrid transaxle fluid (with differential): regular use I (inspect) at 60,000 and 120,000 km, months note '48 : I'; no replacement in regular use. Severe use: inspect at 45,000 and 135,000 km, replace at 90,000 km ('36 : I, 72 : R'). Changed from None km / None months, (no interval was recorded before). | Earlier notes: Toyota New Zealand lists replacement at 90,000 km / 6 years. The European document could not be read for this row. Interval left empty until an Israeli source confirms.",
       "cost": {
         "type": "estimated",
         "partsMin": 360,
@@ -946,7 +958,9 @@
     "Drive belt and timing drive: nothing sourced for this engine; not included as services.",
     "Labour hours: no source states them.",
     "Confirmation of the non-hybrid petrol engine sold in Israel in this generation.",
-    "Oil filter part number confirmed for this car"
+    "Oil filter part number confirmed for this car",
+    "Fuel filter: the importer's ZWE219 sheet [s36] replaces it at 75,000 and 150,000 km (60 / 120 months); the ZWE211 sheet has no fuel filter row. Not a service entry until it is clear which cars are ZWE219",
+    "Corolla 1.6 petrol 2019-2025 (ZRE210, 1ZR-FAE) is not covered by any file; the importer's sheets for it were read on 2026-12-31"
   ],
   "status": "DRAFT - interval and per-item schedule from the importer's maintenance schedule (ZWE211, 2019 sheet)",
   "checkedAgainstSources": "2026-12-02",

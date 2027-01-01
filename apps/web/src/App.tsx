@@ -3,6 +3,7 @@ import GuestRoute from "./components/GuestRoute";
 import Layout from "./components/Layout";
 import ProtectedRoute from "./components/ProtectedRoute";
 import AddVehiclePage from "./pages/AddVehiclePage";
+import EstimatesPage from "./pages/EstimatesPage";
 import HomePage from "./pages/HomePage";
 import LoginPage from "./pages/LoginPage";
 import RegisterPage from "./pages/RegisterPage";
@@ -15,6 +16,7 @@ export default function App() {
     <Routes>
       <Route element={<Layout />}>
         <Route path="/" element={<HomePage />} />
+        <Route path="/estimates" element={<EstimatesPage />} />
 
         {/* Only for logged-out users: a logged-in user is sent on to /vehicles. */}
         <Route element={<GuestRoute />}>

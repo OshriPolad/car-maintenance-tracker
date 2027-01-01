@@ -1,4 +1,4 @@
-import { Navigate } from "react-router";
+import { Link, Navigate } from "react-router";
 import { useAuth } from "../components/AuthProvider";
 import LinkButton from "../components/LinkButton";
 
@@ -27,6 +27,11 @@ export default function HomePage() {
       </div>
       <p className="text-sm text-slate-600">
         המחירים והמרווחים הם הערכה, ולא תחליף לספר הטיפולים של הרכב.
+      </p>
+      <p className="text-sm">
+        <Link to="/estimates" className="font-medium text-blue-700 underline">
+          איך אנחנו מעריכים?
+        </Link>
       </p>
     </section>
   );

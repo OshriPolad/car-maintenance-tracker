@@ -1,4 +1,5 @@
 import type { VehicleResponse } from "@cmt/shared";
+import { Link } from "react-router";
 import { toUserMessage } from "../lib/errors";
 import { useNextServices } from "../lib/queries";
 import {
@@ -106,6 +107,11 @@ function MatchedServices({
         {hasEstimates
           ? "הנתונים הם הערכה ולא אומתו מול ספר הטיפולים של הרכב"
           : "מועדי הטיפולים אומתו מול ספר הטיפולים של הרכב. המחירים הם הערכה"}
+      </p>
+      <p className="text-sm">
+        <Link to="/estimates" className="font-medium text-blue-700 underline">
+          איך אנחנו מעריכים?
+        </Link>
       </p>
 
       {data.askGarage.length > 0 && (

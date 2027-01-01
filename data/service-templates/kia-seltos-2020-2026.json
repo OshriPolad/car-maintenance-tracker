@@ -25,10 +25,10 @@
   },
   "israelInterval": {
     "firstAtKm": null,
-    "km": 15000,
+    "km": 10000,
     "months": 12,
-    "source": "s1",
-    "note": "PROVISIONAL. The manual gives 15,000 km / 12 months for the 2.0 MPI outside the Middle East and Central/South America, and 10,000 km / 12 months for those regions; Israel is not named. No Talcar statement for the Seltos was found."
+    "source": "s10",
+    "note": "The importer's Hebrew car book for the Seltos prints one schedule, in 10,000 km columns: oil and filter every 10,000 km or 12 months. It outranks Kia's online manual (15,000 km outside the Middle East row). Galgalim and Israeli garages quote '15,000 km' steps for every model; that is their price-list wording, not a Kia schedule."
   },
   "collectedBy": "project lead (browser reading)",
   "collectedAt": "2027-01-01",
@@ -106,13 +106,29 @@
       "url": "https://ownersmanual.kia.com/full_webhelp/SP2/2026/he_IL/index.html",
       "access": "opened in a browser by an independent checker on 2027-01-01 (DOM table cells); not read by the lead",
       "date": "2026 edition"
+    },
+    {
+      "id": "s10",
+      "type": "importer document",
+      "title": "Talcar (Kia importer) Hebrew car book 'Seltos 2020-' (610 pages), regular maintenance schedule on PDF pages 499-500 (one table, columns every 10,000 km), severe-use table p501; linked from the importer's 'קבל ספר רכב למייל' page",
+      "url": "https://cdnmedia.kia-israel.co.il/www/cars-book/Seltos_OM_2020-.pdf",
+      "access": "PDF fetched from the importer's site in a browser by the lead on 2027-01-01; text layer read with pdf.js by position (marks mapped to the km columns of the header row) and the key rows read a second time as raw text lines; no second reader",
+      "date": "2020- edition"
+    },
+    {
+      "id": "s11",
+      "type": "Israeli parts shop (price page)",
+      "title": "Petrotech: blue concentrated radiator coolant (ethylene glycol, for aluminium radiators), 4 L; the page says taxes are included",
+      "url": "https://www.petrotech.co.il/products/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%9C%D7%A8%D7%93%D7%99%D7%90%D7%98%D7%95%D7%A8-%D7%9B%D7%97%D7%95%D7%9C-%D7%9E%D7%A8%D7%95%D7%9B%D7%96-%D7%90%D7%91",
+      "access": "taken from a finished repository file, NOT reopened in this run; copied from hyundai-kona-2021-2022.json, not reopened",
+      "date": "2026-12-25"
     }
   ],
   "services": [
     {
       "id": "oil-change",
       "name": "החלפת שמן מנוע ומסנן שמן",
-      "intervalKm": 15000,
+      "intervalKm": 10000,
       "intervalMonths": 12,
       "firstAtKm": null,
       "actions": [
@@ -126,9 +142,9 @@
           "unit": "ליטר",
           "spec": "Manual: 2.0 MPI 4.5 L drain and refill. Two regional rows: 'Middle East, Central and South America': SAE 5W-30, latest API (ILSAC) or ACEA A5/B5; elsewhere: SAE 0W-20, API SN PLUS/SP or ILSAC GF-6. The 2026 edition prints 4.0 L and one row, full synthetic 0W-20 [s9]. Israel is not named.",
           "priceMin": 185,
-          "priceMax": 230,
+          "priceMax": 185,
           "priceSource": "s5, s8",
-          "priceBasis": "ESTIMATE, price by fluid grade, not a listing for this car: 185 per 5 L pack of 5W-30 A5/B5 (as recorded in kia-sportage-2022-2026.json) to 230 per 5 L pack of 0W-20 (as recorded in kia-picanto-2021-2024.json [s8]); one pack covers the fill. The range spans the two regional grades because the row that applies in Israel is not settled."
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate): 185 per 5 L pack of 5W-30 A5/B5 (as recorded in kia-sportage-2022-2026.json), the grade Kia's online manual prints next to the 10,000 km row; one pack covers the 4.5 L fill. The importer's book's own oil-grade page was not read."
         },
         {
           "name": "מסנן שמן",
@@ -148,32 +164,33 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
+        "s10",
         "s1",
         "s2",
         "s5",
         "s8",
         "s9"
       ],
-      "notes": "ESTIMATE between two rows of the manual [s1]: 2.0 MPI 'except the Middle East, Central and South America': R in every 15,000 km / 12 month column; 2.0 MPI 'for the Middle East, Central and South America': every 10,000 km or 12 months. The manual's table has regional rows and does not name Israel. 15,000 km is the Israeli practice for this importer's cars in this data set; no Talcar statement for the Seltos was found.",
+      "notes": "IMPORTER'S BOOK [s10]: engine oil and oil filter, rows 'MPI/T-GDI' and 'Nu 2.0 MPI': 'replace every 10,000 km or 12 months'. The table's columns are 10,000 km steps. This is the row Kia's online manual prints for the Middle East. | Before 2027-01-01 this file followed Kia's online Hebrew manual (15,000 km rows, recorded in PR #135): ESTIMATE between two rows of the manual [s1]: 2.0 MPI 'except the Middle East, Central and South America': R in every 15,000 km / 12 month column; 2.0 MPI 'for the Middle East, Central and South America': every 10,000 km or 12 months. The manual's table has regional rows and does not name Israel. 15,000 km is the Israeli practice for this importer's cars in this data set; no Talcar statement for the Seltos was found.",
       "cost": {
         "type": "estimated",
         "partsMin": 213,
-        "partsMax": 441,
+        "partsMax": 396,
         "independentMin": 453,
-        "independentMax": 881,
+        "independentMax": 836,
         "authorizedMin": 573,
-        "authorizedMax": 1101,
+        "authorizedMax": 1056,
         "note": "Parts as listed plus labour time x hourly rate from _pricing-assumptions.json (independent 300-400, authorized 450-600 NIS/h incl. VAT)."
       },
       "costMin": 453,
-      "costMax": 1101,
+      "costMax": 1056,
       "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model.",
-      "noteHe": "הערכה: לפי ספר הרכב של היצרן בעברית. בספר יש שורות נפרדות לאזורים שונים, ולא נמצא מסמך של היבואן שקובע איזו שורה חלה בישראל."
+      "noteHe": "לפי ספר הרכב בעברית של היבואן."
     },
     {
       "id": "cabin-filter",
       "name": "החלפת מסנן מזגן",
-      "intervalKm": 15000,
+      "intervalKm": 10000,
       "intervalMonths": 12,
       "firstAtKm": null,
       "actions": [
@@ -199,10 +216,11 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
+        "s10",
         "s1",
         "s3"
       ],
-      "notes": "MANUAL [s1]: climate-control air filter: R in every column (15,000 km / 12 months), no regional row.",
+      "notes": "IMPORTER'S BOOK [s10]: climate-control air filter (if fitted): R in every 10,000 km column. | Before 2027-01-01 this file followed Kia's online Hebrew manual (15,000 km rows, recorded in PR #135): MANUAL [s1]: climate-control air filter: R in every column (15,000 km / 12 months), no regional row.",
       "cost": {
         "type": "estimated",
         "partsMin": 86,
@@ -216,12 +234,12 @@
       "costMin": 146,
       "costMax": 455,
       "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
-      "noteHe": "לפי ספר הרכב של היצרן בעברית."
+      "noteHe": "לפי ספר הרכב בעברית של היבואן."
     },
     {
       "id": "air-filter",
       "name": "החלפת מסנן אוויר מנוע",
-      "intervalKm": 15000,
+      "intervalKm": 10000,
       "intervalMonths": 12,
       "firstAtKm": null,
       "actions": [
@@ -247,11 +265,12 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
+        "s10",
         "s1",
         "s3",
         "s9"
       ],
-      "notes": "MANUAL [s1]: air filter: R in every column (15,000 km / 12 months), no regional row in this edition. | CHECKER 2027-01-01: the 2026 edition prints I,I,R (replace every 45,000 km / 36 months) outside the Middle East and R in every column for the Middle East [s9].",
+      "notes": "IMPORTER'S BOOK [s10]: air filter: R in every 10,000 km column. | Before 2027-01-01 this file followed Kia's online Hebrew manual (15,000 km rows, recorded in PR #135): MANUAL [s1]: air filter: R in every column (15,000 km / 12 months), no regional row in this edition. | CHECKER 2027-01-01: the 2026 edition prints I,I,R (replace every 45,000 km / 36 months) outside the Middle East and R in every column for the Middle East [s9].",
       "cost": {
         "type": "estimated",
         "partsMin": 238,
@@ -265,13 +284,13 @@
       "costMin": 298,
       "costMax": 418,
       "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
-      "noteHe": "לפי ספר הרכב של היצרן בעברית."
+      "noteHe": "לפי ספר הרכב בעברית של היבואן."
     },
     {
       "id": "brake-fluid",
       "name": "החלפת נוזל בלמים",
-      "intervalKm": 45000,
-      "intervalMonths": 36,
+      "intervalKm": 20000,
+      "intervalMonths": 24,
       "firstAtKm": null,
       "actions": [
         "החלפת נוזל בלמים"
@@ -296,10 +315,11 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
+        "s10",
         "s1",
         "s6"
       ],
-      "notes": "MANUAL [s1]: brake / clutch fluid: I,I,R,I,I,R,I,I (replace every 45,000 km / 36 months).",
+      "notes": "IMPORTER'S BOOK [s10]: brake / clutch fluid: I10 R20 I30 R40 I50 R60 I70 R80 (replace every 20,000 km; 24 months if each column is 12 months, as the oil row implies). | Before 2027-01-01 this file followed Kia's online Hebrew manual (15,000 km rows, recorded in PR #135): MANUAL [s1]: brake / clutch fluid: I,I,R,I,I,R,I,I (replace every 45,000 km / 36 months).",
       "cost": {
         "type": "estimated",
         "partsMin": 38,
@@ -313,12 +333,12 @@
       "costMin": 158,
       "costMax": 409,
       "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
-      "noteHe": "לפי ספר הרכב של היצרן בעברית."
+      "noteHe": "לפי ספר הרכב בעברית של היבואן."
     },
     {
       "id": "spark-plugs",
       "name": "החלפת מצתים",
-      "intervalKm": 165000,
+      "intervalKm": 150000,
       "intervalMonths": null,
       "firstAtKm": null,
       "actions": [
@@ -347,11 +367,12 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
+        "s10",
         "s1",
         "s3",
         "s9"
       ],
-      "notes": "MANUAL [s1]: spark plugs, 2.0 MPI: replace every 165,000 km (1.6 MPI 60,000; 1.6 T-GDi 75,000). | CHECKER 2027-01-01: the 2026 edition prints 150,000 km for the 2.0 MPI [s9].",
+      "notes": "IMPORTER'S BOOK [s10]: spark plugs, Nu 2.0 MPI: 'replace every 150,000 km' (another line prints 75,000 km for the other engines). | Before 2027-01-01 this file followed Kia's online Hebrew manual (15,000 km rows, recorded in PR #135): MANUAL [s1]: spark plugs, 2.0 MPI: replace every 165,000 km (1.6 MPI 60,000; 1.6 T-GDi 75,000). | CHECKER 2027-01-01: the 2026 edition prints 150,000 km for the 2.0 MPI [s9].",
       "cost": {
         "type": "estimated",
         "partsMin": 928,
@@ -365,35 +386,63 @@
       "costMin": 1018,
       "costMax": 1408,
       "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
-      "noteHe": "לפי ספר הרכב של היצרן בעברית."
+      "noteHe": "לפי ספר הרכב בעברית של היבואן."
     },
     {
       "id": "coolant",
-      "name": "בדיקת נוזל קירור",
+      "name": "החלפת נוזל קירור",
       "intervalKm": 30000,
       "intervalMonths": 24,
-      "firstAtKm": 90000,
+      "firstAtKm": 100000,
       "actions": [
-        "בדיקת נוזל קירור"
+        "החלפת נוזל קירור"
       ],
-      "parts": [],
-      "labourHours": null,
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": 6.0,
+          "unit": "ליטר",
+          "spec": "6.0 L with the IVT (Kia's online manual, 2023 edition); ethylene glycol, phosphate based",
+          "priceMin": 70.88,
+          "priceMax": 70.88,
+          "priceSource": "s11",
+          "priceBasis": "Price by product, not a listing for this car (estimate): 70.88 incl. VAT per 4 L concentrate (diluted, it covers the fill), as recorded in hyundai-kona-2021-2022.json [s11]; chemistry not matched."
+        }
+      ],
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 19 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
       "sourcesCount": 1,
       "sourceIds": [
+        "s10",
+        "s11",
         "s1",
         "s2",
         "s9"
       ],
-      "notes": "MANUAL [s1]: engine coolant: 'at first inspect at 90,000 km or 72 months, then inspect every 30,000 km or 24 months'. This edition prints no replacement interval for the coolant. Capacity 6.0 L [s2]. | CHECKER 2027-01-01: the 2026 edition prints a replacement: first at 180,000 km or 120 months, then every 30,000 km or 24 months [s9].",
-      "cost": null,
-      "costMin": null,
-      "costMax": null,
-      "costNote": "Inspection done as part of the periodic visit; no separate price."
+      "notes": "IMPORTER'S BOOK [s10]: engine coolant: first replacement after 100,000 km or 60 months, then every 30,000 km or 24 months. | Before 2027-01-01 this file followed Kia's online Hebrew manual (15,000 km rows, recorded in PR #135): MANUAL [s1]: engine coolant: 'at first inspect at 90,000 km or 72 months, then inspect every 30,000 km or 24 months'. This edition prints no replacement interval for the coolant. Capacity 6.0 L [s2]. | CHECKER 2027-01-01: the 2026 edition prints a replacement: first at 180,000 km or 120 months, then every 30,000 km or 24 months [s9].",
+      "cost": {
+        "type": "estimated",
+        "note": "Parts as listed plus labour time x hourly rate from _pricing-assumptions.json (independent 300-400, authorized 450-600 NIS/h incl. VAT).",
+        "partsMin": 71,
+        "partsMax": 71,
+        "independentMin": 221,
+        "independentMax": 311,
+        "authorizedMin": 296,
+        "authorizedMax": 431
+      },
+      "costMin": 221,
+      "costMax": 431,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "לפי ספר הרכב בעברית של היבואן."
     },
     {
       "id": "drive-belt",
       "name": "בדיקת רצועות הינע",
-      "intervalKm": 30000,
+      "intervalKm": 20000,
       "intervalMonths": 24,
       "firstAtKm": null,
       "actions": [
@@ -403,13 +452,15 @@
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
+        "s10",
         "s1"
       ],
-      "notes": "MANUAL [s1]: drive belts: 'except Europe' row: I every 30,000 km / 24 months; 'for Europe' row: first at 90,000 km / 72 months, then every 30,000 km / 24 months (the Hebrew text says replace, then inspect). The manual's table has regional rows and does not name Israel. The more frequent row is recorded. Importer belt price: 227.12 before VAT (25212-2E310) [s3]. | CHECKER 2027-01-01: the 2026 edition has a single row: I every 30,000 km [s9].",
+      "notes": "IMPORTER'S BOOK [s10]: drive belts: -,I,-,I,-,I,-,I (inspect every 20,000 km). | Before 2027-01-01 this file followed Kia's online Hebrew manual (15,000 km rows, recorded in PR #135): MANUAL [s1]: drive belts: 'except Europe' row: I every 30,000 km / 24 months; 'for Europe' row: first at 90,000 km / 72 months, then every 30,000 km / 24 months (the Hebrew text says replace, then inspect). The manual's table has regional rows and does not name Israel. The more frequent row is recorded. Importer belt price: 227.12 before VAT (25212-2E310) [s3]. | CHECKER 2027-01-01: the 2026 edition has a single row: I every 30,000 km [s9].",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Inspection done as part of the periodic visit; no separate price."
+      "costNote": "Inspection done as part of the periodic visit; no separate price.",
+      "noteHe": "לפי ספר הרכב בעברית של היבואן."
     },
     {
       "id": "gearbox-fluid",
@@ -424,14 +475,16 @@
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
+        "s10",
         "s1",
         "s2"
       ],
-      "notes": "MANUAL [s1]: intelligent variable transmission (IVT) fluid: 'no check or service needed'. 6.7 L SP-CVT1 [s2]. That the Israeli car has the IVT is not read from a source. | CHECKER 2027-01-01: severe-use table: replace every 90,000 km.",
+      "notes": "IMPORTER'S BOOK [s10]: the regular table was not read for the gearbox rows; the severe-use table (p501) prints 90,000 and 120,000 km lines. | Before 2027-01-01 this file followed Kia's online Hebrew manual (15,000 km rows, recorded in PR #135): MANUAL [s1]: intelligent variable transmission (IVT) fluid: 'no check or service needed'. 6.7 L SP-CVT1 [s2]. That the Israeli car has the IVT is not read from a source. | CHECKER 2027-01-01: severe-use table: replace every 90,000 km.",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Inspection done as part of the periodic visit; no separate price."
+      "costNote": "Inspection done as part of the periodic visit; no separate price.",
+      "noteHe": "לפי ספר הרכב בעברית של היבואן."
     }
   ],
   "realServicePrices": [
@@ -482,15 +535,14 @@
     }
   ],
   "missing": [
-    "An authorized-garage invoice or importer statement settling 15,000 or 10,000 km",
+    "A second reader for the importer's book (its oil-grade and capacity pages were not read)",
     "Oil filter part number and price",
-    "Coolant replacement interval (the manual prints inspections only)",
-    "An independent checker",
-    "Which model years the 2026 edition of the manual applies to: it differs for the 2.0 MPI (spark plugs 150,000 km, coolant replacement from 180,000 km, air filter 45,000 km outside the Middle East, oil 4.0 L of 0W-20); this file follows the 2023 edition for all years",
     "Which spark plug number fits the 2.0 (one importer row, no engine named)",
-    "Fuel tank air filter: the manual prints R at 60,000 and 120,000 km 'if fitted'; not recorded as a service"
+    "Fuel tank air filter: the importer's book prints I20 R40 I60 R80; not recorded as a service",
+    "Gearbox-fluid rows of the regular table",
+    "A service booklet or an authorized-garage invoice"
   ],
-  "status": "Schedule from Kia's Hebrew online manual (2023 edition), regional rows labelled as estimates; filter and plug prices from the importer's list; not verified.",
-  "notes": "REGISTRY (2027-01-01): SELTOS 2020-2026, 20,048 cars, engine G4NH on all but two records. | MANUAL: one table for all regions; rows without a regional split are taken as printed.",
-  "checkedAgainstSources": "2027-01-01: independent checker (43 confirmed, 6 wrong, 3 not supported, 2 could not open; corrected here). Every 2.0 MPI schedule row of the 2023 edition, the four importer rows and the cost arithmetic were confirmed; the registry counts, the plug count and the oil grade rows were corrected; the 2026 edition was compared by the checker only."
+  "status": "DRAFT - schedule from the importer's Hebrew car book (10,000 km columns; read by the lead by text position, no second reader); filter and plug prices from the importer's list; not verified by a booklet or invoice.",
+  "notes": "2027-01-01 CORRECTION: the file was first built from Kia's online Hebrew manual at 15,000 km (PR #135). The importer's own car book, found the same day, prints a 10,000 km schedule for the Seltos: oil, air filter and cabin filter every 10,000 km, brake fluid every 20,000, coolant from 100,000 km. The importer's document outranks the online manual, so every interval was replaced. | REGISTRY (2027-01-01): SELTOS 2020-2026, 20,048 cars, engine G4NH on all but two records. | MANUAL: one table for all regions; rows without a regional split are taken as printed.",
+  "checkedAgainstSources": "2027-01-01: the importer's book read by the lead only, after the independent check of the earlier version; an independent check of this version is still due. | Earlier: 2027-01-01: independent checker (43 confirmed, 6 wrong, 3 not supported, 2 could not open; corrected here). Every 2.0 MPI schedule row of the 2023 edition, the four importer rows and the cost arithmetic were confirmed; the registry counts, the plug count and the oil grade rows were corrected; the 2026 edition was compared by the checker only."
 }

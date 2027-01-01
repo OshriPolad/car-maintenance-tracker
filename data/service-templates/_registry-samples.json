@@ -1410,8 +1410,8 @@
       "model": "ELANTRA HEV",
       "year": 2024,
       "registryFuel": "בנזין",
-      "expectedFile": null,
-      "why": "no codes stored in a year two schedules share"
+      "expectedFile": "hyundai-elantra-hybrid-2024-2026.json",
+      "why": "no codes stored: goes with the larger 2024 group (LS4DJ, 6,768 of 8,144 cars)"
     },
     {
       "make": "יונדאי ד. קורי",
@@ -1458,8 +1458,8 @@
       "model": "VENUE",
       "year": 2024,
       "registryFuel": "בנזין",
-      "expectedFile": null,
-      "why": "no codes stored in a year two schedules share"
+      "expectedFile": "hyundai-venue-2020-2024.json",
+      "why": "no codes stored: goes with the larger 2024 group (RC813, 1,550 of 2,621 cars)"
     },
     {
       "make": "קיה ד. קוריאה",
@@ -1546,6 +1546,16 @@
       "registryFuel": "בנזין",
       "expectedFile": "kia-picanto-2011-2016.json",
       "why": "hand-typed car, no codes"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "ELANTRA HYBRID",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "engineCode": "G4LE",
+      "modelCode": "LN4",
+      "expectedFile": "hyundai-elantra.json",
+      "why": "9 cars stored with the short code LN4"
     }
   ]
 }

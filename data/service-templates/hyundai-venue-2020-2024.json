@@ -11,10 +11,7 @@
     "modelCodes": [
       "RC813"
     ],
-    "strictYears": [
-      2024
-    ],
-    "note": "VENUE with engine G4FM and model code RC813: 2020-2024 (12,157 cars). 2024 also has the next model code RB8A3 (1,071 cars), which belongs to hyundai-venue-2024-2026.json; a 2024 car is matched by its model code."
+    "note": "VENUE with engine G4FM and model code RC813: 2020-2024 (12,157 cars). 2024 also has the next model code RB8A3 (1,071 cars), which belongs to hyundai-venue-2024-2026.json; a 2024 car is matched by its model code. A 2024 car with no stored model code lands here, with the larger 2024 group. No book names a model code: giving the 2024 RC813 cars the 2020-2023 book is an assumption."
   },
   "vehicleType": "CAR",
   "yearFrom": 2020,
@@ -23,8 +20,8 @@
     "fuelType": "PETROL",
     "displacementCc": 1598,
     "engineCode": "G4FM",
-    "transmission": "automatic (the importer's book lists an automatic and an IVT 'if fitted'; not settled here)",
-    "note": "Smartstream G1.6, 1,598 cc [s1]; registry engine code G4FM [s2]."
+    "transmission": "automatic per the Ministry model-approval data (all 44 Venue rows); the importer's books list an automatic, an IVT and a manual 'if fitted' and give this engine's weight and coolant figures for the IVT and the manual only",
+    "note": "Smartstream G1.6, 1,598 cc [s1]; registry engine code G4FM [s2]. CHECKER 2027-01-01: both books print 4 cylinders in line. Neither book prints the code G4FM next to the engine name (they show two engine names, 1.6 D-CVVT and Smartstream G1.6, and two codes in the fuse tables); the link rests on the registry, where every Venue is G4FM."
   },
   "israelInterval": {
     "firstAtKm": null,
@@ -40,7 +37,7 @@
     {
       "id": "s1",
       "type": "importer document",
-      "title": "Colmobil (Hyundai importer) Hebrew owner's manual: Venue 2020-2021 (405 pages), maintenance schedule PDF p330-333; the importer's undated Venue book (labelled 2022 on its page) prints the same rows (compared by script)",
+      "title": "Colmobil (Hyundai importer) Hebrew owner's manual: Venue 2020-2021 (405 pages), maintenance schedule PDF p330-333; the importer's page offers the same PDF under the labels 2020-2021, 2022 and 2023 (one document, not a second source)",
       "url": "https://res.cloudinary.com/colmobil/images/v1716388211/ספר-רכב-יונדאי-וינו-2020-2021_55382f38b/ספר-רכב-יונדאי-וינו-2020-2021_55382f38b.pdf",
       "access": "PDF fetched from the importer's manuals page in a browser by the lead on 2027-01-01; text layer read with pdf.js, rows grouped by position and every R/I mark mapped to the nearest km column of the header row; no second reader",
       "date": "2020-2021 edition"
@@ -103,7 +100,7 @@
           "name": "שמן מנוע",
           "quantity": 3.8,
           "unit": "ליטר",
-          "spec": "Importer's book [s1]: Smartstream G1.6, 3.8 L drain and fill (figure captured in the 2024 book); latest API (latest ILSAC); for the Middle East ACEA A5/B5. Viscosity for Israel not read.",
+          "spec": "Importer's book [s1]: Smartstream G1.6, 3.8 L drain and fill (p22); latest API (latest ILSAC); for the Middle East ACEA A5/B5. Viscosity for Israel not read.",
           "priceMin": 129,
           "priceMax": 149,
           "priceSource": "s3",
@@ -116,7 +113,7 @@
           "spec": "Part number for this car not found.",
           "priceMin": 30,
           "priceMax": 194.43,
-          "priceBasis": "ESTIMATE: no part number or price was found for this car. Range of the unit prices recorded for this part in the other 18 Hyundai files of this data set (30 to 194.43 NIS); not a listing for this car."
+          "priceBasis": "ESTIMATE: no part number or price was found for this car. Range of the unit prices recorded for this part in the other 18 Hyundai price entries for this part in the files of the same make in this data set (30 to 194.43 NIS); not a listing for this car."
         }
       ],
       "labourHours": {
@@ -163,7 +160,7 @@
           "spec": "Part number for this car not found.",
           "priceMin": 22,
           "priceMax": 359.9,
-          "priceBasis": "ESTIMATE: no part number or price was found for this car. Range of the unit prices recorded for this part in the other 16 Hyundai files of this data set (22 to 359.9 NIS); not a listing for this car."
+          "priceBasis": "ESTIMATE: no part number or price was found for this car. Range of the unit prices recorded for this part in the other 16 Hyundai price entries for this part in the files of the same make in this data set (22 to 359.9 NIS); not a listing for this car."
         }
       ],
       "labourHours": {
@@ -209,7 +206,7 @@
           "spec": "Part number for this car not found.",
           "priceMin": 30,
           "priceMax": 290,
-          "priceBasis": "ESTIMATE: no part number or price was found for this car. Range of the unit prices recorded for this part in the other 16 Hyundai files of this data set (30 to 290 NIS); not a listing for this car."
+          "priceBasis": "ESTIMATE: no part number or price was found for this car. Range of the unit prices recorded for this part in the other 16 Hyundai price entries for this part in the files of the same make in this data set (30 to 290 NIS); not a listing for this car."
         }
       ],
       "labourHours": {
@@ -256,7 +253,7 @@
           "priceMin": 38,
           "priceMax": 49,
           "priceSource": "s4",
-          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 500 ml bottle of DOT 4 LV: 38.00 to 49.00 incl. VAT, as recorded in kia-sportage-2022-2026.json [s4]."
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 500 ml bottle of DOT 4 LV: 38.00 incl. VAT to 49.00 (VAT not shown), as recorded in kia-sportage-2022-2026.json [s4]."
         }
       ],
       "labourHours": {
@@ -300,13 +297,13 @@
           "name": "מצת",
           "quantity": 4,
           "unit": "יחידה",
-          "spec": "Part number for this car not found. Quantity 4 is not read from a source for this engine (1,598 cc petrol); labelled estimate.",
+          "spec": "Part number for this car not found. 4 plugs: the importer's book prints 4 cylinders in line.",
           "priceMin": 26.0,
           "priceMax": 232.14,
-          "priceBasis": "ESTIMATE: no part number or price was found for this car. Range of the four-plug totals recorded in the other 11 Hyundai files of this data set with four plugs (104.0 to 928.56 NIS per set), shown here per plug; not a listing for this car.",
+          "priceBasis": "ESTIMATE: no part number or price was found for this car. Range of the four-plug totals recorded in the other 11 Hyundai price entries for this part in the files of the same make in this data set with four plugs (104.0 to 928.56 NIS per set), shown here per plug; not a listing for this car.",
           "totalMin": 104.0,
           "totalMax": 928.56,
-          "totalNote": "price multiplied by 4 plugs (quantity is an estimate)"
+          "totalNote": "price multiplied by 4 plugs"
         }
       ],
       "labourHours": {
@@ -319,7 +316,7 @@
       "sourceIds": [
         "s1"
       ],
-      "notes": "IMPORTER DOCUMENT [s1]: spark plugs, unleaded petrol: 'replace every 60,000 km'.",
+      "notes": "IMPORTER DOCUMENT [s1]: spark plugs, unleaded petrol: 'replace every 60,000 km'. | CHECKER 2027-01-01: on p330 the fuel-filter row has no marks of its own but its interval cell is merged with this row's 'replace every 60,000 km'; whether the book means the fuel filter too needs a look at the page image. No fuel-filter service is recorded.",
       "cost": {
         "type": "estimated",
         "partsMin": 104,
@@ -419,7 +416,7 @@
       "sourceIds": [
         "s1"
       ],
-      "notes": "IMPORTER DOCUMENT [s1]: automatic gearbox fluid and IVT (if fitted): 'no check or service needed'. Severe use: automatic every 90,000 km, IVT every 100,000 km. Which gearbox the Israeli car has was not read from a source.",
+      "notes": "IMPORTER DOCUMENT [s1]: automatic gearbox fluid and IVT (if fitted): 'no check or service needed'. Severe use: automatic every 90,000 km, IVT every 100,000 km. The Ministry model-approval data marks every Venue automatic; which automatic type is not stated.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -476,11 +473,12 @@
   "missing": [
     "Part numbers and prices for the oil filter, cabin filter, air filter and spark plugs (the importer's list has no model names); the ranges shown are estimates from other Hyundai files",
     "Oil viscosity used in Israel",
-    "Number of spark plugs from a source",
     "A second reader for the importer's book",
-    "A service booklet or an authorized-garage invoice"
+    "A service booklet or an authorized-garage invoice",
+    "Which book applies to which car: no book names a model code (see registry note)",
+    "Fuel filter: the 2020-2021 book's row shares a merged cell with the spark plugs' 60,000 km; needs a visual check"
   ],
   "status": "Schedule from the importer's Hebrew owner's manual (read by the lead by text position); part prices are labelled estimates; not verified by a booklet or invoice.",
   "notes": "REGISTRY (2027-01-01): VENUE with engine G4FM and model code RC813: 2020-2024 (12,157 cars). 2024 also has the next model code RB8A3 (1,071 cars), which belongs to hyundai-venue-2024-2026.json; a 2024 car is matched by its model code.",
-  "checkedAgainstSources": "2027-01-01: read by the lead only; no independent checker yet."
+  "checkedAgainstSources": "2027-01-01: independent checker re-read the book by text position and cell geometry: every interval, capacity and registry count confirmed (cabin filter marks at 15/45/75/105 confirmed as printed). Part prices are estimates from other Hyundai files (arithmetic confirmed). Not seen as a page image."
 }

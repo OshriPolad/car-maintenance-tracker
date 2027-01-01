@@ -12,10 +12,7 @@
     "modelCodes": [
       "LS4DJ"
     ],
-    "strictYears": [
-      2024
-    ],
-    "note": "Facelift cars: registry model code LS4DJ (from 2024). A 2024 car needs that code (or no code stored: then it matches nothing for 2024, because two generations of the schedule share the year)."
+    "note": "Facelift cars: registry model code LS4DJ (6,768 cars of 2024, 5,954 of 2025, 1,957 of 2026; their trim names carry 'FL'). 2024 is shared with the earlier model code LS4AJ (1,376 cars), which hyundai-elantra.json takes through its strict year; a 2024 car with no stored code lands here, with the larger group."
   },
   "vehicleType": "CAR",
   "yearFrom": 2024,
@@ -259,7 +256,7 @@
         "s16",
         "s17"
       ],
-      "notes": "IMPORTER DOCUMENT [s21], 2024 book: oil and oil filter: R in every column (15,000 km / 12 months). Severe use: every 7,500 km / 6 months. | Prices, quantities and the text below are carried from the 2021-2023 file and describe the 2022 book: IMPORTER DOCUMENT [s19]: 'שמן מנוע ומסנן שמן מנוע - החלף כל 12,000 ק\"מ או כל 12 חודשים'. Severe use: 6,000 km / 6 months. | Earlier notes: Importer manual (s12, PDF p.479-482): 'replace every 12,000 km or every 12 months' (text row, not the 15,000 km column step), valid for the recommended oil; otherwise 6,000 km / 6 months as in the severe table. CONFLICT with 15,000 km in the 2025 English edition (s1) - see israelInterval.",
+      "notes": "IMPORTER DOCUMENT [s21], 2024 book: oil and oil filter: R in every column (15,000 km / 12 months). Severe use: the book (p495) prints two lines, 5,000 km / 6 months and 7,500 km / 6 months, without saying which applies. | Prices, quantities and the text below are carried from the 2021-2023 file and describe the 2022 book: IMPORTER DOCUMENT [s19]: 'שמן מנוע ומסנן שמן מנוע - החלף כל 12,000 ק\"מ או כל 12 חודשים'. Severe use: 6,000 km / 6 months. | Earlier notes: Importer manual (s12, PDF p.479-482): 'replace every 12,000 km or every 12 months' (text row, not the 15,000 km column step), valid for the recommended oil; otherwise 6,000 km / 6 months as in the severe table. CONFLICT with 15,000 km in the 2025 English edition (s1) - see israelInterval.",
       "cost": {
         "type": "estimated",
         "ownersPaid": {
@@ -652,7 +649,7 @@
       "intervalMonths": null,
       "firstAtKm": null,
       "actions": [
-        "בדיקת שמן תיבת ה-DCT"
+        "אין צורך בבדיקה או בהחלפה בתנאי שימוש רגילים"
       ],
       "parts": [
         {
@@ -676,7 +673,7 @@
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Inspection done as part of the periodic visit; no separate price.",
+      "costNote": "No periodic work in normal use per the importer's 2024 book; no price.",
       "noteHe": "לפי ספר הרכב של היבואן (מהדורת 2024) אין צורך בבדיקה או בהחלפה בתנאי שימוש רגילים."
     }
   ],
@@ -781,12 +778,11 @@
     "Any Israeli report of the second service and its contents",
     "Part prices on pages naming the Elantra hybrid",
     "The 2011-2016 petrol model (about as many were sold) is not covered",
-    "A service booklet or invoice to settle oil 12,000 km (importer manual) against 15,000 km (2025 edition, press car)",
-    "Capacity pages and the full severe-conditions table of the importer manual (not read)",
-    "Oil filter price on a page that names the hybrid (two candidates were rejected by the checker)"
+    "Oil filter price on a page that names the hybrid (two candidates were rejected by the checker)",
+    "The importer's page labels this book for 2024 and 2025; applying it to 2026 cars (same model code LS4DJ) is an assumption"
   ],
   "status": "DRAFT - item intervals from the importer's Hebrew owner's manual labelled 2024 (read by the lead by text position); prices carried from the 2021-2023 file; not verified by a booklet or invoice.",
-  "checkedAgainstSources": "2027-01-01: the 2024 importer book read by the lead only; prices and the other sources are carried from hyundai-elantra.json and were not reopened.",
+  "checkedAgainstSources": "2027-01-01: independent checker re-read the 2024 importer book (pp. 491-496): every interval in this file confirmed (clutch piston fluid 30,000 km / 24 months included); the book labelled 2023 is the same PDF as the 2022 book, so 2023 cars stay in hyundai-elantra.json. Prices and other sources are carried from hyundai-elantra.json and were not reopened.",
   "importerPartPrices": [
     {
       "part": "מסנן שמן",

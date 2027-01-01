@@ -161,7 +161,7 @@
     {
       "id": "s18",
       "type": "importer document",
-      "title": "Colmobil (Hyundai importer) Hebrew owner's manual: Elantra 2016-2018 (364 pages), table 'regular maintenance - petrol engine (for Europe)', PDF p276-279. The 2019-2021 book shows the same pattern of marks in a scan but was not read row by row",
+      "title": "Colmobil (Hyundai importer) Hebrew owner's manual: Elantra 2016-2018 (364 pages), table 'regular maintenance - petrol engine (for Europe)', PDF p276-279. The 2019-2021 book was read row by row on 2027-01-01 (lead and independent checker): spark plugs are the only schedule row that differs",
       "url": "https://www.hyundaimotors.co.il/maintenance/",
       "access": "PDF opened in the browser from the importer's manuals page; schedule pages read by text position with pdf.js by the project lead (2026-12-25/26), column headers 15-120 thousand km / 12-96 months confirmed; no second reader",
       "date": "2016-2018 edition"
@@ -214,13 +214,13 @@
       "parts": [
         {
           "name": "שמן מנוע",
-          "quantity": 3.3,
+          "quantity": 3.6,
           "unit": "ליטר",
-          "spec": "3.3 L drain and refill, 3.7 L total; 0W-30 or 5W-30. Third-party figures [s10], not read in a manual. An Israeli owner plans 5W-30 ACEA A5/B5 [s8].",
+          "spec": "IMPORTER'S BOOKS: 3.6 L drain and refill, ACEA A5 or higher (2016-2018 book p352, 2019-2021 book p405). CHECKER 2027-01-01 (independent, read the importer's books by position): replaces the third-party 3.3 L. Viscosity: 0W-30 or 5W-30 per a third-party database [s10]; an Israeli owner plans 5W-30 ACEA A5/B5 [s8].",
           "priceMin": 129,
           "priceMax": 149,
           "priceSource": "s19",
-          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). 129 per 4 L (Hyundai original 05100-00410) to 149 per 4 L (Castrol Magnatec A5); the 4 L pack covers the 3.3 L fill; VAT not stated. The grade itself is not from a manual [s19].",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). 129 per 4 L (Hyundai original 05100-00410) to 149 per 4 L (Castrol Magnatec A5); the 4 L pack covers the 3.6 L fill; VAT not stated. The grade itself is not from a manual [s19].",
           "totalMin": 129,
           "totalMax": 149,
           "totalNote": "computed by us from the pack prices"
@@ -602,7 +602,7 @@
     "note": " | Registry census 2027-01-01 (every Hyundai and Kia record of 2014-2026, counted by name, year, engine code and model code): the same car (engine G4FG, model code D841C) is registered 2016-2021: 3,593 cars of 2016 and 706 of 2021 were outside the file's years. Years widened to 2016-2021. | 2027-01-01: years narrowed to 2016-2018; the 2019-2021 cars moved to hyundai-elantra-2019-2021.json because the importer's 2019-2021 book prints a different spark plug interval (60,000 km)."
   },
   "notes": "REGISTRY (read 2026-12-26): ELANTRA with engine G4FG, petrol, in 2017-2020 (an LPG row exists for 2020).",
-  "checkedAgainstSources": "2026-12-25: independent checker (29 confirmed, 3 not supported; corrected here); importer manual read by the lead only.",
+  "checkedAgainstSources": "2026-12-25: independent checker (29 confirmed, 3 not supported; corrected here); importer manual read by the lead only. | 2027-01-01: independent checker re-read the 2016-2018 and 2019-2021 importer books (schedule pages compared by script): spark plugs 165,000 vs 60,000 km confirmed, no other row differs, brake fluid is inspect-only in both; oil quantity corrected to 3.6 L. Prices and other sources not reopened.",
   "importerPartPrices": [
     {
       "part": "מסנן שמן",

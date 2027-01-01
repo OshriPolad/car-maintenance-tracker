@@ -12,7 +12,7 @@
       "G4LA",
       "G3LA"
     ],
-    "note": "Second-generation Picanto (2011-2016 in the guide). Registry census covers 2014-2016 only: 32,344 cars, engine codes G4LA and G3LA. Cars of 2017 with the old model code (BX512) stay with kia-picanto-2017-2020.json as decided in the census PR."
+    "note": "Picanto of 2011-2016 (the importer's book and the guide both cover these years): 43,862 cars in the registry, engine codes G4LA (1,248 cc) and G3LA (998 cc). Cars of 2017 with the old model code stay with kia-picanto-2017-2020.json as decided in the census PR. 42 LPG cars do not match a petrol file."
   },
   "vehicleType": "CAR",
   "yearFrom": 2011,
@@ -21,15 +21,15 @@
     "fuelType": "PETROL",
     "displacementCc": null,
     "engineCode": "G4LA / G3LA",
-    "transmission": "automatic or manual (the guide prints one table for each, same steps and prices)",
-    "note": "Engines 1.0 and 1.2 per the guide [s1]; registry codes G3LA and G4LA [s3]. Displacement not read from a source."
+    "transmission": "automatic or manual (the guide prints a table for each; they differ only in the 120,000 km row: gearbox oil and no spark plugs for the manual car)",
+    "note": "1.0 (G3LA, 998 cc, 3 cylinders) and 1.25 (G4LA, 1,248 cc, 4 cylinders): displacement from the Ministry model-spec dataset, cylinders from the guide and both Kia books (checker, 2027-01-01). One file covers both engines, so displacementCc is left empty."
   },
   "israelInterval": {
     "firstAtKm": null,
     "km": 15000,
     "months": 12,
-    "source": "s1",
-    "note": "ESTIMATE from an Israeli garage-network guide: service steps every 15,000 km (15,000 to 150,000). The guide prints no months; 12 months is the general Israeli practice."
+    "source": "s6",
+    "note": "Importer's Hebrew car book: steps every 15,000 km / 12 months (read by the checker only). The Israeli guide says once a year or every 15,000 km, whichever comes first."
   },
   "collectedBy": "project lead (browser reading)",
   "collectedAt": "2027-01-01",
@@ -37,10 +37,10 @@
   "sources": [
     {
       "id": "s1",
-      "type": "Israeli garage network guide (press)",
-      "title": "Queen of the Road with Autority: 'Kia Picanto, the full guide: periodic services and costs' - tables for the Picanto 2011-2016, engines 1.0 and 1.2, automatic and manual: what each service step includes and its price incl. VAT (published 31.05.2021, page modified 14.07.2025)",
+      "type": "Israeli maintenance guide (press)",
+      "title": "Queen of the Road (the lead's fetch summary says written with Autority; the checker did not find the tables attributed to Autority): 'Kia Picanto, the full guide: periodic services and costs' - tables for the Picanto 2011-2016, engines 1.0 and 1.2, automatic and manual: what each service step includes and its price incl. VAT (published 31.05.2021, page modified 14.07.2025)",
       "url": "https://www.queenoftheroad.co.il/קיה-פיקנטו-המדריך-המלא-טיפולים-שוטפים/",
-      "access": "opened through the fetch tool by the lead on 2027-01-01 (tool summary of the tables, not a cell-by-cell reading); not a Kia or Talcar document",
+      "access": "read through the fetch tool by the lead (once) and by the independent checker (row by row, three consistent answers) on 2027-01-01; not a DOM reading; not a Kia or Talcar document",
       "date": "2021-05-31"
     },
     {
@@ -54,9 +54,9 @@
     {
       "id": "s3",
       "type": "government registry",
-      "title": "Ministry of Transport vehicle registry (data.gov.il): 'PICANTO' (Kia, Korea) of 2014-2016, engine codes G4LA and G3LA, model codes BX512 and others: 32,344 cars (census of 2027-01-01; years before 2014 not counted)",
+      "title": "Ministry of Transport vehicle registry (data.gov.il): 'PICANTO' (Kia, Korea) of 2011-2016: 43,862 cars (1,255 / 3,549 / 6,714 in 2011-2013; 32,344 in 2014-2016); engine codes G4LA 39,246 and G3LA 4,615; model-code groups BX512, BD512, BX511, BX312. Model-spec dataset: G3LA 998 cc, G4LA 1,248 cc",
       "url": "https://data.gov.il/dataset/private-and-commercial-vehicles/resource/053cea08-09bc-40ec-8f7a-156f0677aff3",
-      "access": "API queried in a browser by the lead; all Kia records of 2014-2026 counted by name, year, engine code and model code",
+      "access": "API queried in a browser by the lead (2014-2016) and by an independent checker (2011-2016) on 2027-01-01",
       "date": "2027-01-01"
     },
     {
@@ -74,6 +74,30 @@
       "url": "https://www.autostore.co.il/product-category/%D7%A0%D7%95%D7%96%D7%9C%D7%99%D7%9D/%D7%A0%D7%95%D7%96%D7%9C%D7%99-%D7%A9%D7%9E%D7%A0%D7%99-%D7%91%D7%9C%D7%9E%D7%99%D7%9D/",
       "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead; copied from kia-sportage-2022-2026.json, not reopened",
       "date": "read 2026-12"
+    },
+    {
+      "id": "s6",
+      "type": "importer document",
+      "title": "Talcar (Kia importer) Hebrew car book 'Picanto 2011-2016' (419 pages, dated 5-2011), maintenance schedule on PDF pages 335-346; linked from the importer's 'קבל ספר רכב למייל' page",
+      "url": "https://cdnmedia.kia-israel.co.il/www/cars-book/Picanto-2011-2016.pdf",
+      "access": "found and read by the independent checker on 2027-01-01 (pdf.js text layer; Hebrew letters use a custom font code decoded by offset, digits and Latin plain); NOT read by the lead and not seen as a page image",
+      "date": "5-2011"
+    },
+    {
+      "id": "s7",
+      "type": "official manual",
+      "title": "Kia online owner's manual 'MORNING TA Europe-general 16MY' (en_GB): schedule and capacities",
+      "url": "https://ownersmanual.kia.com/full_webhelp/TA/2016/en_GB/index.html",
+      "access": "read by the independent checker on 2027-01-01; not read by the lead",
+      "date": "2016 model year"
+    },
+    {
+      "id": "s8",
+      "type": "Israeli parts shop (price page)",
+      "title": "Petrotech: blue concentrated radiator coolant (ethylene glycol, for aluminium radiators), 4 L; the page says taxes are included",
+      "url": "https://www.petrotech.co.il/products/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%9C%D7%A8%D7%93%D7%99%D7%90%D7%98%D7%95%D7%A8-%D7%9B%D7%97%D7%95%D7%9C-%D7%9E%D7%A8%D7%95%D7%9B%D7%96-%D7%90%D7%91",
+      "access": "taken from a finished repository file, NOT reopened in this run; copied from hyundai-kona-2021-2022.json, not reopened",
+      "date": "2026-12-25"
     }
   ],
   "services": [
@@ -92,11 +116,11 @@
           "name": "שמן מנוע",
           "quantity": null,
           "unit": "ליטר",
-          "spec": "Guide [s1]: 5W-30 full synthetic 'to the car's specification'. Quantity not read from a source.",
+          "spec": "Importer's book: 2.9 L for the 1.0 and 3.6 L for the 1.25 (Kia en_GB 16MY: 3.5 L). Guide: 5W-30 full synthetic.",
           "priceMin": 185,
           "priceMax": 185,
           "priceSource": "s4",
-          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). 185 per 5 L pack of 5W-30, as recorded in kia-sportage-2022-2026.json [s4]; the fill quantity for this car was not read, one pack is assumed to cover it."
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). 185 per 5 L pack of 5W-30, as recorded in kia-sportage-2022-2026.json [s4]; one pack covers the 2.9 to 3.6 L fill."
         },
         {
           "name": "מסנן שמן",
@@ -117,11 +141,13 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
+        "s6",
         "s1",
+        "s7",
         "s2",
         "s4"
       ],
-      "notes": "ISRAELI GARAGE-NETWORK GUIDE [s1] (not a manufacturer schedule): every step from 15,000 to 150,000 km includes engine oil and the oil filter. The guide prints kilometres only; the 12-month limit is the general Israeli practice (15,000 km or a year) and is an estimate here.",
+      "notes": "IMPORTER'S BOOK [s6] (read by the checker only): engine oil and filter replaced at every 15,000 km step; months 12 per step (the first step is printed '6'); severe use 7,500 km / 6 months. The guide [s1] says once a year or every 15,000 km, whichever comes first; Kia's TA 16MY manual [s7]: 15,000 km / 12 months (Middle East, Brazil: 10,000 / 12).",
       "cost": {
         "type": "estimated",
         "partsMin": 276,
@@ -135,7 +161,7 @@
       "costMin": 516,
       "costMax": 1000,
       "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model.",
-      "noteHe": "הערכה: לפי מדריך טיפולים ישראלי של רשת מוסכים (אוטוריטי), לא לפי ספר הרכב של היצרן."
+      "noteHe": "לפי ספר הרכב בעברית של היבואן (נקרא פעם אחת, טרם אומת מול תמונת העמוד)."
     },
     {
       "id": "cabin-filter",
@@ -167,9 +193,11 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s1",
+        "s6",
+        "s7",
         "s2"
       ],
-      "notes": "ISRAELI GARAGE-NETWORK GUIDE [s1] (not a manufacturer schedule): cabin filter at 30,000, 60,000, 90,000, 120,000 and 150,000 km.",
+      "notes": "ESTIMATE. IMPORTER'S BOOK [s6] (read by the checker only): cabin filter INSPECTED at every 15,000 km step, no fixed replacement (more often in dust). The Israeli guide [s1] replaces it at 30,000, 60,000, 90,000 ... km; Kia's TA 16MY manual [s7] replaces it every 15,000 km / 12 months. The guide's 30,000 km is recorded.",
       "cost": {
         "type": "estimated",
         "partsMin": 76,
@@ -183,13 +211,13 @@
       "costMin": 136,
       "costMax": 472,
       "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
-      "noteHe": "הערכה: לפי מדריך טיפולים ישראלי של רשת מוסכים (אוטוריטי), לא לפי ספר הרכב של היצרן."
+      "noteHe": "הערכה: לפי מדריך טיפולים ישראלי; בספר הרכב של היבואן מופיעה בדיקה בכל טיפול, ללא מרווח החלפה קבוע."
     },
     {
       "id": "brake-fluid",
       "name": "החלפת נוזל בלמים",
       "intervalKm": 30000,
-      "intervalMonths": null,
+      "intervalMonths": 24,
       "firstAtKm": null,
       "actions": [
         "החלפת נוזל בלמים"
@@ -203,7 +231,7 @@
           "priceMin": 38,
           "priceMax": 49,
           "priceSource": "s5",
-          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 500 ml bottle of DOT 4 LV: 38.00 to 49.00 incl. VAT, as recorded in kia-sportage-2022-2026.json [s5]."
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 500 ml bottle of DOT 4 LV: 38.00 incl. VAT to 49.00 (VAT not shown), as recorded in kia-sportage-2022-2026.json [s5]."
         }
       ],
       "labourHours": {
@@ -215,9 +243,11 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s1",
+        "s7",
+        "s6",
         "s5"
       ],
-      "notes": "ISRAELI GARAGE-NETWORK GUIDE [s1] (not a manufacturer schedule): brake fluid at 30,000, 60,000, 90,000, 120,000 and 150,000 km.",
+      "notes": "ESTIMATE. IMPORTER'S BOOK [s6] (read by the checker only): brake fluid level INSPECTED only, no replacement interval. The Israeli guide [s1] replaces it at 30,000, 60,000 ... km and Kia's TA 16MY Europe table [s7] every 30,000 km / 24 months; that is recorded.",
       "cost": {
         "type": "estimated",
         "partsMin": 38,
@@ -231,13 +261,13 @@
       "costMin": 158,
       "costMax": 409,
       "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
-      "noteHe": "הערכה: לפי מדריך טיפולים ישראלי של רשת מוסכים (אוטוריטי), לא לפי ספר הרכב של היצרן."
+      "noteHe": "הערכה: לפי מדריך טיפולים ישראלי ולפי הטבלה האירופית של היצרן; בספר הרכב של היבואן מופיעה בדיקה בלבד."
     },
     {
       "id": "air-filter",
       "name": "החלפת מסנן אוויר מנוע",
       "intervalKm": 45000,
-      "intervalMonths": null,
+      "intervalMonths": 36,
       "firstAtKm": null,
       "actions": [
         "החלפת מסנן אוויר"
@@ -262,10 +292,11 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
+        "s6",
         "s1",
         "s2"
       ],
-      "notes": "ISRAELI GARAGE-NETWORK GUIDE [s1] (not a manufacturer schedule): air filter at 45,000, 90,000 and 135,000 km.",
+      "notes": "IMPORTER'S BOOK [s6] (read by the checker only): air filter replaced every 45,000 km / 36 months. The guide agrees (45,000, 90,000, 135,000 km).",
       "cost": {
         "type": "estimated",
         "partsMin": 156,
@@ -279,13 +310,13 @@
       "costMin": 216,
       "costMax": 336,
       "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
-      "noteHe": "הערכה: לפי מדריך טיפולים ישראלי של רשת מוסכים (אוטוריטי), לא לפי ספר הרכב של היצרן."
+      "noteHe": "לפי ספר הרכב בעברית של היבואן (נקרא פעם אחת, טרם אומת מול תמונת העמוד)."
     },
     {
       "id": "spark-plugs",
       "name": "החלפת מצתים",
       "intervalKm": 60000,
-      "intervalMonths": null,
+      "intervalMonths": 48,
       "firstAtKm": null,
       "actions": [
         "החלפת מצתים"
@@ -295,14 +326,14 @@
           "name": "מצת",
           "quantity": null,
           "unit": "יחידה",
-          "spec": "18843-10062 (importer row 'מצת,פיקנטו,ריו 1.2'). The number of plugs (1.0 or 1.2 engine) is not read from a source; the total is shown for 3 to 4 plugs as a labelled estimate.",
+          "spec": "18843-10062 (importer row 'מצת,פיקנטו,ריו 1.2'); a second row, 18844-10060, tagged 'פיק1.0F', 207.63 before VAT, may be the 1.0's plug. Plugs: 3 for the 1.0 (998 cc, 3 cylinders) and 4 for the 1.25 (1,248 cc, 4 cylinders) per the guide and both Kia books.",
           "priceMin": 62.0,
-          "priceMax": 62.0,
+          "priceMax": 245.0,
           "priceSource": "s2",
-          "priceBasis": "One seller only: the importer; read as per plug (not stated). Talcar (Kia importer) price list, read 2027-01-01: 52.54 before VAT as printed (62.00 with 18% VAT added by us), part number 18843-10062, importer's description 'מצת,פיקנטו,ריו 1.2' [s2].",
+          "priceBasis": "ESTIMATE: which importer row fits which engine is not settled; read as per plug (not stated). Talcar price list, read 2027-01-01 by the lead and the checker: 18843-10062 52.54 before VAT (62.00 with 18% VAT added by us); 18844-10060 207.63 before VAT (245.00 with VAT).",
           "totalMin": 186.0,
-          "totalMax": 248.0,
-          "totalNote": "price multiplied by 3 to 4 plugs (estimate: the number of plugs was not read from a source)"
+          "totalMax": 735.0,
+          "totalNote": "lowest: 3 plugs at the lower price (1.0); highest: 3 plugs at the higher price (1.0, if it takes 18844-10060); the 1.25 with 4 plugs of 18843-10062 is 248"
         }
       ],
       "labourHours": {
@@ -313,24 +344,98 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
+        "s6",
         "s1",
+        "s7",
         "s2"
       ],
-      "notes": "ISRAELI GARAGE-NETWORK GUIDE [s1] (not a manufacturer schedule): original spark plugs every 60,000 km (60,000 and 120,000 km steps).",
+      "notes": "IMPORTER'S BOOK [s6] (read by the checker only): spark plugs replaced every 60,000 km / 48 months. The guide agrees (60,000 and 120,000 km steps; its manual-gearbox 120,000 km row lists no plugs). Kia's TA 16MY manual [s7]: 60,000 km leaded, 160,000 km / 120 months unleaded.",
       "cost": {
         "type": "estimated",
         "partsMin": 186,
-        "partsMax": 248,
+        "partsMax": 735,
         "independentMin": 276,
-        "independentMax": 568,
+        "independentMax": 1055,
         "authorizedMin": 321,
-        "authorizedMax": 728,
+        "authorizedMax": 1215,
         "note": "Parts as listed plus labour time x hourly rate from _pricing-assumptions.json (independent 300-400, authorized 450-600 NIS/h incl. VAT)."
       },
       "costMin": 276,
-      "costMax": 728,
+      "costMax": 1215,
       "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
-      "noteHe": "הערכה: לפי מדריך טיפולים ישראלי של רשת מוסכים (אוטוריטי), לא לפי ספר הרכב של היצרן."
+      "noteHe": "לפי ספר הרכב בעברית של היבואן (נקרא פעם אחת, טרם אומת מול תמונת העמוד)."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 210000,
+      "actions": [
+        "החלפת נוזל קירור"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "Capacity not read.",
+          "priceMin": 70.88,
+          "priceMax": 70.88,
+          "priceSource": "s8",
+          "priceBasis": "Price by product, not a listing for this car (estimate): 70.88 incl. VAT per 4 L concentrate, as recorded in hyundai-kona-2021-2022.json [s8]; capacity and chemistry not matched."
+        }
+      ],
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 19 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "notes": "IMPORTER'S BOOK [s6] (read by the checker only): coolant: first replacement at 210,000 km or 120 months, then every 30,000 km / 24 months; Kia's TA 16MY manual [s7] prints the same. The Israeli guide has no coolant item.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 71,
+        "partsMax": 71,
+        "independentMin": 221,
+        "independentMax": 311,
+        "authorizedMin": 296,
+        "authorizedMax": 431,
+        "note": "Parts as listed plus labour time x hourly rate from _pricing-assumptions.json (independent 300-400, authorized 450-600 NIS/h incl. VAT)."
+      },
+      "costMin": 221,
+      "costMax": 431,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "לפי ספר הרכב בעברית של היבואן (נקרא פעם אחת, טרם אומת מול תמונת העמוד)."
+    },
+    {
+      "id": "gearbox-fluid",
+      "name": "בדיקת שמן תיבת הילוכים",
+      "intervalKm": 60000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת שמן תיבת הילוכים"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s6",
+        "s1"
+      ],
+      "notes": "IMPORTER'S BOOK [s6] (read by the checker only): gearbox fluid inspected at 60,000 and 120,000 km; severe use: manual gearbox replaced every 120,000 km, automatic every 90,000 km. The guide lists gearbox oil in the manual car's 120,000 km row, with no price.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Inspection done as part of the periodic visit; no separate price.",
+      "noteHe": "לפי ספר הרכב בעברית של היבואן (נקרא פעם אחת, טרם אומת מול תמונת העמוד)."
     }
   ],
   "realServicePrices": [
@@ -338,57 +443,57 @@
       "service": "טיפול 15,000 ק\"מ לקיה פיקנטו 2011-2016: שמן מנוע ומסנן שמן",
       "price": 380,
       "priceMax": null,
-      "provider": "Autority (מדריך באתר מלכת הכביש)",
+      "provider": "מדריך טיפולים באתר מלכת הכביש",
       "date": "2021-05-31",
       "sourceId": "s1",
-      "note": "Incl. VAT. Prices of May 2021 (page modified July 2025); whether labour is included is not stated on the page. Automatic and manual: same prices."
+      "note": "Incl. VAT. Prices of May 2021 (page modified July 2025); labour is not mentioned on the page. Automatic table; the manual car's 120,000 km row differs."
     },
     {
       "service": "טיפול 30,000 ק\"מ לקיה פיקנטו 2011-2016: שמן מנוע, מסנן שמן, מסנן מזגן, נוזל בלמים",
       "price": 535,
       "priceMax": null,
-      "provider": "Autority (מדריך באתר מלכת הכביש)",
+      "provider": "מדריך טיפולים באתר מלכת הכביש",
       "date": "2021-05-31",
       "sourceId": "s1",
-      "note": "Incl. VAT. Prices of May 2021 (page modified July 2025); whether labour is included is not stated on the page. Automatic and manual: same prices."
+      "note": "Incl. VAT. Prices of May 2021 (page modified July 2025); labour is not mentioned on the page. Automatic table; the manual car's 120,000 km row differs."
     },
     {
       "service": "טיפול 45,000 ק\"מ לקיה פיקנטו 2011-2016: שמן מנוע, מסנן שמן, מסנן אוויר",
       "price": 485,
       "priceMax": null,
-      "provider": "Autority (מדריך באתר מלכת הכביש)",
+      "provider": "מדריך טיפולים באתר מלכת הכביש",
       "date": "2021-05-31",
       "sourceId": "s1",
-      "note": "Incl. VAT. Prices of May 2021 (page modified July 2025); whether labour is included is not stated on the page. Automatic and manual: same prices."
+      "note": "Incl. VAT. Prices of May 2021 (page modified July 2025); labour is not mentioned on the page. Automatic table; the manual car's 120,000 km row differs."
     },
     {
       "service": "טיפול 60,000 ק\"מ לקיה פיקנטו 2011-2016: שמן מנוע, מסנן שמן, מסנן מזגן, מצתים, נוזל בלמים (785 למנוע 1.0, 870 למנוע 1.2)",
       "price": 785,
       "priceMax": 870,
-      "provider": "Autority (מדריך באתר מלכת הכביש)",
+      "provider": "מדריך טיפולים באתר מלכת הכביש",
       "date": "2021-05-31",
       "sourceId": "s1",
-      "note": "Incl. VAT. Prices of May 2021 (page modified July 2025); whether labour is included is not stated on the page. Automatic and manual: same prices."
+      "note": "Incl. VAT. Prices of May 2021 (page modified July 2025); labour is not mentioned on the page. Automatic table; the manual car's 120,000 km row differs."
     },
     {
       "service": "טיפול 90,000 ק\"מ לקיה פיקנטו 2011-2016: שמן מנוע, מסנן שמן, מסנן אוויר, מסנן מזגן, נוזל בלמים",
       "price": 600,
       "priceMax": null,
-      "provider": "Autority (מדריך באתר מלכת הכביש)",
+      "provider": "מדריך טיפולים באתר מלכת הכביש",
       "date": "2021-05-31",
       "sourceId": "s1",
-      "note": "Incl. VAT. Prices of May 2021 (page modified July 2025); whether labour is included is not stated on the page. Automatic and manual: same prices."
+      "note": "Incl. VAT. Prices of May 2021 (page modified July 2025); labour is not mentioned on the page. Automatic table; the manual car's 120,000 km row differs."
     }
   ],
   "missing": [
-    "A Kia or Talcar schedule for this generation (no manufacturer document was found online)",
-    "Oil quantity; number of spark plugs per engine",
-    "Coolant and gearbox-oil intervals (the guide lists gearbox oil at 120,000 km for the manual car, with no price)",
-    "Current service prices (the guide's prices are from 2021)",
-    "Registry counts for 2011-2013",
-    "An independent checker"
+    "A second reading of the importer's book, from the page image (read once by the checker through a decoded text layer)",
+    "Which spark plug and which oil filter fit each engine (two importer rows each)",
+    "Brake fluid and cabin filter replacement: the importer's book prints inspections only; the recorded intervals come from the Israeli guide and Kia's Europe table",
+    "Coolant capacity",
+    "Current service prices (the guide's prices are from 2021; Galgalim has quotes for 2012-2016 cars that were not swept)",
+    "A service booklet or an authorized-garage invoice"
   ],
-  "status": "ESTIMATE file: intervals from an Israeli garage-network guide (Autority, 2021), not from the manufacturer; part prices from the importer's list; not verified.",
-  "notes": "SOURCE LIMITS: the guide was read through a fetch-tool summary, once. It covers the 2011-2016 car only and says so.",
-  "checkedAgainstSources": "2027-01-01: read by the lead only; no independent checker yet."
+  "status": "DRAFT - oil, air filter, spark plugs, coolant and gearbox inspection from the importer's Hebrew car book (read by the independent checker only); cabin filter and brake fluid replacement are labelled estimates from an Israeli guide; part prices from the importer's list; not verified.",
+  "notes": "2027-01-01: built by the lead from the Israeli guide, then re-based on the importer's car book that the independent checker found (kia-israel.co.il 'קבל ספר רכב למייל' page links a book per model and year range; other models there were not read yet).",
+  "checkedAgainstSources": "2027-01-01: independent checker (29 confirmed, 4 wrong, 4 not supported; corrected here). The checker found and read the importer's book and Kia's TA 16MY manual; the file was re-based on them. The lead has not read the book."
 }

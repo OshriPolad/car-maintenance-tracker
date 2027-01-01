@@ -11,7 +11,7 @@
     "engineCodes": [
       "G4NH"
     ],
-    "note": "Every SELTOS in the registry (2020-2026, 20,038 cars) has engine code G4NH."
+    "note": "SELTOS 2020-2026: 20,048 cars, engine code G4NH on all but two records (typos '4GNH' and 'G4NA')."
   },
   "vehicleType": "CAR",
   "yearFrom": 2020,
@@ -21,7 +21,7 @@
     "displacementCc": 1999,
     "engineCode": "G4NH",
     "transmission": "automatic (the manual's 2.0 MPI rows name the IVT; not confirmed for Israel)",
-    "note": "2.0 MPI, 1,999 cc in the manual [s2]; registry engine code G4NH for every Seltos [s4]. That G4NH is the manual's '2.0 MPI' rests on the registry showing one engine only and the manual listing one 2.0 petrol."
+    "note": "2.0 MPI, 1,999 cc in the manual [s2]; registry engine code G4NH for every Seltos [s4]. That G4NH is the manual's '2.0 MPI' rests on the registry showing one engine only and the manual listing one 2.0 petrol. CHECKER 2027-01-01: the manual's engine table prints 4 cylinders in line for the 2.0 MPI; the Ministry model-spec dataset gives 1,999 cc, automatic, 149 hp (no gearbox type). That the SP2 manual is the Seltos rests on the URL code; the topic text does not print the model name."
   },
   "israelInterval": {
     "firstAtKm": null,
@@ -61,9 +61,9 @@
     {
       "id": "s4",
       "type": "government registry",
-      "title": "Ministry of Transport vehicle registry (data.gov.il): 'SELTOS' (Kia, Korea): engine code G4NH only, model codes EP2AA (14,164 cars) and EN2AA (5,874), model years 2020-2026 (603 / 3,381 / 5,255 / 4,525 / 3,227 / 2,433 / 614)",
+      "title": "Ministry of Transport vehicle registry (data.gov.il): 'SELTOS' (Kia, Korea), 20,048 records of model years 2020-2026 (603 / 3,384 / 5,258 / 4,527 / 3,228 / 2,434 / 614); engine code G4NH on all but two records (one '4GNH', one 'G4NA'); model codes EP2AA 14,172 and EN2AA 5,876; 8 cars are LPG. Model-spec dataset: 1,999 cc, automatic, 4x2, 149 hp in all 26 SELTOS rows",
       "url": "https://data.gov.il/dataset/private-and-commercial-vehicles/resource/053cea08-09bc-40ec-8f7a-156f0677aff3",
-      "access": "API queried in a browser by the lead, exact name filter, all records counted",
+      "access": "API queried in a browser by the lead and again by an independent checker on 2027-01-01; counts here are the checker's (all fuels)",
       "date": "2027-01-01"
     },
     {
@@ -90,6 +90,22 @@
       "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=37&modle=1200&year=2025&gear=1",
       "access": "opened in a browser by the lead (page text read by script)",
       "date": "2027-01-01"
+    },
+    {
+      "id": "s8",
+      "type": "parts shop",
+      "title": "autohitech.co.il - engine oils (0W-20, 5W-30)",
+      "url": "https://autohitech.co.il/%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2-%D7%9C%D7%A8%D7%9B%D7%91",
+      "access": "opened; copied from kia-picanto-2021-2024.json, not reopened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s9",
+      "type": "official manual",
+      "title": "Kia Hebrew online owner's manual SP2 2026 (Seltos), schedule, engine table and capacities: differences from the 2023 edition for the 2.0 MPI (read by the independent checker)",
+      "url": "https://ownersmanual.kia.com/full_webhelp/SP2/2026/he_IL/index.html",
+      "access": "opened in a browser by an independent checker on 2027-01-01 (DOM table cells); not read by the lead",
+      "date": "2026 edition"
     }
   ],
   "services": [
@@ -108,20 +124,20 @@
           "name": "שמן מנוע",
           "quantity": 4.5,
           "unit": "ליטר",
-          "spec": "Manual [s2]: 2.0 MPI 4.5 L drain and refill; the captured row ('Middle East, Central and South America') prints SAE 5W-30, latest API (ILSAC) or ACEA A5/B5; the row for other regions was not captured.",
+          "spec": "Manual: 2.0 MPI 4.5 L drain and refill. Two regional rows: 'Middle East, Central and South America': SAE 5W-30, latest API (ILSAC) or ACEA A5/B5; elsewhere: SAE 0W-20, API SN PLUS/SP or ILSAC GF-6. The 2026 edition prints 4.0 L and one row, full synthetic 0W-20 [s9]. Israel is not named.",
           "priceMin": 185,
-          "priceMax": 185,
-          "priceSource": "s5",
-          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). 185 per 5 L pack of 5W-30 A5/B5, which covers the 4.5 L fill, as recorded in kia-sportage-2022-2026.json [s5]."
+          "priceMax": 230,
+          "priceSource": "s5, s8",
+          "priceBasis": "ESTIMATE, price by fluid grade, not a listing for this car: 185 per 5 L pack of 5W-30 A5/B5 (as recorded in kia-sportage-2022-2026.json) to 230 per 5 L pack of 0W-20 (as recorded in kia-picanto-2021-2024.json [s8]); one pack covers the fill. The range spans the two regional grades because the row that applies in Israel is not settled."
         },
         {
           "name": "מסנן שמן",
           "quantity": 1,
           "unit": "יחידה",
-          "spec": "Part number not found: no oil filter row in the importer's list names the Seltos.",
+          "spec": "Part number not found: no oil filter row in the importer's list names the Seltos (checker: of 127 oil-filter rows the only Seltos one is a gearbox filter). Lead only: a US catalogue lists 26300-35505 for the 2022 Seltos 2.0; the importer has that number at 122.88 before VAT with a description that does not name the Seltos.",
           "priceMin": 28,
           "priceMax": 211.0,
-          "priceBasis": "ESTIMATE: range of the unit prices recorded for the oil filter in the other 7 Kia files of this data set (28 to 211.0 NIS); not a listing for this car."
+          "priceBasis": "ESTIMATE: range of the unit prices recorded for the oil filter in the other 7 Kia price entries for this part in the files of the same make in this data set (28 to 211.0 NIS); not a listing for this car."
         }
       ],
       "labourHours": {
@@ -134,21 +150,23 @@
       "sourceIds": [
         "s1",
         "s2",
-        "s5"
+        "s5",
+        "s8",
+        "s9"
       ],
       "notes": "ESTIMATE between two rows of the manual [s1]: 2.0 MPI 'except the Middle East, Central and South America': R in every 15,000 km / 12 month column; 2.0 MPI 'for the Middle East, Central and South America': every 10,000 km or 12 months. The manual's table has regional rows and does not name Israel. 15,000 km is the Israeli practice for this importer's cars in this data set; no Talcar statement for the Seltos was found.",
       "cost": {
         "type": "estimated",
         "partsMin": 213,
-        "partsMax": 396,
+        "partsMax": 441,
         "independentMin": 453,
-        "independentMax": 836,
+        "independentMax": 881,
         "authorizedMin": 573,
-        "authorizedMax": 1056,
+        "authorizedMax": 1101,
         "note": "Parts as listed plus labour time x hourly rate from _pricing-assumptions.json (independent 300-400, authorized 450-600 NIS/h incl. VAT)."
       },
       "costMin": 453,
-      "costMax": 1056,
+      "costMax": 1101,
       "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model.",
       "noteHe": "הערכה: לפי ספר הרכב של היצרן בעברית. בספר יש שורות נפרדות לאזורים שונים, ולא נמצא מסמך של היבואן שקובע איזו שורה חלה בישראל."
     },
@@ -170,7 +188,7 @@
           "priceMin": 86.0,
           "priceMax": 215.0,
           "priceSource": "s3",
-          "priceBasis": "Importer only: Talcar (Kia importer) price list, read 2027-01-01: 72.88 before VAT as printed (86.00 with 18% VAT added by us), part number 97133-J9000 (suffix KY), importer's description 'מסנן אוויר מזגן,סלטו'; Talcar (Kia importer) price list, read 2027-01-01: 182.20 before VAT as printed (215.00 with 18% VAT added by us), part number 97133-J9000 (suffix K), importer's description 'מסנן אוויר מז'סלטוס' [s3]. The page does not explain the suffixes."
+          "priceBasis": "Importer only: Talcar (Kia importer) price list, read 2027-01-01: 72.88 before VAT as printed (86.00 with 18% VAT added by us), part number 97133-J9000 (suffix KY), importer's description 'מסנן אוויר מזגן,סלטו'; Talcar (Kia importer) price list, read 2027-01-01: 182.20 before VAT as printed (215.00 with 18% VAT added by us), part number 97133-J9000 (suffix K), importer's description 'מסנן אוויר מז'סלטוס' [s3]. The page does not explain the suffixes. A third row, suffix M ('חליפי', aftermarket), 60.17 before VAT, is out of stock and not in the range."
         }
       ],
       "labourHours": {
@@ -230,9 +248,10 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s1",
-        "s3"
+        "s3",
+        "s9"
       ],
-      "notes": "MANUAL [s1]: air filter: R in every column (15,000 km / 12 months), no regional row in this edition.",
+      "notes": "MANUAL [s1]: air filter: R in every column (15,000 km / 12 months), no regional row in this edition. | CHECKER 2027-01-01: the 2026 edition prints I,I,R (replace every 45,000 km / 36 months) outside the Middle East and R in every column for the Middle East [s9].",
       "cost": {
         "type": "estimated",
         "partsMin": 238,
@@ -266,7 +285,7 @@
           "priceMin": 38,
           "priceMax": 49,
           "priceSource": "s6",
-          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 500 ml bottle of DOT 4 LV: 38.00 to 49.00 incl. VAT, as recorded in kia-sportage-2022-2026.json [s6]."
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 500 ml bottle of DOT 4 LV: 38.00 incl. VAT to 49.00 (VAT not shown), as recorded in kia-sportage-2022-2026.json [s6]."
         }
       ],
       "labourHours": {
@@ -310,14 +329,14 @@
           "name": "מצת",
           "quantity": 4,
           "unit": "יחידה",
-          "spec": "18867-09095 (importer row 'מצת,סלטוס'; the row does not name the engine). Quantity 4 is not read from a source for this engine; labelled estimate.",
+          "spec": "18867-09095 (importer row 'מצת,סלטוס'; the row does not name the engine; it is the only plug row that names the Seltos). 4 plugs: the manual's engine table prints 4 cylinders in line for the 2.0 MPI.",
           "priceMin": 232.0,
           "priceMax": 232.0,
           "priceSource": "s3",
           "priceBasis": "One seller only: the importer; read as per plug (not stated). Talcar (Kia importer) price list, read 2027-01-01: 196.61 before VAT as printed (232.00 with 18% VAT added by us), part number 18867-09095, importer's description 'מצת,סלטוס' [s3].",
           "totalMin": 928.0,
           "totalMax": 928.0,
-          "totalNote": "price multiplied by 4 plugs (quantity is an estimate)"
+          "totalNote": "price multiplied by 4 plugs"
         }
       ],
       "labourHours": {
@@ -329,9 +348,10 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s1",
-        "s3"
+        "s3",
+        "s9"
       ],
-      "notes": "MANUAL [s1]: spark plugs, 2.0 MPI: replace every 165,000 km (1.6 MPI 60,000; 1.6 T-GDi 75,000).",
+      "notes": "MANUAL [s1]: spark plugs, 2.0 MPI: replace every 165,000 km (1.6 MPI 60,000; 1.6 T-GDi 75,000). | CHECKER 2027-01-01: the 2026 edition prints 150,000 km for the 2.0 MPI [s9].",
       "cost": {
         "type": "estimated",
         "partsMin": 928,
@@ -361,9 +381,10 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s1",
-        "s2"
+        "s2",
+        "s9"
       ],
-      "notes": "MANUAL [s1]: engine coolant: 'at first inspect at 90,000 km or 72 months, then inspect every 30,000 km or 24 months'. This edition prints no replacement interval for the coolant. Capacity 6.0 L [s2].",
+      "notes": "MANUAL [s1]: engine coolant: 'at first inspect at 90,000 km or 72 months, then inspect every 30,000 km or 24 months'. This edition prints no replacement interval for the coolant. Capacity 6.0 L [s2]. | CHECKER 2027-01-01: the 2026 edition prints a replacement: first at 180,000 km or 120 months, then every 30,000 km or 24 months [s9].",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -384,7 +405,7 @@
       "sourceIds": [
         "s1"
       ],
-      "notes": "MANUAL [s1]: drive belts: 'except Europe' row: I every 30,000 km / 24 months; 'for Europe' row: first at 90,000 km / 72 months, then every 30,000 km / 24 months (the Hebrew text says replace, then inspect). The manual's table has regional rows and does not name Israel. The more frequent row is recorded. Importer belt price: 227.12 before VAT (25212-2E310) [s3].",
+      "notes": "MANUAL [s1]: drive belts: 'except Europe' row: I every 30,000 km / 24 months; 'for Europe' row: first at 90,000 km / 72 months, then every 30,000 km / 24 months (the Hebrew text says replace, then inspect). The manual's table has regional rows and does not name Israel. The more frequent row is recorded. Importer belt price: 227.12 before VAT (25212-2E310) [s3]. | CHECKER 2027-01-01: the 2026 edition has a single row: I every 30,000 km [s9].",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -406,7 +427,7 @@
         "s1",
         "s2"
       ],
-      "notes": "MANUAL [s1]: intelligent variable transmission (IVT) fluid: 'no check or service needed'. 6.7 L SP-CVT1 [s2]. That the Israeli car has the IVT is not read from a source.",
+      "notes": "MANUAL [s1]: intelligent variable transmission (IVT) fluid: 'no check or service needed'. 6.7 L SP-CVT1 [s2]. That the Israeli car has the IVT is not read from a source. | CHECKER 2027-01-01: severe-use table: replace every 90,000 km.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -463,12 +484,13 @@
   "missing": [
     "An authorized-garage invoice or importer statement settling 15,000 or 10,000 km",
     "Oil filter part number and price",
-    "Number of spark plugs from a source; which plug number fits the 2.0",
     "Coolant replacement interval (the manual prints inspections only)",
-    "The 2026 edition of the manual (SP2 2026) was not compared",
-    "An independent checker"
+    "An independent checker",
+    "Which model years the 2026 edition of the manual applies to: it differs for the 2.0 MPI (spark plugs 150,000 km, coolant replacement from 180,000 km, air filter 45,000 km outside the Middle East, oil 4.0 L of 0W-20); this file follows the 2023 edition for all years",
+    "Which spark plug number fits the 2.0 (one importer row, no engine named)",
+    "Fuel tank air filter: the manual prints R at 60,000 and 120,000 km 'if fitted'; not recorded as a service"
   ],
   "status": "Schedule from Kia's Hebrew online manual (2023 edition), regional rows labelled as estimates; filter and plug prices from the importer's list; not verified.",
-  "notes": "REGISTRY (2027-01-01): SELTOS 2020-2026, engine G4NH only, 20,038 cars. | MANUAL: one table for all regions; rows without a regional split are taken as printed.",
-  "checkedAgainstSources": "2027-01-01: read by the lead only; no independent checker yet."
+  "notes": "REGISTRY (2027-01-01): SELTOS 2020-2026, 20,048 cars, engine G4NH on all but two records. | MANUAL: one table for all regions; rows without a regional split are taken as printed.",
+  "checkedAgainstSources": "2027-01-01: independent checker (43 confirmed, 6 wrong, 3 not supported, 2 could not open; corrected here). Every 2.0 MPI schedule row of the 2023 edition, the four importer rows and the cost arithmetic were confirmed; the registry counts, the plug count and the oil grade rows were corrected; the 2026 edition was compared by the checker only."
 }

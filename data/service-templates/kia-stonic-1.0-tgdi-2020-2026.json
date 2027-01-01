@@ -12,7 +12,7 @@
       "G3LE"
     ],
     "engineCodeRequired": true,
-    "note": "STONIC carries four engines in the registry: G4LC (1.4, 10,003 cars), G3LC (6,163, 2018-2021), G3LE (10,529, 2020-2026) and G3LH (1,571, 2026). This file is for G3LE only and needs the engine code: the manual edition read here does not cover the 1.4 or the earlier 1.0, and the 2026 engine was not read."
+    "note": "STONIC carries four engines in the registry: G4LC (1.4, 10,024 cars), G3LC (6,164, 2018-2021), G3LE (10,529, 2020-2026) and G3LH (1,571, 2026). This file is for G3LE only and needs the engine code: G3LE and G3LH share the model-code prefixes, the manual edition read here does not cover the 1.4 or the earlier 1.0, and the 2026 engine was not assigned."
   },
   "vehicleType": "CAR",
   "yearFrom": 2020,
@@ -21,8 +21,8 @@
     "fuelType": "PETROL",
     "displacementCc": 998,
     "engineCode": "G3LE",
-    "transmission": "7-speed dual-clutch (7DCT) or 6-speed manual per the manual; the Israeli gearbox is not read from a source",
-    "note": "Smartstream G1.0 T-GDi, 998 cc [s3]. That registry code G3LE is this engine rests on the registry (998 cc petrol cars of 2020-2026 under this name) and the manual listing one 1.0 turbo; the 2025 edition is applied to 2020-2026 cars with the same code."
+    "transmission": "automatic per the Ministry model-spec data; the manual lists a 7-speed dual-clutch (7DCT) and a 6-speed manual",
+    "note": "Smartstream G1.0 T-GDi, 998 cc, 3 cylinders in line (manual). The manual prints no engine code and never prints the model name (the link to the Stonic rests on the code YBC). Registry code G3LE: 998 cc, 100 hp, automatic, not hybrid in the Ministry model-spec dataset, so the manual's MHEV rows do not apply. That G3LE is the manual's 1.0 turbo is consistent with all of this but no official source states it. The 2025 edition is applied to 2020-2026 cars with the same code; earlier Hebrew editions do not exist online."
   },
   "israelInterval": {
     "firstAtKm": null,
@@ -46,7 +46,7 @@
     {
       "id": "s2",
       "type": "official manual",
-      "title": "Same manual, schedule 'except Europe (including Russia)': Smartstream G1.2 rows and Middle East rows (10,000 km)",
+      "title": "Same manual, schedule 'except Europe (including Russia)': the oil block has rows for the G1.2 and for the G1.0 T-GDi / MHEV, each split into 'except the Middle East list' (R every 15,000 km / 12 months) and 'Middle East list' (10,000 km / 12 months)",
       "url": "https://ownersmanual.kia.com/full_webhelp/YBC/2025/he_IL/topics/chapter8_4_4.html",
       "access": "opened in a browser by the lead on 2027-01-01; table cells read from the page DOM by script; no second reader",
       "date": "2025 edition"
@@ -70,9 +70,9 @@
     {
       "id": "s5",
       "type": "government registry",
-      "title": "Ministry of Transport vehicle registry (data.gov.il): 'STONIC' (Kia, Korea), 2018-2026: engine G4LC (1.4) 10,003 cars of 2018-2025; G3LC 6,163 of 2018-2021; G3LE 10,529 of 2020-2026 (model codes D6817, DD817); G3LH 1,571 of 2026",
+      "title": "Ministry of Transport vehicle registry (data.gov.il): 'STONIC' (Kia, Korea), 28,290 cars of 2018-2026: engine G4LC 10,024 (2018-2025); G3LC 6,164 (2018-2021); G3LE 10,529 (2020-2026: 41 / 2,984 / 1,404 / 1,035 / 1,880 / 2,846 / 339; model codes D6817G, DD817G); G3LH 1,571 (2026). Model-spec dataset (resource 142afde2): G3LE 998 cc, 100 hp, automatic, not hybrid; G3LC 998 cc 120 hp; G4LC 1,368 cc",
       "url": "https://data.gov.il/dataset/private-and-commercial-vehicles/resource/053cea08-09bc-40ec-8f7a-156f0677aff3",
-      "access": "API queried in a browser by the lead, exact name filter, all records counted",
+      "access": "API queried in a browser by the lead and again by an independent checker on 2027-01-01; counts here are the checker's (all fuels)",
       "date": "2027-01-01"
     },
     {
@@ -107,6 +107,14 @@
       "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=37&modle=1159&year=2025&gear=1",
       "access": "opened in a browser by the lead (page text read by script)",
       "date": "2027-01-01"
+    },
+    {
+      "id": "s10",
+      "type": "official manual",
+      "title": "Kia Hebrew online owner's manual YBC 2027 (Stonic): engines G1.0 T-GDi and MHEV (also EURO 7 variants); Europe rows equal the 2025 edition except coolant (first replacement 180,000 km / 120 months, capacity 5.4 L)",
+      "url": "https://ownersmanual.kia.com/full_webhelp/YBC/2027/he_IL/index.html",
+      "access": "opened in a browser by an independent checker on 2027-01-01 (DOM table cells); not read by the lead",
+      "date": "2027 edition"
     }
   ],
   "services": [
@@ -125,11 +133,11 @@
           "name": "שמן מנוע",
           "quantity": 3.6,
           "unit": "ליטר",
-          "spec": "Manual [s3]: 3.6 L, SAE 0W-20, API SN PLUS/SP or ILSAC GF-6 (row 'except the Middle East ...').",
-          "priceMin": 230,
+          "spec": "Manual: 3.6 L in all regions; SAE 0W-20, API SN PLUS/SP or ILSAC GF-6 outside the Middle East list; SAE 5W-30 ACEA A5/B5 inside it. Israel is not named; the grade moves with the interval (15,000 km with 0W-20, or 10,000 km with 5W-30).",
+          "priceMin": 185,
           "priceMax": 230,
           "priceSource": "s6",
-          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). 230 per 5 L pack of 0W-20, as recorded in kia-picanto-2021-2024.json [s6]; one confirmed price only."
+          "priceBasis": "ESTIMATE, price by fluid grade, not a listing for this car: 185 per 5 L pack of 5W-30 A5/B5 (as recorded in kia-sportage-2022-2026.json, not reopened) to 230 per 5 L pack of 0W-20 (as recorded in kia-picanto-2021-2024.json); one pack covers the 3.6 L fill. The range spans the two regional grades."
         },
         {
           "name": "מסנן שמן",
@@ -156,18 +164,18 @@
         "s4",
         "s6"
       ],
-      "notes": "ESTIMATE: Europe table of the Kia manual [s1]; Smartstream G1.0 T-GDi: R in every column (15,000 km / 12 months). The except-Europe table [s2] prints 10,000 km / 12 months for the Middle East rows. Israel is not named in either table.",
+      "notes": "ESTIMATE: Europe table of the Kia manual [s1]; Smartstream G1.0 T-GDi: R in every column (15,000 km / 12 months). The except-Europe table has its own G1.0 T-GDi rows: 15,000 km / 12 months outside the Middle East list and 10,000 km / 12 months inside it. That table [s2] prints 10,000 km / 12 months for the Middle East rows. Israel is not named in either table.",
       "cost": {
         "type": "estimated",
-        "partsMin": 385,
+        "partsMin": 340,
         "partsMax": 385,
-        "independentMin": 625,
+        "independentMin": 580,
         "independentMax": 825,
-        "authorizedMin": 745,
+        "authorizedMin": 700,
         "authorizedMax": 1045,
         "note": "Parts as listed plus labour time x hourly rate from _pricing-assumptions.json (independent 300-400, authorized 450-600 NIS/h incl. VAT)."
       },
-      "costMin": 625,
+      "costMin": 580,
       "costMax": 1045,
       "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model.",
       "noteHe": "הערכה: לפי ספר הרכב של היצרן בעברית. בספר יש שורות נפרדות לאזורים שונים, ולא נמצא מסמך של היבואן שקובע איזו שורה חלה בישראל."
@@ -288,7 +296,7 @@
           "priceMin": 38,
           "priceMax": 49,
           "priceSource": "s7",
-          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 500 ml bottle of DOT 4 LV: 38.00 to 49.00 incl. VAT, as recorded in kia-sportage-2022-2026.json [s7]."
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 500 ml bottle of DOT 4 LV: 38.00 incl. VAT to 49.00 (VAT not shown), as recorded in kia-sportage-2022-2026.json [s7]. The system holds 0.7-0.8 L, so a full change may need two bottles; one bottle is priced here."
         }
       ],
       "labourHours": {
@@ -303,7 +311,7 @@
         "s2",
         "s7"
       ],
-      "notes": "ESTIMATE: Europe table of the Kia manual [s1]; brake / clutch fluid I,R,I,R (replace every 30,000 km / 24 months). Except-Europe table: I,I,R (45,000 km / 36 months).",
+      "notes": "ESTIMATE: Europe table of the Kia manual [s1]; brake / clutch fluid I,R,I,R (replace every 30,000 km / 24 months). Except-Europe table: I,I,R (45,000 km / 36 months). | CHECKER 2027-01-01: the 15/45/75 cells hold a '|' character, read as a misprint of I.",
       "cost": {
         "type": "estimated",
         "partsMin": 38,
@@ -333,14 +341,14 @@
           "name": "מצת",
           "quantity": 3,
           "unit": "יחידה",
-          "spec": "18872-08085 (importer row 'מצת ,ריו20,סטוניק20,סיד21'; the row does not name the engine; another row, 18868-08115, names 'סטוניק,סיד19,ריו18 1.0' at 164.41 before VAT). Quantity 3 is not read from a source for this engine (998 cc); labelled estimate.",
-          "priceMin": 194.0,
+          "spec": "18872-08085 (importer row 'מצת ,ריו20,סטוניק20,סיד21'). Three importer rows name the Stonic: 18868-08115 ('סטוניק,סיד19,ריו18 1.0', 164.41 before VAT), 18872-08085 (tagged Rio20 / Stonic20 / Ceed21, which points to the 2020+ car) and 18881-08110 ('סטוניק26', 158.47, out of stock). No row names the engine. 3 plugs: the manual prints 3 cylinders in line.",
+          "priceMin": 296.99,
           "priceMax": 296.99,
           "priceSource": "s4",
-          "priceBasis": "ESTIMATE: two importer rows name the Stonic and the right one for the 2020+ engine is not settled; read as per plug (not stated). Talcar (Kia importer) price list, read 2027-01-01: 164.41 before VAT as printed (194.00 with 18% VAT added by us), part number 18868-08115, importer's description 'מצת,סטוניק,סיד19,ריו18 1.0'; Talcar (Kia importer) price list, read 2027-01-01: 251.69 before VAT as printed (296.99 with 18% VAT added by us), part number 18872-08085, importer's description 'מצת ,ריו20,סטוניק20,סיד21' [s4].",
-          "totalMin": 582.0,
+          "priceBasis": "One seller only: the importer; read as per plug (not stated). Talcar price list, read 2027-01-01 by the lead and again by the checker: 251.69 before VAT as printed (297.00 with 18% VAT added by us), part number 18872-08085; chosen because its description carries 'סטוניק20'. The fit to this engine is not stated by the importer (estimate).",
+          "totalMin": 890.97,
           "totalMax": 890.97,
-          "totalNote": "price multiplied by 3 plugs (quantity is an estimate)"
+          "totalNote": "price multiplied by 3 plugs"
         }
       ],
       "labourHours": {
@@ -354,18 +362,18 @@
         "s1",
         "s4"
       ],
-      "notes": "MANUAL [s1]: spark plugs, Smartstream G1.0 T-GDi: replace every 75,000 km.",
+      "notes": "MANUAL [s1]: spark plugs, Smartstream G1.0 T-GDi: replace every 75,000 km. | CHECKER 2027-01-01: except-Europe table: 75,000 km plus an unlabelled 70,000 km line.",
       "cost": {
         "type": "estimated",
-        "partsMin": 582,
+        "partsMin": 891,
         "partsMax": 891,
-        "independentMin": 672,
+        "independentMin": 981,
         "independentMax": 1211,
-        "authorizedMin": 717,
+        "authorizedMin": 1026,
         "authorizedMax": 1371,
         "note": "Parts as listed plus labour time x hourly rate from _pricing-assumptions.json (independent 300-400, authorized 450-600 NIS/h incl. VAT)."
       },
-      "costMin": 672,
+      "costMin": 981,
       "costMax": 1371,
       "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
       "noteHe": "לפי ספר הרכב של היצרן בעברית."
@@ -384,7 +392,7 @@
           "name": "נוזל קירור",
           "quantity": 5.9,
           "unit": "ליטר",
-          "spec": "5.9 L (value printed in the 6MT row; the 7DCT value was not captured); ethylene glycol, phosphate based [s3]",
+          "spec": "5.9 L (one merged cell for the 6MT and 7DCT lines, 2025 edition); the 2027 edition prints 5.4 L; ethylene glycol, phosphate based",
           "priceMin": 70.88,
           "priceMax": 70.88,
           "priceSource": "s8",
@@ -402,9 +410,10 @@
         "s1",
         "s2",
         "s3",
-        "s8"
+        "s8",
+        "s10"
       ],
-      "notes": "MANUAL [s1] and [s2]: engine coolant: first replacement at 210,000 km or 120 months, then every 30,000 km or 24 months (same in both tables).",
+      "notes": "MANUAL [s1] and [s2]: engine coolant: first replacement at 210,000 km or 120 months, then every 30,000 km or 24 months (same in both tables). | CHECKER 2027-01-01: the 2027 edition prints the first replacement at 180,000 km / 120 months [s10].",
       "cost": {
         "type": "estimated",
         "partsMin": 71,
@@ -436,7 +445,7 @@
         "s1",
         "s4"
       ],
-      "notes": "MANUAL [s1]: drive belts (row labelled 'Smartstream G1.0 GDi'): first inspection at 90,000 km / 72 months, then every 30,000 km / 24 months. The MHEV's MHSG belt row (inspect 15,000, replace 105,000 km / 48 months) applies to the mild hybrid only. Importer belt price: 188.98 before VAT (25212-04630) [s4].",
+      "notes": "MANUAL [s1]: drive belts (row labelled 'Smartstream G1.0 GDi'): first inspection at 90,000 km / 72 months, then every 30,000 km / 24 months. The MHEV's MHSG belt row (inspect 15,000, replace 105,000 km / 48 months) applies to the mild hybrid only. Importer belt price: 188.98 before VAT (25212-04630) [s4]. | CHECKER 2027-01-01: except-Europe table: I every 30,000 km from 30,000 km.",
       "cost": null,
       "costMin": null,
       "costMax": null,
@@ -458,11 +467,11 @@
         "s1",
         "s3"
       ],
-      "notes": "MANUAL [s1]: manual and dual-clutch gearbox fluid: 'no check or service needed' (one cell for both rows).",
+      "notes": "MANUAL [s1]: manual and dual-clutch gearbox fluid: 'no check or service needed' (one cell for both rows). | CHECKER 2027-01-01: severe-use table: manual and DCT fluid replaced every 120,000 km.",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Inspection done as part of the periodic visit; no separate price."
+      "costNote": "No periodic work in normal use per the manual; no price."
     }
   ],
   "realServicePrices": [
@@ -513,13 +522,13 @@
     }
   ],
   "missing": [
-    "An authorized-garage invoice or importer statement settling 15,000 or 10,000 km",
-    "Which spark plug number fits (two importer rows); number of plugs from a source",
-    "The 1.4 (G4LC, 10,003 cars), the 2018-2021 1.0 (G3LC) and the 2026 engine (G3LH) have no file",
-    "Manual editions before 2025 were not found online",
-    "An independent checker"
+    "An authorized-garage invoice or importer statement settling 15,000 km with 0W-20 against 10,000 km with 5W-30",
+    "Which spark plug number fits (three importer rows, none names the engine)",
+    "The 1.4 (G4LC, 10,024 cars), the 2018-2021 1.0 (G3LC) and the 2026 engine (G3LH) have no file",
+    "Whether the 2025 edition's values hold for 2020-2024 cars: English PDF editions for 2020 and 2021 exist (ownersmanual.kia.com/full_pdf/YBC/2021/en_GB) but their text layer could not be read",
+    "A second bottle of brake fluid may be needed (0.7-0.8 L system)"
   ],
   "status": "Schedule from the Europe table of Kia's Hebrew online manual (2025 edition), labelled as estimates; prices from the importer's list; not verified.",
   "notes": "REGISTRY (2027-01-01): see registry note. | The manual's except-Europe table differs: oil 10,000 km (Middle East rows), cabin filter 15,000, air filter 45,000, brake fluid 45,000 / 36.",
-  "checkedAgainstSources": "2027-01-01: read by the lead only; no independent checker yet."
+  "checkedAgainstSources": "2027-01-01: independent checker (49 confirmed, 2 wrong, 3 not supported; corrected here). Every Europe-table interval, the importer rows and the cost arithmetic were confirmed; cylinders (3) and the 7DCT coolant capacity were settled from the manual; registry counts replaced by the checker's; the 2027 edition was read by the checker only. Copied shop prices were not reopened."
 }

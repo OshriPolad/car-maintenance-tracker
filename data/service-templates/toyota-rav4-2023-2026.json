@@ -9,11 +9,17 @@
       "RAV 4 HYBRID",
       "RAV4 HYBRID",
       "RAV4 HSD"
-    ]
+    ],
+    "modelCodes": [
+      "AXAH5",
+      "AXAL5",
+      "AXH54"
+    ],
+    "note": " | Model codes added 2027-01-01 (registry field degem_nm, counted per name, year and engine): this generation is AXAL52/54 (AXAH54 on a few). yearTo moved to 2026: 1,925 cars of 2026 still carry AXAL52/54; the 14 cars of the next generation (AXAL62/64) are excluded by model code and have no file."
   },
   "vehicleType": "CAR",
   "yearFrom": 2023,
-  "yearTo": 2025,
+  "yearTo": 2026,
   "engine": {
     "fuelType": "HYBRID",
     "displacementCc": 2487,
@@ -789,7 +795,8 @@
     "Drive belt: the Dutch sheet lists an inspection first at 105,000 km or 6 years",
     "Fuel filter: which of the two importer numbers the service uses, labour time",
     "Model year 2023 is attached to both importer sheets; this file gives it the newer one",
-    "Part prices were collected for the 2019 car (importer label 'RAV-4 2019 H')"
+    "Part prices were collected for the 2019 car (importer label 'RAV-4 2019 H')",
+    "RAV4 of the next generation (model codes AXAL62/64, from 2026) has no file; the importer's 2026 sheet was read on 2026-12-31"
   ],
   "status": "DRAFT - interval and per-item schedule from the importer's July 2023 maintenance sheet (covers 2023-2025 after the split of 2027-01-01); prices carried over from the 2019-2022 file",
   "checkedAgainstSources": "2026-12-02",
@@ -858,5 +865,5 @@
       "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer lists it for 'RAV-4 2019 H' and the 2026 RAV4; which of the two numbers the service replaces is not stated"
     }
   ],
-  "notes": " | SPLIT 2027-01-01: created from toyota-rav4.json for model years 2023-2025. Prices and sources are carried over unchanged; intervals follow the July 2023 sheet, which the importer attaches to 2023-2025 (it also still attaches the older sheet to 2023). Fluids on this sheet: oil 4.5 L, ATF WS 3.9 (1.7) L, coolant 6 L, hybrid coolant 1.6 L."
+  "notes": " | SPLIT 2027-01-01: created from toyota-rav4.json for model years 2023-2025. Prices and sources are carried over unchanged; intervals follow the July 2023 sheet, which the importer attaches to 2023-2025 (it also still attaches the older sheet to 2023). Fluids on this sheet: oil 4.5 L, ATF WS 3.9 (1.7) L, coolant 6 L, hybrid coolant 1.6 L. | 2027-01-01: yearTo extended to 2026 for the same model codes (the importer attaches the July 2023 sheet to 2023-2025; 2026 cars of this generation rest on it)."
 }

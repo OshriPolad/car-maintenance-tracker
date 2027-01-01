@@ -16,6 +16,8 @@ type DataRow = {
   registryModels: string[];
   registryEngineCodes: string[];
   engineCodeRequired: boolean;
+  registryModelCodes: string[];
+  registryStrictModels: string[];
   vehicleType: string;
   name: string;
   intervalKm: number | null;
@@ -104,6 +106,8 @@ describe("load-templates", () => {
       registryModels: file.registry.models.map((value) => value.trim()),
       registryEngineCodes: [],
       engineCodeRequired: false,
+      registryModelCodes: [],
+      registryStrictModels: [],
       vehicleType: file.vehicleType,
       name: service.name,
       intervalKm: service.intervalKm ?? null,

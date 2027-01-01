@@ -769,8 +769,156 @@
       "year": 2024,
       "registryFuel": "בנזין",
       "engineCode": "A25A",
-      "expectedFile": "toyota-rav4-2023-2025.json",
+      "expectedFile": "toyota-rav4-2023-2026.json",
       "why": "split at 2023: July 2023 sheet"
+    },
+    {
+      "make": "טויוטה טורקיה",
+      "model": "COROLLA",
+      "year": 2021,
+      "registryFuel": "בנזין",
+      "engineCode": "2ZR",
+      "modelCode": "ZWE211L-DEXNBW",
+      "expectedFile": "toyota-corolla.json",
+      "why": "plain name, hybrid by model code"
+    },
+    {
+      "make": "טויוטה טורקיה",
+      "model": "COROLLA",
+      "year": 2021,
+      "registryFuel": "בנזין",
+      "engineCode": "2ZR",
+      "modelCode": "ZWE-211",
+      "expectedFile": "toyota-corolla.json",
+      "why": "107 cars print the code with a dash"
+    },
+    {
+      "make": "טויוטה טורקיה",
+      "model": "COROLLA",
+      "year": 2025,
+      "registryFuel": "בנזין",
+      "engineCode": "2ZR",
+      "modelCode": "ZWE219-DEXNBW",
+      "expectedFile": "toyota-corolla-2023-2026.json",
+      "why": "plain name, hybrid after the facelift"
+    },
+    {
+      "make": "טויוטה טורקיה",
+      "model": "COROLLA",
+      "year": 2023,
+      "registryFuel": "בנזין",
+      "engineCode": "M15A",
+      "modelCode": "MZEA11L-DEXNBW",
+      "expectedFile": null,
+      "why": "1.5 petrol under the plain name; no file"
+    },
+    {
+      "make": "טויוטה טורקיה",
+      "model": "COROLLA",
+      "year": 2020,
+      "registryFuel": "בנזין",
+      "engineCode": "1ZR",
+      "modelCode": "ZRE210L-DEXNPW",
+      "expectedFile": "toyota-corolla-1.6-2019-2021.json",
+      "why": "the one 1.6 petrol registered under the plain name"
+    },
+    {
+      "make": "טויוטה טורקיה",
+      "model": "COROLLA",
+      "year": 2019,
+      "registryFuel": "בנזין",
+      "engineCode": "1ZR",
+      "modelCode": "ZRE181L-DEXNKW",
+      "expectedFile": null,
+      "why": "previous generation sold into 2019; no file for that year"
+    },
+    {
+      "make": "טויוטה צ'כיה",
+      "model": "YARIS",
+      "year": 2025,
+      "registryFuel": "בנזין",
+      "engineCode": "M15A",
+      "modelCode": "MXPH11L-CHXNBW",
+      "expectedFile": "toyota-yaris-hybrid-2023-2026.json",
+      "why": "hybrid registered under the plain name"
+    },
+    {
+      "make": "טויוטה צרפת",
+      "model": "YARIS",
+      "year": 2023,
+      "registryFuel": "בנזין",
+      "engineCode": "M15A",
+      "modelCode": "MXPA11L-BHXNBW",
+      "expectedFile": "toyota-yaris-1.5-2023-2024.json",
+      "why": "petrol car on the July 2023 sheet"
+    },
+    {
+      "make": "טויוטה צרפת",
+      "model": "YARIS",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "engineCode": "M15A",
+      "modelCode": "MXPA11L-BHXNBW",
+      "expectedFile": "toyota-yaris-1.5-2020-2022.json",
+      "why": "petrol car"
+    },
+    {
+      "make": "טויוטה צרפת",
+      "model": "YARIS",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "engineCode": "M15A",
+      "modelCode": "MXPH11L-CHXNBW",
+      "expectedFile": "toyota-yaris-hybrid-2020-2022.json",
+      "why": "the one hybrid of 2022 under the plain name"
+    },
+    {
+      "make": "טויוטה יפן",
+      "model": "RAV 4 HYBRID",
+      "year": 2019,
+      "registryFuel": "בנזין",
+      "engineCode": "2AR",
+      "modelCode": "AVA42L-ANXMBW",
+      "expectedFile": "toyota-rav4-2019-ava42.json",
+      "why": "183 cars of 2019 are still the previous generation"
+    },
+    {
+      "make": "טויוטה יפן",
+      "model": "RAV 4 HYBRID",
+      "year": 2019,
+      "registryFuel": "בנזין",
+      "engineCode": "A25A",
+      "modelCode": "AXAH52L-ANXMBW",
+      "expectedFile": "toyota-rav4.json",
+      "why": "new generation in 2019"
+    },
+    {
+      "make": "טויוטה יפן",
+      "model": "RAV4 HYBRID",
+      "year": 2026,
+      "registryFuel": "בנזין",
+      "engineCode": "A25A",
+      "modelCode": "AXAL52L-ANXXBW",
+      "expectedFile": "toyota-rav4-2023-2026.json",
+      "why": "2026 cars of the same generation"
+    },
+    {
+      "make": "טויוטה יפן",
+      "model": "RAV4 HYBRID",
+      "year": 2026,
+      "registryFuel": "בנזין",
+      "engineCode": "A25A",
+      "modelCode": "AXAL62L-ANXXBW",
+      "expectedFile": null,
+      "why": "next generation; no file"
+    },
+    {
+      "make": "טויוטה יפן",
+      "model": "RAV 4 HYBRID",
+      "year": 2019,
+      "registryFuel": "בנזין",
+      "expectedFile": "toyota-rav4.json",
+      "why": "without a model code a 2019 car gets the new-generation file only"
     }
   ]
 }

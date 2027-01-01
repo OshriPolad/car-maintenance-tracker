@@ -83,6 +83,9 @@ export function mapDataGovRecord(
   const testValidUntil = parseTestValidUntil(record.tokef_dt);
   // Registry engine code (degem_manoa), e.g. "G4FP". Left out when the registry has none.
   const engineCode = (record.degem_manoa ?? "").trim().toUpperCase() || undefined;
+  // Registry model code (degem_nm), e.g. "ZWE211L-DEXNBW". Tells apart cars that share a name
+  // and an engine code. Left out when the registry has none.
+  const registryModelCode = modelCode.toUpperCase() || undefined;
 
   return {
     plate,
@@ -93,5 +96,6 @@ export function mapDataGovRecord(
     fuelType,
     testValidUntil,
     ...(engineCode ? { engineCode } : {}),
+    ...(registryModelCode ? { modelCode: registryModelCode } : {}),
   };
 }

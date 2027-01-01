@@ -25,6 +25,8 @@ export interface Vehicle {
   fuelType: FuelType;
   /** Registry engine code (degem_manoa), when the plate lookup returned one. */
   engineCode?: string | null;
+  /** Registry model code (degem_nm), e.g. "ZWE211L-DEXNBW", when the plate lookup returned one. */
+  modelCode?: string | null;
   currentKm: number;
   kmUpdatedAt: string; // ISO timestamp
   lastServiceKm?: number | null;
@@ -101,6 +103,10 @@ export interface ServiceTemplate {
   registryEngineCodes?: string[];
   /** true: the file matches only a vehicle whose engine code is listed. */
   engineCodeRequired?: boolean;
+  /** Registry model-code prefixes (degem_nm) this vehicle file covers. Empty or missing: any. */
+  registryModelCodes?: string[];
+  /** Registry names that match this file only for a vehicle whose model code is listed. */
+  registryStrictModels?: string[];
   vehicleType?: VehicleType;
   yearFrom: number;
   yearTo: number;
@@ -190,6 +196,8 @@ export interface VehicleLookupResult {
   testValidUntil: string | null;
   /** Registry engine code (degem_manoa); absent when the registry has none. */
   engineCode?: string;
+  /** Registry model code (degem_nm); absent when the registry has none. */
+  modelCode?: string;
   /** true when a service schedule in the app matches this vehicle. Set by the lookup endpoint. */
   hasSchedule?: boolean;
 }

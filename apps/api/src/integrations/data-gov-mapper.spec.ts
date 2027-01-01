@@ -26,6 +26,7 @@ describe("data-gov-mapper", () => {
       fuelType: "PETROL",
       testValidUntil: "2027-06-27T00:00:00.000Z",
       engineCode: "2NR",
+      modelCode: "NSP131L-CHXNBW",
     });
   });
 
@@ -41,6 +42,7 @@ describe("data-gov-mapper", () => {
       vehicleType: "MOTORCYCLE",
       fuelType: "PETROL",
       testValidUntil: null,
+      modelCode: "TL",
     });
   });
 
@@ -51,6 +53,16 @@ describe("data-gov-mapper", () => {
     ).toBe("G4FP");
     expect(mapDataGovRecord({ ...record, degem_manoa: "" }, "CAR", "22012602")).not.toHaveProperty(
       "engineCode",
+    );
+  });
+
+  it("keeps the registry model code, trimmed and upper-cased, and leaves it out when absent", () => {
+    const record = carFixture.result.records[0];
+    expect(
+      mapDataGovRecord({ ...record, degem_nm: " zwe211l-dexnbw " }, "CAR", "22012602").modelCode,
+    ).toBe("ZWE211L-DEXNBW");
+    expect(mapDataGovRecord({ ...record, degem_nm: "" }, "CAR", "22012602")).not.toHaveProperty(
+      "modelCode",
     );
   });
 

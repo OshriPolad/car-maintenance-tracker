@@ -158,19 +158,20 @@ export class VehicleServicesService {
   }
 
   /**
-   * Vehicles added before the engine code was stored have none. Fill it in from the registry
-   * the first time the schedule is asked for, so the engine rule can apply to them too. The
-   * lookup is cached, and any failure leaves the vehicle as it is.
+   * Vehicles added before the engine code or the model code was stored have none. Fill them in
+   * from the registry the first time the schedule is asked for, so the engine and model-code
+   * rules can apply to them too. The lookup is cached, and any failure leaves the vehicle as
+   * it is.
    */
-  private async withEngineCode(vehicle: Vehicle): Promise<Vehicle> {
-    if (vehicle.engineCode || !this.plateLookup) return vehicle;
+  private async withRegistryCodes(vehicle: Vehicle): Promise<Vehicle> {
+    if ((vehicle.engineCode && vehicle.modelCode) || !this.plateLookup) return vehicle;
     try {
       const lookup = await this.plateLookup.lookup(vehicle.plate);
-      if (!lookup.engineCode) return vehicle;
-      return await this.prisma.vehicle.update({
-        where: { id: vehicle.id },
-        data: { engineCode: lookup.engineCode },
-      });
+      const data: { engineCode?: string; modelCode?: string } = {};
+      if (!vehicle.engineCode && lookup.engineCode) data.engineCode = lookup.engineCode;
+      if (!vehicle.modelCode && lookup.modelCode) data.modelCode = lookup.modelCode;
+      if (Object.keys(data).length === 0) return vehicle;
+      return await this.prisma.vehicle.update({ where: { id: vehicle.id }, data });
     } catch {
       return vehicle;
     }
@@ -181,7 +182,7 @@ export class VehicleServicesService {
    * (registry names, year range, hybrid rule, engine code) live in the shared engine.
    */
   private async findTemplates(storedVehicle: Vehicle): Promise<TemplateRow[]> {
-    const vehicle = await this.withEngineCode(storedVehicle);
+    const vehicle = await this.withRegistryCodes(storedVehicle);
     const candidates = await this.prisma.serviceTemplate.findMany({
       where: { yearFrom: { lte: vehicle.year }, yearTo: { gte: vehicle.year } },
       orderBy: [{ make: "asc" }, { model: "asc" }, { yearFrom: "asc" }, { serviceKey: "asc" }],
@@ -193,6 +194,7 @@ export class VehicleServicesService {
         year: vehicle.year,
         fuelType: vehicle.fuelType,
         engineCode: vehicle.engineCode,
+        modelCode: vehicle.modelCode,
       },
       candidates,
     );

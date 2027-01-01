@@ -16,7 +16,14 @@
       "COROLLA HEV",
       "COROLLA TS"
     ],
-    "note": "Names added on 2026-12-31 from registry counts (data.gov.il, model years 2019-2025, all with engine code 2ZR): COROLLA HB HSD (894 cars, sample model code ZWE211L), COROLLA HYBRID (569; ZWE211L to 2022, ZWE219L from 2023), COROLLA HEV (181, ZWE219L), COROLLA TS (363, ZWE219). NOT added: plain 'COROLLA' - 2,455 cars with engine 2ZR are this hybrid (sample ZWE211L), but the same name also carries the 1ZR and M15A petrol cars, and the matcher has no per-name engine filter."
+    "note": "Names added on 2026-12-31 from registry counts (data.gov.il, model years 2019-2025, all with engine code 2ZR): COROLLA HB HSD (894 cars, sample model code ZWE211L), COROLLA HYBRID (569; ZWE211L to 2022, ZWE219L from 2023), COROLLA HEV (181, ZWE219L), COROLLA TS (363, ZWE219). NOT added: plain 'COROLLA' - 2,455 cars with engine 2ZR are this hybrid (sample ZWE211L), but the same name also carries the 1ZR and M15A petrol cars, and the matcher has no per-name engine filter. | Model codes added 2027-01-01 (registry field degem_nm, counted per name, year and engine): plain 'COROLLA' now matches this file only for a car whose model code starts with ZWE211 or ZWE219 (registry 2019-2026: about 2,500 such cars; the same name also carries the 1.5 petrol MZEA11, the previous-generation 1.6 ZRE181 and others, which stay unmatched). Cars under the file's own names with another model code (9 'COROLLA HYBRID' with ZVW51L) no longer match.",
+    "modelCodes": [
+      "ZWE211",
+      "ZWE219"
+    ],
+    "strictModels": [
+      "COROLLA"
+    ]
   },
   "vehicleType": "CAR",
   "yearFrom": 2019,
@@ -936,9 +943,7 @@
     "Labour hours: no source states them.",
     "Confirmation of the non-hybrid petrol engine sold in Israel in this generation.",
     "Oil filter part number confirmed for this car",
-    "Registry name plain 'COROLLA' with engine 2ZR (2,455 hybrid cars, 2019-2025) gets no schedule; needs a per-name engine filter in the matcher",
-    "Corolla 1.5 petrol (engine M15A, registered 2021-2024 as 'COROLLA SEDAN' / 'COROLLA', about 1,770 cars) has no file and no importer sheet was found for it",
-    "9 'COROLLA HYBRID' cars (2022-2023, make טויוטה יפן) carry model code ZVW51L, which is not a Corolla code, and match this file"
+    "Corolla 1.5 petrol (engine M15A, registered 2021-2024 as 'COROLLA SEDAN' / 'COROLLA', about 1,770 cars) has no file and no importer sheet was found for it"
   ],
   "status": "DRAFT - interval and per-item schedule from the importer's maintenance schedule (ZWE211, 2019 sheet); covers 2019-2022 after the split of 2027-01-01",
   "checkedAgainstSources": "2026-12-02",

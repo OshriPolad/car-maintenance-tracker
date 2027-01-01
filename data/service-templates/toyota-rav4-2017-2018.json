@@ -667,7 +667,11 @@
     ],
     "models": [
       "RAV 4 HYBRID"
-    ]
+    ],
+    "modelCodes": [
+      "AVA42"
+    ],
+    "note": " | Model codes added 2027-01-01 (registry field degem_nm, counted per name, year and engine): this generation is AVA42 (engine 2AR): 1,144 cars of 2017, 1,364 of 2018 and 183 of 2019. The 183 cars of 2019 are in toyota-rav4-2019-ava42.json. The importer's books app attaches this generation's sheet to 2018 and 2019."
   },
   "checkedAgainstSources": "2026-12-25: independent checker opened all 14 sources (26 confirmed, 2 not supported, corrected here); importer sheet read by the lead only."
 }

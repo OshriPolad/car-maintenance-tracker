@@ -1,0 +1,486 @@
+{
+  "make": "Hyundai",
+  "model": "Venue",
+  "registry": {
+    "makes": [
+      "יונדאי"
+    ],
+    "models": [
+      "VENUE"
+    ],
+    "modelCodes": [
+      "RC813"
+    ],
+    "strictYears": [
+      2024
+    ],
+    "note": "VENUE with engine G4FM and model code RC813: 2020-2024 (12,157 cars). 2024 also has the next model code RB8A3 (1,071 cars), which belongs to hyundai-venue-2024-2026.json; a 2024 car is matched by its model code."
+  },
+  "vehicleType": "CAR",
+  "yearFrom": 2020,
+  "yearTo": 2024,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 1598,
+    "engineCode": "G4FM",
+    "transmission": "automatic (the importer's book lists an automatic and an IVT 'if fitted'; not settled here)",
+    "note": "Smartstream G1.6, 1,598 cc [s1]; registry engine code G4FM [s2]."
+  },
+  "israelInterval": {
+    "firstAtKm": null,
+    "km": 15000,
+    "months": 12,
+    "source": "s1",
+    "note": "Importer's Hebrew book: schedule columns every 15,000 km / 12 months; oil and filter R in every column [s1]."
+  },
+  "collectedBy": "project lead (browser reading)",
+  "collectedAt": "2027-01-01",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "importer document",
+      "title": "Colmobil (Hyundai importer) Hebrew owner's manual: Venue 2020-2021 (405 pages), maintenance schedule PDF p330-333; the importer's undated Venue book (labelled 2022 on its page) prints the same rows (compared by script)",
+      "url": "https://res.cloudinary.com/colmobil/images/v1716388211/ספר-רכב-יונדאי-וינו-2020-2021_55382f38b/ספר-רכב-יונדאי-וינו-2020-2021_55382f38b.pdf",
+      "access": "PDF fetched from the importer's manuals page in a browser by the lead on 2027-01-01; text layer read with pdf.js, rows grouped by position and every R/I mark mapped to the nearest km column of the header row; no second reader",
+      "date": "2020-2021 edition"
+    },
+    {
+      "id": "s2",
+      "type": "government registry",
+      "title": "Ministry of Transport vehicle registry (data.gov.il): 'VENUE' (Hyundai, Korea), engine code G4FM: model code RC813 12,157 cars of 2020-2024 (1,091 / 3,642 / 3,045 / 2,829 / 1,550); model code RB8A3 11,325 cars of 2024-2026 (1,071 / 5,519 / 4,735)",
+      "url": "https://data.gov.il/dataset/private-and-commercial-vehicles/resource/053cea08-09bc-40ec-8f7a-156f0677aff3",
+      "access": "API queried in a browser by the lead, exact name filter, all records counted by year, engine code and model code",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "type": "Israeli parts shop (price)",
+      "title": "MK Motors and Otopoint: 5W-30 A5/B5 engine oil, 4 L",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/0510000410",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead; copied from hyundai-elantra-2017-2020.json, not reopened",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s4",
+      "type": "Israeli parts shop (price)",
+      "title": "Autostore and Just Motor: Motul DOT 4 LV class 6, 500 ml",
+      "url": "https://www.autostore.co.il/product-category/%D7%A0%D7%95%D7%96%D7%9C%D7%99%D7%9D/%D7%A0%D7%95%D7%96%D7%9C%D7%99-%D7%A9%D7%9E%D7%A0%D7%99-%D7%91%D7%9C%D7%9E%D7%99%D7%9D/",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead; copied from kia-sportage-2022-2026.json, not reopened",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s5",
+      "type": "Israeli parts shop (price page)",
+      "title": "Petrotech: blue concentrated radiator coolant (ethylene glycol, for aluminium radiators), 4 L; the page says taxes are included",
+      "url": "https://www.petrotech.co.il/products/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%9C%D7%A8%D7%93%D7%99%D7%90%D7%98%D7%95%D7%A8-%D7%9B%D7%97%D7%95%D7%9C-%D7%9E%D7%A8%D7%95%D7%9B%D7%96-%D7%90%D7%91",
+      "access": "taken from a finished repository file, NOT reopened in this run; copied from hyundai-kona-2021-2022.json, not reopened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s6",
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for יונדאי וניו, model years 2020-2024 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=22&modle=1180&year=2024&gear=1",
+      "access": "opened in a browser by the lead (page text read by script)",
+      "date": "2027-01-01"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 3.8,
+          "unit": "ליטר",
+          "spec": "Importer's book [s1]: Smartstream G1.6, 3.8 L drain and fill (figure captured in the 2024 book); latest API (latest ILSAC); for the Middle East ACEA A5/B5. Viscosity for Israel not read.",
+          "priceMin": 129,
+          "priceMax": 149,
+          "priceSource": "s3",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). 129 to 149 per 4 L pack of 5W-30, as recorded in hyundai-elantra-2017-2020.json [s3]; one pack covers the 3.8 L fill. The grade for this engine in Israel was not read."
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Part number for this car not found.",
+          "priceMin": 30,
+          "priceMax": 194.43,
+          "priceBasis": "ESTIMATE: no part number or price was found for this car. Range of the unit prices recorded for this part in the other 18 Hyundai files of this data set (30 to 194.43 NIS); not a listing for this car."
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s3"
+      ],
+      "notes": "IMPORTER DOCUMENT [s1]: engine oil and oil filter: R in every column (15,000 km / 12 months). Severe use: every 7,500 km / 6 months (Middle East 5,000).",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 159,
+        "partsMax": 343,
+        "independentMin": 399,
+        "independentMax": 783,
+        "authorizedMin": 519,
+        "authorizedMax": 1003,
+        "note": "Parts as listed plus labour time x hourly rate from _pricing-assumptions.json (independent 300-400, authorized 450-600 NIS/h incl. VAT)."
+      },
+      "costMin": 399,
+      "costMax": 1003,
+      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "לפי ספר הרכב בעברית של היבואן."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 15000,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Part number for this car not found.",
+          "priceMin": 22,
+          "priceMax": 359.9,
+          "priceBasis": "ESTIMATE: no part number or price was found for this car. Range of the unit prices recorded for this part in the other 16 Hyundai files of this data set (22 to 359.9 NIS); not a listing for this car."
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.4,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "IMPORTER DOCUMENT [s1]: climate-control air filter: R mapped to the 15, 45, 75 and 105 thousand km columns (first at 15,000 km, then every 30,000 km); position mapping by script, not re-read visually.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 22,
+        "partsMax": 360,
+        "independentMin": 82,
+        "independentMax": 520,
+        "authorizedMin": 112,
+        "authorizedMax": 600,
+        "note": "Parts as listed plus labour time x hourly rate from _pricing-assumptions.json (independent 300-400, authorized 450-600 NIS/h incl. VAT)."
+      },
+      "costMin": 82,
+      "costMax": 600,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "לפי ספר הרכב בעברית של היבואן."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר מנוע",
+      "intervalKm": 45000,
+      "intervalMonths": 36,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן אוויר"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Part number for this car not found.",
+          "priceMin": 30,
+          "priceMax": 290,
+          "priceBasis": "ESTIMATE: no part number or price was found for this car. Range of the unit prices recorded for this part in the other 16 Hyundai files of this data set (30 to 290 NIS); not a listing for this car."
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "IMPORTER DOCUMENT [s1]: air filter I15 I30 R45 I60 I75 R90 I105 I120 (replace every 45,000 km / 36 months).",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 30,
+        "partsMax": 290,
+        "independentMin": 90,
+        "independentMax": 410,
+        "authorizedMin": 120,
+        "authorizedMax": 470,
+        "note": "Parts as listed plus labour time x hourly rate from _pricing-assumptions.json (independent 300-400, authorized 450-600 NIS/h incl. VAT)."
+      },
+      "costMin": 90,
+      "costMax": 470,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "לפי ספר הרכב בעברית של היבואן."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "בקבוק 500 מ\"ל",
+          "spec": "DOT 4 LV (SAE J1704), 0.7-0.8 L [s1]",
+          "priceMin": 38,
+          "priceMax": 49,
+          "priceSource": "s4",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 500 ml bottle of DOT 4 LV: 38.00 to 49.00 incl. VAT, as recorded in kia-sportage-2022-2026.json [s4]."
+        }
+      ],
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s4"
+      ],
+      "notes": "IMPORTER DOCUMENT [s1]: brake / clutch fluid: I15 R30 I45 R60 I75 R90 I105 R120 (replace every 30,000 km / 24 months).",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 38,
+        "partsMax": 49,
+        "independentMin": 158,
+        "independentMax": 289,
+        "authorizedMin": 218,
+        "authorizedMax": 409,
+        "note": "Parts as listed plus labour time x hourly rate from _pricing-assumptions.json (independent 300-400, authorized 450-600 NIS/h incl. VAT)."
+      },
+      "costMin": 158,
+      "costMax": 409,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "לפי ספר הרכב בעברית של היבואן."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 60000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 4,
+          "unit": "יחידה",
+          "spec": "Part number for this car not found. Quantity 4 is not read from a source for this engine (1,598 cc petrol); labelled estimate.",
+          "priceMin": 26.0,
+          "priceMax": 232.14,
+          "priceBasis": "ESTIMATE: no part number or price was found for this car. Range of the four-plug totals recorded in the other 11 Hyundai files of this data set with four plugs (104.0 to 928.56 NIS per set), shown here per plug; not a listing for this car.",
+          "totalMin": 104.0,
+          "totalMax": 928.56,
+          "totalNote": "price multiplied by 4 plugs (quantity is an estimate)"
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "IMPORTER DOCUMENT [s1]: spark plugs, unleaded petrol: 'replace every 60,000 km'.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 104,
+        "partsMax": 929,
+        "independentMin": 194,
+        "independentMax": 1249,
+        "authorizedMin": 239,
+        "authorizedMax": 1409,
+        "note": "Parts as listed plus labour time x hourly rate from _pricing-assumptions.json (independent 300-400, authorized 450-600 NIS/h incl. VAT)."
+      },
+      "costMin": 194,
+      "costMax": 1409,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "לפי ספר הרכב בעברית של היבואן."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 210000,
+      "actions": [
+        "החלפת נוזל קירור"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": 5.78,
+          "unit": "ליטר",
+          "spec": "5.78 L with the IVT gearbox (5.62 L manual); ethylene glycol, phosphate based, for aluminium radiators [s1]",
+          "priceMin": 70.88,
+          "priceMax": 70.88,
+          "priceSource": "s5",
+          "priceBasis": "Price by product, not a listing for this car (estimate): 70.88 incl. VAT per 4 L concentrate (diluted, it covers the fill), as recorded in hyundai-kona-2021-2022.json [s5]; the product's chemistry was not matched to the manual's phosphate coolant."
+        }
+      ],
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 19 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s5"
+      ],
+      "notes": "IMPORTER DOCUMENT [s1]: engine coolant: first replacement at 210,000 km or 10 years, then every 30,000 km or 24 months.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 71,
+        "partsMax": 71,
+        "independentMin": 221,
+        "independentMax": 311,
+        "authorizedMin": 296,
+        "authorizedMax": 431,
+        "note": "Parts as listed plus labour time x hourly rate from _pricing-assumptions.json (independent 300-400, authorized 450-600 NIS/h incl. VAT)."
+      },
+      "costMin": 221,
+      "costMax": 431,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "לפי ספר הרכב בעברית של היבואן."
+    },
+    {
+      "id": "drive-belt",
+      "name": "בדיקת רצועות הינע",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 90000,
+      "actions": [
+        "בדיקת רצועות הינע"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "IMPORTER DOCUMENT [s1]: drive belts: first inspection at 90,000 km or 72 months, then every 30,000 km or 24 months.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    },
+    {
+      "id": "gearbox-fluid",
+      "name": "נוזל תיבת הילוכים אוטומטית / רציפה",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "אין צורך בבדיקה או בהחלפה בתנאי שימוש רגילים"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "IMPORTER DOCUMENT [s1]: automatic gearbox fluid and IVT (if fitted): 'no check or service needed'. Severe use: automatic every 90,000 km, IVT every 100,000 km. Which gearbox the Israeli car has was not read from a source.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), יונדאי וניו, שנתונים 2020-2024 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 280,
+      "priceMax": 900,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2027-01-01",
+      "sourceId": "s6",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), יונדאי וניו, שנתונים 2020-2023 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 349,
+      "priceMax": 1000,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2027-01-01",
+      "sourceId": "s6",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 45,000 ק\"מ (או שלוש שנים), יונדאי וניו, שנתונים 2020-2023 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 320,
+      "priceMax": 1240,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2027-01-01",
+      "sourceId": "s6",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), יונדאי וניו, שנתונים 2020 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 590,
+      "priceMax": 590,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2027-01-01",
+      "sourceId": "s6",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), יונדאי וניו, שנתונים 2022 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 799,
+      "priceMax": 1700,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2027-01-01",
+      "sourceId": "s6",
+      "galgalimSweep": true
+    }
+  ],
+  "missing": [
+    "Part numbers and prices for the oil filter, cabin filter, air filter and spark plugs (the importer's list has no model names); the ranges shown are estimates from other Hyundai files",
+    "Oil viscosity used in Israel",
+    "Number of spark plugs from a source",
+    "A second reader for the importer's book",
+    "A service booklet or an authorized-garage invoice"
+  ],
+  "status": "Schedule from the importer's Hebrew owner's manual (read by the lead by text position); part prices are labelled estimates; not verified by a booklet or invoice.",
+  "notes": "REGISTRY (2027-01-01): VENUE with engine G4FM and model code RC813: 2020-2024 (12,157 cars). 2024 also has the next model code RB8A3 (1,071 cars), which belongs to hyundai-venue-2024-2026.json; a 2024 car is matched by its model code.",
+  "checkedAgainstSources": "2027-01-01: read by the lead only; no independent checker yet."
+}

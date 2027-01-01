@@ -1,0 +1,525 @@
+{
+  "make": "Kia",
+  "model": "Stonic",
+  "registry": {
+    "makes": [
+      "קיה"
+    ],
+    "models": [
+      "STONIC"
+    ],
+    "engineCodes": [
+      "G3LE"
+    ],
+    "engineCodeRequired": true,
+    "note": "STONIC carries four engines in the registry: G4LC (1.4, 10,003 cars), G3LC (6,163, 2018-2021), G3LE (10,529, 2020-2026) and G3LH (1,571, 2026). This file is for G3LE only and needs the engine code: the manual edition read here does not cover the 1.4 or the earlier 1.0, and the 2026 engine was not read."
+  },
+  "vehicleType": "CAR",
+  "yearFrom": 2020,
+  "yearTo": 2026,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 998,
+    "engineCode": "G3LE",
+    "transmission": "7-speed dual-clutch (7DCT) or 6-speed manual per the manual; the Israeli gearbox is not read from a source",
+    "note": "Smartstream G1.0 T-GDi, 998 cc [s3]. That registry code G3LE is this engine rests on the registry (998 cc petrol cars of 2020-2026 under this name) and the manual listing one 1.0 turbo; the 2025 edition is applied to 2020-2026 cars with the same code."
+  },
+  "israelInterval": {
+    "firstAtKm": null,
+    "km": 15000,
+    "months": 12,
+    "source": "s1",
+    "note": "PROVISIONAL. Europe table of Kia's Hebrew manual; the except-Europe table prints 10,000 km / 12 months in its Middle East rows. No Talcar statement for the Stonic was found."
+  },
+  "collectedBy": "project lead (browser reading)",
+  "collectedAt": "2027-01-01",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "official manual",
+      "title": "Kia Hebrew online owner's manual YBC 2025 (Stonic), ch. 8 'regular maintenance schedule - petrol engine [for Europe (except Russia)]'; engines Smartstream G1.0 T-GDi and G1.0 T-GDi MHEV",
+      "url": "https://ownersmanual.kia.com/full_webhelp/YBC/2025/he_IL/topics/chapter8_4_2.html",
+      "access": "opened in a browser by the lead on 2027-01-01; table cells read from the page DOM by script; no second reader",
+      "date": "2025 edition"
+    },
+    {
+      "id": "s2",
+      "type": "official manual",
+      "title": "Same manual, schedule 'except Europe (including Russia)': Smartstream G1.2 rows and Middle East rows (10,000 km)",
+      "url": "https://ownersmanual.kia.com/full_webhelp/YBC/2025/he_IL/topics/chapter8_4_4.html",
+      "access": "opened in a browser by the lead on 2027-01-01; table cells read from the page DOM by script; no second reader",
+      "date": "2025 edition"
+    },
+    {
+      "id": "s3",
+      "type": "official manual",
+      "title": "Same manual, engine and 'recommended lubricants and capacities' chapters: Smartstream G1.0 T-GDi 998 cc, 6MT / 7DCT; oil 3.6 L 0W-20; coolant 5.9 L; DCT fluid 1.6-1.7 L; brake fluid DOT-4 LV",
+      "url": "https://ownersmanual.kia.com/full_webhelp/YBC/2025/he_IL/index.html",
+      "access": "opened in a browser by the lead on 2027-01-01; table cells read from the page DOM by script; no second reader",
+      "date": "2025 edition"
+    },
+    {
+      "id": "s4",
+      "type": "importer parts price list",
+      "title": "Talcar (Kia importer) spare-parts price lookup. The page states the prices are without VAT. Rows found by the description 'סטוניק'.",
+      "url": "https://kia-israel.co.il/מחירון-חלפים",
+      "access": "opened in a browser by the lead on 2027-01-01; description search, each row read twice (two queries), both readings equal",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "type": "government registry",
+      "title": "Ministry of Transport vehicle registry (data.gov.il): 'STONIC' (Kia, Korea), 2018-2026: engine G4LC (1.4) 10,003 cars of 2018-2025; G3LC 6,163 of 2018-2021; G3LE 10,529 of 2020-2026 (model codes D6817, DD817); G3LH 1,571 of 2026",
+      "url": "https://data.gov.il/dataset/private-and-commercial-vehicles/resource/053cea08-09bc-40ec-8f7a-156f0677aff3",
+      "access": "API queried in a browser by the lead, exact name filter, all records counted",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "s6",
+      "type": "parts shop",
+      "title": "autohitech.co.il - engine oils (0W-20, 5W-30)",
+      "url": "https://autohitech.co.il/%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2-%D7%9C%D7%A8%D7%9B%D7%91",
+      "access": "opened; copied from kia-picanto-2021-2024.json, not reopened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s7",
+      "type": "Israeli parts shop (price)",
+      "title": "Autostore and Just Motor: Motul DOT 4 LV class 6, 500 ml",
+      "url": "https://www.autostore.co.il/product-category/%D7%A0%D7%95%D7%96%D7%9C%D7%99%D7%9D/%D7%A0%D7%95%D7%96%D7%9C%D7%99-%D7%A9%D7%9E%D7%A0%D7%99-%D7%91%D7%9C%D7%9E%D7%99%D7%9D/",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead; copied from kia-sportage-2022-2026.json, not reopened",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s8",
+      "type": "Israeli parts shop (price page)",
+      "title": "Petrotech: blue concentrated radiator coolant (ethylene glycol, for aluminium radiators), 4 L; the page says taxes are included",
+      "url": "https://www.petrotech.co.il/products/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%9C%D7%A8%D7%93%D7%99%D7%90%D7%98%D7%95%D7%A8-%D7%9B%D7%97%D7%95%D7%9C-%D7%9E%D7%A8%D7%95%D7%9B%D7%96-%D7%90%D7%91",
+      "access": "taken from a finished repository file, NOT reopened in this run; copied from hyundai-kona-2021-2022.json, not reopened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s9",
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for קיה סטוניק, model years 2020-2025 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=37&modle=1159&year=2025&gear=1",
+      "access": "opened in a browser by the lead (page text read by script)",
+      "date": "2027-01-01"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 3.6,
+          "unit": "ליטר",
+          "spec": "Manual [s3]: 3.6 L, SAE 0W-20, API SN PLUS/SP or ILSAC GF-6 (row 'except the Middle East ...').",
+          "priceMin": 230,
+          "priceMax": 230,
+          "priceSource": "s6",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). 230 per 5 L pack of 0W-20, as recorded in kia-picanto-2021-2024.json [s6]; one confirmed price only."
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "26300-02503 (importer row 'מסנן שמן,פיקנטו,סטוניק20,ריו12')",
+          "priceMin": 155.0,
+          "priceMax": 155.0,
+          "priceSource": "s4",
+          "priceBasis": "One seller only: the importer. Talcar (Kia importer) price list, read 2027-01-01: 131.36 before VAT as printed (155.00 with 18% VAT added by us), part number 26300-02503, importer's description 'מסנן שמן,פיקנטו,סטוניק20,ריו12' [s4]."
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "notes": "ESTIMATE: Europe table of the Kia manual [s1]; Smartstream G1.0 T-GDi: R in every column (15,000 km / 12 months). The except-Europe table [s2] prints 10,000 km / 12 months for the Middle East rows. Israel is not named in either table.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 385,
+        "partsMax": 385,
+        "independentMin": 625,
+        "independentMax": 825,
+        "authorizedMin": 745,
+        "authorizedMax": 1045,
+        "note": "Parts as listed plus labour time x hourly rate from _pricing-assumptions.json (independent 300-400, authorized 450-600 NIS/h incl. VAT)."
+      },
+      "costMin": 625,
+      "costMax": 1045,
+      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "הערכה: לפי ספר הרכב של היצרן בעברית. בספר יש שורות נפרדות לאזורים שונים, ולא נמצא מסמך של היבואן שקובע איזו שורה חלה בישראל."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "97133-D1000 (importer rows name the Stonic and Rio 18)",
+          "priceMin": 86.0,
+          "priceMax": 255.0,
+          "priceSource": "s4",
+          "priceBasis": "Importer only: Talcar (Kia importer) price list, read 2027-01-01: 72.88 before VAT as printed (86.00 with 18% VAT added by us), part number 97133-D1000 (suffix KY), importer's description 'מסנן אוויר מזגן,סטוניק, ריו 18'; Talcar (Kia importer) price list, read 2027-01-01: 216.10 before VAT as printed (255.00 with 18% VAT added by us), part number 97133-D1000 (suffix K), importer's description 'מסנן אוויר מז'סטוניק,ריו18' [s4]."
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.4,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "notes": "ESTIMATE: Europe table of the Kia manual [s1]; climate-control air filter I,R,I,R (replace every 30,000 km / 24 months). Except-Europe table: R every 15,000 km.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 86,
+        "partsMax": 255,
+        "independentMin": 146,
+        "independentMax": 415,
+        "authorizedMin": 176,
+        "authorizedMax": 495,
+        "note": "Parts as listed plus labour time x hourly rate from _pricing-assumptions.json (independent 300-400, authorized 450-600 NIS/h incl. VAT)."
+      },
+      "costMin": 146,
+      "costMax": 495,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "הערכה: לפי ספר הרכב של היצרן בעברית. בספר יש שורות נפרדות לאזורים שונים, ולא נמצא מסמך של היבואן שקובע איזו שורה חלה בישראל."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר מנוע",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן אוויר"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "28113-H8100 (importer row 'מסנן אוויר,סטוניק,ריו18,ריוM')",
+          "priceMin": 178.0,
+          "priceMax": 235.0,
+          "priceSource": "s4",
+          "priceBasis": "Importer only: Talcar (Kia importer) price list, read 2027-01-01: 150.85 before VAT as printed (178.00 with 18% VAT added by us), part number 28113-H8100 (suffix KY, out of stock), importer's description 'מסנן אוויר,סטוניק,ריו18,ריוM'; Talcar (Kia importer) price list, read 2027-01-01: 199.15 before VAT as printed (235.00 with 18% VAT added by us), part number 28113-H8100 (suffix K), importer's description 'מסנן אוויר,סטוניק,ריו18,ריוM' [s4]."
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "notes": "ESTIMATE: Europe table of the Kia manual [s1]; air filter -,I,-,R (replace every 60,000 km / 48 months). Except-Europe table: I,I,R (45,000 km), with an exception for China, India and the Middle East.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 178,
+        "partsMax": 235,
+        "independentMin": 238,
+        "independentMax": 355,
+        "authorizedMin": 268,
+        "authorizedMax": 415,
+        "note": "Parts as listed plus labour time x hourly rate from _pricing-assumptions.json (independent 300-400, authorized 450-600 NIS/h incl. VAT)."
+      },
+      "costMin": 238,
+      "costMax": 415,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "הערכה: לפי ספר הרכב של היצרן בעברית. בספר יש שורות נפרדות לאזורים שונים, ולא נמצא מסמך של היבואן שקובע איזו שורה חלה בישראל."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "בקבוק 500 מ\"ל",
+          "spec": "DOT-4 LV (SAE J1704), 0.7-0.8 L [s3]",
+          "priceMin": 38,
+          "priceMax": 49,
+          "priceSource": "s7",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 500 ml bottle of DOT 4 LV: 38.00 to 49.00 incl. VAT, as recorded in kia-sportage-2022-2026.json [s7]."
+        }
+      ],
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "notes": "ESTIMATE: Europe table of the Kia manual [s1]; brake / clutch fluid I,R,I,R (replace every 30,000 km / 24 months). Except-Europe table: I,I,R (45,000 km / 36 months).",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 38,
+        "partsMax": 49,
+        "independentMin": 158,
+        "independentMax": 289,
+        "authorizedMin": 218,
+        "authorizedMax": 409,
+        "note": "Parts as listed plus labour time x hourly rate from _pricing-assumptions.json (independent 300-400, authorized 450-600 NIS/h incl. VAT)."
+      },
+      "costMin": 158,
+      "costMax": 409,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "הערכה: לפי ספר הרכב של היצרן בעברית. בספר יש שורות נפרדות לאזורים שונים, ולא נמצא מסמך של היבואן שקובע איזו שורה חלה בישראל."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 75000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 3,
+          "unit": "יחידה",
+          "spec": "18872-08085 (importer row 'מצת ,ריו20,סטוניק20,סיד21'; the row does not name the engine; another row, 18868-08115, names 'סטוניק,סיד19,ריו18 1.0' at 164.41 before VAT). Quantity 3 is not read from a source for this engine (998 cc); labelled estimate.",
+          "priceMin": 194.0,
+          "priceMax": 296.99,
+          "priceSource": "s4",
+          "priceBasis": "ESTIMATE: two importer rows name the Stonic and the right one for the 2020+ engine is not settled; read as per plug (not stated). Talcar (Kia importer) price list, read 2027-01-01: 164.41 before VAT as printed (194.00 with 18% VAT added by us), part number 18868-08115, importer's description 'מצת,סטוניק,סיד19,ריו18 1.0'; Talcar (Kia importer) price list, read 2027-01-01: 251.69 before VAT as printed (296.99 with 18% VAT added by us), part number 18872-08085, importer's description 'מצת ,ריו20,סטוניק20,סיד21' [s4].",
+          "totalMin": 582.0,
+          "totalMax": 890.97,
+          "totalNote": "price multiplied by 3 plugs (quantity is an estimate)"
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s4"
+      ],
+      "notes": "MANUAL [s1]: spark plugs, Smartstream G1.0 T-GDi: replace every 75,000 km.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 582,
+        "partsMax": 891,
+        "independentMin": 672,
+        "independentMax": 1211,
+        "authorizedMin": 717,
+        "authorizedMax": 1371,
+        "note": "Parts as listed plus labour time x hourly rate from _pricing-assumptions.json (independent 300-400, authorized 450-600 NIS/h incl. VAT)."
+      },
+      "costMin": 672,
+      "costMax": 1371,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "לפי ספר הרכב של היצרן בעברית."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 210000,
+      "actions": [
+        "החלפת נוזל קירור"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור",
+          "quantity": 5.9,
+          "unit": "ליטר",
+          "spec": "5.9 L (value printed in the 6MT row; the 7DCT value was not captured); ethylene glycol, phosphate based [s3]",
+          "priceMin": 70.88,
+          "priceMax": 70.88,
+          "priceSource": "s8",
+          "priceBasis": "Price by product, not a listing for this car (estimate): 70.88 incl. VAT per 4 L concentrate (diluted, it covers the fill), as recorded in hyundai-kona-2021-2022.json [s8]; the product's chemistry was not matched to the manual's phosphate coolant."
+        }
+      ],
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 19 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3",
+        "s8"
+      ],
+      "notes": "MANUAL [s1] and [s2]: engine coolant: first replacement at 210,000 km or 120 months, then every 30,000 km or 24 months (same in both tables).",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 71,
+        "partsMax": 71,
+        "independentMin": 221,
+        "independentMax": 311,
+        "authorizedMin": 296,
+        "authorizedMax": 431,
+        "note": "Parts as listed plus labour time x hourly rate from _pricing-assumptions.json (independent 300-400, authorized 450-600 NIS/h incl. VAT)."
+      },
+      "costMin": 221,
+      "costMax": 431,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "לפי ספר הרכב של היצרן בעברית."
+    },
+    {
+      "id": "drive-belt",
+      "name": "בדיקת רצועות הינע",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 90000,
+      "actions": [
+        "בדיקת רצועות הינע"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s4"
+      ],
+      "notes": "MANUAL [s1]: drive belts (row labelled 'Smartstream G1.0 GDi'): first inspection at 90,000 km / 72 months, then every 30,000 km / 24 months. The MHEV's MHSG belt row (inspect 15,000, replace 105,000 km / 48 months) applies to the mild hybrid only. Importer belt price: 188.98 before VAT (25212-04630) [s4].",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    },
+    {
+      "id": "gearbox-fluid",
+      "name": "נוזל תיבת הילוכים כפולת מצמדים (DCT)",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "אין צורך בבדיקה או בהחלפה בתנאי שימוש רגילים"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s3"
+      ],
+      "notes": "MANUAL [s1]: manual and dual-clutch gearbox fluid: 'no check or service needed' (one cell for both rows).",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), קיה סטוניק, שנתונים 2020-2025 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 289,
+      "priceMax": 900,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2027-01-01",
+      "sourceId": "s9",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), קיה סטוניק, שנתונים 2020-2023 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 333,
+      "priceMax": 850,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2027-01-01",
+      "sourceId": "s9",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 45,000 ק\"מ (או שלוש שנים), קיה סטוניק, שנתונים 2020-2025 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 350,
+      "priceMax": 950,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2027-01-01",
+      "sourceId": "s9",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), קיה סטוניק, שנתונים 2020-2022 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 799,
+      "priceMax": 949,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2027-01-01",
+      "sourceId": "s9",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 120,000 ק\"מ ומעלה (או שמונה שנים), קיה סטוניק, שנתונים 2021 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 699,
+      "priceMax": 799,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2027-01-01",
+      "sourceId": "s9",
+      "galgalimSweep": true
+    }
+  ],
+  "missing": [
+    "An authorized-garage invoice or importer statement settling 15,000 or 10,000 km",
+    "Which spark plug number fits (two importer rows); number of plugs from a source",
+    "The 1.4 (G4LC, 10,003 cars), the 2018-2021 1.0 (G3LC) and the 2026 engine (G3LH) have no file",
+    "Manual editions before 2025 were not found online",
+    "An independent checker"
+  ],
+  "status": "Schedule from the Europe table of Kia's Hebrew online manual (2025 edition), labelled as estimates; prices from the importer's list; not verified.",
+  "notes": "REGISTRY (2027-01-01): see registry note. | The manual's except-Europe table differs: oil 10,000 km (Middle East rows), cabin filter 15,000, air filter 45,000, brake fluid 45,000 / 36.",
+  "checkedAgainstSources": "2027-01-01: read by the lead only; no independent checker yet."
+}

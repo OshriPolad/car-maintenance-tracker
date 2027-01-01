@@ -1,0 +1,474 @@
+{
+  "make": "Kia",
+  "model": "Seltos",
+  "registry": {
+    "makes": [
+      "קיה"
+    ],
+    "models": [
+      "SELTOS"
+    ],
+    "engineCodes": [
+      "G4NH"
+    ],
+    "note": "Every SELTOS in the registry (2020-2026, 20,038 cars) has engine code G4NH."
+  },
+  "vehicleType": "CAR",
+  "yearFrom": 2020,
+  "yearTo": 2026,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": 1999,
+    "engineCode": "G4NH",
+    "transmission": "automatic (the manual's 2.0 MPI rows name the IVT; not confirmed for Israel)",
+    "note": "2.0 MPI, 1,999 cc in the manual [s2]; registry engine code G4NH for every Seltos [s4]. That G4NH is the manual's '2.0 MPI' rests on the registry showing one engine only and the manual listing one 2.0 petrol."
+  },
+  "israelInterval": {
+    "firstAtKm": null,
+    "km": 15000,
+    "months": 12,
+    "source": "s1",
+    "note": "PROVISIONAL. The manual gives 15,000 km / 12 months for the 2.0 MPI outside the Middle East and Central/South America, and 10,000 km / 12 months for those regions; Israel is not named. No Talcar statement for the Seltos was found."
+  },
+  "collectedBy": "project lead (browser reading)",
+  "collectedAt": "2027-01-01",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "official manual",
+      "title": "Kia Hebrew online owner's manual SP2 2023 (Seltos), ch. 7 scheduled maintenance: one table for all regions with regional rows; engines 1.6 MPI, 1.6 T-GDi, 2.0 MPI",
+      "url": "https://ownersmanual.kia.com/full_webhelp/SP2/2023/he_IL/topics/chapter7_4.html",
+      "access": "opened in a browser by the lead on 2027-01-01; table cells read from the page DOM by script; no second reader",
+      "date": "2023 edition"
+    },
+    {
+      "id": "s2",
+      "type": "official manual",
+      "title": "Same manual, engine and 'recommended lubricants and capacities' chapters: 2.0 MPI 1,999 cc; oil 4.5 L; IVT fluid 6.7 L SP-CVT1; coolant 6.0 L; brake fluid DOT-4 LV",
+      "url": "https://ownersmanual.kia.com/full_webhelp/SP2/2023/he_IL/index.html",
+      "access": "opened in a browser by the lead on 2027-01-01; table cells read from the page DOM by script; no second reader",
+      "date": "2023 edition"
+    },
+    {
+      "id": "s3",
+      "type": "importer parts price list",
+      "title": "Talcar (Kia importer) spare-parts price lookup. The page states the prices are without VAT. Rows found by the description 'סלטוס'.",
+      "url": "https://kia-israel.co.il/מחירון-חלפים",
+      "access": "opened in a browser by the lead on 2027-01-01; description search, each row read twice (two queries), both readings equal",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "type": "government registry",
+      "title": "Ministry of Transport vehicle registry (data.gov.il): 'SELTOS' (Kia, Korea): engine code G4NH only, model codes EP2AA (14,164 cars) and EN2AA (5,874), model years 2020-2026 (603 / 3,381 / 5,255 / 4,525 / 3,227 / 2,433 / 614)",
+      "url": "https://data.gov.il/dataset/private-and-commercial-vehicles/resource/053cea08-09bc-40ec-8f7a-156f0677aff3",
+      "access": "API queried in a browser by the lead, exact name filter, all records counted",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "type": "Israeli parts shop (price)",
+      "title": "Autohitech: Castrol GTX 5W-30 A5/B5, 5 L",
+      "url": "https://autohitech.co.il/%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2-%D7%9C%D7%A8%D7%9B%D7%91",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead; copied from kia-sportage-2022-2026.json, not reopened",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s6",
+      "type": "Israeli parts shop (price)",
+      "title": "Autostore and Just Motor: Motul DOT 4 LV class 6, 500 ml",
+      "url": "https://www.autostore.co.il/product-category/%D7%A0%D7%95%D7%96%D7%9C%D7%99%D7%9D/%D7%A0%D7%95%D7%96%D7%9C%D7%99-%D7%A9%D7%9E%D7%A0%D7%99-%D7%91%D7%9C%D7%9E%D7%99%D7%9D/",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead; copied from kia-sportage-2022-2026.json, not reopened",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s7",
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for קיה סלטוס, model years 2020-2025 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=37&modle=1200&year=2025&gear=1",
+      "access": "opened in a browser by the lead (page text read by script)",
+      "date": "2027-01-01"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 4.5,
+          "unit": "ליטר",
+          "spec": "Manual [s2]: 2.0 MPI 4.5 L drain and refill; the captured row ('Middle East, Central and South America') prints SAE 5W-30, latest API (ILSAC) or ACEA A5/B5; the row for other regions was not captured.",
+          "priceMin": 185,
+          "priceMax": 185,
+          "priceSource": "s5",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). 185 per 5 L pack of 5W-30 A5/B5, which covers the 4.5 L fill, as recorded in kia-sportage-2022-2026.json [s5]."
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Part number not found: no oil filter row in the importer's list names the Seltos.",
+          "priceMin": 28,
+          "priceMax": 211.0,
+          "priceBasis": "ESTIMATE: range of the unit prices recorded for the oil filter in the other 7 Kia files of this data set (28 to 211.0 NIS); not a listing for this car."
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s5"
+      ],
+      "notes": "ESTIMATE between two rows of the manual [s1]: 2.0 MPI 'except the Middle East, Central and South America': R in every 15,000 km / 12 month column; 2.0 MPI 'for the Middle East, Central and South America': every 10,000 km or 12 months. The manual's table has regional rows and does not name Israel. 15,000 km is the Israeli practice for this importer's cars in this data set; no Talcar statement for the Seltos was found.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 213,
+        "partsMax": 396,
+        "independentMin": 453,
+        "independentMax": 836,
+        "authorizedMin": 573,
+        "authorizedMax": 1056,
+        "note": "Parts as listed plus labour time x hourly rate from _pricing-assumptions.json (independent 300-400, authorized 450-600 NIS/h incl. VAT)."
+      },
+      "costMin": 453,
+      "costMax": 1056,
+      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "הערכה: לפי ספר הרכב של היצרן בעברית. בספר יש שורות נפרדות לאזורים שונים, ולא נמצא מסמך של היבואן שקובע איזו שורה חלה בישראל."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "97133-J9000 (importer rows 'מסנן אוויר מז'סלטוס' K and 'מסנן אוויר מזגן,סלטו' KY)",
+          "priceMin": 86.0,
+          "priceMax": 215.0,
+          "priceSource": "s3",
+          "priceBasis": "Importer only: Talcar (Kia importer) price list, read 2027-01-01: 72.88 before VAT as printed (86.00 with 18% VAT added by us), part number 97133-J9000 (suffix KY), importer's description 'מסנן אוויר מזגן,סלטו'; Talcar (Kia importer) price list, read 2027-01-01: 182.20 before VAT as printed (215.00 with 18% VAT added by us), part number 97133-J9000 (suffix K), importer's description 'מסנן אוויר מז'סלטוס' [s3]. The page does not explain the suffixes."
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.4,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s3"
+      ],
+      "notes": "MANUAL [s1]: climate-control air filter: R in every column (15,000 km / 12 months), no regional row.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 86,
+        "partsMax": 215,
+        "independentMin": 146,
+        "independentMax": 375,
+        "authorizedMin": 176,
+        "authorizedMax": 455,
+        "note": "Parts as listed plus labour time x hourly rate from _pricing-assumptions.json (independent 300-400, authorized 450-600 NIS/h incl. VAT)."
+      },
+      "costMin": 146,
+      "costMax": 455,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "לפי ספר הרכב של היצרן בעברית."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר מנוע",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן אוויר"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "28113-Q5000 (importer row 'מסנן אוויר,סלטוס')",
+          "priceMin": 237.99,
+          "priceMax": 237.99,
+          "priceSource": "s3",
+          "priceBasis": "One seller only: the importer. Talcar (Kia importer) price list, read 2027-01-01: 201.69 before VAT as printed (237.99 with 18% VAT added by us), part number 28113-Q5000, importer's description 'מסנן אוויר,סלטוס' [s3]."
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s3"
+      ],
+      "notes": "MANUAL [s1]: air filter: R in every column (15,000 km / 12 months), no regional row in this edition.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 238,
+        "partsMax": 238,
+        "independentMin": 298,
+        "independentMax": 358,
+        "authorizedMin": 328,
+        "authorizedMax": 418,
+        "note": "Parts as listed plus labour time x hourly rate from _pricing-assumptions.json (independent 300-400, authorized 450-600 NIS/h incl. VAT)."
+      },
+      "costMin": 298,
+      "costMax": 418,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "לפי ספר הרכב של היצרן בעברית."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 45000,
+      "intervalMonths": 36,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "בקבוק 500 מ\"ל",
+          "spec": "DOT-4 LV (SAE J1704), 474 cc with the automatic gearbox [s2]",
+          "priceMin": 38,
+          "priceMax": 49,
+          "priceSource": "s6",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 500 ml bottle of DOT 4 LV: 38.00 to 49.00 incl. VAT, as recorded in kia-sportage-2022-2026.json [s6]."
+        }
+      ],
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s6"
+      ],
+      "notes": "MANUAL [s1]: brake / clutch fluid: I,I,R,I,I,R,I,I (replace every 45,000 km / 36 months).",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 38,
+        "partsMax": 49,
+        "independentMin": 158,
+        "independentMax": 289,
+        "authorizedMin": 218,
+        "authorizedMax": 409,
+        "note": "Parts as listed plus labour time x hourly rate from _pricing-assumptions.json (independent 300-400, authorized 450-600 NIS/h incl. VAT)."
+      },
+      "costMin": 158,
+      "costMax": 409,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "לפי ספר הרכב של היצרן בעברית."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 165000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 4,
+          "unit": "יחידה",
+          "spec": "18867-09095 (importer row 'מצת,סלטוס'; the row does not name the engine). Quantity 4 is not read from a source for this engine; labelled estimate.",
+          "priceMin": 232.0,
+          "priceMax": 232.0,
+          "priceSource": "s3",
+          "priceBasis": "One seller only: the importer; read as per plug (not stated). Talcar (Kia importer) price list, read 2027-01-01: 196.61 before VAT as printed (232.00 with 18% VAT added by us), part number 18867-09095, importer's description 'מצת,סלטוס' [s3].",
+          "totalMin": 928.0,
+          "totalMax": 928.0,
+          "totalNote": "price multiplied by 4 plugs (quantity is an estimate)"
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s3"
+      ],
+      "notes": "MANUAL [s1]: spark plugs, 2.0 MPI: replace every 165,000 km (1.6 MPI 60,000; 1.6 T-GDi 75,000).",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 928,
+        "partsMax": 928,
+        "independentMin": 1018,
+        "independentMax": 1248,
+        "authorizedMin": 1063,
+        "authorizedMax": 1408,
+        "note": "Parts as listed plus labour time x hourly rate from _pricing-assumptions.json (independent 300-400, authorized 450-600 NIS/h incl. VAT)."
+      },
+      "costMin": 1018,
+      "costMax": 1408,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "לפי ספר הרכב של היצרן בעברית."
+    },
+    {
+      "id": "coolant",
+      "name": "בדיקת נוזל קירור",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 90000,
+      "actions": [
+        "בדיקת נוזל קירור"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "notes": "MANUAL [s1]: engine coolant: 'at first inspect at 90,000 km or 72 months, then inspect every 30,000 km or 24 months'. This edition prints no replacement interval for the coolant. Capacity 6.0 L [s2].",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    },
+    {
+      "id": "drive-belt",
+      "name": "בדיקת רצועות הינע",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת רצועות הינע"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1"
+      ],
+      "notes": "MANUAL [s1]: drive belts: 'except Europe' row: I every 30,000 km / 24 months; 'for Europe' row: first at 90,000 km / 72 months, then every 30,000 km / 24 months (the Hebrew text says replace, then inspect). The manual's table has regional rows and does not name Israel. The more frequent row is recorded. Importer belt price: 227.12 before VAT (25212-2E310) [s3].",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    },
+    {
+      "id": "gearbox-fluid",
+      "name": "נוזל תיבת הילוכים רציפה (IVT)",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "אין צורך בבדיקה או בהחלפה בתנאי שימוש רגילים"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "notes": "MANUAL [s1]: intelligent variable transmission (IVT) fluid: 'no check or service needed'. 6.7 L SP-CVT1 [s2]. That the Israeli car has the IVT is not read from a source.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), קיה סלטוס, שנתונים 2020-2025 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 333,
+      "priceMax": 920,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2027-01-01",
+      "sourceId": "s7",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), קיה סלטוס, שנתונים 2020-2024 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 349,
+      "priceMax": 849,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2027-01-01",
+      "sourceId": "s7",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 45,000 ק\"מ (או שלוש שנים), קיה סלטוס, שנתונים 2020-2022 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 350,
+      "priceMax": 850,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2027-01-01",
+      "sourceId": "s7",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), קיה סלטוס, שנתונים 2020-2022 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 849,
+      "priceMax": 949,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2027-01-01",
+      "sourceId": "s7",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), קיה סלטוס, שנתונים 2020 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 849,
+      "priceMax": 849,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2027-01-01",
+      "sourceId": "s7",
+      "galgalimSweep": true
+    }
+  ],
+  "missing": [
+    "An authorized-garage invoice or importer statement settling 15,000 or 10,000 km",
+    "Oil filter part number and price",
+    "Number of spark plugs from a source; which plug number fits the 2.0",
+    "Coolant replacement interval (the manual prints inspections only)",
+    "The 2026 edition of the manual (SP2 2026) was not compared",
+    "An independent checker"
+  ],
+  "status": "Schedule from Kia's Hebrew online manual (2023 edition), regional rows labelled as estimates; filter and plug prices from the importer's list; not verified.",
+  "notes": "REGISTRY (2027-01-01): SELTOS 2020-2026, engine G4NH only, 20,038 cars. | MANUAL: one table for all regions; rows without a regional split are taken as printed.",
+  "checkedAgainstSources": "2027-01-01: read by the lead only; no independent checker yet."
+}

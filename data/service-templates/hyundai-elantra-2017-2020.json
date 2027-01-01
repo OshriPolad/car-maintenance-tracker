@@ -3,7 +3,7 @@
   "model": "Elantra (AD)",
   "vehicleType": "CAR",
   "yearFrom": 2016,
-  "yearTo": 2021,
+  "yearTo": 2018,
   "engine": {
     "fuelType": "PETROL",
     "displacementCc": 1591,
@@ -583,7 +583,6 @@
     }
   ],
   "missing": [
-    "A second reader for the importer manual; the 2019-2021 book row by row",
     "Brake fluid replacement interval from the importer or manufacturer (estimate on file)",
     "Prices for engine oil, brake fluid, coolant; prices tied to this engine",
     "Official oil capacity and grade",
@@ -600,7 +599,7 @@
     "modelCodes": [
       "D841C"
     ],
-    "note": " | Registry census 2027-01-01 (every Hyundai and Kia record of 2014-2026, counted by name, year, engine code and model code): the same car (engine G4FG, model code D841C) is registered 2016-2021: 3,593 cars of 2016 and 706 of 2021 were outside the file's years. Years widened to 2016-2021."
+    "note": " | Registry census 2027-01-01 (every Hyundai and Kia record of 2014-2026, counted by name, year, engine code and model code): the same car (engine G4FG, model code D841C) is registered 2016-2021: 3,593 cars of 2016 and 706 of 2021 were outside the file's years. Years widened to 2016-2021. | 2027-01-01: years narrowed to 2016-2018; the 2019-2021 cars moved to hyundai-elantra-2019-2021.json because the importer's 2019-2021 book prints a different spark plug interval (60,000 km)."
   },
   "notes": "REGISTRY (read 2026-12-26): ELANTRA with engine G4FG, petrol, in 2017-2020 (an LPG row exists for 2020).",
   "checkedAgainstSources": "2026-12-25: independent checker (29 confirmed, 3 not supported; corrected here); importer manual read by the lead only.",

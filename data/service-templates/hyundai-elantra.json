@@ -8,11 +8,20 @@
     "models": [
       "ELANTRA HEV",
       "ELANTRA HYBRID"
-    ]
+    ],
+    "modelCodes": [
+      "LS4AJ",
+      "LN4AJ",
+      "LM4AJ"
+    ],
+    "strictYears": [
+      2024
+    ],
+    "note": " | 2027-01-01: years narrowed to 2021-2023 (+ 2024 cars that still carry the earlier model code LS4AJ). Registry census: ELANTRA HEV is LS4AJ until 2024 and LS4DJ from 2024; ELANTRA HYBRID 2021-2022 is LN4AJ / LM4AJ. The importer's book labelled 2024 prints a different schedule (15,000 km), see hyundai-elantra-hybrid-2024-2026.json."
   },
   "vehicleType": "CAR",
   "yearFrom": 2021,
-  "yearTo": 2026,
+  "yearTo": 2024,
   "engine": {
     "fuelType": "HYBRID",
     "displacementCc": 1580,

@@ -1,0 +1,394 @@
+{
+  "make": "Kia",
+  "model": "Picanto",
+  "registry": {
+    "makes": [
+      "קיה"
+    ],
+    "models": [
+      "PICANTO"
+    ],
+    "engineCodes": [
+      "G4LA",
+      "G3LA"
+    ],
+    "note": "Second-generation Picanto (2011-2016 in the guide). Registry census covers 2014-2016 only: 32,344 cars, engine codes G4LA and G3LA. Cars of 2017 with the old model code (BX512) stay with kia-picanto-2017-2020.json as decided in the census PR."
+  },
+  "vehicleType": "CAR",
+  "yearFrom": 2011,
+  "yearTo": 2016,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": null,
+    "engineCode": "G4LA / G3LA",
+    "transmission": "automatic or manual (the guide prints one table for each, same steps and prices)",
+    "note": "Engines 1.0 and 1.2 per the guide [s1]; registry codes G3LA and G4LA [s3]. Displacement not read from a source."
+  },
+  "israelInterval": {
+    "firstAtKm": null,
+    "km": 15000,
+    "months": 12,
+    "source": "s1",
+    "note": "ESTIMATE from an Israeli garage-network guide: service steps every 15,000 km (15,000 to 150,000). The guide prints no months; 12 months is the general Israeli practice."
+  },
+  "collectedBy": "project lead (browser reading)",
+  "collectedAt": "2027-01-01",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "Israeli garage network guide (press)",
+      "title": "Queen of the Road with Autority: 'Kia Picanto, the full guide: periodic services and costs' - tables for the Picanto 2011-2016, engines 1.0 and 1.2, automatic and manual: what each service step includes and its price incl. VAT (published 31.05.2021, page modified 14.07.2025)",
+      "url": "https://www.queenoftheroad.co.il/קיה-פיקנטו-המדריך-המלא-טיפולים-שוטפים/",
+      "access": "opened through the fetch tool by the lead on 2027-01-01 (tool summary of the tables, not a cell-by-cell reading); not a Kia or Talcar document",
+      "date": "2021-05-31"
+    },
+    {
+      "id": "s2",
+      "type": "importer parts price list",
+      "title": "Talcar (Kia importer) spare-parts price lookup. The page states the prices are without VAT. Rows found by the description 'פיקנטו' (rows with no year in the description).",
+      "url": "https://kia-israel.co.il/מחירון-חלפים",
+      "access": "opened in a browser by the lead on 2027-01-01; description search, read once",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "type": "government registry",
+      "title": "Ministry of Transport vehicle registry (data.gov.il): 'PICANTO' (Kia, Korea) of 2014-2016, engine codes G4LA and G3LA, model codes BX512 and others: 32,344 cars (census of 2027-01-01; years before 2014 not counted)",
+      "url": "https://data.gov.il/dataset/private-and-commercial-vehicles/resource/053cea08-09bc-40ec-8f7a-156f0677aff3",
+      "access": "API queried in a browser by the lead; all Kia records of 2014-2026 counted by name, year, engine code and model code",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "type": "Israeli parts shop (price)",
+      "title": "Autohitech: Castrol GTX 5W-30 A5/B5, 5 L",
+      "url": "https://autohitech.co.il/%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2-%D7%9C%D7%A8%D7%9B%D7%91",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead; copied from kia-sportage-2022-2026.json, not reopened",
+      "date": "read 2026-12"
+    },
+    {
+      "id": "s5",
+      "type": "Israeli parts shop (price)",
+      "title": "Autostore and Just Motor: Motul DOT 4 LV class 6, 500 ml",
+      "url": "https://www.autostore.co.il/product-category/%D7%A0%D7%95%D7%96%D7%9C%D7%99%D7%9D/%D7%A0%D7%95%D7%96%D7%9C%D7%99-%D7%A9%D7%9E%D7%A0%D7%99-%D7%91%D7%9C%D7%9E%D7%99%D7%9D/",
+      "access": "opened by a research agent and re-opened by an independent checker through page extracts (2026-12-26); not viewed in a browser by the lead; copied from kia-sportage-2022-2026.json, not reopened",
+      "date": "read 2026-12"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "Guide [s1]: 5W-30 full synthetic 'to the car's specification'. Quantity not read from a source.",
+          "priceMin": 185,
+          "priceMax": 185,
+          "priceSource": "s4",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). 185 per 5 L pack of 5W-30, as recorded in kia-sportage-2022-2026.json [s4]; the fill quantity for this car was not read, one pack is assumed to cover it."
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "26300-02503 (importer row 'מסנן שמן,פיקנטו,סטוניק20,ריו12'; a second row, 26300-02502 'מסנן שמן,פיקנטו', 77.12 before VAT, is out of stock)",
+          "priceMin": 91.0,
+          "priceMax": 155.0,
+          "priceSource": "s2",
+          "priceBasis": "Importer only: Talcar (Kia importer) price list, read 2027-01-01: 77.12 before VAT as printed (91.00 with 18% VAT added by us), part number 26300-02502 (out of stock), importer's description 'מסנן שמן,פיקנטו'; Talcar (Kia importer) price list, read 2027-01-01: 131.36 before VAT as printed (155.00 with 18% VAT added by us), part number 26300-02503, importer's description 'מסנן שמן,פיקנטו,סטוניק20,ריו12' [s2]. Which of the two fits the 2011-2016 car is not settled."
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "notes": "ISRAELI GARAGE-NETWORK GUIDE [s1] (not a manufacturer schedule): every step from 15,000 to 150,000 km includes engine oil and the oil filter. The guide prints kilometres only; the 12-month limit is the general Israeli practice (15,000 km or a year) and is an estimate here.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 276,
+        "partsMax": 340,
+        "independentMin": 516,
+        "independentMax": 780,
+        "authorizedMin": 636,
+        "authorizedMax": 1000,
+        "note": "Parts as listed plus labour time x hourly rate from _pricing-assumptions.json (independent 300-400, authorized 450-600 NIS/h incl. VAT)."
+      },
+      "costMin": 516,
+      "costMax": 1000,
+      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "הערכה: לפי מדריך טיפולים ישראלי של רשת מוסכים (אוטוריטי), לא לפי ספר הרכב של היצרן."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן",
+      "intervalKm": 30000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "97133-07010 (importer rows 'מסנן אוויר מז'פיקנטו')",
+          "priceMin": 76.0,
+          "priceMax": 232.0,
+          "priceSource": "s2",
+          "priceBasis": "Importer only: Talcar (Kia importer) price list, read 2027-01-01: 64.41 before VAT as printed (76.00 with 18% VAT added by us), part number 97133-07010 (suffix KY), importer's description 'מסנן אוויר מז'פיקנטו'; Talcar (Kia importer) price list, read 2027-01-01: 196.61 before VAT as printed (232.00 with 18% VAT added by us), part number 97133-07010 (suffix K), importer's description 'מסנן אוויר מז'פיקנטו' [s2]. The guide uses an aftermarket filter."
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.4,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "notes": "ISRAELI GARAGE-NETWORK GUIDE [s1] (not a manufacturer schedule): cabin filter at 30,000, 60,000, 90,000, 120,000 and 150,000 km.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 76,
+        "partsMax": 232,
+        "independentMin": 136,
+        "independentMax": 392,
+        "authorizedMin": 166,
+        "authorizedMax": 472,
+        "note": "Parts as listed plus labour time x hourly rate from _pricing-assumptions.json (independent 300-400, authorized 450-600 NIS/h incl. VAT)."
+      },
+      "costMin": 136,
+      "costMax": 472,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "הערכה: לפי מדריך טיפולים ישראלי של רשת מוסכים (אוטוריטי), לא לפי ספר הרכב של היצרן."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "בקבוק 500 מ\"ל",
+          "spec": "DOT4 'to the car's specification' [s1]",
+          "priceMin": 38,
+          "priceMax": 49,
+          "priceSource": "s5",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 500 ml bottle of DOT 4 LV: 38.00 to 49.00 incl. VAT, as recorded in kia-sportage-2022-2026.json [s5]."
+        }
+      ],
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s5"
+      ],
+      "notes": "ISRAELI GARAGE-NETWORK GUIDE [s1] (not a manufacturer schedule): brake fluid at 30,000, 60,000, 90,000, 120,000 and 150,000 km.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 38,
+        "partsMax": 49,
+        "independentMin": 158,
+        "independentMax": 289,
+        "authorizedMin": 218,
+        "authorizedMax": 409,
+        "note": "Parts as listed plus labour time x hourly rate from _pricing-assumptions.json (independent 300-400, authorized 450-600 NIS/h incl. VAT)."
+      },
+      "costMin": 158,
+      "costMax": 409,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "הערכה: לפי מדריך טיפולים ישראלי של רשת מוסכים (אוטוריטי), לא לפי ספר הרכב של היצרן."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר מנוע",
+      "intervalKm": 45000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן אוויר"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "28113-1Y100 (importer row 'מסנן אוויר,פיקנטו')",
+          "priceMin": 156.0,
+          "priceMax": 156.0,
+          "priceSource": "s2",
+          "priceBasis": "One seller only: the importer. Talcar (Kia importer) price list, read 2027-01-01: 132.20 before VAT as printed (156.00 with 18% VAT added by us), part number 28113-1Y100, importer's description 'מסנן אוויר,פיקנטו' [s2]. The guide uses an aftermarket filter."
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "notes": "ISRAELI GARAGE-NETWORK GUIDE [s1] (not a manufacturer schedule): air filter at 45,000, 90,000 and 135,000 km.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 156,
+        "partsMax": 156,
+        "independentMin": 216,
+        "independentMax": 276,
+        "authorizedMin": 246,
+        "authorizedMax": 336,
+        "note": "Parts as listed plus labour time x hourly rate from _pricing-assumptions.json (independent 300-400, authorized 450-600 NIS/h incl. VAT)."
+      },
+      "costMin": 216,
+      "costMax": 336,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "הערכה: לפי מדריך טיפולים ישראלי של רשת מוסכים (אוטוריטי), לא לפי ספר הרכב של היצרן."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 60000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": null,
+          "unit": "יחידה",
+          "spec": "18843-10062 (importer row 'מצת,פיקנטו,ריו 1.2'). The number of plugs (1.0 or 1.2 engine) is not read from a source; the total is shown for 3 to 4 plugs as a labelled estimate.",
+          "priceMin": 62.0,
+          "priceMax": 62.0,
+          "priceSource": "s2",
+          "priceBasis": "One seller only: the importer; read as per plug (not stated). Talcar (Kia importer) price list, read 2027-01-01: 52.54 before VAT as printed (62.00 with 18% VAT added by us), part number 18843-10062, importer's description 'מצת,פיקנטו,ריו 1.2' [s2].",
+          "totalMin": 186.0,
+          "totalMax": 248.0,
+          "totalNote": "price multiplied by 3 to 4 plugs (estimate: the number of plugs was not read from a source)"
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 21 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "notes": "ISRAELI GARAGE-NETWORK GUIDE [s1] (not a manufacturer schedule): original spark plugs every 60,000 km (60,000 and 120,000 km steps).",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 186,
+        "partsMax": 248,
+        "independentMin": 276,
+        "independentMax": 568,
+        "authorizedMin": 321,
+        "authorizedMax": 728,
+        "note": "Parts as listed plus labour time x hourly rate from _pricing-assumptions.json (independent 300-400, authorized 450-600 NIS/h incl. VAT)."
+      },
+      "costMin": 276,
+      "costMax": 728,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "הערכה: לפי מדריך טיפולים ישראלי של רשת מוסכים (אוטוריטי), לא לפי ספר הרכב של היצרן."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול 15,000 ק\"מ לקיה פיקנטו 2011-2016: שמן מנוע ומסנן שמן",
+      "price": 380,
+      "priceMax": null,
+      "provider": "Autority (מדריך באתר מלכת הכביש)",
+      "date": "2021-05-31",
+      "sourceId": "s1",
+      "note": "Incl. VAT. Prices of May 2021 (page modified July 2025); whether labour is included is not stated on the page. Automatic and manual: same prices."
+    },
+    {
+      "service": "טיפול 30,000 ק\"מ לקיה פיקנטו 2011-2016: שמן מנוע, מסנן שמן, מסנן מזגן, נוזל בלמים",
+      "price": 535,
+      "priceMax": null,
+      "provider": "Autority (מדריך באתר מלכת הכביש)",
+      "date": "2021-05-31",
+      "sourceId": "s1",
+      "note": "Incl. VAT. Prices of May 2021 (page modified July 2025); whether labour is included is not stated on the page. Automatic and manual: same prices."
+    },
+    {
+      "service": "טיפול 45,000 ק\"מ לקיה פיקנטו 2011-2016: שמן מנוע, מסנן שמן, מסנן אוויר",
+      "price": 485,
+      "priceMax": null,
+      "provider": "Autority (מדריך באתר מלכת הכביש)",
+      "date": "2021-05-31",
+      "sourceId": "s1",
+      "note": "Incl. VAT. Prices of May 2021 (page modified July 2025); whether labour is included is not stated on the page. Automatic and manual: same prices."
+    },
+    {
+      "service": "טיפול 60,000 ק\"מ לקיה פיקנטו 2011-2016: שמן מנוע, מסנן שמן, מסנן מזגן, מצתים, נוזל בלמים (785 למנוע 1.0, 870 למנוע 1.2)",
+      "price": 785,
+      "priceMax": 870,
+      "provider": "Autority (מדריך באתר מלכת הכביש)",
+      "date": "2021-05-31",
+      "sourceId": "s1",
+      "note": "Incl. VAT. Prices of May 2021 (page modified July 2025); whether labour is included is not stated on the page. Automatic and manual: same prices."
+    },
+    {
+      "service": "טיפול 90,000 ק\"מ לקיה פיקנטו 2011-2016: שמן מנוע, מסנן שמן, מסנן אוויר, מסנן מזגן, נוזל בלמים",
+      "price": 600,
+      "priceMax": null,
+      "provider": "Autority (מדריך באתר מלכת הכביש)",
+      "date": "2021-05-31",
+      "sourceId": "s1",
+      "note": "Incl. VAT. Prices of May 2021 (page modified July 2025); whether labour is included is not stated on the page. Automatic and manual: same prices."
+    }
+  ],
+  "missing": [
+    "A Kia or Talcar schedule for this generation (no manufacturer document was found online)",
+    "Oil quantity; number of spark plugs per engine",
+    "Coolant and gearbox-oil intervals (the guide lists gearbox oil at 120,000 km for the manual car, with no price)",
+    "Current service prices (the guide's prices are from 2021)",
+    "Registry counts for 2011-2013",
+    "An independent checker"
+  ],
+  "status": "ESTIMATE file: intervals from an Israeli garage-network guide (Autority, 2021), not from the manufacturer; part prices from the importer's list; not verified.",
+  "notes": "SOURCE LIMITS: the guide was read through a fetch-tool summary, once. It covers the 2011-2016 car only and says so.",
+  "checkedAgainstSources": "2027-01-01: read by the lead only; no independent checker yet."
+}

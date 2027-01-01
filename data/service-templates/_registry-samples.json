@@ -65,7 +65,8 @@
       "model": "ELANTRA",
       "year": 2019,
       "registryFuel": "בנזין",
-      "expectedFile": "hyundai-elantra-2017-2020.json"
+      "expectedFile": "hyundai-elantra-2019-2021.json",
+      "why": "2019-2021 cars have their own file (spark plugs every 60,000 km in the importer book)"
     },
     {
       "make": "יונדאי צ'כיה",
@@ -929,8 +930,8 @@
       "registryFuel": "בנזין",
       "engineCode": "G4FG",
       "modelCode": "D841C",
-      "expectedFile": "hyundai-elantra-2017-2020.json",
-      "why": "706 cars of 2021 are the same car"
+      "expectedFile": "hyundai-elantra-2019-2021.json",
+      "why": "706 cars of 2021 are the same car; 2019-2021 cars have their own file (spark plugs every 60,000 km in the importer book)"
     },
     {
       "make": "יונדאי ד. קורי",
@@ -1343,6 +1344,208 @@
       "registryFuel": "בנזין",
       "expectedFile": "toyota-yaris.json",
       "why": "2017 without an engine code: the 1.3 file only"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "ELANTRA",
+      "year": 2018,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FG",
+      "modelCode": "D841C",
+      "expectedFile": "hyundai-elantra-2017-2020.json",
+      "why": "2016-2018 book"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "ELANTRA",
+      "year": 2020,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FG",
+      "modelCode": "D841C",
+      "expectedFile": "hyundai-elantra-2019-2021.json",
+      "why": "2019-2021 book"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "ELANTRA HEV",
+      "year": 2023,
+      "registryFuel": "בנזין",
+      "engineCode": "G4LE",
+      "modelCode": "LS4AJ",
+      "expectedFile": "hyundai-elantra.json",
+      "why": "earlier model code"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "ELANTRA HEV",
+      "year": 2024,
+      "registryFuel": "בנזין",
+      "engineCode": "G4LE",
+      "modelCode": "LS4AJ",
+      "expectedFile": "hyundai-elantra.json",
+      "why": "2024 car that still carries the earlier model code"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "ELANTRA HEV",
+      "year": 2024,
+      "registryFuel": "בנזין",
+      "engineCode": "G4LE",
+      "modelCode": "LS4DJ",
+      "expectedFile": "hyundai-elantra-hybrid-2024-2026.json",
+      "why": "facelift model code in the shared year"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "ELANTRA HEV",
+      "year": 2025,
+      "registryFuel": "בנזין",
+      "engineCode": "G4LE",
+      "modelCode": "LS4DJ",
+      "expectedFile": "hyundai-elantra-hybrid-2024-2026.json",
+      "why": "facelift"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "ELANTRA HEV",
+      "year": 2024,
+      "registryFuel": "בנזין",
+      "expectedFile": null,
+      "why": "no codes stored in a year two schedules share"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "VENUE",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FM",
+      "modelCode": "RC813",
+      "expectedFile": "hyundai-venue-2020-2024.json",
+      "why": "3,045 cars"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "VENUE",
+      "year": 2024,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FM",
+      "modelCode": "RC813",
+      "expectedFile": "hyundai-venue-2020-2024.json",
+      "why": "1,550 cars of 2024 with the earlier model code"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "VENUE",
+      "year": 2024,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FM",
+      "modelCode": "RB8A3",
+      "expectedFile": "hyundai-venue-2024-2026.json",
+      "why": "1,071 cars of 2024 with the new model code"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "VENUE",
+      "year": 2025,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FM",
+      "modelCode": "RB8A3",
+      "expectedFile": "hyundai-venue-2024-2026.json",
+      "why": "5,519 cars"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "VENUE",
+      "year": 2024,
+      "registryFuel": "בנזין",
+      "expectedFile": null,
+      "why": "no codes stored in a year two schedules share"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "SELTOS",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "engineCode": "G4NH",
+      "modelCode": "EP2AA",
+      "expectedFile": "kia-seltos-2020-2026.json",
+      "why": "5,255 cars"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "SELTOS",
+      "year": 2025,
+      "registryFuel": "בנזין",
+      "engineCode": "G4NH",
+      "modelCode": "EN2AA",
+      "expectedFile": "kia-seltos-2020-2026.json",
+      "why": "model code EN2AA"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "STONIC",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "engineCode": "G3LE",
+      "modelCode": "D6817",
+      "expectedFile": "kia-stonic-1.0-tgdi-2020-2026.json",
+      "why": "1.0 T-GDi"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "STONIC",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "engineCode": "G4LC",
+      "modelCode": "D6814",
+      "expectedFile": null,
+      "why": "1.4 petrol, no file"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "STONIC",
+      "year": 2019,
+      "registryFuel": "בנזין",
+      "engineCode": "G3LC",
+      "modelCode": "D6811",
+      "expectedFile": null,
+      "why": "earlier 1.0 engine, no file"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "STONIC",
+      "year": 2026,
+      "registryFuel": "בנזין",
+      "engineCode": "G3LH",
+      "modelCode": "D6817",
+      "expectedFile": null,
+      "why": "2026 engine, no file"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "STONIC",
+      "year": 2023,
+      "registryFuel": "בנזין",
+      "expectedFile": null,
+      "why": "no engine code stored; the file needs one"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "PICANTO",
+      "year": 2015,
+      "registryFuel": "בנזין",
+      "engineCode": "G4LA",
+      "modelCode": "BX512",
+      "expectedFile": "kia-picanto-2011-2016.json",
+      "why": "second generation"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "PICANTO",
+      "year": 2012,
+      "registryFuel": "בנזין",
+      "expectedFile": "kia-picanto-2011-2016.json",
+      "why": "hand-typed car, no codes"
     }
   ]
 }

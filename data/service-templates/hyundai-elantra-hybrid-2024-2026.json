@@ -1,0 +1,838 @@
+{
+  "make": "Hyundai",
+  "model": "Elantra (CN7) Hybrid",
+  "registry": {
+    "makes": [
+      "יונדאי"
+    ],
+    "models": [
+      "ELANTRA HEV",
+      "ELANTRA HYBRID"
+    ],
+    "modelCodes": [
+      "LS4DJ"
+    ],
+    "strictYears": [
+      2024
+    ],
+    "note": "Facelift cars: registry model code LS4DJ (from 2024). A 2024 car needs that code (or no code stored: then it matches nothing for 2024, because two generations of the schedule share the year)."
+  },
+  "vehicleType": "CAR",
+  "yearFrom": 2024,
+  "yearTo": 2026,
+  "engine": {
+    "fuelType": "HYBRID",
+    "displacementCc": 1580,
+    "engineCode": "",
+    "transmission": "6-speed dual-clutch automatic (DCT)",
+    "note": "7th generation (CN7), 1.6 GDi petrol + electric motor, 139 hp combined, 4 cylinders in line, front-wheel drive (auto.co.il spec sheet, carzone). Hybrid versions first registered in Israel in 2021; from 2022 every Elantra version carzone lists is the 1.6 hybrid. Facelift from 2024. Generation choice by carzone deliveries: CN7 hybrid = 282 (2021) + 5,797 (2022) + 8,055 (2023) + 8,379 (2024) + 6,071 (2025) + 2,067 (2026 to date) = about 30,650. 5th gen MD 'i35 Elantra' 1.6 petrol automatic = 3,258 (2011) + 7,595 (2012) + 7,224 (2013) + 6,127 (2014) + 7,386 (2015) + 1,888 (2016) = 33,478. 6th gen AD 1.6 petrol (127 hp, conventional automatic) = 3,323 (2017) + 2,388 (2018) + 1,840 (2019) + 756 (2021); 2020 not read. The MD sold about 9% more units, but those cars are 10-15 years old, so the CN7 hybrid was chosen as the version most likely to be most common on the road today; this is a judgement, not a measured fleet count. The MD and AD petrol cars are NOT covered by the intervals below (different engines, gearbox and schedule)."
+  },
+  "israelInterval": {
+    "firstAtKm": null,
+    "km": 15000,
+    "months": 12,
+    "source": "s21",
+    "note": "The importer's Hebrew book labelled 2024 prints the oil and filter as R in every 15,000 km / 12 month column (the 2022 and 2023 books print 12,000 km)."
+  },
+  "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
+  "collectedAt": "2027-01-01",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "official manual",
+      "title": "Hyundai Elantra Hybrid (CN7 HEV) Owner's Manual, 2025, general (en_GN) edition - chapter 9 Maintenance and chapter 2 capacities",
+      "url": "https://ownersmanual.hyundai.com/full_pdf/CN7HEV/2025/en_GN",
+      "access": "opened",
+      "date": "2025"
+    },
+    {
+      "id": "s2",
+      "type": "press",
+      "title": "iCar - Live Blog: Hyundai Elantra long-term test (hybrid, Supreme trim)",
+      "url": "https://www.icar.co.il/מבחני_רכב/Live_Blog:_יונדאי_אלנטרה_במבחן_ארוך_טווח/",
+      "access": "opened",
+      "date": "2022-07-25"
+    },
+    {
+      "id": "s3",
+      "type": "market average",
+      "title": "carzone.co.il - Hyundai Elantra / i35 Elantra deliveries in Israel by year and version (pages for 2011-2019, 2021-2026)",
+      "url": "https://www.carzone.co.il/Hyundai/Elantra/",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s4",
+      "type": "press",
+      "title": "auto.co.il - Hyundai Elantra Hybrid 2026 spec sheet",
+      "url": "https://www.auto.co.il/cars/hyundai/elantra-hybrid/2026/580173/",
+      "access": "opened",
+      "date": "2026"
+    },
+    {
+      "id": "s5",
+      "type": "garage price list",
+      "title": "A.D. Raanana garage - Hyundai Elantra service offer",
+      "url": "https://ad-raanana.co.il/%D7%98%D7%99%D7%A4%D7%95%D7%9C-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-i35/",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s6",
+      "type": "garage price list",
+      "title": "M.K. Motors Holon - annual service for Hyundai Elantra",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%A9%D7%A0%D7%AA%D7%99%D7%9C%D7%A8%D7%9B%D7%91%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99%D7%90%D7%9C%D7%A0%D7%98%D7%A8%D7%94",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s7",
+      "type": "parts shop",
+      "title": "Shaked Parts - Hyundai oil filters / air filters / cabin filters / iridium plug set for GDI",
+      "url": "https://www.shakedparts.com/c/%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%90%D7%95%D7%99%D7%A8-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s8",
+      "type": "press",
+      "title": "auto.co.il - Hyundai Elantra road test (hybrid, facelift)",
+      "url": "https://www.auto.co.il/articles/test-drives/road-tests/136973/",
+      "access": "opened",
+      "date": "2024-03-25"
+    },
+    {
+      "id": "s9",
+      "type": "market average",
+      "title": "galgalim.co.il - service price list, 30,000 km (or two years) service for Hyundai Elantra 2023",
+      "url": "https://www.galgalim.co.il/%D7%A8%D7%9B%D7%91/%D7%98%D7%99%D7%A4%D7%95%D7%9C%D7%99%D7%9D?treat=1437&manufacturers=22&modle=283&year=2023&gear=1",
+      "access": "snippet-only",
+      "date": ""
+    },
+    {
+      "id": "s10",
+      "type": "official manual, 2023 general edition",
+      "title": "Hyundai Elantra CN7 hybrid owner's manual 2023 - maintenance schedule",
+      "url": "https://ownersmanual.hyundai.com/full_pdf/CN7HEV/2023/en_GN",
+      "access": "opened by checker",
+      "date": "2023"
+    },
+    {
+      "id": "s11",
+      "type": "price index",
+      "title": "Midrag - 15,000 km service price examples: Hyundai Elantra 2022 (hybrid) incl. cabin filter replacement - 900 NIS",
+      "url": "https://www.midrag.co.il/Content/Price/2251",
+      "access": "search result text",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "s12",
+      "type": "importer",
+      "title": "Colmobil (Hyundai importer) - Hebrew owner's manual for the Elantra Hybrid, 551 pages, PDF title '2021 Elantra Hybrid Owners Manual', on the importer's media server. Regular maintenance schedule on PDF p.479-482 (printed 9-8 to 9-11). Read as page images on 2026-12-23 and checked value by value by an independent checker (22 confirmed, 0 wrong). Capacity pages and the rest of the severe-conditions table were not read.",
+      "url": "https://prodmedia.colmobil.co.il/media/sites/2/2024/02/%D7%A1%D7%A4%D7%A8-%D7%A8%D7%9B%D7%91-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%90%D7%9C%D7%A0%D7%98%D7%A8%D7%94-%D7%94%D7%99%D7%91%D7%A8%D7%99%D7%93%D7%99%D7%AA.pdf",
+      "access": "opened",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "s13",
+      "type": "parts shop",
+      "title": "Ambil Shop - aftermarket air filter for the Elantra hybrid from 2022 (cross number 28113-AA100), 46 NIS; original Hyundai DCT fluid 70W, 1 L (04300-KX1B0), 229 NIS, page names the Ioniq. Confirmed by an independent checker",
+      "url": "https://www.ambil-shop.co.il/",
+      "access": "opened",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "s14",
+      "type": "parts shop",
+      "title": "Otopoint and SOLO - Motul DOT 4 LV brake fluid, 500 ml bottle: 42 and 42.33 NIS. Generic by grade, not model-specific. Confirmed by an independent checker",
+      "url": "https://www.otopoint.co.il/",
+      "access": "opened",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "s15",
+      "type": "importer parts price list",
+      "title": "Colmobil spare-parts price list for Hyundai (HYU.PDF, 495 pages, about 22,000 rows; the page says the list is in force from 03.01.2024). Rows give catalogue number, description, price before VAT and availability; they do not name car models, so fit to the car comes from the part number. Each row used was read twice by the lead on 2026-12-25",
+      "url": "https://prodmedia.colmobil.co.il/spare-parts/HYU.PDF",
+      "access": "opened in a browser by the lead (PDF text read by position)",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s16",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autohitech: original Hyundai oil filter 26300-35505; fit rows name Ioniq hybrid 2016-2022, Elantra hybrid 2016-2022, Tucson 2.0 2017-2020 and i30 2008-2011 petrol",
+      "url": "https://autohitech.co.il/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F-%D7%99%D7%95%D7%A0%D7%93%D7%90%D7%99-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-%D7%9B%D7%9C%D7%9C%D7%99-%D7%97%D7%99%D7%A6%D7%95%D7%A0%D7%99",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s17",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autostore: original Hyundai/Kia oil filter 26300-35505, one unit, price incl. VAT (stored copy of 2026-12-02); no fit list, tied by part number",
+      "url": "https://www.autostore.co.il/product/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A4%D7%99%D7%9C%D7%98%D7%A8-%D7%A9%D7%9E%D7%9F-hyundai-kia-26300-35505/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s18",
+      "type": "Israeli parts shop (price page)",
+      "title": "Ambil: 'EHYBRID' coolant for hybrid and regular cars, 5 L, sale price 158 (regular 198)",
+      "url": "https://ambil-shop.co.il/product/28298/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s19",
+      "type": "importer owner's manual (Hebrew, Colmobil)",
+      "title": "Colmobil (Hyundai importer) Hebrew owner's manual for the Elantra hybrid, 2022 edition (551 pages): 'שגרת טיפולים', PDF pages 479-483. Later editions listed on the same page were not read. Listed on the importer's manuals page https://www.hyundaimotors.co.il/maintenance/.",
+      "url": "https://res.cloudinary.com/colmobil/images/v1716388115/ספר-רכב-יונדאי-אלנטרה-היברידית-2022_5601621a5/ספר-רכב-יונדאי-אלנטרה-היברידית-2022_5601621a5.pdf",
+      "access": "opened in a browser by the lead; schedule read by text position (upright pages, clean text layer); page image not checked",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s20",
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for יונדאי אלנטרה, model years 2021-2025 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=22&modle=283&year=2025&gear=1",
+      "access": "opened in a browser by the lead (page text read by script)",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "s21",
+      "type": "importer document",
+      "title": "Colmobil (Hyundai importer) Hebrew owner's manual: Elantra Hybrid, the book the importer's page labels 2024 (573 pages), regular maintenance schedule, PDF p491-494",
+      "url": "https://res.cloudinary.com/colmobil/images/v1716189028/ספר-רכב-יונדאי-אלנטרה-היברידית-1/ספר-רכב-יונדאי-אלנטרה-היברידית-1.pdf",
+      "access": "PDF fetched from the importer's manuals page in a browser by the lead on 2027-01-01; text layer read with pdf.js, rows grouped by position and every R/I mark mapped to the nearest km column of the header row; no second reader",
+      "date": "2024 edition (label on the importer's page)"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 3.8,
+          "unit": "ליטר",
+          "spec": "3.8 L; 5W-30, ACEA A5/B5 in the capacities table (footnote: latest API / ILSAC or ACEA C5)",
+          "priceMin": 129,
+          "priceMax": 242,
+          "priceSource": "generic",
+          "priceBasis": "generic 5W-30 at Israeli shops: 129 per 4 L pack (Hyundai genuine) to 242 per 5 L pack; not model-specific",
+          "totalMin": 129,
+          "totalMax": 242,
+          "totalNote": "one pack covers the 3.8 L fill"
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "",
+          "priceMin": 32,
+          "priceMax": 134.91,
+          "priceSource": "s15, s16, s17",
+          "priceBasis": "Prices read December 2026: Colmobil (importer) parts price list: 114.33 before VAT as printed (134.91 with 18% VAT added by us), original, part number 26300-35505 [s15]; Autohitech: 65, VAT not stated, original, part number 26300-35505 (unit not stated) [s16]; Autostore: 32 incl. VAT, original, part number 26300-35505 [s17]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged."
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 19 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 3,
+      "sourceIds": [
+        "s21",
+        "s1",
+        "s2",
+        "s15",
+        "s16",
+        "s17"
+      ],
+      "notes": "IMPORTER DOCUMENT [s21], 2024 book: oil and oil filter: R in every column (15,000 km / 12 months). Severe use: every 7,500 km / 6 months. | Prices, quantities and the text below are carried from the 2021-2023 file and describe the 2022 book: IMPORTER DOCUMENT [s19]: 'שמן מנוע ומסנן שמן מנוע - החלף כל 12,000 ק\"מ או כל 12 חודשים'. Severe use: 6,000 km / 6 months. | Earlier notes: Importer manual (s12, PDF p.479-482): 'replace every 12,000 km or every 12 months' (text row, not the 15,000 km column step), valid for the recommended oil; otherwise 6,000 km / 6 months as in the severe table. CONFLICT with 15,000 km in the 2025 English edition (s1) - see israelInterval.",
+      "cost": {
+        "type": "estimated",
+        "ownersPaid": {
+          "label": "טיפול תקופתי לרכבי יונדאי",
+          "average": 976,
+          "min": 605,
+          "max": 1961,
+          "source": "דיווחי לקוחות באתר מידרג",
+          "sourceTitle": "טיפול תקופתי לרכב מסוג יונדאי",
+          "url": "https://www.midrag.co.il/Content/PriceList/290158",
+          "readOn": "2026-12-14",
+          "note": "What customers reported paying for a periodic service; whole visit incl. VAT, not tied to this engine or model year unless the title says so. See _community-prices.json."
+        },
+        "partsMin": 161,
+        "partsMax": 377,
+        "authorizedMin": 521,
+        "authorizedMax": 1037,
+        "independentMin": 401,
+        "independentMax": 817
+      },
+      "costMin": 401,
+      "costMax": 1037,
+      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "לפי ספר הרכב בעברית של היבואן (מהדורת 2024)."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן (מסנן אוויר לתא הנוסעים)",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "",
+          "priceMin": 359.9,
+          "priceMax": 359.9,
+          "priceSource": "s15",
+          "priceBasis": "Part number 97133-L1000 (US parts catalogue for the Elantra Hybrid). One seller only: the importer. Prices read December 2026: Colmobil (importer) parts price list: 305.00 before VAT as printed (359.90 with 18% VAT added by us), original, part number 97133-L1000 [s15]."
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.4,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 18 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s21",
+        "s1",
+        "s11",
+        "s15"
+      ],
+      "notes": "IMPORTER DOCUMENT [s21], 2024 book: cabin air filter: R in every column (15,000 km / 12 months). | Prices, quantities and the text below are carried from the 2021-2023 file and describe the 2022 book: Re-read in the 2022 edition [s19]: 'מסנן אוויר בתא הנוסעים - החלף כל 24,000 ק\"מ', no months. The earlier decision stands: the file keeps the more cautious 15,000 km / 12 months. | Importer manual (s12, PDF p.479-482): 'replace every 24,000 km' (no month value). CONFLICT: the file keeps 15,000 km / 12 months from the 2025 edition (s1) and Israeli garage pages (s11), the more cautious value. s1: R at every column. An independent Israeli garage page for the Elantra (s5) instead quotes every two years or 30,000 km and bills it separately; that page does not state generation, so it is not counted. 2023 edition: every 16,000 miles (no km printed). An Israeli garage says every 2 years or 30,000 km. Israeli evidence: a customer-reported 15,000 km service on a 2022 Elantra hybrid included a cabin filter replacement (s11).",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 360,
+        "partsMax": 360,
+        "independentMin": 420,
+        "independentMax": 520,
+        "authorizedMin": 450,
+        "authorizedMax": 600
+      },
+      "costMin": 420,
+      "costMax": 600,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "לפי ספר הרכב בעברית של היבואן (מהדורת 2024)."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר מנוע",
+      "intervalKm": 45000,
+      "intervalMonths": 36,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת מסנן אוויר בכל טיפול",
+        "החלפת מסנן אוויר"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Shaked lists an air filter titled for 'Elantra and Kona' at 30 NIS per unit, but with no years, so fit to the CN7 hybrid is not confirmed and the price is not recorded.",
+          "priceMin": 246.73,
+          "priceMax": 246.73,
+          "priceSource": "s15",
+          "priceBasis": "Part number 28113-BY100: the only air filter in the 2022 and 2023 Elantra Hybrid parts diagrams. The earlier 46 NIS price was removed: that filter is cross-referenced to 28113-AA100, which the catalogues list for the non-hybrid engines only. One seller only: the importer. Prices read December 2026: Colmobil (importer) parts price list: 209.09 before VAT as printed (246.73 with 18% VAT added by us), original, part number 28113-BY100 [s15]."
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 15 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s21",
+        "s10",
+        "s2",
+        "s1",
+        "s15"
+      ],
+      "notes": "IMPORTER DOCUMENT [s21], 2024 book: air filter: I15 I30 R45 I60 I75 R90 (replace every 45,000 km / 36 months). | Prices, quantities and the text below are carried from the 2021-2023 file and describe the 2022 book: IMPORTER DOCUMENT [s19]: Air filter: R at 45,000 and 90,000 km, I at the other visits. | Earlier notes: Importer manual (s12, PDF p.479-482): air filter inspected at 15,000 and 30,000 km and replaced at 45,000 km, repeating: replace every 45,000 km or 36 months, inspect at every service. The earlier 15,000 km figure was the inspection step.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 247,
+        "partsMax": 247,
+        "independentMin": 307,
+        "independentMax": 367,
+        "authorizedMin": 337,
+        "authorizedMax": 427
+      },
+      "costMin": 307,
+      "costMax": 427,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "לפי ספר הרכב בעברית של היבואן (מהדורת 2024)."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 45000,
+      "intervalMonths": 36,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת נוזל בלמים בכל טיפול",
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "DOT 4 (SAE J1704 DOT-4 LV, ISO 4925 Class 6). Manual gives no capacity ('as required').",
+          "priceMin": 42,
+          "priceMax": 42.33,
+          "priceSource": "s14",
+          "priceBasis": "per 500 ml bottle, DOT 4 LV, generic by grade"
+        }
+      ],
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 13 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s21",
+        "s1"
+      ],
+      "notes": "IMPORTER DOCUMENT [s21], 2024 book: brake fluid: I15 I30 R45 I60 I75 R90 (replace every 45,000 km / 36 months). | Prices, quantities and the text below are carried from the 2021-2023 file and describe the 2022 book: IMPORTER DOCUMENT [s19]: Brake fluid: R at 30,000, 60,000, 90,000, 120,000 km. | Earlier notes: Importer manual (s12, PDF p.479-482): brake fluid inspected at 15,000 km and replaced at 30,000 km, alternating: replace every 30,000 km or 24 months.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 42,
+        "partsMax": 42,
+        "independentMin": 162,
+        "independentMax": 282,
+        "authorizedMin": 222,
+        "authorizedMax": 402
+      },
+      "costMin": 162,
+      "costMax": 402,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "לפי ספר הרכב בעברית של היבואן (מהדורת 2024)."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 150000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 4,
+          "unit": "יחידה",
+          "spec": "Quantity 4 follows from the 4-cylinder engine (s4); the manual pages read did not print the plug type. Shaked sells an original iridium plug set for Hyundai/Kia 1600 GDI at 253 NIS (list 400), set size not stated and no model named - not recorded as a price.",
+          "priceMin": 232.14,
+          "priceMax": 232.14,
+          "priceSource": "s15",
+          "priceBasis": "Part number 18868-08095, four per engine. One seller only: the importer. Prices read December 2026: Colmobil (importer) parts price list: 196.73 before VAT as printed (232.14 with 18% VAT added by us), original, part number 18868-08095 (price per plug) [s15].",
+          "totalMin": 928.56,
+          "totalMax": 928.56,
+          "totalNote": "price per unit multiplied by 4"
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 5 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s21",
+        "s1",
+        "s15"
+      ],
+      "notes": "IMPORTER DOCUMENT [s21], 2024 book: spark plugs: 'replace every 150,000 km'. | Prices, quantities and the text below are carried from the 2021-2023 file and describe the 2022 book: IMPORTER DOCUMENT [s19]: 'מצתים - החלף כל 165,000 ק\"מ'. | Earlier notes: Importer manual (s12, PDF p.479-482): 'replace every 165,000 km' (no month value; may be replaced earlier). The English edition (s1) gave 150,000 km as read earlier.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 929,
+        "partsMax": 929,
+        "independentMin": 1019,
+        "independentMax": 1249,
+        "authorizedMin": 1064,
+        "authorizedMax": 1409
+      },
+      "costMin": 1019,
+      "costMax": 1409,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "לפי ספר הרכב בעברית של היבואן (מהדורת 2024)."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור מנוע ונוזל קירור ממיר (אינוורטר)",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": 195000,
+      "actions": [
+        "החלפת נוזל קירור מנוע",
+        "החלפת נוזל קירור ממיר"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור מנוע",
+          "quantity": 5.9,
+          "unit": "ליטר",
+          "spec": "Phosphate-based ethylene-glycol coolant for aluminium radiators, mixed with water. 5.9 L is the system capacity.",
+          "priceMin": 158,
+          "priceMax": 158,
+          "priceSource": "s18",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). One shop only; the product is sold for hybrid cars and its page does not print the coolant chemistry. Per 5 L pack; two packs for the 5.9 L engine circuit. Prices read December 2026: Ambil: 158, VAT not stated, original or aftermarket not stated ('EHYBRID' coolant, 5 L, sale price, 198 regular) [s18].",
+          "totalMin": 316,
+          "totalMax": 316,
+          "totalNote": "price per unit multiplied by 2"
+        },
+        {
+          "name": "נוזל קירור ממיר",
+          "quantity": 2.8,
+          "unit": "ליטר",
+          "spec": "Same coolant type. 2.8 L is the system capacity.",
+          "priceMin": 158,
+          "priceMax": 158,
+          "priceSource": "s18",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). One shop only; per 5 L pack, which covers the 2.8 L inverter circuit. Prices read December 2026: Ambil: 158, VAT not stated, original or aftermarket not stated ('EHYBRID' coolant, 5 L, sale price, 198 regular) [s18].",
+          "totalMin": 158,
+          "totalMax": 158,
+          "totalNote": "one pack or unit covers the job"
+        }
+      ],
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 3 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s21",
+        "s1",
+        "s18"
+      ],
+      "notes": "IMPORTER DOCUMENT [s21], 2024 book: engine / inverter coolant: first replacement at 195,000 km or 120 months, then every 30,000 km / 24 months. | Prices, quantities and the text below are carried from the 2021-2023 file and describe the 2022 book: IMPORTER DOCUMENT [s19]: Engine / inverter coolant: first at 195,000 km or 120 months, then every 50,000 km or 24 months. | Earlier notes: Importer manual (s12, PDF p.479-482): engine / inverter coolant, first replacement at 195,000 km or 120 months, then every 50,000 km or 24 months. The English edition (s1) gave 30,000 km for the repeat as read earlier.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 474,
+        "partsMax": 474,
+        "independentMin": 624,
+        "independentMax": 714,
+        "authorizedMin": 699,
+        "authorizedMax": 834
+      },
+      "costMin": 624,
+      "costMax": 834,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "לפי ספר הרכב בעברית של היבואן (מהדורת 2024)."
+    },
+    {
+      "id": "hsg-belt",
+      "name": "החלפת רצועת מתנע-גנרטור היברידי (HSG)",
+      "intervalKm": 105000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת רצועת HSG בכל טיפול",
+        "החלפת רצועת HSG"
+      ],
+      "parts": [
+        {
+          "name": "רצועת HSG",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "",
+          "priceMin": 606.48,
+          "priceMax": 606.48,
+          "priceSource": "s15",
+          "priceBasis": "Part number 25212-03HA0: the only drive belt in the hybrid engine's parts diagrams. No page calls it the HSG belt by name, so the match to this service is an estimate. One seller only: the importer. Prices read December 2026: Colmobil (importer) parts price list: 513.97 before VAT as printed (606.48 with 18% VAT added by us), original, part number 25212-03HA0 (the importer calls it 'רצועת V למנוע') [s15]."
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.5,
+        "origin": "ESTIMATE by the project lead, no source: belt replacement; wide range on purpose",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s21",
+        "s1",
+        "s15"
+      ],
+      "notes": "IMPORTER DOCUMENT [s21], 2024 book: HSG belt: inspect every 15,000 km / 12 months, replace every 105,000 km / 48 months. | Prices, quantities and the text below are carried from the 2021-2023 file and describe the 2022 book: IMPORTER DOCUMENT [s19]: HSG belt: inspect every 12,000 km or 12 months, replace every 108,000 km or 48 months. Severe use: 54,000 km / 24 months. | Earlier notes: Importer manual (s12, PDF p.479-482): HSG belt 'inspect every 12,000 km or 12 months and replace every 108,000 km or every 48 months'. The English edition (s1) gave 105,000 km as read earlier.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 606,
+        "partsMax": 606,
+        "independentMin": 846,
+        "independentMax": 1206,
+        "authorizedMin": 966,
+        "authorizedMax": 1506
+      },
+      "costMin": 846,
+      "costMax": 1506,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "לפי ספר הרכב בעברית של היבואן (מהדורת 2024)."
+    },
+    {
+      "id": "engine-clutch-actuator-fluid",
+      "name": "החלפת נוזל מפעיל מצמד המנוע",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל מפעיל מצמד המנוע"
+      ],
+      "parts": [
+        {
+          "name": "נוזל מפעיל מצמד מנוע",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "DOT-4 LV, quantity as required (manual)",
+          "priceMin": 42,
+          "priceMax": 42.33,
+          "priceSource": "s14",
+          "priceBasis": "per 500 ml bottle, DOT 4 LV, generic by grade"
+        }
+      ],
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE by the project lead, no source: same kind of job as a brake fluid change (bleeding a hydraulic circuit); wide range on purpose",
+        "estimate": true
+      },
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s21",
+        "s1"
+      ],
+      "notes": "IMPORTER DOCUMENT [s21], 2024 book: clutch piston fluid: 'replace every 30,000 km or every 24 months'. | Prices, quantities and the text below are carried from the 2021-2023 file and describe the 2022 book: IMPORTER DOCUMENT [s19]: 'נוזל בוכנת מצמד - החלף כל 40,000 ק\"מ או כל 24 חודשים'. | Earlier notes: Importer manual (s12, PDF p.479-482): clutch actuator fluid 'replace every 40,000 km or every 24 months'. s1: replace every 40,000 km or 24 months. Does not fall on a 15,000 km step; in practice it would be done by the 24-month limit or at the nearest visit - which one Israeli garages use is unknown.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 42,
+        "partsMax": 42,
+        "independentMin": 162,
+        "independentMax": 282,
+        "authorizedMin": 222,
+        "authorizedMax": 402
+      },
+      "costMin": 162,
+      "costMax": 402,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
+      "noteHe": "לפי ספר הרכב בעברית של היבואן (מהדורת 2024)."
+    },
+    {
+      "id": "dct-fluid",
+      "name": "שמן תיבת הילוכים כפולת מצמדים (DCT)",
+      "intervalKm": null,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת שמן תיבת ה-DCT"
+      ],
+      "parts": [
+        {
+          "name": "שמן DCT",
+          "quantity": 1.7,
+          "unit": "ליטר",
+          "spec": "SAE 70W, API GL-4 DCT fluid. Manual prints 1.6-1.7 L.",
+          "priceMin": 229,
+          "priceMax": 229,
+          "priceSource": "s13",
+          "priceBasis": "per 1 L, original 70W DCT fluid; page names the Ioniq"
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s21",
+        "s1"
+      ],
+      "notes": "IMPORTER DOCUMENT [s21], 2024 book: dual-clutch gearbox fluid: 'no check or service needed' (severe use: replace every 120,000 km). | Prices, quantities and the text below are carried from the 2021-2023 file and describe the 2022 book: IMPORTER DOCUMENT [s19]: Dual-clutch gearbox fluid: I (inspect) at 60,000 and 120,000 km. Severe use: replace every 120,000 km. | Earlier notes: Importer manual (s12, PDF p.479-482): dual-clutch transmission fluid inspected at 60,000 and 120,000 km (every 60,000 km / 48 months); replace only if it was submerged in water. Inspection, not a replacement.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Inspection done as part of the periodic visit; no separate price.",
+      "noteHe": "לפי ספר הרכב של היבואן (מהדורת 2024) אין צורך בבדיקה או בהחלפה בתנאי שימוש רגילים."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "First service at 14,642 km: engine oil, oil filter and air filter (Elantra hybrid CN7, 2022)",
+      "price": 949.5,
+      "priceMax": null,
+      "provider": "Authorized Hyundai garage 'Atidim', Bnei Brak (as reported by iCar)",
+      "date": "2022-07-25",
+      "sourceId": "s2",
+      "note": "First service at 14,642 km: engine oil, oil filter and air filter replaced"
+    },
+    {
+      "service": "'Small service' for model year 2021 and newer, incl. VAT; cabin filter, air filter, brake fluid and plugs billed extra. Page terms contradict each other on whether hybrids are included.",
+      "price": 600,
+      "priceMax": null,
+      "provider": "A.D. Raanana (independent garage)",
+      "date": "2026-12-02 (date page was read)",
+      "sourceId": "s5"
+    },
+    {
+      "service": "Periodic service for Hyundai Elantra incl. labour and VAT (years/generation not stated)",
+      "price": 650,
+      "priceMax": null,
+      "provider": "A.D. Raanana (independent garage)",
+      "date": "2026-12-02 (date page was read)",
+      "sourceId": "s5"
+    },
+    {
+      "service": "Annual service for Hyundai Elantra: oil, original oil filter, air filter, checks. Years and hybrid not stated; shop says it cannot serve cars under importer warranty.",
+      "price": 499,
+      "priceMax": null,
+      "provider": "M.K. Motors, Holon",
+      "date": "2026-12-02 (date page was read)",
+      "sourceId": "s6"
+    },
+    {
+      "service": "טיפול 15,000 כולל החלפת מסנן מזגן - אלנטרה היברידית 2022",
+      "price": 900,
+      "priceMax": null,
+      "provider": "Midrag customer report (garage not named)",
+      "date": "2026-12-04",
+      "sourceId": "s11",
+      "note": "Date of the service not shown; page read 2026-12-04"
+    },
+    {
+      "service": "טיפול 30,000 ק\"מ או שנתיים (טווח הצעות מוסכים)",
+      "price": 430,
+      "priceMax": 990,
+      "provider": "Galgalim garage-quote range for the whole visit; VAT not stated, no price date, engine not named, contents not listed; the page says Elantra 2023 and does not say hybrid",
+      "date": "2026-12",
+      "sourceId": "s9"
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), יונדאי אלנטרה, שנתונים 2021-2025 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 211,
+      "priceMax": 800,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s20",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), יונדאי אלנטרה, שנתונים 2021-2024 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 349,
+      "priceMax": 990,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s20",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), יונדאי אלנטרה, שנתון 2022; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 500,
+      "priceMax": 500,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s20",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), יונדאי אלנטרה, שנתונים 2022-2023 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 799,
+      "priceMax": 1700,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s20",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 120,000 ק\"מ ומעלה (או שמונה שנים), יונדאי אלנטרה, שנתון 2022; מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 849,
+      "priceMax": 849,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s20",
+      "galgalimSweep": true
+    }
+  ],
+  "missing": [
+    "Any Israeli report of the second service and its contents",
+    "Part prices on pages naming the Elantra hybrid",
+    "The 2011-2016 petrol model (about as many were sold) is not covered",
+    "A service booklet or invoice to settle oil 12,000 km (importer manual) against 15,000 km (2025 edition, press car)",
+    "Capacity pages and the full severe-conditions table of the importer manual (not read)",
+    "Oil filter price on a page that names the hybrid (two candidates were rejected by the checker)"
+  ],
+  "status": "DRAFT - item intervals from the importer's Hebrew owner's manual labelled 2024 (read by the lead by text position); prices carried from the 2021-2023 file; not verified by a booklet or invoice.",
+  "checkedAgainstSources": "2027-01-01: the 2024 importer book read by the lead only; prices and the other sources are carried from hyundai-elantra.json and were not reopened.",
+  "importerPartPrices": [
+    {
+      "part": "מסנן שמן",
+      "partNumber": "26300-35505",
+      "price": 134.91,
+      "priceWithoutVat": 114.33,
+      "original": true,
+      "sourceId": "s15",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us."
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "97133-L1000",
+      "price": 359.9,
+      "priceWithoutVat": 305.0,
+      "original": true,
+      "sourceId": "s15",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us."
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "28113-BY100",
+      "price": 246.73,
+      "priceWithoutVat": 209.09,
+      "original": true,
+      "sourceId": "s15",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us."
+    },
+    {
+      "part": "מצת",
+      "partNumber": "18868-08095",
+      "price": 232.14,
+      "priceWithoutVat": 196.73,
+      "original": true,
+      "sourceId": "s15",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. price per plug"
+    },
+    {
+      "part": "רצועת HSG",
+      "partNumber": "25212-03HA0",
+      "price": 606.48,
+      "priceWithoutVat": 513.97,
+      "original": true,
+      "sourceId": "s15",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer calls it 'רצועת V למנוע'"
+    }
+  ],
+  "notes": "SPLIT 2027-01-01: the importer's page lists Elantra Hybrid books for 2022, 2023 (same rows as 2022) and 2024. The 2024 book differs: oil 15,000 (was 12,000), spark plugs 150,000 (was 165,000), HSG belt 105,000/48 (was 108,000), brake fluid 45,000/36 (was 30,000/24), cabin filter every 15,000 (was 24,000), coolant first at 195,000 km then every 30,000/24, clutch fluid 30,000/24 (was 40,000/24), DCT fluid no service (was inspect). Which model years the importer applies the 2024 book to is taken from its label and the registry model code change (LS4AJ -> LS4DJ in 2024). | "
+}

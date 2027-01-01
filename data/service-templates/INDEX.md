@@ -4,8 +4,10 @@ Collected 2026-12-02. A file is `"verified": true` only after every interval in 
 
 | File | Vehicle | Years | Israeli interval | Items with interval | Basic service: independent / authorized (NIS) | Real prices found: min-max (count) | State |
 |---|---|---|---|---|---|---|---|
-| `hyundai-elantra-2017-2020.json` | Hyundai Elantra (AD) 1.6 petrol | 2016-2021 | 15,000 km (importer's Hebrew manual 2016-2018) | 7/8 (2 inspections) | 401-726 | 521-946 | 240-1840 (6) | DRAFT |
-| `hyundai-elantra.json` | Hyundai Elantra (CN7) Hybrid | 2021-2026 | 12,000 km (importer's Hebrew manual, 2021 edition; 15,000 km in the 2025 edition) | 9/9 (1 is an inspection) | 401-817 | 521-1037 | 211-1700 (11) | DRAFT |
+| `hyundai-elantra-2017-2020.json` | Hyundai Elantra (AD) 1.6 petrol | 2016-2018 | 15,000 km (importer's Hebrew manual 2016-2018) | 7/8 (2 inspections) | 401-726 | 521-946 | 240-1840 (6) | DRAFT |
+| `hyundai-elantra-2019-2021.json` | Hyundai Elantra (AD) 1.6 petrol, 2019-2021 | 2019-2021 | 15,000 km (importer's Hebrew manual 2019-2021) | 7/8 | 401-726 | 521-946 | 240-1840 (6) | DRAFT |
+| `hyundai-elantra-hybrid-2024-2026.json` | Hyundai Elantra (CN7) Hybrid, facelift | 2024-2026 | 15,000 km (importer's Hebrew manual labelled 2024) | 8/9 | 401-817 | 521-1037 | 211-1700 (11) | DRAFT |
+| `hyundai-elantra.json` | Hyundai Elantra (CN7) Hybrid | 2021-2024 | 12,000 km (importer's Hebrew manual, 2021 edition; 15,000 km in the 2025 edition) | 9/9 (1 is an inspection) | 401-817 | 521-1037 | 211-1700 (11) | DRAFT |
 | `hyundai-i10-2020-2025.json` | Hyundai i10 (3rd generation) 1.2 | 2020-2025 | 15,000 km (importer's Hebrew manual 2020-2021) | 8/8 (2 inspections or cleaning) | 502-807 | 622-1027 | 245-975 (6) | DRAFT |
 | `hyundai-i10.json` | Hyundai i10 | 2014-2020 | 15,000 then every 20,000 km | 6/6 | 360-716 | 480-936 | 240-1900 (21) | DRAFT |
 | `hyundai-i20-1.0-tgdi.json` | Hyundai i20 1.0 T-GDi | 2018-2021 | 15,000 km (importer's Hebrew manual) | 8/8 (brake fluid is a labelled estimate; 2 are inspections) | 449-650 (from real prices) | 539-952 | 260-1600 (10, incl. generic i20 pages) | DRAFT |
@@ -22,13 +24,18 @@ Collected 2026-12-02. A file is `"verified": true` only after every interval in 
 | `hyundai-tucson-2021-2025.json` | Hyundai Tucson (NX4) 1.6 T-GDi petrol | 2021-2026 | 15,000 km (Europe table and Israeli garage pages; no importer document) | 7/9 (1 inspections) | 539-813 | 659-1033 | 280-4000 (10) | DRAFT |
 | `hyundai-tucson-hybrid-2025-2026.json` | Hyundai Tucson Hybrid (NX4 facelift) | 2025-2026 | 15,000 km (importer's Hebrew manual 2025) | 8/8 (1 inspections) | 539-813 | 659-1033 | 449-2500 (5) | DRAFT |
 | `hyundai-tucson.json` | Hyundai Tucson | 2015-2021 | 15,000 km (importer's Hebrew manual, 2015-2017 edition) | 7/8 (brake fluid interval is an open conflict) | 422-745 | 542-965 | 250-2790 (18) | DRAFT |
+| `hyundai-venue-2020-2024.json` | Hyundai Venue 1.6 (model code RC813) | 2020-2024 | 15,000 km (importer's Hebrew manual 2020-2021) | 7/8 | 399-783 | 519-1003 | 280-1700 (5) | DRAFT |
+| `hyundai-venue-2024-2026.json` | Hyundai Venue 1.6 (model code RB8A3) | 2024-2026 | 15,000 km (importer's Hebrew manual 2024) | 7/8 | 399-783 | 519-1003 | 400-750 (1) | DRAFT |
 | `kia-niro-2024-2026.json` | Kia Niro (2nd generation) Hybrid | 2023-2026 | 15,000 km (Europe table of the Hebrew manual; regional table not settled) | 8/9 (0 inspections) | 408-664 | 528-884 | 400-1105 (4) | DRAFT |
 | `kia-niro.json` | Kia Niro | 2016-2022 | 15,000 km | 8/9 | 408-827 | 528-1047 | 270-2790 (18) | DRAFT |
+| `kia-picanto-2011-2016.json` | Kia Picanto (2nd generation) 1.0 / 1.2 | 2011-2016 | 15,000 km (Israeli garage-network guide; estimate) | 5/5 | 516-780 | 636-1000 | 380-870 (5) | ESTIMATE |
 | `kia-picanto-2017-2020.json` | Kia Picanto | 2017-2021 | 15,000 km | 7/7 | 343-825 | 463-1045 | 230-2790 (19) | DRAFT |
 | `kia-picanto-2021-2024.json` | Kia Picanto | 2021-2026 | 15,000 km | 7/7 | 498-825 | 618-1045 | 280-1150 (16) | DRAFT |
+| `kia-seltos-2020-2026.json` | Kia Seltos 2.0 | 2020-2026 | 15,000 km (Kia Hebrew manual; 10,000 in its Middle East row) | 7/8 | 453-836 | 573-1056 | 333-949 (5) | DRAFT |
 | `kia-sportage-2.0-2022-2024.json` | Kia Sportage (NQ5) 2.0 | 2022-2024 | 15,000 km (both tables of Kia's Hebrew manual; matched by engine code G4NL) | 7/7 (1 inspections) | 636-836 | 756-1056 | 349-1350 (6) | DRAFT |
 | `kia-sportage-2022-2026.json` | Kia Sportage (NQ5) 1.6 T-GDi | 2022-2026 | 15,000 km as an estimate (Europe table; non-Europe tables say 10,000 km) | 6/6 (0 inspections) | 481-827 | 601-1047 | 349-1350 (6) | DRAFT |
 | `kia-sportage.json` | Kia Sportage | 2016-2022 | 15,000 km | 7/7 | 442-725 | 562-945 | 249-2790 (8) | DRAFT |
+| `kia-stonic-1.0-tgdi-2020-2026.json` | Kia Stonic 1.0 T-GDi (engine G3LE) | 2020-2026 | 15,000 km (Kia Hebrew manual, Europe table; estimate) | 7/8 | 625-825 | 745-1045 | 289-950 (5) | DRAFT |
 | `kymco-movie-125.json` | Kymco Movie S 125i (מובי S 125) | 2019-2025 | 1,000 then every 4,000 km (importer price list) | 7/9 | - | 374-1753 (21) | USABLE WITH GAPS, importer service prices 2026 |
 | `mazda-2.json` | Mazda 2 | 2015-2025 | 15,000 km | 8/8 | 405-704 | 525-864 | 240-1120 (10) | DRAFT |
 | `mazda-3-2020-2025.json` | Mazda 3 (BP) 2.0 | 2020-2025 | 15,000 km (importer's official service plan; Israel table of the official manual) | 8/8 (1 inspections) | 519-778 | 654-998 | 280-1753 (8) | DRAFT |

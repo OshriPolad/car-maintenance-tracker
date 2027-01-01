@@ -5,6 +5,7 @@ import {
   isEngineCompatible,
   isFuelCompatible,
   isModelCodeCompatible,
+  passesStrictYear,
   normalizeRegistryText,
 } from "./find-templates";
 import type { ServiceTemplate } from "../types";
@@ -420,6 +421,81 @@ describe("findTemplatesForVehicle", () => {
       expect(hasListedModelCode({ registryModelCodes: ["MXPA11"] }, null)).toBe(false);
       expect(hasListedModelCode({}, "MXPA11L")).toBe(false);
       expect(hasListedModelCode({ registryModelCodes: ["MXPA11"] }, "MXPA11L-X")).toBe(true);
+    });
+  });
+
+  describe("strict-year rule (two generations in one model year)", () => {
+    const base = {
+      make: "Kia",
+      model: "Picanto",
+      registryMakes: ["קיה"],
+      registryModels: ["PICANTO"],
+      vehicleType: "CAR" as const,
+      fuelType: "PETROL" as const,
+      serviceKey: "oil-change",
+      name: "Oil change",
+      intervalKm: 15000,
+      intervalMonths: 12,
+      firstAtKm: null,
+      actions: [],
+      parts: [],
+      costMin: null,
+      costMax: null,
+      source: "test",
+    };
+    // Old engine: sold through 2021, the smaller group that year, so 2021 is strict.
+    const oldEngine: ServiceTemplate = {
+      ...base,
+      id: "old",
+      registryEngineCodes: ["G4LA", "G3LA"],
+      registryStrictYears: [2021],
+      yearFrom: 2017,
+      yearTo: 2021,
+    };
+    const newEngine: ServiceTemplate = {
+      ...base,
+      id: "new",
+      registryEngineCodes: ["G4LF"],
+      yearFrom: 2021,
+      yearTo: 2026,
+    };
+    const ids = (year: number, engineCode?: string) =>
+      findTemplatesForVehicle(
+        { make: "קיה ד. קוריאה", model: "PICANTO", year, fuelType: "PETROL", engineCode },
+        [oldEngine, newEngine],
+      ).map((t) => t.id);
+
+    it("Y1: in the strict year the old engine gets the old file", () => {
+      expect(ids(2021, "G4LA")).toEqual(["old"]);
+    });
+
+    it("Y2: in the strict year the new engine gets the new file", () => {
+      expect(ids(2021, "G4LF")).toEqual(["new"]);
+    });
+
+    it("Y3: in the strict year a vehicle without a code gets only the other file", () => {
+      expect(ids(2021)).toEqual(["new"]);
+    });
+
+    it("Y4: outside the strict year a vehicle without a code still matches", () => {
+      expect(ids(2019)).toEqual(["old"]);
+    });
+
+    it("Y5: a model code decides when the vehicle has one; otherwise the engine code", () => {
+      const byModelCode = {
+        registryStrictYears: [2019],
+        registryModelCodes: ["AVA42"],
+        registryEngineCodes: ["2AR"],
+      };
+      expect(passesStrictYear(byModelCode, { year: 2019, engineCode: "2AR" })).toBe(true);
+      expect(passesStrictYear(byModelCode, { year: 2019 })).toBe(false);
+      expect(
+        passesStrictYear(byModelCode, { year: 2019, engineCode: "2AR", modelCode: "AXAH52L" }),
+      ).toBe(false);
+      expect(
+        passesStrictYear(byModelCode, { year: 2019, engineCode: "XXX", modelCode: "AVA42L-A" }),
+      ).toBe(true);
+      expect(passesStrictYear(byModelCode, { year: 2018 })).toBe(true);
     });
   });
 });

@@ -10,7 +10,14 @@
     ],
     "engineCodes": [
       "G3LE"
-    ]
+    ],
+    "modelCodes": [
+      "BN51"
+    ],
+    "strictYears": [
+      2021
+    ],
+    "note": " | Registry census 2027-01-01 (every Hyundai and Kia record of 2014-2026, counted by name, year, engine code and model code): model code BN51 (G3LE). In 2021 this generation is the smaller group (643 cars against 5,211 of the previous one), so 2021 is a strict year."
   },
   "vehicleType": "CAR",
   "yearFrom": 2021,

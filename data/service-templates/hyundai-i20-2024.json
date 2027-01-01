@@ -10,7 +10,11 @@
     ],
     "engineCodes": [
       "G3LE"
-    ]
+    ],
+    "modelCodes": [
+      "BN51"
+    ],
+    "note": " | Registry census 2027-01-01 (every Hyundai and Kia record of 2014-2026, counted by name, year, engine code and model code): model code BN51 (G3LE)."
   },
   "vehicleType": "CAR",
   "yearFrom": 2024,

@@ -7,11 +7,16 @@
     ],
     "models": [
       "KONA HYBRID"
-    ]
+    ],
+    "modelCodes": [
+      "K381E",
+      "K281E"
+    ],
+    "note": " | Registry census 2027-01-01 (every Hyundai and Kia record of 2014-2026, counted by name, year, engine code and model code): 943 cars of 2023 are still this generation (model code K281E) and were getting the next generation's file. yearTo moved to 2023."
   },
   "vehicleType": "CAR",
   "yearFrom": 2020,
-  "yearTo": 2022,
+  "yearTo": 2023,
   "engine": {
     "fuelType": "HYBRID",
     "displacementCc": 1580,

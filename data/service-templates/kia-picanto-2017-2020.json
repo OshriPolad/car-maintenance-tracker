@@ -7,11 +7,25 @@
     ],
     "models": [
       "PICANTO"
+    ],
+    "engineCodes": [
+      "G4LA",
+      "G3LA"
+    ],
+    "strictYears": [
+      2021
+    ],
+    "note": " | Registry census 2027-01-01 (every Hyundai and Kia record of 2014-2026, counted by name, year, engine code and model code): 5,178 cars of 2021 still carry this engine (G4LA) and matched no file. yearTo moved to 2021; 2021 is a strict year (only a car with model code B3512 / B3511, or engine code G4LA / G3LA when the model code is unknown, matches; the facelift engine is B351A). The 4,920 cars of 2017 from the previous generation (model code BX51) keep matching this file: same engine code.",
+    "modelCodes": [
+      "B3512",
+      "B3511",
+      "BX51",
+      "BX31"
     ]
   },
   "vehicleType": "CAR",
   "yearFrom": 2017,
-  "yearTo": 2020,
+  "yearTo": 2021,
   "engine": {
     "fuelType": "PETROL",
     "displacementCc": null,

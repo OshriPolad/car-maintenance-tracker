@@ -773,8 +773,7 @@
   "missing": [
     "Coolant and gearbox fluid prices",
     "Fuel filter: part price and labour time",
-    "Oil viscosity grade (the importer sheet gives 3.4 L and API SL/SM/SN, no viscosity)",
-    "A 2017 'YARIS' saved without an engine code matches this file and the 1.5 file; the API keeps this one"
+    "Oil viscosity grade (the importer sheet gives 3.4 L and API SL/SM/SN, no viscosity)"
   ],
   "status": "DRAFT - interval and per-item schedule from the importer's maintenance schedule (Yaris 2011-2017, 1NR-FE)",
   "checkedAgainstSources": "2026-12-02",

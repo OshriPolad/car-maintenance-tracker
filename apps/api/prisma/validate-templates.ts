@@ -92,6 +92,8 @@ export interface RawTemplateFile {
     modelCodes?: string[];
     /** Registry names that match this file only for a vehicle whose model code is listed. */
     strictModels?: string[];
+    /** Model years in which the file matches only a vehicle carrying one of its codes. */
+    strictYears?: number[];
   };
   vehicleType: (typeof VALID_VEHICLE_TYPES)[number];
   yearFrom: number;
@@ -210,6 +212,28 @@ export function validateTemplateObject(fileName: string, raw: unknown): Validati
       !isNonEmptyStringArray(registry.modelCodes)
     ) {
       errors.push(`[${fileName}] 'registry.strictModels' needs 'registry.modelCodes'`);
+    }
+    if (registry.strictYears !== undefined) {
+      const years: unknown = registry.strictYears;
+      const from = typeof obj.yearFrom === "number" ? obj.yearFrom : Number.NEGATIVE_INFINITY;
+      const to = typeof obj.yearTo === "number" ? obj.yearTo : Number.POSITIVE_INFINITY;
+      const validYears =
+        Array.isArray(years) &&
+        years.length > 0 &&
+        years.every((y) => typeof y === "number" && Number.isInteger(y) && y >= from && y <= to);
+      if (!validYears) {
+        errors.push(
+          `[${fileName}] 'registry.strictYears' must be a non-empty array of years inside yearFrom-yearTo`,
+        );
+      }
+      if (
+        !isNonEmptyStringArray(registry.modelCodes) &&
+        !isNonEmptyStringArray(registry.engineCodes)
+      ) {
+        errors.push(
+          `[${fileName}] 'registry.strictYears' needs 'registry.modelCodes' or 'registry.engineCodes'`,
+        );
+      }
     }
   }
   if (

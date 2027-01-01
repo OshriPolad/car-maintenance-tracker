@@ -8,11 +8,20 @@
     "models": [
       "ELANTRA HEV",
       "ELANTRA HYBRID"
-    ]
+    ],
+    "modelCodes": [
+      "LS4AJ",
+      "LN4",
+      "LM4"
+    ],
+    "strictYears": [
+      2024
+    ],
+    "note": " | 2027-01-01: years narrowed to 2021-2023 (+ 2024 cars that still carry the earlier model code LS4AJ). Registry census: ELANTRA HEV is LS4AJ until 2024 and LS4DJ from 2024; ELANTRA HYBRID 2021-2022 is LN4AJ / LM4AJ. The importer's book labelled 2024 prints a different schedule (15,000 km), see hyundai-elantra-hybrid-2024-2026.json. | Checker 2027-01-01: registry counts ELANTRA HEV LS4AJ 28 (2021), 5,179 (2022), 7,583 (2023), 1,376 (2024); ELANTRA HYBRID LN4AJ / LM4AJ / 'LN4' in 2021-2022 (295 cars). Prefixes LN4 and LM4 cover the short codes."
   },
   "vehicleType": "CAR",
   "yearFrom": 2021,
-  "yearTo": 2026,
+  "yearTo": 2024,
   "engine": {
     "fuelType": "HYBRID",
     "displacementCc": 1580,
@@ -210,11 +219,11 @@
           "name": "שמן מנוע",
           "quantity": 3.8,
           "unit": "ליטר",
-          "spec": "3.8 L; 5W-30, ACEA A5/B5 in the capacities table (footnote: latest API / ILSAC or ACEA C5)",
+          "spec": "CHECKER 2027-01-01 (independent, read the importer's books by position): the 2022/2023 book (p47) prints SAE 0W-20, latest API or ACEA C5. The text that follows describes the 2024 book and was recorded before the split: 3.8 L; 5W-30, ACEA A5/B5 in the capacities table (footnote: latest API / ILSAC or ACEA C5)",
           "priceMin": 129,
           "priceMax": 242,
           "priceSource": "generic",
-          "priceBasis": "generic 5W-30 at Israeli shops: 129 per 4 L pack (Hyundai genuine) to 242 per 5 L pack; not model-specific",
+          "priceBasis": "ESTIMATE: the price is for 5W-30 while the 2022/2023 book prints 0W-20 (see spec). generic 5W-30 at Israeli shops: 129 per 4 L pack (Hyundai genuine) to 242 per 5 L pack; not model-specific",
           "totalMin": 129,
           "totalMax": 242,
           "totalNote": "one pack covers the 3.8 L fill"
@@ -525,7 +534,7 @@
         "s1",
         "s18"
       ],
-      "notes": "IMPORTER DOCUMENT [s19]: Engine / inverter coolant: first at 195,000 km or 120 months, then every 50,000 km or 24 months. | Earlier notes: Importer manual (s12, PDF p.479-482): engine / inverter coolant, first replacement at 195,000 km or 120 months, then every 50,000 km or 24 months. The English edition (s1) gave 30,000 km for the repeat as read earlier.",
+      "notes": "CHECKER 2027-01-01 (independent, read the importer's books by position): the 2022/2023 book (p47) prints 2.1 L for the inverter coolant; a 2.8 L figure belongs to the 2024 book. | IMPORTER DOCUMENT [s19]: Engine / inverter coolant: first at 195,000 km or 120 months, then every 50,000 km or 24 months. | Earlier notes: Importer manual (s12, PDF p.479-482): engine / inverter coolant, first replacement at 195,000 km or 120 months, then every 50,000 km or 24 months. The English edition (s1) gave 30,000 km for the repeat as read earlier.",
       "cost": {
         "type": "estimated",
         "partsMin": 474,
@@ -779,7 +788,7 @@
     "Oil filter price on a page that names the hybrid (two candidates were rejected by the checker)"
   ],
   "status": "DRAFT - item intervals confirmed by the importer's Hebrew owner's manual (2022 edition), except the cabin filter, kept at the more cautious 15,000 km",
-  "checkedAgainstSources": "2026-12-24",
+  "checkedAgainstSources": "2026-12-24 | 2027-01-01: independent checker confirmed the year split and model codes against the registry and found that the oil grade and inverter-coolant capacity on file were the 2024 book's values (labelled above).",
   "importerPartPrices": [
     {
       "part": "מסנן שמן",

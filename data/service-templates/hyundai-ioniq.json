@@ -7,11 +7,12 @@
     ],
     "models": [
       "IONIQ HYBRID"
-    ]
+    ],
+    "note": " | Registry census 2027-01-01 (every Hyundai and Kia record of 2014-2026, counted by name, year, engine code and model code): 17 cars are registered as model year 2023. yearTo moved to 2023."
   },
   "vehicleType": "CAR",
   "yearFrom": 2016,
-  "yearTo": 2022,
+  "yearTo": 2023,
   "engine": {
     "fuelType": "HYBRID",
     "displacementCc": null,

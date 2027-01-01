@@ -7,7 +7,11 @@
     ],
     "models": [
       "I10"
-    ]
+    ],
+    "modelCodes": [
+      "DN51"
+    ],
+    "note": " | Registry census 2027-01-01 (every Hyundai and Kia record of 2014-2026, counted by name, year, engine code and model code): this generation is model code DN51 (engine G4LF); the 388 old-generation cars of 2020 go to hyundai-i10.json."
   },
   "vehicleType": "CAR",
   "yearFrom": 2020,

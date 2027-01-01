@@ -112,6 +112,7 @@ model ServiceTemplate {
   engineCodeRequired  Boolean  @default(false) // true: match only a vehicle whose engine code is listed
   registryModelCodes   String[] @default([]) // Registry model-code prefixes (degem_nm) this file covers; empty = any
   registryStrictModels String[] @default([]) // Registry names that match only with a listed model code
+  registryStrictYears  Int[]    @default([]) // Model years in which only a vehicle with a listed code matches
   vehicleType    VehicleType @default(CAR)
   yearFrom       Int
   yearTo         Int

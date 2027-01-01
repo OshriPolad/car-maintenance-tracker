@@ -7,11 +7,22 @@
     ],
     "models": [
       "SPORTAGE"
+    ],
+    "strictYears": [
+      2022
+    ],
+    "note": " | Registry census 2027-01-01 (every Hyundai and Kia record of 2014-2026, counted by name, year, engine code and model code): 1,103 petrol cars of 2022 are still this generation (G4FJ 986, G4NA 117) and matched no file. yearTo moved to 2022; 2022 is a strict year (only a car with one of this and the previous generation's model codes PG81, PH81, PK81, PB81, PC81 matches; the new generation is PU81, PV81, PX81). The file describes the 2.0; the 1.6 GDI (the best seller of 2016-2018) and the 1.6 turbo of the same generation also match it. Diesel cars (D4FE, 7,242 of 2019-2022) do not match: the file is petrol.",
+    "modelCodes": [
+      "PG81",
+      "PH81",
+      "PK81",
+      "PB81",
+      "PC81"
     ]
   },
   "vehicleType": "CAR",
   "yearFrom": 2016,
-  "yearTo": 2021,
+  "yearTo": 2022,
   "engine": {
     "fuelType": "PETROL",
     "displacementCc": 1999,

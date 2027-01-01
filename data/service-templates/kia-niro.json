@@ -6,11 +6,17 @@
       "קיה"
     ],
     "models": [
-      "NIRO"
-    ]
+      "NIRO",
+      "NIRO HYBRID"
+    ],
+    "modelCodes": [
+      "CC81C",
+      "CB81C"
+    ],
+    "note": " | Registry census 2027-01-01 (every Hyundai and Kia record of 2014-2026, counted by name, year, engine code and model code): 164 cars of 2016 and 6 cars named 'NIRO HYBRID' (2022) are this generation (model codes CC81C, CB81C). yearFrom moved to 2016, name added."
   },
   "vehicleType": "CAR",
-  "yearFrom": 2017,
+  "yearFrom": 2016,
   "yearTo": 2022,
   "engine": {
     "fuelType": "HYBRID",

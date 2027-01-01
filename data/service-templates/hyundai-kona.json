@@ -7,7 +7,16 @@
     ],
     "models": [
       "KONA HYBRID"
-    ]
+    ],
+    "modelCodes": [
+      "HC811",
+      "HB811",
+      "HE811"
+    ],
+    "strictYears": [
+      2023
+    ],
+    "note": " | Registry census 2027-01-01 (every Hyundai and Kia record of 2014-2026, counted by name, year, engine code and model code): this generation is model codes HC811, HB811, HE811 (engines G4LL, G4LM). In 2023 it is the smaller group (675 cars against 943 of the previous generation), so 2023 is a strict year."
   },
   "vehicleType": "CAR",
   "yearFrom": 2023,

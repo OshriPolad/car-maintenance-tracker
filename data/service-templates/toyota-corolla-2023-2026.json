@@ -16,9 +16,8 @@
       "COROLLA HEV",
       "COROLLA TS"
     ],
-    "note": "Names added on 2026-12-31 from registry counts (data.gov.il, model years 2019-2025, all with engine code 2ZR): COROLLA HB HSD (894 cars, sample model code ZWE211L), COROLLA HYBRID (569; ZWE211L to 2022, ZWE219L from 2023), COROLLA HEV (181, ZWE219L), COROLLA TS (363, ZWE219). NOT added: plain 'COROLLA' - 2,455 cars with engine 2ZR are this hybrid (sample ZWE211L), but the same name also carries the 1ZR and M15A petrol cars, and the matcher has no per-name engine filter. | Model codes added 2027-01-01 (registry field degem_nm, counted per name, year and engine): plain 'COROLLA' now matches this file only for a car whose model code starts with ZWE211 or ZWE219 (registry 2019-2026: about 2,500 such cars; the same name also carries the 1.5 petrol MZEA11, the previous-generation 1.6 ZRE181 and others, which stay unmatched). Cars under the file's own names with another model code (9 'COROLLA HYBRID' with ZVW51L) no longer match.",
+    "note": "Names added on 2026-12-31 from registry counts (data.gov.il, model years 2019-2025, all with engine code 2ZR): COROLLA HB HSD (894 cars, sample model code ZWE211L), COROLLA HYBRID (569; ZWE211L to 2022, ZWE219L from 2023), COROLLA HEV (181, ZWE219L), COROLLA TS (363, ZWE219). NOT added: plain 'COROLLA' - 2,455 cars with engine 2ZR are this hybrid (sample ZWE211L), but the same name also carries the 1ZR and M15A petrol cars, and the matcher has no per-name engine filter. | Model codes added 2027-01-01 (registry field degem_nm, counted per name, year and engine): plain 'COROLLA' now matches this file only for a car whose model code starts with ZWE211 or ZWE219 (registry 2019-2026: about 2,500 such cars; the same name also carries the 1.5 petrol MZEA11, the previous-generation 1.6 ZRE181 and others, which stay unmatched). Cars under the file's own names with another model code (9 'COROLLA HYBRID' with ZVW51L) no longer match. | 2027-01-01: the file now lists ZWE219 only; ZWE211 cars of 2023 go to toyota-corolla.json.",
     "modelCodes": [
-      "ZWE211",
       "ZWE219"
     ],
     "strictModels": [
@@ -996,7 +995,6 @@
     "Oil filter part number confirmed for this car",
     "Corolla 1.5 petrol (engine M15A, registered 2021-2024 as 'COROLLA SEDAN' / 'COROLLA', about 1,770 cars) has no file and no importer sheet was found for it",
     "The importer's books app still attaches the older ZWE211 sheet to 2024-2025; this file follows the registry model code instead",
-    "441 cars of 2023 with model code ZWE211L get this ZWE219 schedule",
     "Part prices were collected for the 2019 car; the importer's label 'COROLLA 2019 SED H' does not separate the two model codes",
     "e-Transaxle Fluid TE: no Israeli price"
   ],

@@ -27,8 +27,8 @@
       "model": "I20",
       "year": 2021,
       "registryFuel": "בנזין",
-      "expectedFile": "hyundai-i20-2022-2023.json",
-      "why": "a 2021 car stored without an engine code gets the new-generation file; with code G3LC (previous generation) it gets none"
+      "expectedFile": "hyundai-i20-1.0-tgdi.json",
+      "why": "2021 without codes: the larger group (5,211 cars against 643)"
     },
     {
       "make": "יונדאי הודו",
@@ -50,8 +50,8 @@
       "model": "KONA",
       "year": 2023,
       "registryFuel": "בנזין",
-      "expectedFile": null,
-      "why": "plain KONA is not the hybrid; only KONA HYBRID matches"
+      "expectedFile": "hyundai-kona-2021-2022.json",
+      "why": "2023 without codes: the larger group (1,513 cars of the earlier generation)"
     },
     {
       "make": "יונדאי ד. קורי",
@@ -65,7 +65,8 @@
       "model": "ELANTRA",
       "year": 2019,
       "registryFuel": "בנזין",
-      "expectedFile": "hyundai-elantra-2017-2020.json"
+      "expectedFile": "hyundai-elantra-2019-2021.json",
+      "why": "2019-2021 cars have their own file (spark plugs every 60,000 km in the importer book)"
     },
     {
       "make": "יונדאי צ'כיה",
@@ -525,7 +526,8 @@
       "year": 2021,
       "registryFuel": "בנזין",
       "engineCode": "G3LC",
-      "expectedFile": null
+      "expectedFile": "hyundai-i20-1.0-tgdi.json",
+      "why": "5,211 cars of 2021; the file now covers 2021"
     },
     {
       "make": "יונדאי טורקיה",
@@ -557,7 +559,8 @@
       "year": 2021,
       "registryFuel": "בנזין",
       "engineCode": "G4LA",
-      "expectedFile": null
+      "expectedFile": "kia-picanto-2017-2020.json",
+      "why": "5,178 cars of 2021; the file now covers 2021"
     },
     {
       "make": "מיצובישי יפן",
@@ -877,16 +880,6 @@
       "model": "RAV 4 HYBRID",
       "year": 2019,
       "registryFuel": "בנזין",
-      "engineCode": "2AR",
-      "modelCode": "AVA42L-ANXMBW",
-      "expectedFile": "toyota-rav4-2019-ava42.json",
-      "why": "183 cars of 2019 are still the previous generation"
-    },
-    {
-      "make": "טויוטה יפן",
-      "model": "RAV 4 HYBRID",
-      "year": 2019,
-      "registryFuel": "בנזין",
       "engineCode": "A25A",
       "modelCode": "AXAH52L-ANXMBW",
       "expectedFile": "toyota-rav4.json",
@@ -919,6 +912,650 @@
       "registryFuel": "בנזין",
       "expectedFile": "toyota-rav4.json",
       "why": "without a model code a 2019 car gets the new-generation file only"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "ELANTRA",
+      "year": 2016,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FG",
+      "modelCode": "D841C",
+      "expectedFile": "hyundai-elantra-2017-2020.json",
+      "why": "3,593 cars of 2016 are the same car"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "ELANTRA",
+      "year": 2021,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FG",
+      "modelCode": "D841C",
+      "expectedFile": "hyundai-elantra-2019-2021.json",
+      "why": "706 cars of 2021 are the same car; 2019-2021 cars have their own file (spark plugs every 60,000 km in the importer book)"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "ELANTRA",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FP",
+      "modelCode": "LR4AF",
+      "expectedFile": null,
+      "why": "next-generation petrol, 33 cars, no file"
+    },
+    {
+      "make": "יונדאי טורקיה",
+      "model": "I10",
+      "year": 2020,
+      "registryFuel": "בנזין",
+      "engineCode": "G4LA",
+      "modelCode": "A751C",
+      "expectedFile": "hyundai-i10.json",
+      "why": "388 cars of 2020 are still the old generation"
+    },
+    {
+      "make": "יונדאי טורקיה",
+      "model": "I10",
+      "year": 2020,
+      "registryFuel": "בנזין",
+      "engineCode": "G4LF",
+      "modelCode": "DN51E",
+      "expectedFile": "hyundai-i10-2020-2025.json",
+      "why": "new generation"
+    },
+    {
+      "make": "יונדאי טורקיה",
+      "model": "I10",
+      "year": 2020,
+      "registryFuel": "בנזין",
+      "expectedFile": "hyundai-i10-2020-2025.json",
+      "why": "2020 without codes: the new generation only (strict year in the old file)"
+    },
+    {
+      "make": "יונדאי טורקיה",
+      "model": "I20",
+      "year": 2021,
+      "registryFuel": "בנזין",
+      "engineCode": "G3LC",
+      "modelCode": "B351A",
+      "expectedFile": "hyundai-i20-1.0-tgdi.json",
+      "why": "5,211 cars of 2021 had no file"
+    },
+    {
+      "make": "יונדאי טורקיה",
+      "model": "I20",
+      "year": 2021,
+      "registryFuel": "בנזין",
+      "engineCode": "G3LE",
+      "modelCode": "BN51G",
+      "expectedFile": "hyundai-i20-2022-2023.json",
+      "why": "new generation, 643 cars of 2021"
+    },
+    {
+      "make": "יונדאי טורקיה",
+      "model": "I20",
+      "year": 2018,
+      "registryFuel": "בנזין",
+      "engineCode": "G3LC",
+      "modelCode": "B351A",
+      "expectedFile": "hyundai-i20-1.0-tgdi.json",
+      "why": "7 turbo cars of 2018"
+    },
+    {
+      "make": "יונדאי טורקיה",
+      "model": "I20",
+      "year": 2017,
+      "registryFuel": "בנזין",
+      "engineCode": "G4LC",
+      "modelCode": "B351C",
+      "expectedFile": "hyundai-i20.json",
+      "why": "1.4"
+    },
+    {
+      "make": "יונדאי טורקיה",
+      "model": "I20",
+      "year": 2015,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FA",
+      "modelCode": "BB51C",
+      "expectedFile": null,
+      "why": "previous generation sold into 2015; no file"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "IONIQ HYBRID",
+      "year": 2023,
+      "registryFuel": "בנזין",
+      "engineCode": "G4LE",
+      "modelCode": "C851CG",
+      "expectedFile": "hyundai-ioniq.json",
+      "why": "17 cars of 2023"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "KONA",
+      "year": 2021,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FJ",
+      "modelCode": "K3815",
+      "expectedFile": "hyundai-kona-2018-2020.json",
+      "why": "187 cars of 2021 with the earlier engine"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "KONA",
+      "year": 2021,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FP",
+      "modelCode": "K2813",
+      "expectedFile": "hyundai-kona-2021-2022.json",
+      "why": "facelift engine"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "KONA",
+      "year": 2023,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FP",
+      "modelCode": "K2813",
+      "expectedFile": "hyundai-kona-2021-2022.json",
+      "why": "1,513 cars of 2023 are still this generation"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "KONA",
+      "year": 2023,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FP",
+      "modelCode": "HC813",
+      "expectedFile": null,
+      "why": "next generation, same engine code; no file"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "KONA",
+      "year": 2022,
+      "registryFuel": "חשמל",
+      "engineCode": "EM16",
+      "modelCode": "K281H",
+      "expectedFile": null,
+      "why": "electric"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "KONA HYBRID",
+      "year": 2023,
+      "registryFuel": "בנזין",
+      "engineCode": "G4LE",
+      "modelCode": "K281E",
+      "expectedFile": "hyundai-kona-hybrid-2020-2022.json",
+      "why": "943 cars of 2023 are still the old generation"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "KONA HYBRID",
+      "year": 2023,
+      "registryFuel": "בנזין",
+      "engineCode": "G4LL",
+      "modelCode": "HC811",
+      "expectedFile": "hyundai-kona.json",
+      "why": "new generation in 2023"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "KONA HYBRID",
+      "year": 2023,
+      "registryFuel": "בנזין",
+      "expectedFile": "hyundai-kona-hybrid-2020-2022.json",
+      "why": "2023 without codes: the larger group"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "KONA HYBRID",
+      "year": 2026,
+      "registryFuel": "בנזין",
+      "engineCode": "G4LM",
+      "modelCode": "HB811",
+      "expectedFile": "hyundai-kona.json",
+      "why": "2026 engine code"
+    },
+    {
+      "make": "יונדאי צ'כיה",
+      "model": "TUCSON",
+      "year": 2021,
+      "registryFuel": "בנזין",
+      "engineCode": "G4NA",
+      "modelCode": "J3813",
+      "expectedFile": "hyundai-tucson.json",
+      "why": "373 cars of 2021 are still the old generation"
+    },
+    {
+      "make": "יונדאי צ'כיה",
+      "model": "TUCSON",
+      "year": 2021,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FP",
+      "modelCode": "JB81B",
+      "expectedFile": "hyundai-tucson-2021-2025.json",
+      "why": "new generation 1.6 turbo"
+    },
+    {
+      "make": "יונדאי צ'כיה",
+      "model": "TUCSON",
+      "year": 2015,
+      "registryFuel": "בנזין",
+      "engineCode": "G4NA",
+      "modelCode": "J3813",
+      "expectedFile": "hyundai-tucson.json",
+      "why": "515 cars of 2015"
+    },
+    {
+      "make": "יונדאי צ'כיה",
+      "model": "TUCSON",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "engineCode": "G4NL",
+      "modelCode": "JB81D",
+      "expectedFile": null,
+      "why": "new generation 2.0; no file"
+    },
+    {
+      "make": "יונדאי צ'כיה",
+      "model": "TUCSON HEV",
+      "year": 2026,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FZ",
+      "modelCode": "JB811",
+      "expectedFile": "hyundai-tucson-hybrid-2025-2026.json",
+      "why": "hybrid under another name"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "NIRO",
+      "year": 2016,
+      "registryFuel": "בנזין",
+      "engineCode": "G4LE",
+      "modelCode": "CC81CG",
+      "expectedFile": "kia-niro.json",
+      "why": "164 cars of 2016"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "NIRO HYBRID",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "engineCode": "G4LE",
+      "modelCode": "CC81CG",
+      "expectedFile": "kia-niro.json",
+      "why": "old generation under another name"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "NIRO HYBRID",
+      "year": 2024,
+      "registryFuel": "בנזין",
+      "engineCode": "G4LL",
+      "modelCode": "CP81E",
+      "expectedFile": "kia-niro-2024-2026.json",
+      "why": "new generation under another name"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "NIRO HEV",
+      "year": 2023,
+      "registryFuel": "בנזין",
+      "engineCode": "G4LL",
+      "modelCode": "CR81EG",
+      "expectedFile": "kia-niro-2024-2026.json",
+      "why": "5 cars of 2023"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "PICANTO",
+      "year": 2021,
+      "registryFuel": "בנזין",
+      "engineCode": "G4LA",
+      "modelCode": "B3512B",
+      "expectedFile": "kia-picanto-2017-2020.json",
+      "why": "5,178 cars of 2021 had no file"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "PICANTO",
+      "year": 2021,
+      "registryFuel": "בנזין",
+      "engineCode": "G4LF",
+      "modelCode": "B351AJ",
+      "expectedFile": "kia-picanto-2021-2024.json",
+      "why": "new engine"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "PICANTO",
+      "year": 2021,
+      "registryFuel": "בנזין",
+      "expectedFile": "kia-picanto-2021-2024.json",
+      "why": "2021 without codes: the new engine only (strict year in the old file)"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "PICANTO",
+      "year": 2026,
+      "registryFuel": "בנזין",
+      "engineCode": "G3LG",
+      "modelCode": "B351B",
+      "expectedFile": null,
+      "why": "new 1.0 engine of 2026; no file"
+    },
+    {
+      "make": "קיה סלובקיה",
+      "model": "SPORTAGE",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FJ",
+      "modelCode": "PG816G",
+      "expectedFile": "kia-sportage.json",
+      "why": "986 cars of 2022 are still the old generation"
+    },
+    {
+      "make": "קיה סלובקיה",
+      "model": "SPORTAGE",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "engineCode": "G4NA",
+      "modelCode": "PG81AB",
+      "expectedFile": "kia-sportage.json",
+      "why": "old generation 2.0 in 2022"
+    },
+    {
+      "make": "קיה סלובקיה",
+      "model": "SPORTAGE",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "engineCode": "G4NL",
+      "modelCode": "PU81DB",
+      "expectedFile": "kia-sportage-2.0-2022-2024.json",
+      "why": "new generation 2.0"
+    },
+    {
+      "make": "קיה סלובקיה",
+      "model": "SPORTAGE",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FP",
+      "modelCode": "PV81BG",
+      "expectedFile": "kia-sportage-2022-2026.json",
+      "why": "new generation 1.6 turbo"
+    },
+    {
+      "make": "קיה סלובקיה",
+      "model": "SPORTAGE",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FT",
+      "modelCode": "PV81GB",
+      "expectedFile": null,
+      "why": "hybrid engine under the plain name; no file"
+    },
+    {
+      "make": "קיה סלובקיה",
+      "model": "SPORTAGE",
+      "year": 2021,
+      "registryFuel": "דיזל",
+      "engineCode": "D4FE",
+      "modelCode": "PG812G",
+      "expectedFile": null,
+      "why": "diesel; the file is petrol"
+    },
+    {
+      "make": "טויוטה יפן",
+      "model": "RAV 4 HYBRID",
+      "year": 2019,
+      "registryFuel": "בנזין",
+      "engineCode": "2AR",
+      "modelCode": "AVA42L-ANXMBW",
+      "expectedFile": "toyota-rav4-2017-2018.json",
+      "why": "183 cars of 2019 are still the previous generation"
+    },
+    {
+      "make": "טויוטה טורקיה",
+      "model": "COROLLA SDN HSD",
+      "year": 2023,
+      "registryFuel": "בנזין",
+      "engineCode": "2ZR",
+      "modelCode": "ZWE211L-DEXNBW",
+      "expectedFile": "toyota-corolla.json",
+      "why": "480 cars of 2023 still carry ZWE211"
+    },
+    {
+      "make": "טויוטה טורקיה",
+      "model": "COROLLA SDN HSD",
+      "year": 2023,
+      "registryFuel": "בנזין",
+      "engineCode": "2ZR",
+      "modelCode": "ZWE219L-DEXNBW",
+      "expectedFile": "toyota-corolla-2023-2026.json",
+      "why": "facelift"
+    },
+    {
+      "make": "טויוטה צרפת",
+      "model": "YARIS",
+      "year": 2017,
+      "registryFuel": "בנזין",
+      "expectedFile": "toyota-yaris.json",
+      "why": "2017 without an engine code: the 1.3 file only"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "ELANTRA",
+      "year": 2018,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FG",
+      "modelCode": "D841C",
+      "expectedFile": "hyundai-elantra-2017-2020.json",
+      "why": "2016-2018 book"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "ELANTRA",
+      "year": 2020,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FG",
+      "modelCode": "D841C",
+      "expectedFile": "hyundai-elantra-2019-2021.json",
+      "why": "2019-2021 book"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "ELANTRA HEV",
+      "year": 2023,
+      "registryFuel": "בנזין",
+      "engineCode": "G4LE",
+      "modelCode": "LS4AJ",
+      "expectedFile": "hyundai-elantra.json",
+      "why": "earlier model code"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "ELANTRA HEV",
+      "year": 2024,
+      "registryFuel": "בנזין",
+      "engineCode": "G4LE",
+      "modelCode": "LS4AJ",
+      "expectedFile": "hyundai-elantra.json",
+      "why": "2024 car that still carries the earlier model code"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "ELANTRA HEV",
+      "year": 2024,
+      "registryFuel": "בנזין",
+      "engineCode": "G4LE",
+      "modelCode": "LS4DJ",
+      "expectedFile": "hyundai-elantra-hybrid-2024-2026.json",
+      "why": "facelift model code in the shared year"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "ELANTRA HEV",
+      "year": 2025,
+      "registryFuel": "בנזין",
+      "engineCode": "G4LE",
+      "modelCode": "LS4DJ",
+      "expectedFile": "hyundai-elantra-hybrid-2024-2026.json",
+      "why": "facelift"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "ELANTRA HEV",
+      "year": 2024,
+      "registryFuel": "בנזין",
+      "expectedFile": "hyundai-elantra-hybrid-2024-2026.json",
+      "why": "no codes stored: goes with the larger 2024 group (LS4DJ, 6,768 of 8,144 cars)"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "VENUE",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FM",
+      "modelCode": "RC813",
+      "expectedFile": "hyundai-venue-2020-2024.json",
+      "why": "3,045 cars"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "VENUE",
+      "year": 2024,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FM",
+      "modelCode": "RC813",
+      "expectedFile": "hyundai-venue-2020-2024.json",
+      "why": "1,550 cars of 2024 with the earlier model code"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "VENUE",
+      "year": 2024,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FM",
+      "modelCode": "RB8A3",
+      "expectedFile": "hyundai-venue-2024-2026.json",
+      "why": "1,071 cars of 2024 with the new model code"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "VENUE",
+      "year": 2025,
+      "registryFuel": "בנזין",
+      "engineCode": "G4FM",
+      "modelCode": "RB8A3",
+      "expectedFile": "hyundai-venue-2024-2026.json",
+      "why": "5,519 cars"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "VENUE",
+      "year": 2024,
+      "registryFuel": "בנזין",
+      "expectedFile": "hyundai-venue-2020-2024.json",
+      "why": "no codes stored: goes with the larger 2024 group (RC813, 1,550 of 2,621 cars)"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "SELTOS",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "engineCode": "G4NH",
+      "modelCode": "EP2AA",
+      "expectedFile": "kia-seltos-2020-2026.json",
+      "why": "5,255 cars"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "SELTOS",
+      "year": 2025,
+      "registryFuel": "בנזין",
+      "engineCode": "G4NH",
+      "modelCode": "EN2AA",
+      "expectedFile": "kia-seltos-2020-2026.json",
+      "why": "model code EN2AA"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "STONIC",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "engineCode": "G3LE",
+      "modelCode": "D6817",
+      "expectedFile": "kia-stonic-1.0-tgdi-2020-2026.json",
+      "why": "1.0 T-GDi"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "STONIC",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "engineCode": "G4LC",
+      "modelCode": "D6814",
+      "expectedFile": null,
+      "why": "1.4 petrol, no file"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "STONIC",
+      "year": 2019,
+      "registryFuel": "בנזין",
+      "engineCode": "G3LC",
+      "modelCode": "D6811",
+      "expectedFile": null,
+      "why": "earlier 1.0 engine, no file"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "STONIC",
+      "year": 2026,
+      "registryFuel": "בנזין",
+      "engineCode": "G3LH",
+      "modelCode": "D6817",
+      "expectedFile": null,
+      "why": "2026 engine, no file"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "STONIC",
+      "year": 2023,
+      "registryFuel": "בנזין",
+      "expectedFile": null,
+      "why": "no engine code stored; the file needs one"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "PICANTO",
+      "year": 2015,
+      "registryFuel": "בנזין",
+      "engineCode": "G4LA",
+      "modelCode": "BX512",
+      "expectedFile": "kia-picanto-2011-2016.json",
+      "why": "second generation"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "PICANTO",
+      "year": 2012,
+      "registryFuel": "בנזין",
+      "expectedFile": "kia-picanto-2011-2016.json",
+      "why": "hand-typed car, no codes"
+    },
+    {
+      "make": "יונדאי ד. קורי",
+      "model": "ELANTRA HYBRID",
+      "year": 2022,
+      "registryFuel": "בנזין",
+      "engineCode": "G4LE",
+      "modelCode": "LN4",
+      "expectedFile": "hyundai-elantra.json",
+      "why": "9 cars stored with the short code LN4"
     }
   ]
 }

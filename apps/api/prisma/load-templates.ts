@@ -37,6 +37,7 @@ type TemplateData = Pick<
   | "engineCodeRequired"
   | "registryModelCodes"
   | "registryStrictModels"
+  | "registryStrictYears"
   | "vehicleType"
   | "name"
   | "intervalKm"
@@ -62,6 +63,7 @@ const DATA_FIELDS = [
   "engineCodeRequired",
   "registryModelCodes",
   "registryStrictModels",
+  "registryStrictYears",
   "vehicleType",
   "name",
   "intervalKm",
@@ -131,6 +133,11 @@ function dataIsEqual(
     ) {
       return equalStringArrays(left as string[], right as string[]);
     }
+    if (field === "registryStrictYears") {
+      const a = left as number[];
+      const b = right as number[];
+      return a.length === b.length && a.every((value, index) => value === b[index]);
+    }
     if (field === "parts" || field === "cost") {
       return equalJson(left, right);
     }
@@ -146,6 +153,7 @@ function templateData(row: DesiredTemplate): TemplateData {
     engineCodeRequired: row.engineCodeRequired,
     registryModelCodes: row.registryModelCodes,
     registryStrictModels: row.registryStrictModels,
+    registryStrictYears: row.registryStrictYears,
     vehicleType: row.vehicleType,
     name: row.name,
     intervalKm: row.intervalKm,
@@ -201,6 +209,7 @@ export async function loadTemplates(
         engineCodeRequired: file.registry.engineCodeRequired === true,
         registryModelCodes: (file.registry.modelCodes ?? []).map((c) => c.trim().toUpperCase()),
         registryStrictModels: (file.registry.strictModels ?? []).map((m) => m.trim()),
+        registryStrictYears: [...(file.registry.strictYears ?? [])].sort((a, b) => a - b),
         vehicleType,
         name: svc.name,
         intervalKm: svc.intervalKm ?? null,

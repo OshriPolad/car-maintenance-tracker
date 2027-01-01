@@ -117,6 +117,7 @@ describe("PlateLookupService", () => {
       vehicleType: "MOTORCYCLE",
       fuelType: "PETROL",
       testValidUntil: null,
+      modelCode: "TL",
     });
     expect(global.fetch).toHaveBeenCalledTimes(2);
   });

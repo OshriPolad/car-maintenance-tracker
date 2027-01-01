@@ -42,6 +42,7 @@ describe("data-gov-mapper", () => {
       vehicleType: "MOTORCYCLE",
       fuelType: "PETROL",
       testValidUntil: null,
+      modelCode: "TL",
     });
   });
 

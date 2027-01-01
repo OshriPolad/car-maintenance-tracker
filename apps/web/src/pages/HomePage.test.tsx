@@ -12,6 +12,9 @@ describe("HomePage", () => {
     expect(screen.getByRole("link", { name: "הרשמה" }).getAttribute("href")).toBe("/register");
     expect(screen.getByRole("link", { name: "התחברות" }).getAttribute("href")).toBe("/login");
     expect(screen.queryByText("System status")).toBeNull();
+    expect(screen.getByRole("link", { name: "איך אנחנו מעריכים?" }).getAttribute("href")).toBe(
+      "/estimates",
+    );
   });
 
   it("H2: sends a logged-in user to the dashboard", async () => {

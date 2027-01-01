@@ -417,7 +417,7 @@ describe("validate-templates", () => {
     expect(res.errors).toContain("'verified' is true but no service has an interval");
   });
 
-  it("V28: model codes and strict names pass; strict names may stand alone", () => {
+  it("V29: model codes and strict names pass; strict names may stand alone", () => {
     const withBoth = baseFile({
       registry: {
         makes: ["TEST"],
@@ -434,7 +434,7 @@ describe("validate-templates", () => {
     expect(validateTemplateObject("test.json", strictOnly).errors).toEqual([]);
   });
 
-  it("V29: strict names without model codes fail", () => {
+  it("V30: strict names without model codes fail", () => {
     const res = validateTemplateObject(
       "test.json",
       baseFile({ registry: { makes: ["TEST"], models: ["MODEL X"], strictModels: ["MODEL"] } }),
@@ -442,7 +442,7 @@ describe("validate-templates", () => {
     expect(res.errors).toContain("[test.json] 'registry.strictModels' needs 'registry.modelCodes'");
   });
 
-  it("V30: an empty models list without strict names fails", () => {
+  it("V31: an empty models list without strict names fails", () => {
     const res = validateTemplateObject(
       "test.json",
       baseFile({ registry: { makes: ["TEST"], models: [] } }),
@@ -452,7 +452,7 @@ describe("validate-templates", () => {
     );
   });
 
-  it("V31: strict years pass inside the year range with codes, fail outside it or without codes", () => {
+  it("V32: strict years pass inside the year range with codes, fail outside it or without codes", () => {
     const ok = baseFile({
       yearFrom: 2019,
       yearTo: 2021,

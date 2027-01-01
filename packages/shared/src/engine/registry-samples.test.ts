@@ -21,6 +21,7 @@ interface TemplateFile {
     engineCodeRequired?: boolean;
     modelCodes?: string[];
     strictModels?: string[];
+    strictYears?: number[];
   };
   yearFrom: number;
   yearTo: number;
@@ -64,6 +65,7 @@ const templates = readdirSync(DATA_DIR)
       engineCodeRequired: data.registry.engineCodeRequired,
       registryModelCodes: data.registry.modelCodes ?? [],
       registryStrictModels: data.registry.strictModels ?? [],
+      registryStrictYears: data.registry.strictYears ?? [],
       yearFrom: data.yearFrom,
       yearTo: data.yearTo,
       fuelType: data.engine.fuelType,

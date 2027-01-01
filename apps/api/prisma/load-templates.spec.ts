@@ -18,6 +18,7 @@ type DataRow = {
   engineCodeRequired: boolean;
   registryModelCodes: string[];
   registryStrictModels: string[];
+  registryStrictYears: number[];
   vehicleType: string;
   name: string;
   intervalKm: number | null;
@@ -108,6 +109,7 @@ describe("load-templates", () => {
       engineCodeRequired: false,
       registryModelCodes: [],
       registryStrictModels: [],
+      registryStrictYears: [],
       vehicleType: file.vehicleType,
       name: service.name,
       intervalKm: service.intervalKm ?? null,

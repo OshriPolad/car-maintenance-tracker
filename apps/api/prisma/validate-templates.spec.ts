@@ -451,4 +451,33 @@ describe("validate-templates", () => {
       true,
     );
   });
+
+  it("V31: strict years pass inside the year range with codes, fail outside it or without codes", () => {
+    const ok = baseFile({
+      yearFrom: 2019,
+      yearTo: 2021,
+      registry: { makes: ["TEST"], models: ["MODEL"], engineCodes: ["ABC"], strictYears: [2021] },
+    });
+    expect(validateTemplateObject("test.json", ok).errors).toEqual([]);
+
+    const outside = baseFile({
+      yearFrom: 2019,
+      yearTo: 2021,
+      registry: { makes: ["TEST"], models: ["MODEL"], engineCodes: ["ABC"], strictYears: [2022] },
+    });
+    expect(
+      validateTemplateObject("test.json", outside).errors.some((e) =>
+        e.includes("'registry.strictYears' must be a non-empty array of years"),
+      ),
+    ).toBe(true);
+
+    const noCodes = baseFile({
+      yearFrom: 2019,
+      yearTo: 2021,
+      registry: { makes: ["TEST"], models: ["MODEL"], strictYears: [2021] },
+    });
+    expect(validateTemplateObject("test.json", noCodes).errors).toContain(
+      "[test.json] 'registry.strictYears' needs 'registry.modelCodes' or 'registry.engineCodes'",
+    );
+  });
 });

@@ -174,6 +174,7 @@ function makeTemplate(
     engineCodeRequired: false,
     registryModelCodes: [],
     registryStrictModels: [],
+    registryStrictYears: [],
     vehicleType: "CAR",
     yearFrom: 2019,
     yearTo: 2025,

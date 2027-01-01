@@ -91,6 +91,33 @@ export function isModelCodeCompatible(
 }
 
 /**
+ * Strict-year rule. Two generations of a car are often registered under one name in the same
+ * model year (a 2021 "PICANTO" is the old engine or the new one). The file of the smaller
+ * group lists that year in registryStrictYears: in such a year it matches only a vehicle
+ * that carries one of the file's codes, so a vehicle without codes still gets exactly one
+ * file (the other generation's). A vehicle with a model code is judged by it when the file
+ * lists model codes; otherwise the engine code decides, when the file lists engine codes.
+ */
+export function passesStrictYear(
+  template: Pick<
+    ServiceTemplate,
+    "registryStrictYears" | "registryModelCodes" | "registryEngineCodes"
+  >,
+  vehicle: Pick<Vehicle, "year"> & Partial<Pick<Vehicle, "engineCode" | "modelCode">>,
+): boolean {
+  if (!(template.registryStrictYears ?? []).includes(vehicle.year)) return true;
+  const listsModelCodes = (template.registryModelCodes ?? []).length > 0;
+  if (listsModelCodes && normalizeModelCode(vehicle.modelCode).length > 0) {
+    return hasListedModelCode(template, vehicle.modelCode);
+  }
+  const vehicleCode = (vehicle.engineCode ?? "").trim().toUpperCase();
+  if (vehicleCode.length === 0) return false;
+  return (template.registryEngineCodes ?? []).some(
+    (code) => code.trim().toUpperCase() === vehicleCode,
+  );
+}
+
+/**
  * Finds all service template rows matching a vehicle by:
  * 1. Year within [yearFrom, yearTo] and a compatible fuelType (see isFuelCompatible).
  * 2. Registry match: normalized vehicle.make starts with one of registryMakes,
@@ -99,6 +126,7 @@ export function isModelCodeCompatible(
  *    Falls back to exact normalized make/model match so existing seed data still works.
  * 3. Engine code, when the file lists codes (see isEngineCompatible).
  * 4. Model code, when the file lists codes (see isModelCodeCompatible).
+ * 5. Strict years, when the file lists any (see passesStrictYear).
  */
 export function findTemplatesForVehicle<
   T extends Pick<
@@ -111,6 +139,7 @@ export function findTemplatesForVehicle<
     | "engineCodeRequired"
     | "registryModelCodes"
     | "registryStrictModels"
+    | "registryStrictYears"
     | "yearFrom"
     | "yearTo"
     | "fuelType"
@@ -130,6 +159,9 @@ export function findTemplatesForVehicle<
       return false;
     }
     if (!isModelCodeCompatible(t, vehicle.modelCode)) {
+      return false;
+    }
+    if (!passesStrictYear(t, vehicle)) {
       return false;
     }
 

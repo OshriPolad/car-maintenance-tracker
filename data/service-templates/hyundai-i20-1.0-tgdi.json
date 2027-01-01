@@ -7,11 +7,21 @@
     ],
     "models": [
       "I20"
+    ],
+    "modelCodes": [
+      "B351A"
+    ],
+    "strictYears": [
+      2018
+    ],
+    "note": " | Registry census 2027-01-01 (every Hyundai and Kia record of 2014-2026, counted by name, year, engine code and model code): the 1.0 T-GDi (G3LC, model code B351A) is registered 2018-2021: 5,211 cars of 2021 matched no file. Years widened to 2018-2021; 2018 is a strict year (7 cars).",
+    "engineCodes": [
+      "G3LC"
     ]
   },
   "vehicleType": "CAR",
-  "yearFrom": 2019,
-  "yearTo": 2020,
+  "yearFrom": 2018,
+  "yearTo": 2021,
   "engine": {
     "fuelType": "PETROL",
     "displacementCc": 998,

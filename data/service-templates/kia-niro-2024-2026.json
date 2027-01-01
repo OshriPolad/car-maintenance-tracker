@@ -7,11 +7,17 @@
     ],
     "models": [
       "NIRO HEV",
-      "NIRO"
-    ]
+      "NIRO",
+      "NIRO HYBRID"
+    ],
+    "modelCodes": [
+      "CP81E",
+      "CR81E"
+    ],
+    "note": " | Registry census 2027-01-01 (every Hyundai and Kia record of 2014-2026, counted by name, year, engine code and model code): 5 'NIRO HEV' cars of 2023 and 21 cars named 'NIRO HYBRID' (2023-2024) are this generation (model codes CP81E, CR81E). yearFrom moved to 2023, name added."
   },
   "vehicleType": "CAR",
-  "yearFrom": 2024,
+  "yearFrom": 2023,
   "yearTo": 2026,
   "engine": {
     "fuelType": "HYBRID",

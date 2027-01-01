@@ -107,6 +107,11 @@ export interface ServiceTemplate {
   registryModelCodes?: string[];
   /** Registry names that match this file only for a vehicle whose model code is listed. */
   registryStrictModels?: string[];
+  /**
+   * Model years in which this file matches only a vehicle whose model code (or, when the file
+   * lists no model codes, engine code) is one of the listed codes.
+   */
+  registryStrictYears?: number[];
   vehicleType?: VehicleType;
   yearFrom: number;
   yearTo: number;

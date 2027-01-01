@@ -6,8 +6,10 @@
       "יונדאי"
     ],
     "models": [
-      "TUCSON HYBRID"
-    ]
+      "TUCSON HYBRID",
+      "TUCSON HEV"
+    ],
+    "note": " | Registry census 2027-01-01 (every Hyundai and Kia record of 2014-2026, counted by name, year, engine code and model code): 14 cars are registered as 'TUCSON HEV'; name added."
   },
   "vehicleType": "CAR",
   "yearFrom": 2025,

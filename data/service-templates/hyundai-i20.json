@@ -7,7 +7,12 @@
     ],
     "models": [
       "I20"
-    ]
+    ],
+    "modelCodes": [
+      "B351C",
+      "B151B"
+    ],
+    "note": " | Registry census 2027-01-01 (every Hyundai and Kia record of 2014-2026, counted by name, year, engine code and model code): this generation with the 1.4 and 1.25 engines is model codes B351C and B151B (2015-2018). The 111 cars of 2015 from the previous generation (BB51C, BA51B) and the 7 turbo cars of 2018 (B351A) no longer match this file."
   },
   "vehicleType": "CAR",
   "yearFrom": 2015,

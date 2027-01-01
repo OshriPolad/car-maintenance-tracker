@@ -197,3 +197,10 @@ how many parts got a price, what is missing, and anything you are unsure about.
 - A vehicle file can now list `registry.modelCodes` (prefixes of the registry field `degem_nm`, such as `ZWE211`) and `registry.strictModels` (registry names that match the file only for a car with one of those model codes). Use them when one registry name and engine code cover two different cars (plain `YARIS` with M15A is the petrol car or the hybrid; plain `COROLLA` carries four cars).
 - `registry.models` stay lenient: a car saved without a model code still matches them. A name that must never match without a model code goes in `strictModels`; a file may list only strict names (`models: []`).
 - Engine codes in the registry are full of typos (`2ZRW552416`, `ZZR`, `94171`); the model code is the more reliable key. Count name x year x engine x model code before writing the registry block, and take every sample in `_registry-samples.json` from a real record, with its `modelCode`.
+
+## Registry census per make (2027-01-01)
+
+- Before any price work on a make, pull every registry record of its makers for the model years in scope and count name x year x engine code x model code. For Hyundai and Kia (812,662 cars, 2014-2026) this took minutes and showed about 18,600 cars that matched no file only because a file's year range stopped one year early.
+- A generation does not end on a calendar year: the old and the new car are registered side by side for one or two model years (Picanto 2021: 5,178 old engine, 5,869 new). Give the year to both files and list it in `registry.strictYears` of the smaller group, so a vehicle without codes still gets exactly one file.
+- Simulate the matcher over the whole census before and after a change and read the transitions (none -> file, file -> other file, file -> none). A change is ready when no car matches two files and every "file -> none" line is intended.
+- Take `yearFrom` / `yearTo` from the registry counts of the file's model code, not from launch articles.

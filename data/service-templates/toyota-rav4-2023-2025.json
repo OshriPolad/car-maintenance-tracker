@@ -1,0 +1,862 @@
+{
+  "make": "Toyota",
+  "model": "RAV4",
+  "registry": {
+    "makes": [
+      "טויוטה"
+    ],
+    "models": [
+      "RAV 4 HYBRID",
+      "RAV4 HYBRID",
+      "RAV4 HSD"
+    ]
+  },
+  "vehicleType": "CAR",
+  "yearFrom": 2023,
+  "yearTo": 2025,
+  "engine": {
+    "fuelType": "HYBRID",
+    "displacementCc": 2487,
+    "engineCode": "A25A-FXS",
+    "transmission": "e-CVT (power-split hybrid transaxle), 2WD or 4x4 with rear electric motor",
+    "note": "5th generation (XA50), on sale in Israel from January 2019 (s4). Chosen because the 2.5 hybrid dominates Israeli deliveries: in 2020 the three top versions were all 2.5 hybrid (about 70% of 5,198 deliveries) while the best-selling 2.0 petrol trim had 8% (s3). Engine code A25A-FXS and model codes AXAH52 (FWD) / AXAH54 (4WD) are shown in the Japan-market owner's manual (s7). Opened sources print the displacement only as '2.5 L'; the exact 2487 cc figure was NOT shown by an opened source and should be verified. Other Israeli versions not covered here: 5th-gen 2.0 petrol CVT (175 hp, Experience/Extreme trims), 2.5 plug-in hybrid 4x4 (from April 2021), and the 4th generation XA40 2013-2018 (2.0 petrol CVT, later 2.5 hybrid with engine 2AR-FXE). A new-generation RAV4 is listed for model year 2026 on Israeli sites, so yearTo is set to 2025. 2,487 cc is printed in the importer's brochure."
+  },
+  "israelInterval": {
+    "firstAtKm": null,
+    "km": 15000,
+    "months": 12,
+    "source": "s24",
+    "note": "Importer maintenance sheet for the RAV4 HV, July 2023: every column is 15,000 km / 12 months [s24]."
+  },
+  "collectedBy": "Oshri (research agents with Claude, independently re-checked)",
+  "collectedAt": "2026-12-02",
+  "verified": false,
+  "sources": [
+    {
+      "id": "s1",
+      "type": "importer",
+      "title": "Toyota Israel - service booking page (general interval for Toyota models)",
+      "url": "https://www.toyota.co.il/servicebooking",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s2",
+      "type": "importer",
+      "title": "Toyota Israel (Union Motors) RAV4 Hybrid spec sheet / brochure PDF",
+      "url": "https://union-motors.toyota.co.il/public-pdf/rav4mifrat.pdf",
+      "access": "opened",
+      "date": "circa 2019 (footer date garbled)"
+    },
+    {
+      "id": "s3",
+      "type": "press",
+      "title": "carzone.co.il - Toyota RAV4 2020, deliveries by version",
+      "url": "https://www.carzone.co.il/Toyota/RAV4/2020/",
+      "access": "opened",
+      "date": "2020 model year"
+    },
+    {
+      "id": "s4",
+      "type": "press",
+      "title": "auto.co.il - Toyota RAV4 2021 versions and specs",
+      "url": "https://www.auto.co.il/cars/toyota/rav4/2021/",
+      "access": "opened",
+      "date": "2021 model year"
+    },
+    {
+      "id": "s5",
+      "type": "official manual",
+      "title": "Louwman (Toyota Netherlands importer) - RAV4 from MY2019 maintenance contents and price indication (RAV4 Hybrid 2WD / RAV4 2WD), km",
+      "url": "https://www.louwman.nl/uploads/onderhoud/onderhoudsprijzen/Onderhoudsprijzen-Toyota/onderhoud%20RAV4%202019.pdf",
+      "access": "opened",
+      "date": "2019-02"
+    },
+    {
+      "id": "s6",
+      "type": "press",
+      "title": "maintenanceschedule.com - Toyota RAV4 Hybrid 5th gen (2019-2025), Europe/APAC schedule in km (third-party summary of Toyota warranty & maintenance guides)",
+      "url": "https://maintenanceschedule.com/toyota-rav4-hybrid-5th-gen-2019/",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s7",
+      "type": "official manual",
+      "title": "Toyota Japan online owner's manual - RAV4 HEV (AXAH52/AXAH54, A25A-FXS), service data page",
+      "url": "https://manual.toyota.jp/rav4/2210/hev/ja_JP/contents/vhch08se010401.php",
+      "access": "opened",
+      "date": "2022-10 edition"
+    },
+    {
+      "id": "s8",
+      "type": "official manual",
+      "title": "Toyota New Zealand - generic petrol-hybrid service requirements (RAV4 not named), km",
+      "url": "https://www.toyota.co.nz/globalassets/owners/servicing-your-toyota/toyota-petrol-hybrid-service-requirements.pdf",
+      "access": "opened",
+      "date": "2023-09"
+    },
+    {
+      "id": "s9",
+      "type": "official manual",
+      "title": "Toyota USA - 2022 RAV4 Hybrid Warranty & Maintenance Guide (MILES; used only as a cross-check, not for intervals)",
+      "url": "https://www.toyota.com/content/dam/toyota/brochures/pdf/2022/T-MMS-22RAV4HV.pdf",
+      "access": "opened",
+      "date": "2022"
+    },
+    {
+      "id": "s10",
+      "type": "official manual",
+      "title": "Toyota Europe maintenance schedule - RAV4 4th gen (XA40, incl. 2AR-FXE hybrid), 15,000 km / 9,000 miles. Previous generation; context only",
+      "url": "https://www.toyota-tech.eu/MS/PDFS/8e20b669c21e4dfeab90dfca2c2230e5.pdf",
+      "access": "opened",
+      "date": "2017-08-21"
+    },
+    {
+      "id": "s11",
+      "type": "garage price list",
+      "title": "AD Raanana garage - home page promotion: service for a Japanese or Korean car",
+      "url": "https://www.ad-raanana.co.il",
+      "access": "opened",
+      "date": "2026-10-14"
+    },
+    {
+      "id": "s12",
+      "type": "parts shop",
+      "title": "bestparts.co.il - home page (no RAV4-specific parts listed; original Toyota 5W-30 4 L oil shown)",
+      "url": "https://www.bestparts.co.il",
+      "access": "opened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s13",
+      "type": "garage price list",
+      "title": "AD Raanana - Toyota RAV4 petrol/hybrid service",
+      "url": "https://ad-raanana.co.il/%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%A8%D7%90%D7%91-4-%D7%91%D7%A0%D7%96%D7%99%D7%9F-%D7%94%D7%99%D7%91%D7%A8%D7%99%D7%93%D7%99/",
+      "access": "opened by checker",
+      "date": ""
+    },
+    {
+      "id": "s14",
+      "type": "garage price list / parts shop",
+      "title": "MK Motors Holon - RAV4 annual service, oil filters, spark plug, 0W-16 oil",
+      "url": "https://www.mkmotors.co.il/",
+      "access": "opened by checker",
+      "date": ""
+    },
+    {
+      "id": "s15",
+      "type": "parts shop",
+      "title": "Otopoint - Toyota original 0W-16 (946 ml), hybrid battery filter",
+      "url": "https://www.otopoint.co.il/",
+      "access": "opened by checker",
+      "date": ""
+    },
+    {
+      "id": "s16",
+      "type": "parts shop",
+      "title": "Shaked Parts - Toyota oil and cabin filters",
+      "url": "https://www.shakedparts.com/",
+      "access": "opened by checker",
+      "date": ""
+    },
+    {
+      "id": "s17",
+      "type": "parts shop",
+      "title": "Uri Gal - Toyota original filters",
+      "url": "https://www.urigal.co.il/category/toyota-%D7%9E%D7%A7%D7%95%D7%A8%D7%99",
+      "access": "opened by checker",
+      "date": ""
+    },
+    {
+      "id": "s18",
+      "type": "importer parts price list",
+      "title": "Union Motors (Toyota importer) online parts finder: each item gives code, description, price before VAT, stock and the list of models the importer says it fits (for example 'COROLLA 2019 SED H', 'RAV-4 2019 H', 'יאריס 2012')",
+      "url": "https://online.toyota.co.il/toyota/parts/",
+      "access": "opened in a browser by the lead; each row used was read twice on 2026-12-25; fuel filter rows read twice on 2026-12-31",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s19",
+      "type": "Israeli parts shop (price page)",
+      "title": "Solo: air filter SKU 17801-0T060/T, names RAV4 hybrid from 2019 (2487 cc)",
+      "url": "https://www.solomycar.co.il/item/46243/%D7%9E.%D7%90%D7%95%D7%99%D7%A8-%D7%A7%D7%95%D7%A8%D7%95%D7%9C%D7%94-%D7%9ECH-R-19_-%D7%A8%D7%90%D7%914-%D7%94%D7%99%D7%91%D7%A8%D7%99%D7%93-%D7%9E19",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s20",
+      "type": "Israeli parts shop (price page)",
+      "title": "Otopoint: Toyota Super Long Life 50 coolant, 5 L",
+      "url": "https://www.otopoint.co.il/items/9472574-%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%90%D7%93%D7%95%D7%9D-TOYOTA-SUPER-LONG-LIFE-50-COOLANT-5L-original-",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s21",
+      "type": "Israeli parts shop (price page)",
+      "title": "BM Group: Toyota Super Long Life coolant, 5 L, incl. VAT, sale price 190 (regular 240)",
+      "url": "https://bmgroup.co.il/product/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-super-long-life-5l/",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s22",
+      "type": "Israeli parts shop (price page)",
+      "title": "Just Motor: original Toyota Super Long Life coolant, 5 L",
+      "url": "https://www.justmotor.co.il/product/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-super-long-life",
+      "access": "opened by the research agent and by an independent checker through page extracts (2026-12-25); not viewed in a browser by the lead",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s23",
+      "type": "importer maintenance schedule (Hebrew, Union Motors)",
+      "title": "Union Motors (Toyota importer) one-page maintenance schedule 'לוח אחזקה - ראב 4 HV AXAH52/AXAH54' (engine A25A-FXS), listed for model years 2019-2023. Both halves read. Found through the importer's manuals finder (toyota.co.il > ספרי רכב ואחזקה, app books.union-motors.co.il).",
+      "url": "https://books.union-motors.co.il/app/api/files/709/download",
+      "access": "opened in the browser's PDF viewer by the lead and read from the page image (text layer could not be extracted on this site); each half read once",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s24",
+      "type": "importer maintenance schedule (Hebrew, Union Motors)",
+      "title": "Union Motors (Toyota importer) one-page maintenance schedule 'לוח אחזקה - RAV4 HV' dated July 2023 (AXAH## / AXAL##, A25A-FXS), listed for model years 2023, 2024 and 2025. New layout. Differs from the 2019-2023 sheet in two places: the air-conditioning filter is replaced at every service, and both coolants repeat every 75,000 km. Third difference found on 2026-12-31: a fuel filter row (replace at 120,000 km / 96 months) that the 2019-2023 sheet does not have. The books app lists this sheet for 2023, 2024 and 2025, and the earlier sheet for 2020-2023.",
+      "url": "https://books.union-motors.co.il/app/api/files/1113/download",
+      "access": "opened in the browser's PDF viewer by the lead and read from the page image; both halves read once at 150%; read again in full on 2026-12-31: PDF bytes fetched on the importer's site; text layer read with pdf.js by coordinates (marks mapped to the km columns by position) by the lead on 2026-12-31; the rows that changed data were read a second time from the rendered image",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s25",
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for טויוטה RAV 4, model years 2019-2025 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=9&modle=240&year=2025&gear=1",
+      "access": "opened in a browser by the lead (page text read by script)",
+      "date": "2026-12-30"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 4.5,
+          "unit": "ליטר",
+          "spec": "0W-16 recommended; 0W-20 and 5W-30 listed as approved alternatives. Capacity 4.5 L with filter, 4.2 L without (Japan-market manual for AXAH52/54, s7). No Israeli price found for 0W-16. For reference only: bestparts.co.il shows original Toyota 5W-30 4 L at 175 NIS (regular 225) on a generic page that does not name the RAV4 (s12) - not used as a price.",
+          "priceMin": 229,
+          "priceMax": 365,
+          "priceSource": "s14, s15",
+          "priceBasis": "Shown per fill: 229 to 365. As printed by the shops: min: per 5 L pack of 0W-16 (shown out of stock); max: per 946 ml bottle of Toyota original 0W-16 (229 per pack / 73 per bottle).",
+          "totalMin": 229,
+          "totalMax": 365,
+          "totalNote": "max = five bottles for the 4.5 L fill; no page names the RAV4"
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Type/part number not confirmed by an opened source",
+          "priceMin": 46,
+          "priceMax": 99,
+          "priceSource": "s16, s14",
+          "priceBasis": "per unit implied; LOW CONFIDENCE: no listing names the 2019+ RAV4 hybrid (46 is listed for 'RAV4 from 2016', 99 mentions the RAV4 only in tags)",
+          "totalMin": 46,
+          "totalMax": 99
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 5,
+      "sourceIds": [
+        "s24",
+        "s23",
+        "s2",
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "notes": "SPLIT 2027-01-01: this file was split at model year 2023 because the importer changed the maintenance sheet; this half (2023-2025) follows the July 2023 sheet [s24], whose columns carry km AND months (whichever comes first) | IMPORTER DOCUMENT [s24]: July 2023 sheet: ה (replace) in every column. | Earlier notes: IMPORTER DOCUMENT [s23]: Engine oil and oil filter: R in every column. Severe use: every 7,500 km. | Earlier notes: Israeli brochure for the RAV4 Hybrid states a service every 15,000 km or one year, whichever comes first (s2); the importer's general page says the same for standard Toyota models (s1, RAV4 not named in the interval text). The Dutch importer's RAV4 MY2019 sheet (s5) and the Europe/APAC schedule summary (s6) both show oil and filter at every 15,000 km / 1 year service. The NZ generic hybrid schedule (s8) agrees but does not name the RAV4, so it is not counted. US guide (s9) is in miles (10,000 mi / 12 months) and not used.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 275,
+        "partsMax": 464,
+        "independentMin": 515,
+        "independentMax": 904,
+        "authorizedMin": 635,
+        "authorizedMax": 1124
+      },
+      "costMin": 515,
+      "costMax": 1124,
+      "costNote": "Full visit: parts + labour."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן (מסנן תא נוסעים)",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "",
+          "priceMin": 49,
+          "priceMax": 560.5,
+          "priceSource": "s14, s16, s18",
+          "priceBasis": "per unit; 60 is listed for Corolla and RAV4 from 2019 (shown sold out), 49 is a generic Toyota listing. Prices read December 2026: Union Motors (Toyota importer) parts finder: 281.19 before VAT as printed (331.80 with 18% VAT added by us), original, part number 87139-F4020 (importer lists it for 'RAV-4 2019 H') [s18]; Union Motors (Toyota importer) parts finder: 475.00 before VAT as printed (560.50 with 18% VAT added by us), original, part number 87139-58010 (the importer's 'improved' filter, also listed for 'RAV-4 2019 H') [s18]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "totalMin": 49,
+          "totalMax": 560.5
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.4,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 3,
+      "sourceIds": [
+        "s24",
+        "s23",
+        "s5",
+        "s6",
+        "s13",
+        "s18"
+      ],
+      "notes": "SPLIT 2027-01-01: this file was split at model year 2023 because the importer changed the maintenance sheet; this half (2023-2025) follows the July 2023 sheet [s24], whose columns carry km AND months (whichever comes first): air-conditioning filter replaced at EVERY service, regular and carbon filter alike (was 30000 km / 24 months / first None in the combined file). | IMPORTER DOCUMENT [s23]: 2019-2023 sheet: air-conditioning filter C (clean) at 15,000, 45,000 ... km and R at 30,000, 60,000, 90,000, 120,000, 150,000 km. The July 2023 sheet [s24] (cars from 2024) replaces it at EVERY service (15,000 km / 12 months), regular and carbon filter alike. | Earlier notes: s5 confirms km only (every 30,000 km). s6 gives 30,000 km / 2 years. The NZ generic schedule (s8) only inspects/cleans the cabin filter each service and has no fixed replacement interval. An Israeli garage's RAV4 page also says every 2 years or 30,000 km. Months come from one third-party source and that garage.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 49,
+        "partsMax": 560,
+        "independentMin": 139,
+        "independentMax": 720,
+        "authorizedMin": 184,
+        "authorizedMax": 800
+      },
+      "costMin": 139,
+      "costMax": 800,
+      "costNote": "Added to a periodic visit: parts + extra labour only.",
+      "noteHe": "לפי לוח האחזקה המעודכן של היבואן (2023 ואילך): החלפה בכל טיפול, כל 15,000 ק\"מ או שנה."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן אוויר מנוע"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "",
+          "priceMin": 27,
+          "priceMax": 330.4,
+          "priceSource": "s14, s17, s18, s19",
+          "priceBasis": "per unit; 231 is Toyota original listed for RAV4 from 2018 (hybrid not stated), 49 is a generic Toyota listing. Prices read December 2026: Union Motors (Toyota importer) parts finder: 255.44 before VAT as printed (301.42 with 18% VAT added by us), original, part number 17801-0T060 (importer lists it for 'RAV-4 2019 H') [s18]; Union Motors (Toyota importer) parts finder: 280.00 before VAT as printed (330.40 with 18% VAT added by us), original, part number 17801-77050 (the importer lists this second number for 'RAV-4 2019 H' too; which one a given car takes is not stated) [s18]; Solo: 27, VAT not stated, original or aftermarket not stated (SKU 17801-0T060/T) [s19]. OUTLIER: the highest price is more than three times the lowest (usually aftermarket against the importer's original); kept as a range, not averaged.",
+          "totalMin": 27,
+          "totalMax": 330.4
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 3,
+      "sourceIds": [
+        "s24",
+        "s23",
+        "s5",
+        "s18",
+        "s19"
+      ],
+      "notes": "SPLIT 2027-01-01: this file was split at model year 2023 because the importer changed the maintenance sheet; this half (2023-2025) follows the July 2023 sheet [s24], whose columns carry km AND months (whichever comes first) | IMPORTER DOCUMENT [s24]: July 2023 sheet: ה at 60,000 and 120,000 km. | Earlier notes: IMPORTER DOCUMENT [s23]: Air filter: regular use R at 60,000 and 120,000 km. Severe use: replace every 60,000 km. | Earlier notes: SINGLE SOURCE: 60,000 km / 4 years on the Dutch importer's RAV4 sheet. A third-party summary says 45,000 km / 3 years and Toyota New Zealand's generic hybrid sheet 75,000 km.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 27,
+        "partsMax": 330,
+        "independentMin": 87,
+        "independentMax": 450,
+        "authorizedMin": 117,
+        "authorizedMax": 510
+      },
+      "costMin": 87,
+      "costMax": 510,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "ליטר",
+          "spec": "Quantity not stated in opened sources. NZ generic schedule names DOT3 or DOT4 (s8).",
+          "priceMin": 35,
+          "priceMax": 45,
+          "priceSource": "generic",
+          "priceBasis": "generic DOT 4, not model-specific: 35 per 1 L bottle (autohitech) to 45 per 500 ml bottle (mkmotors)",
+          "totalMin": 35,
+          "totalMax": 90,
+          "totalNote": "about 1 L assumed; fill quantity not sourced"
+        }
+      ],
+      "labourHours": {
+        "min": 0.6,
+        "max": 0.6,
+        "origin": "see _pricing-assumptions.json"
+      },
+      "sourcesCount": 5,
+      "sourceIds": [
+        "s24",
+        "s23",
+        "s5",
+        "s6",
+        "s13"
+      ],
+      "notes": "SPLIT 2027-01-01: this file was split at model year 2023 because the importer changed the maintenance sheet; this half (2023-2025) follows the July 2023 sheet [s24], whose columns carry km AND months (whichever comes first) | IMPORTER DOCUMENT [s24]: July 2023 sheet: ה at 30,000, 60,000, 90,000, 120,000, 150,000 km. | Earlier notes: IMPORTER DOCUMENT [s23]: Brake fluid: R at 30,000, 60,000, 90,000, 120,000, 150,000 km. | Earlier notes: s5: after 30,000 km or 2 years (repeat interval not printed). s6: every 30,000 km / 2 years. NZ generic hybrid schedule (s8) also every 30,000 km / 2 years but does not name the RAV4 (not counted). The US guide (s9) has no brake-fluid replacement item.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 35,
+        "partsMax": 90,
+        "independentMin": 215,
+        "independentMax": 330,
+        "authorizedMin": 305,
+        "authorizedMax": 450
+      },
+      "costMin": 215,
+      "costMax": 450,
+      "costNote": "Added to a periodic visit: parts + extra labour only."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 90000,
+      "intervalMonths": 72,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת",
+          "quantity": 4,
+          "unit": "יחידה",
+          "spec": "4-cylinder engine (s2). Plug type for the hybrid engine not confirmed by an opened source.",
+          "priceMin": 149,
+          "priceMax": 250.37,
+          "priceSource": "s14, s18",
+          "priceBasis": "unknown: page names RAV4 Hybrid from 2019 but does not say per plug or per set (a Denso set is listed elsewhere at 399). Prices read December 2026: Union Motors (Toyota importer) parts finder: 212.18 before VAT as printed (250.37 with 18% VAT added by us), original, part number 90919-01289 (price per plug; importer lists it for 'RAV-4 2019 H') [s18].",
+          "totalMin": 596,
+          "totalMax": 1001.48,
+          "totalNote": "price per unit multiplied by 4"
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 5 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 4,
+      "sourceIds": [
+        "s24",
+        "s23",
+        "s5",
+        "s6",
+        "s8",
+        "s18"
+      ],
+      "notes": "SPLIT 2027-01-01: this file was split at model year 2023 because the importer changed the maintenance sheet; this half (2023-2025) follows the July 2023 sheet [s24], whose columns carry km AND months (whichever comes first) | IMPORTER DOCUMENT [s24]: July 2023 sheet: ה at 90,000 km. | Earlier notes: IMPORTER DOCUMENT [s23]: 'החלף כל 90.000 ק\"מ'. | Earlier notes: s5 confirms km only (every 90,000 km). s6 gives 90,000 km / 6 years. NZ generic hybrid schedule (s8) agrees (90,000 km / 6 years), not counted because RAV4 is not named. US guide (s9) uses 120,000 miles / 144 months - different market, not used. 90,000 km from two sources; 72 months from one.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 596,
+        "partsMax": 1001,
+        "independentMin": 686,
+        "independentMax": 1321,
+        "authorizedMin": 731,
+        "authorizedMax": 1481
+      },
+      "costMin": 686,
+      "costMax": 1481,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "engine-coolant",
+      "name": "החלפת נוזל קירור מנוע",
+      "intervalKm": 75000,
+      "intervalMonths": null,
+      "firstAtKm": 150000,
+      "actions": [
+        "החלפת נוזל קירור מנוע"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור (Toyota Super Long Life Coolant)",
+          "quantity": 6.0,
+          "unit": "ליטר",
+          "spec": "Engine cooling circuit capacity 6.0 L, reference value from the Japan-market manual (s7)",
+          "priceMin": 165,
+          "priceMax": 219,
+          "priceSource": "s20, s21, s22",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 5 L pack; two packs for the 6.0 L circuit. Prices read December 2026: Otopoint: 165, VAT not stated, original or aftermarket not stated (Toyota Super Long Life 50, 5 L) [s20]; BM Group: 190 incl. VAT, original or aftermarket not stated (5 L, sale price, 240 regular) [s21]; Just Motor: 219, VAT not stated, original (original, 5 L) [s22].",
+          "totalMin": 330,
+          "totalMax": 438,
+          "totalNote": "price per unit multiplied by 2"
+        }
+      ],
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 3 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 3,
+      "sourceIds": [
+        "s24",
+        "s23",
+        "s5",
+        "s6",
+        "s7",
+        "s20",
+        "s21",
+        "s22"
+      ],
+      "notes": "SPLIT 2027-01-01: this file was split at model year 2023 because the importer changed the maintenance sheet; this half (2023-2025) follows the July 2023 sheet [s24], whose columns carry km AND months (whichever comes first): engine coolant replaced at the 150,000 km column, then every 75,000 km (was 90000 km / None months / first 150000 in the combined file). | July 2023 sheet [s24] (cars from 2024): first replacement at 150,000 km, then every 75,000 km (the 2019-2023 sheet says every 90,000 km). | IMPORTER DOCUMENT [s23]: 'החלפה ראשונה לאחר 150,000 ק\"מ ומאז כל 90,000 ק\"מ'. | Earlier notes: First replacement at 150,000 km is confirmed by s5 and s6 (s6 adds 10 years). The repeat interval DISAGREES: s5 prints every 90,000 km afterwards (used here), s6 prints every 75,000 km / 5 years, and the NZ generic schedule (s8) also 75,000 km. No months are given for the repeat interval in s5. First change confirmed by two sources; the 90,000 km repeat by one (another says 75,000 km). Quantity is the circuit capacity, not a stated refill amount.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 330,
+        "partsMax": 438,
+        "independentMin": 480,
+        "independentMax": 678,
+        "authorizedMin": 555,
+        "authorizedMax": 798
+      },
+      "costMin": 480,
+      "costMax": 798,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "inverter-coolant",
+      "name": "החלפת נוזל קירור ממיר (מערכת היברידית)",
+      "intervalKm": 75000,
+      "intervalMonths": null,
+      "firstAtKm": 240000,
+      "actions": [
+        "החלפת נוזל קירור של יחידת הבקרה ההיברידית / הממיר"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור (Toyota Super Long Life Coolant)",
+          "quantity": 1.6,
+          "unit": "ליטר",
+          "spec": "Power control unit circuit capacity 1.6 L, reference value from the Japan-market manual (s7)",
+          "priceMin": 165,
+          "priceMax": 219,
+          "priceSource": "s20, s21, s22",
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 5 L pack, which covers the 1.6 L circuit. Prices read December 2026: Otopoint: 165, VAT not stated, original or aftermarket not stated (Toyota Super Long Life 50, 5 L) [s20]; BM Group: 190 incl. VAT, original or aftermarket not stated (5 L, sale price, 240 regular) [s21]; Just Motor: 219, VAT not stated, original (original, 5 L) [s22].",
+          "totalMin": 165,
+          "totalMax": 219,
+          "totalNote": "one pack or unit covers the job"
+        }
+      ],
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE by the project lead, no source: taken as the same job as an engine coolant change (the range sourced for that job in this data set)",
+        "estimate": true
+      },
+      "sourcesCount": 3,
+      "sourceIds": [
+        "s24",
+        "s23",
+        "s5",
+        "s6",
+        "s7",
+        "s20",
+        "s21",
+        "s22"
+      ],
+      "notes": "SPLIT 2027-01-01: this file was split at model year 2023 because the importer changed the maintenance sheet; this half (2023-2025) follows the July 2023 sheet [s24], whose columns carry km AND months (whichever comes first): hybrid system coolant first after 240,000 km, then every 75,000 km (was 90000 km / None months / first 240000 in the combined file). | July 2023 sheet [s24] (cars from 2024): first replacement after 240,000 km, then every 75,000 km (the 2019-2023 sheet says every 90,000 km). | IMPORTER DOCUMENT [s23]: Hybrid system coolant: 'החלפה ראשונה לאחר 240,000 ק\"מ ומאז כל 90,000 ק\"מ'. | Earlier notes: First replacement at 240,000 km confirmed by s5 and s6 (s6 adds 16 years). Repeat interval disagrees: 90,000 km in s5 (used), 75,000 km / 5 years in s6. The NZ generic hybrid schedule (s8) uses 150,000 km first, a different rule, not counted. First change confirmed by two sources; the 90,000 km repeat by one (another says 75,000 km). Quantity is the circuit capacity, not a stated refill amount.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 165,
+        "partsMax": 219,
+        "independentMin": 315,
+        "independentMax": 459,
+        "authorizedMin": 390,
+        "authorizedMax": 579
+      },
+      "costMin": 315,
+      "costMax": 579,
+      "costNote": "Not computed: a part price or the interval is missing."
+    },
+    {
+      "id": "transaxle-fluid-inspection",
+      "name": "בדיקת שמן תיבת ההילוכים ההיברידית",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת שמן תיבה (ללא החלפה מתוכננת)"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 2,
+      "sourceIds": [
+        "s24",
+        "s23",
+        "s5"
+      ],
+      "notes": "SPLIT 2027-01-01: this file was split at model year 2023 because the importer changed the maintenance sheet; this half (2023-2025) follows the July 2023 sheet [s24], whose columns carry km AND months (whichever comes first): transmission fluid (and rear electric motor) inspected every 30,000 km / 24 months; severe use: replace every 60,000 km or four years (was 60000 km / 48 months / first None in the combined file). | IMPORTER DOCUMENT [s23]: Hybrid transaxle fluid: regular use I (inspect) at 60,000 and 120,000 km; severe use I at 45,000 and 135,000 km, R at 90,000 km. The July 2023 sheet [s24] inspects it every 30,000 km. | Earlier notes: Inspection only. s5 lists a gearbox-oil check every 60,000 km or 4 years and no scheduled replacement; s6 (Europe/APAC) also shows inspection only (at 3 and 6 years). The NZ generic hybrid schedule (s8) recommends replacing e-CVT fluid at 90,000 km / 6 years (and rear differential fluid on AWD), which is a different market's rule. Fluid per Japan manual: Toyota ATF WS, 3.9 L transaxle, 1.7 L rear unit on 4WD (s7). No replacement interval is recorded here.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Inspection done as part of the periodic visit; no separate price.",
+      "noteHe": "לפי לוח האחזקה המעודכן של היבואן (2023 ואילך): בדיקה בלבד כל 30,000 ק\"מ או שנתיים. בתנאי שימוש קשים מחליפים כל 60,000 ק\"מ."
+    },
+    {
+      "id": "fuel-filter",
+      "name": "החלפת מסנן דלק",
+      "intervalKm": 120000,
+      "intervalMonths": 96,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן דלק"
+      ],
+      "parts": [
+        {
+          "name": "מסנן דלק",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Two importer numbers described as 'מסנן דלק' name this car: 77103-42090 and 77024-42131. Which one the service replaces is not stated.",
+          "priceMin": 725.59,
+          "priceMax": 1212.97,
+          "priceBasis": "ESTIMATE (which part the service uses is not stated). Union Motors (Toyota importer) parts finder, read 2026-12-31 (twice): 614.91 before VAT as printed (725.59 with 18% VAT added by us), original, part number 77103-42090; 1,027.94 before VAT (1,212.97 with VAT), original, part number 77024-42131; the importer lists both for 'RAV-4 2019 H' [s18]. Not in the range: 77020-42261 ('מסנן דלק ראב 4'), 3,532.78 before VAT, a complete tank unit by its price.",
+          "priceSource": "s18"
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 0.9,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 4 other car services in this data set; not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s24",
+        "s18"
+      ],
+      "notes": "SPLIT 2027-01-01: this file was split at model year 2023 because the importer changed the maintenance sheet; this half (2023-2025) follows the July 2023 sheet [s24], whose columns carry km AND months (whichever comes first): fuel filter replaced at the 120,000 km / 96 months column. | IMPORTER DOCUMENT [s24]: July 2023 sheet (listed for 2023-2025): fuel filter replaced at the 120,000 km / 96 months column. Read twice on 2026-12-31 (text layer and page image). Part price from the importer's list (two candidate numbers); labour time is an estimate.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 726,
+        "partsMax": 1213,
+        "independentMin": 966,
+        "independentMax": 1573,
+        "authorizedMin": 1086,
+        "authorizedMax": 1753
+      },
+      "costMin": 966,
+      "costMax": 1753,
+      "noteHe": "לפי לוח האחזקה המעודכן של היבואן (2023 ואילך): החלפה ב-120,000 ק\"מ או 8 שנים. המחיר הוא הערכה לפי מחירון היבואן.",
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model. The part price is an estimate: the importer lists two fuel filter numbers for this car."
+    },
+    {
+      "id": "hv-battery-filter",
+      "name": "ניקוי מסנן אוויר של הסוללה ההיברידית",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקה וניקוי מסנן אוויר הסוללה ההיברידית"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s24"
+      ],
+      "notes": "SPLIT 2027-01-01: this file was split at model year 2023 because the importer changed the maintenance sheet; this half (2023-2025) follows the July 2023 sheet [s24], whose columns carry km AND months (whichever comes first): hybrid battery air filter inspected at 15,000 km steps and cleaned at 30,000, 60,000 ... km (24 months); clean or replace as needed.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Cleaning done as part of the periodic visit; no separate price.",
+      "noteHe": "לפי לוח האחזקה המעודכן של היבואן (2023 ואילך): ניקוי כל 30,000 ק\"מ או שנתיים, בדיקה בכל טיפול."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טיפול תקופתי לראב 4 בנזין/היברידי: שמן, מסנן שמן מקורי ובדיקות, כולל עבודה ומע\"מ",
+      "price": 650,
+      "priceMax": null,
+      "provider": "AD Raanana",
+      "date": "2026-12-02",
+      "sourceId": "s13"
+    },
+    {
+      "service": "טיפול שנתי לראב 4: שמן, מסנן שמן מקורי, מסנן אוויר ובדיקות",
+      "price": 599,
+      "priceMax": null,
+      "provider": "MK Motors",
+      "date": "2026-12-02",
+      "sourceId": "s14",
+      "note": "Hybrid, years and labour not stated"
+    },
+    {
+      "service": "טיפול תקופתי בסיסי: שמן מנוע, מסנן שמן, בדיקות (מוסך עצמאי)",
+      "price": 650,
+      "priceMax": null,
+      "provider": "AD Raanana; incl. labour and VAT; years and engine not named; filters, brake fluid and plugs are extra",
+      "date": "2026-12",
+      "sourceId": "s13"
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), טויוטה RAV 4, שנתונים 2019-2025 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 270,
+      "priceMax": 950,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s25",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), טויוטה RAV 4, שנתונים 2019-2025 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 280,
+      "priceMax": 1690,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s25",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 45,000 ק\"מ (או שלוש שנים), טויוטה RAV 4, שנתונים 2019-2022 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 333,
+      "priceMax": 1699,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s25",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), טויוטה RAV 4, שנתונים 2019-2021 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 399,
+      "priceMax": 1399,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s25",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), טויוטה RAV 4, שנתונים 2019-2021 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע וסוג המוסך לא מצוינים",
+      "price": 799,
+      "priceMax": 1700,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s25",
+      "galgalimSweep": true
+    }
+  ],
+  "missing": [
+    "An oil filter listing that names the 2019+ RAV4 hybrid",
+    "Spark plug price basis",
+    "Coolant prices",
+    "Drive belt: the Dutch sheet lists an inspection first at 105,000 km or 6 years",
+    "Fuel filter: which of the two importer numbers the service uses, labour time",
+    "Model year 2023 is attached to both importer sheets; this file gives it the newer one",
+    "Part prices were collected for the 2019 car (importer label 'RAV-4 2019 H')"
+  ],
+  "status": "DRAFT - interval and per-item schedule from the importer's July 2023 maintenance sheet (covers 2023-2025 after the split of 2027-01-01); prices carried over from the 2019-2022 file",
+  "checkedAgainstSources": "2026-12-02",
+  "importerPartPrices": [
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "17801-0T060",
+      "price": 301.42,
+      "priceWithoutVat": 255.44,
+      "original": true,
+      "sourceId": "s18",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer lists it for 'RAV-4 2019 H'"
+    },
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "17801-77050",
+      "price": 330.4,
+      "priceWithoutVat": 280.0,
+      "original": true,
+      "sourceId": "s18",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer lists this second number for 'RAV-4 2019 H' too; which one a given car takes is not stated"
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "87139-F4020",
+      "price": 331.8,
+      "priceWithoutVat": 281.19,
+      "original": true,
+      "sourceId": "s18",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer lists it for 'RAV-4 2019 H'"
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "87139-58010",
+      "price": 560.5,
+      "priceWithoutVat": 475.0,
+      "original": true,
+      "sourceId": "s18",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. the importer's 'improved' filter, also listed for 'RAV-4 2019 H'"
+    },
+    {
+      "part": "מצת",
+      "partNumber": "90919-01289",
+      "price": 250.37,
+      "priceWithoutVat": 212.18,
+      "original": true,
+      "sourceId": "s18",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. price per plug; importer lists it for 'RAV-4 2019 H'"
+    },
+    {
+      "part": "מסנן דלק",
+      "partNumber": "77103-42090",
+      "price": 725.59,
+      "priceWithoutVat": 614.91,
+      "original": true,
+      "sourceId": "s18",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer lists it for 'RAV-4 2019 H'"
+    },
+    {
+      "part": "מסנן דלק",
+      "partNumber": "77024-42131",
+      "price": 1212.97,
+      "priceWithoutVat": 1027.94,
+      "original": true,
+      "sourceId": "s18",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer lists it for 'RAV-4 2019 H' and the 2026 RAV4; which of the two numbers the service replaces is not stated"
+    }
+  ],
+  "notes": " | SPLIT 2027-01-01: created from toyota-rav4.json for model years 2023-2025. Prices and sources are carried over unchanged; intervals follow the July 2023 sheet, which the importer attaches to 2023-2025 (it also still attaches the older sheet to 2023). Fluids on this sheet: oil 4.5 L, ATF WS 3.9 (1.7) L, coolant 6 L, hybrid coolant 1.6 L."
+}

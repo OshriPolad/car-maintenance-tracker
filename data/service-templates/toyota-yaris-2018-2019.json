@@ -10,10 +10,11 @@
     ],
     "engineCodes": [
       "2NR"
-    ]
+    ],
+    "note": "yearFrom moved to 2017 on 2026-12-31: the registry has 1,838 'YARIS' of 2017 with engine 2NR, and the importer's sheet for this engine is dated 5/4/2017 and listed for 2017."
   },
   "vehicleType": "CAR",
-  "yearFrom": 2018,
+  "yearFrom": 2017,
   "yearTo": 2020,
   "engine": {
     "fuelType": "PETROL",
@@ -665,7 +666,7 @@
     "Hebrew owner's manual; a second reader for the importer sheet",
     "Prices for engine oil, oil filter, spark plugs, air filter, cabin filter, fuel filter",
     "Real service prices per km step",
-    "2020 cars of this generation (the new generation arrived 20.08.2020) are not covered by this file's years"
+    "Model year 2020 has both engines in the registry: 972 cars with 2NR (this file) and 266 with M15A (toyota-yaris-1.5-2020-2022.json)"
   ],
   "status": "Schedule from the importer's own maintenance sheet (read once by the lead); most part prices missing; not verified by a booklet or invoice.",
   "checkedAgainstSources": "2026-12-25: independent checker (26 confirmed, 2 not supported, 2 could not open; corrected here); importer sheet read by the lead only.",

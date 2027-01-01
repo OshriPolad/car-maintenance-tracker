@@ -1,0 +1,683 @@
+{
+  "make": "Toyota",
+  "model": "Corolla",
+  "registry": {
+    "makes": [
+      "טויוטה"
+    ],
+    "models": [
+      "COROLLA SDN"
+    ],
+    "engineCodes": [
+      "1ZR"
+    ],
+    "note": "Registry (data.gov.il, read 2026-12-31, re-checked 2027-01-01): 'COROLLA SDN' of model years 2019-2021 is always engine 1ZR, model code ZRE210L: 2,820 cars [s14]; no other engine uses the name. engineCodeRequired stays on: without it a car typed in by hand as Toyota Corolla with no engine code would get this file AND the hybrid file together; the cost is that a 'COROLLA SDN' saved without an engine code matches no file. Plain 'COROLLA' with 1ZR (35 cars) is not matched: 34 of them (2019) are the previous generation (ZRE181L), only the single 2020 car is ZRE210L, and that name also carries the hybrid.",
+    "engineCodeRequired": true
+  },
+  "vehicleType": "CAR",
+  "yearFrom": 2019,
+  "yearTo": 2021,
+  "engine": {
+    "fuelType": "PETROL",
+    "displacementCc": null,
+    "engineCode": "1ZR-FAE",
+    "transmission": "CVT automatic",
+    "note": "12th generation (E210, model code ZRE210) sedan, 1.6 petrol. Engine code and '1600' are printed on the importer's maintenance sheets [s1, s2]; the sheets print '(1600)' and no exact displacement, so it is left empty; the gearbox type comes from the sheet's CVT row. Registered in Israel in model years 2019-2021 [s14]. The 1.5 petrol (engine M15A, registered 2021-2024 as 'COROLLA SEDAN' / 'COROLLA') is a different engine and is NOT covered."
+  },
+  "israelInterval": {
+    "firstAtKm": 15000,
+    "km": 15000,
+    "months": 12,
+    "source": "s1",
+    "note": "Importer maintenance sheets for the Corolla petrol ZRE210: every column is 15,000 km; oil '12 : R' [s1, s2]."
+  },
+  "collectedBy": "Oshri (with Claude; importer documents read by the lead)",
+  "collectedAt": "2026-12-31",
+  "verified": false,
+  "notes": "Built on 2026-12-31 from the importer's own maintenance sheets and parts price list. Not researched by an agent. Re-checked by an independent checker on 2027-01-01: every interval, quantity, part number, importer price, registry count and cost block confirmed; the copied shop prices could not be opened. Vacuum pump: the sheet says 'replace every 195,000 km or 10 years'; recorded here, not a service entry.",
+  "sources": [
+    {
+      "type": "importer document",
+      "title": "Union Motors (Toyota importer) maintenance sheet 'לוח אחזקה - קורולה בנזין ZRE210', engine 1ZR-FAE (1600), dated 28.07.2020; the importer's books app lists it for the model 'Corolla Sedan', years 2020-2025",
+      "url": "https://books.union-motors.co.il/app/api/files/1157/download",
+      "access": "PDF bytes fetched on the importer's site; text layer read with pdf.js by coordinates (marks mapped to the km columns by position) and read a second time from the rendered page image, by the lead on 2026-12-31; re-read by an independent checker on 2027-01-01",
+      "date": "2020-07-28",
+      "id": "s1"
+    },
+    {
+      "type": "importer document",
+      "title": "Union Motors (Toyota importer) maintenance sheet 'לוח אחזקה - קורולה בנזין ZRE210', engine 1ZR-FAE (1600), dated 19.03.2019; listed for 'Corolla Sedan' 2019. Same rows as the 2020 sheet, except that no fuel filter row was found on it",
+      "url": "https://books.union-motors.co.il/app/api/files/629/download",
+      "access": "PDF bytes fetched on the importer's site; text layer read with pdf.js by coordinates by the lead on 2026-12-31 (read once); re-read by an independent checker on 2027-01-01",
+      "date": "2019-03-19",
+      "id": "s2"
+    },
+    {
+      "type": "importer price list",
+      "title": "Union Motors (Toyota importer) online parts finder: each item gives code, description, price before VAT, stock and the models the importer says it fits. The 2019 petrol sedan appears as 'COROLLA 2019 SED G' (the hybrid as 'COROLLA 2019 SED H')",
+      "url": "https://online.toyota.co.il/toyota/parts/",
+      "access": "search endpoint of the page queried in a browser by the lead on 2026-12-31; every row used was read twice (a targeted query and a full-catalogue query); re-read by an independent checker on 2027-01-01",
+      "date": "2026-12-31",
+      "id": "s3"
+    },
+    {
+      "id": "s4",
+      "type": "parts shop",
+      "title": "autohitech - Toyota oil filter 04152-YZZA6, fitment list includes Corolla 1.6 2009-2021",
+      "url": "https://autohitech.co.il/%D7%9E%D7%A1%D7%A0%D7%9F-%D7%A9%D7%9E%D7%9F-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-%D7%A7%D7%95%D7%A8%D7%95%D7%9C%D7%94-%D7%90%D7%95%D7%A8%D7%99%D7%A1",
+      "access": "opened; copied from toyota-corolla-2017-2018.json, not reopened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s5",
+      "type": "parts shop",
+      "title": "autohitech - Toyota original 5W30 SN 4 L",
+      "url": "https://autohitech.co.il/%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2-4-%D7%9C%D7%99%D7%98%D7%A8-5w30-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-sn-%D7%A1%D7%99%D7%A0%D7%98%D7%98%D7%99-%D7%9E%D7%9C%D7%90",
+      "access": "opened (copied from toyota-yaris.json); copied from toyota-corolla-2017-2018.json, not reopened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s6",
+      "type": "parts shop",
+      "title": "otopoint - 0W20 engine oils (first page of 3)",
+      "url": "https://www.otopoint.co.il/98245-%D7%A9%D7%9E%D7%9F-%D7%9E%D7%A0%D7%95%D7%A2/236837",
+      "access": "opened (copied from toyota-yaris.json); copied from toyota-corolla-2017-2018.json, not reopened",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "s7",
+      "type": "Israeli parts shop (price page)",
+      "title": "Otopoint: Brembo DOT 4 brake fluid, 500 ml",
+      "url": "https://www.otopoint.co.il/items/7956255-%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-DOT-4-brembo-%D7%91%D7%A8%D7%9E%D7%91%D7%95",
+      "access": "not opened in this run; copied from toyota-corolla.json (read there 2026-12-25); copied from toyota-corolla-2017-2018.json, not reopened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s8",
+      "type": "Israeli parts shop (price page)",
+      "title": "MK Motors brake-fluid page: Liqui Moly DOT4 500 ml and Motul DOT 3 & 4 500 ml",
+      "url": "https://www.mkmotors.co.il/%D7%97%D7%A0%D7%95%D7%AA/%D7%A9%D7%9E%D7%A0%D7%99%D7%9D-%D7%95%D7%AA%D7%95%D7%A1%D7%A4%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A9%D7%9E%D7%9F-%D7%91%D7%9C%D7%9E%D7%99%D7%9D",
+      "access": "not opened in this run; copied from toyota-corolla.json (read there 2026-12-25); copied from toyota-corolla-2017-2018.json, not reopened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s9",
+      "type": "Israeli parts shop (price page)",
+      "title": "Autohitech: Brembo DOT4 brake fluid, 500 ml",
+      "url": "https://autohitech.co.il/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-%D7%9C%D7%A8%D7%9B%D7%91/%D7%A0%D7%95%D7%96%D7%9C-%D7%91%D7%9C%D7%9E%D7%99%D7%9D-dot4",
+      "access": "not opened in this run; copied from toyota-corolla.json (read there 2026-12-25); copied from toyota-corolla-2017-2018.json, not reopened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s10",
+      "type": "Israeli parts shop (price page)",
+      "title": "Otopoint: Toyota Super Long Life 50 coolant, 5 L",
+      "url": "https://www.otopoint.co.il/items/9472574-%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%90%D7%93%D7%95%D7%9D-TOYOTA-SUPER-LONG-LIFE-50-COOLANT-5L-original-",
+      "access": "not opened in this run; copied from toyota-corolla.json (read there 2026-12-25); copied from toyota-corolla-2017-2018.json, not reopened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s11",
+      "type": "Israeli parts shop (price page)",
+      "title": "BM Group: Toyota Super Long Life coolant, 5 L, incl. VAT, sale price 190 (regular 240)",
+      "url": "https://bmgroup.co.il/product/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-super-long-life-5l/",
+      "access": "not opened in this run; copied from toyota-corolla.json (read there 2026-12-25); copied from toyota-corolla-2017-2018.json, not reopened",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "s12",
+      "type": "Israeli parts shop (price page)",
+      "title": "Just Motor: original Toyota Super Long Life coolant, 5 L",
+      "url": "https://www.justmotor.co.il/product/%D7%A0%D7%95%D7%96%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%A8-%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94-%D7%9E%D7%A7%D7%95%D7%A8%D7%99-super-long-life",
+      "access": "not opened in this run; copied from toyota-corolla.json (read there 2026-12-25); copied from toyota-corolla-2017-2018.json, not reopened",
+      "date": "2026-12-25"
+    },
+    {
+      "galgalimSweep": true,
+      "type": "market price range (garage offers platform)",
+      "title": "Galgalim service price list: price range per service step for טויוטה קורולה, model years 2019-2021 (one page per year and step; full table in _galgalim-service-quotes.json). The page states no VAT, contents, engine or garage type, so the ranges cover the hybrid as well.",
+      "url": "https://www.galgalim.co.il/רכב/טיפולים?treat=1436&manufacturers=9&modle=264&year=2021&gear=1",
+      "access": "opened in a browser by the lead (page text read by script) on 2026-12-30",
+      "date": "2026-12-30",
+      "id": "s13"
+    },
+    {
+      "type": "government registry",
+      "title": "Ministry of Transport vehicle registry (data.gov.il): 'COROLLA SDN' with engine code 1ZR: 1,617 cars of 2019, 1,059 of 2020, 144 of 2021, none later; plain 'COROLLA' with 1ZR: 34 of 2019, 1 of 2020",
+      "url": "https://data.gov.il/dataset/private-and-commercial-vehicles/resource/053cea08-09bc-40ec-8f7a-156f0677aff3",
+      "access": "datastore API queried in a browser by the lead on 2026-12-31 (counts by model name, engine code and year); re-read by an independent checker on 2027-01-01",
+      "date": "2026-12-31",
+      "id": "s14"
+    }
+  ],
+  "services": [
+    {
+      "id": "oil-change",
+      "name": "החלפת שמן מנוע ומסנן שמן",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת שמן מנוע",
+        "החלפת מסנן שמן"
+      ],
+      "parts": [
+        {
+          "name": "שמן מנוע",
+          "quantity": 4.2,
+          "unit": "ליטר",
+          "spec": "IMPORTER SHEET [s1]: 4.2 L; API SL, SM, SN; 0W-16, 0W-20, 5W-30 or 10W-30.",
+          "priceMin": 180,
+          "priceMax": 278,
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per pack: 180 for a 4 L pack of Toyota original 5W-30 [s5], up to 278 for a 5 L pack of 0W-20 [s6]; generic listings copied from toyota-corolla-2017-2018.json. A 4 L pack is 0.2 L short of the 4.2 L fill; the top-up is not priced.",
+          "priceSource": "s5, s6",
+          "totalMin": 180,
+          "totalMax": 278
+        },
+        {
+          "name": "מסנן שמן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Toyota 04152-YZZA6: the shop's fitment list names Corolla 1.6 2009-2021 [s4].",
+          "priceMin": 39,
+          "priceMax": 135.7,
+          "priceBasis": "Per unit. Shop: 39, VAT not stated; fitment list names Corolla 1.6 2009-2021 [s4]. Union Motors (Toyota importer) parts finder, read 2026-12-31: 115.00 before VAT as printed (135.70 with 18% VAT added by us), original, part number 04152-YZZA6 ('מסנן שמן'); the importer lists it for 'COROLLA ATM 2009', 'אוריס 2013' and others [s3]. ESTIMATE for the top of the range: the importer's row for this number names 'COROLLA ATM 2009', 'אוריס 2013' and other models (the labels give no engine size), not the 2019 sedan; a second importer oil filter, 90915-YZZM3, also 115.00, names the hybrid sedan and the hatchback but not this car, so the filter type is not settled; no oil filter row names 'COROLLA 2019 SED G'.",
+          "priceSource": "s4, s3"
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 1.1,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 19 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s4",
+        "s3",
+        "s5",
+        "s6"
+      ],
+      "notes": "IMPORTER DOCUMENT [s1, s2]: engine oil and oil filter: R in every column ('12 : R'). Severe use: every 7,500 km ('6 : R').",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 219,
+        "partsMax": 414,
+        "independentMin": 459,
+        "independentMax": 854,
+        "authorizedMin": 579,
+        "authorizedMax": 1074
+      },
+      "costMin": 459,
+      "costMax": 1074,
+      "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model. The oil price is a by-grade estimate; the top of the oil filter range is an estimate."
+    },
+    {
+      "id": "cabin-filter",
+      "name": "החלפת מסנן מזגן",
+      "intervalKm": 30000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן מזגן"
+      ],
+      "parts": [
+        {
+          "name": "מסנן מזגן",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Four importer numbers name this car: 87139-YZZ33, 87139-YZZ34 (improved), 87139-F4020, 87139-58010 (improved). Which one a given car takes is not stated.",
+          "priceMin": 140.42,
+          "priceMax": 560.5,
+          "priceBasis": "Per unit. Union Motors (Toyota importer) parts finder, read 2026-12-31: 119.00 before VAT as printed (140.42 with 18% VAT added by us), original, part number 87139-YZZ33 ('מסנן מזגן'); the importer lists it for 'COROLLA 2019 SED G' [s3]; 87139-YZZ34 ('מסנן מזגן משופר'): 187.00 before VAT (220.66 with VAT); 87139-F4020 ('מסנן מזגן'): 281.19 before VAT (331.80 with VAT); 87139-58010 ('מסנן מזגן משופר'): 475.00 before VAT (560.50 with VAT), all listed for 'COROLLA 2019 SED G'. OUTLIER: the highest price is more than three times the lowest; kept as a range, not averaged. No aftermarket price was looked up.",
+          "priceSource": "s3"
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.4,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 18 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "notes": "IMPORTER DOCUMENT [s1, s2]: air-conditioning filter: regular use R at 30,000, 60,000, 90,000, 120,000, 150,000 km; severe use R at every visit. The row prints no months, so months are left empty.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 140,
+        "partsMax": 560,
+        "independentMin": 200,
+        "independentMax": 720,
+        "authorizedMin": 230,
+        "authorizedMax": 800
+      },
+      "costMin": 200,
+      "costMax": 800,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "brake-fluid",
+      "name": "החלפת נוזל בלמים",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת נוזל בלמים"
+      ],
+      "parts": [
+        {
+          "name": "נוזל בלמים",
+          "quantity": null,
+          "unit": "בקבוק 500 מ\"ל",
+          "spec": "IMPORTER SHEET [s1]: SAE J1703, J1704 or FMVSS No. 116 DOT3, DOT4; quantity 'as needed'.",
+          "priceMin": 30,
+          "priceMax": 35,
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 500 ml bottle, generic DOT 4. Copied from toyota-corolla-2017-2018.json, not reopened.",
+          "priceSource": "s7, s8, s9"
+        }
+      ],
+      "labourHours": {
+        "min": 0.4,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 13 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "notes": "IMPORTER DOCUMENT [s1, s2]: brake fluid: R at 30,000, 60,000, 90,000, 120,000, 150,000 km ('24 : R').",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 30,
+        "partsMax": 35,
+        "independentMin": 150,
+        "independentMax": 275,
+        "authorizedMin": 210,
+        "authorizedMax": 395
+      },
+      "costMin": 150,
+      "costMax": 395,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "air-filter",
+      "name": "החלפת מסנן אוויר מנוע",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן אוויר"
+      ],
+      "parts": [
+        {
+          "name": "מסנן אוויר",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Toyota 17801-0T060",
+          "priceMin": 301.42,
+          "priceMax": 301.42,
+          "priceBasis": "Per unit. Union Motors (Toyota importer) parts finder, read 2026-12-31: 255.44 before VAT as printed (301.42 with 18% VAT added by us), original, part number 17801-0T060 ('מסנן אויר'); the importer lists it for 'COROLLA 2019 SED G' [s3]. Original part only; no aftermarket price was looked up.",
+          "priceSource": "s3"
+        }
+      ],
+      "labourHours": {
+        "min": 0.2,
+        "max": 0.3,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 15 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "notes": "IMPORTER DOCUMENT [s1, s2]: air filter: regular use I at every visit, R at 60,000 and 120,000 km ('24 : I, 48 : R'). Severe use: inspect every 7,500 km (or 12 months), replace every 60,000 km (or 48 months).",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 301,
+        "partsMax": 301,
+        "independentMin": 361,
+        "independentMax": 421,
+        "authorizedMin": 391,
+        "authorizedMax": 481
+      },
+      "costMin": 361,
+      "costMax": 481,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "spark-plugs",
+      "name": "החלפת מצתים",
+      "intervalKm": 90000,
+      "intervalMonths": null,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מצתים"
+      ],
+      "parts": [
+        {
+          "name": "מצת אירידיום",
+          "quantity": 4,
+          "unit": "יחידה",
+          "spec": "IMPORTER SHEET [s1]: 'Iridium', no number. Candidate number Toyota 90919-01275.",
+          "priceMin": 170.16,
+          "priceMax": 170.16,
+          "priceBasis": "ESTIMATE: no spark plug row in the importer's list names 'COROLLA 2019 SED G'. Union Motors (Toyota importer) parts finder, read 2026-12-31: 144.20 before VAT as printed (170.16 with 18% VAT added by us), original, part number 90919-01275 ('מצת'); the importer lists it for 'קורולה אוטומטית 2013' and 'קורולה 6 2016', the earlier 1.6 Corolla whose importer sheet prints the same engine code 1ZR-FAE [s3]. Price per plug.",
+          "priceSource": "s3",
+          "totalMin": 680.64,
+          "totalMax": 680.64,
+          "totalNote": "price per plug multiplied by 4 plugs (four cylinders is our assumption from the engine, the sheet does not print a quantity)"
+        }
+      ],
+      "labourHours": {
+        "min": 0.3,
+        "max": 0.8,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 5 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "notes": "IMPORTER DOCUMENT [s1, s2]: spark plugs: 'החלפה מדי 90,000 ק\"מ'; the row prints no months.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 681,
+        "partsMax": 681,
+        "independentMin": 771,
+        "independentMax": 1001,
+        "authorizedMin": 816,
+        "authorizedMax": 1161
+      },
+      "costMin": 771,
+      "costMax": 1161,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model. The number of plugs (4) is an assumption; the sheet prints none.",
+      "noteHe": "מרווח ההחלפה לפי לוח האחזקה של היבואן. המחיר הוא הערכה: מחיר היבואן למצת של הקורולה 1.6 הקודמת (אותו מנוע), כפול 4."
+    },
+    {
+      "id": "coolant",
+      "name": "החלפת נוזל קירור מנוע",
+      "intervalKm": 90000,
+      "intervalMonths": null,
+      "firstAtKm": 150000,
+      "actions": [
+        "החלפת נוזל קירור מנוע"
+      ],
+      "parts": [
+        {
+          "name": "נוזל קירור (Toyota Super Long Life Coolant)",
+          "quantity": 5.8,
+          "unit": "ליטר",
+          "spec": "IMPORTER SHEET [s1]: SLLC, 5.8 L (part number 08889-80072).",
+          "priceMin": 165,
+          "priceMax": 219,
+          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per 5 L pack; two packs for the 5.8 L circuit. Copied from toyota-corolla-2017-2018.json, not reopened: 165 [s10], 190 sale price [s11], 219 original [s12].",
+          "priceSource": "s10, s11, s12",
+          "totalMin": 330,
+          "totalMax": 438,
+          "totalNote": "price per pack multiplied by 2"
+        }
+      ],
+      "labourHours": {
+        "min": 0.5,
+        "max": 0.6,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 3 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s10",
+        "s11",
+        "s12"
+      ],
+      "notes": "IMPORTER DOCUMENT [s1, s2]: 'החלפה ראשונה ב 150,000 ק\"מ ומאז כל 90,000 ק\"מ'; inspected every 30,000 km ('24 : I'). No months for the replacement.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 330,
+        "partsMax": 438,
+        "independentMin": 480,
+        "independentMax": 678,
+        "authorizedMin": 555,
+        "authorizedMax": 798
+      },
+      "costMin": 480,
+      "costMax": 798,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "fuel-filter",
+      "name": "החלפת מסנן דלק",
+      "intervalKm": 120000,
+      "intervalMonths": 144,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן דלק"
+      ],
+      "parts": [
+        {
+          "name": "מסנן דלק",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": "Toyota 77103-F4070",
+          "priceMin": 345.5,
+          "priceMax": 345.5,
+          "priceBasis": "Per unit. Union Motors (Toyota importer) parts finder, read 2026-12-31: 292.80 before VAT as printed (345.50 with 18% VAT added by us), original, part number 77103-F4070 ('מסנן דלק'); the importer lists it for 'COROLLA 2019 SED G' [s3]. Not in the range: 77020-F4030, also described as 'מסנן דלק' for this car, 8,794.82 before VAT (a complete tank unit by its price).",
+          "priceSource": "s3"
+        }
+      ],
+      "labourHours": {
+        "min": 0.8,
+        "max": 0.9,
+        "origin": "ESTIMATE: the range of labour times sourced for this job on 3 other car services in this data set (see _pricing-assumptions.json); not a source for this model",
+        "estimate": true
+      },
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s3"
+      ],
+      "notes": "IMPORTER DOCUMENT [s1]: 2020 sheet: 'החלפה מידי 120,000 ק\"מ', '144 : R'. No fuel filter row was found on the 2019 sheet [s2], so for 2019 cars this entry rests on the later sheet.",
+      "cost": {
+        "type": "estimated",
+        "partsMin": 346,
+        "partsMax": 346,
+        "independentMin": 586,
+        "independentMax": 706,
+        "authorizedMin": 706,
+        "authorizedMax": 886
+      },
+      "costMin": 586,
+      "costMax": 886,
+      "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model."
+    },
+    {
+      "id": "drive-belt",
+      "name": "בדיקת רצועת אביזרים",
+      "intervalKm": 15000,
+      "intervalMonths": null,
+      "firstAtKm": 105000,
+      "actions": [
+        "בדיקת רצועת אביזרים"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "notes": "IMPORTER DOCUMENT [s1, s2]: accessory belt: first inspection after 105,000 km, then every 15,000 km. Inspection only; the row prints no months. The importer's belt for this car (90916-W2051) costs 502.97 before VAT [s3]; no replacement interval is given.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
+    },
+    {
+      "id": "cvt-fluid-inspection",
+      "name": "בדיקת נוזל תיבת ההילוכים הרציפה (CVT)",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "firstAtKm": null,
+      "actions": [
+        "בדיקת נוזל תיבת הילוכים (ללא החלפה מתוכננת בשימוש רגיל)"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "notes": "IMPORTER DOCUMENT [s1, s2]: CVT fluid (with differential): regular use I (inspect) at 60,000 and 120,000 km ('48 : I'); no replacement in regular use. Severe use: inspect at 45,000 and 135,000 km, replace at 90,000 km ('36 : I, 72 : R'). The fluids table prints 'Toyota Genuine ATF WS' on a line headed automatic gearbox (not CVT), with no quantity.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Inspection done as part of the periodic visit; no separate price.",
+      "noteHe": "לפי לוח האחזקה של היבואן: בדיקה בלבד כל 60,000 ק\"מ או 4 שנים. בתנאי שימוש קשים מחליפים ב-90,000 ק\"מ."
+    }
+  ],
+  "realServicePrices": [
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 15,000 ק\"מ (או שנה), טויוטה קורולה, שנתונים 2019-2021 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע (בנזין או היברידי) וסוג המוסך לא מצוינים",
+      "price": 280,
+      "priceMax": 840,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s13",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 30,000 ק\"מ (או שנתיים), טויוטה קורולה, שנתונים 2019-2021 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע (בנזין או היברידי) וסוג המוסך לא מצוינים",
+      "price": 280,
+      "priceMax": 990,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s13",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 45,000 ק\"מ (או שלוש שנים), טויוטה קורולה, שנתונים 2019-2021 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע (בנזין או היברידי) וסוג המוסך לא מצוינים",
+      "price": 320,
+      "priceMax": 950,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s13",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 60,000 ק\"מ (או ארבע שנים), טויוטה קורולה, שנתונים 2019-2021 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע (בנזין או היברידי) וסוג המוסך לא מצוינים",
+      "price": 500,
+      "priceMax": 2790,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s13",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 90,000 ק\"מ (או שש שנים), טויוטה קורולה, שנתונים 2019-2021 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע (בנזין או היברידי) וסוג המוסך לא מצוינים",
+      "price": 490,
+      "priceMax": 1700,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s13",
+      "galgalimSweep": true
+    },
+    {
+      "service": "טווח מחירים באתר גלגלים לטיפול 120,000 ק\"מ ומעלה (או שמונה שנים), טויוטה קורולה, שנתונים 2019-2020 (הנמוך והגבוה ביותר מבין השנתונים שבהם מוצג טווח); מע\"מ, תכולת הטיפול, מנוע (בנזין או היברידי) וסוג המוסך לא מצוינים",
+      "price": 549,
+      "priceMax": 849,
+      "provider": "galgalim.co.il (טווח הצעות מחיר ממוסכים)",
+      "date": "read 2026-12-30",
+      "sourceId": "s13",
+      "galgalimSweep": true
+    }
+  ],
+  "missing": [
+    "Oil filter and spark plug rows that name this car in the importer's list (both prices are estimates from the same-engine earlier Corolla)",
+    "Aftermarket prices for air filter, cabin filter, fuel filter",
+    "Cabin filter, spark plug and coolant months (the sheet prints none)",
+    "Real service prices for the 1.6 petrol specifically (Galgalim ranges do not separate petrol from hybrid)",
+    "Vacuum pump (195,000 km / 10 years): part and price",
+    "Labour hours: no source states them",
+    "Hebrew owner's manual",
+    "A service booklet or invoice",
+    "Copied shop prices (oil, oil filter 39, brake fluid, coolant) could not be re-opened by the checker",
+    "Exact engine displacement and the number of spark plugs from a source for this car",
+    "The single 2020 car registered as plain 'COROLLA' with engine 1ZR is not matched"
+  ],
+  "status": "Schedule from the importer's own maintenance sheets (2019 and 2020 editions; both read twice and re-read by an independent checker); part prices from the importer's list; oil filter and spark plug prices are labelled estimates; not verified by a booklet or invoice.",
+  "checkedAgainstSources": "2027-01-01: independent checker re-read sheets 1157 and 629, the importer parts rows and the registry (all intervals, prices, counts and cost blocks confirmed; 1 matching note wrong and corrected; 9 copied shop pages could not be opened).",
+  "importerPartPrices": [
+    {
+      "part": "מסנן אוויר",
+      "partNumber": "17801-0T060",
+      "price": 301.42,
+      "priceWithoutVat": 255.44,
+      "original": true,
+      "sourceId": "s3",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer lists it for 'COROLLA 2019 SED G'"
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "87139-YZZ33",
+      "price": 140.42,
+      "priceWithoutVat": 119.0,
+      "original": true,
+      "sourceId": "s3",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer lists it for 'COROLLA 2019 SED G'"
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "87139-YZZ34",
+      "price": 220.66,
+      "priceWithoutVat": 187.0,
+      "original": true,
+      "sourceId": "s3",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. improved filter; importer lists it for 'COROLLA 2019 SED G'"
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "87139-F4020",
+      "price": 331.8,
+      "priceWithoutVat": 281.19,
+      "original": true,
+      "sourceId": "s3",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer lists it for 'COROLLA 2019 SED G'"
+    },
+    {
+      "part": "מסנן מזגן",
+      "partNumber": "87139-58010",
+      "price": 560.5,
+      "priceWithoutVat": 475.0,
+      "original": true,
+      "sourceId": "s3",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. improved filter; importer lists it for 'COROLLA 2019 SED G'"
+    },
+    {
+      "part": "מסנן דלק",
+      "partNumber": "77103-F4070",
+      "price": 345.5,
+      "priceWithoutVat": 292.8,
+      "original": true,
+      "sourceId": "s3",
+      "note": "Importer prints the price before VAT; 'price' is that figure with 18% VAT added by us. importer lists it for 'COROLLA 2019 SED G'"
+    }
+  ]
+}

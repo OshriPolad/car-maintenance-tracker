@@ -179,3 +179,15 @@ how many parts got a price, what is missing, and anything you are unsure about.
 - Spark plug prices: when a page does not say per plug or per set, say so, and compare with the importer's single-plug price before computing a total. A four-plug service priced as one plug gives a total that is far too low.
 - Fetch tools return a summary, not the page. Any figure that will be published needs a second, independent read.
 
+
+## Lessons from the full read of the Toyota importer sheets (2026-12-31)
+
+- The importer's manuals finder has a plain API (`/app/api/models?brand=toyota`, `/app/api/models/<id>/years`, `/app/api/search?modelId=<id>&year=<y>`). List every year of a model and group the files by hash before reading: most years share one file, and the list shows exactly which sheet the importer attaches to which model year.
+- The sheets do have a text layer. Fetch the PDF bytes and read them with pdf.js by coordinates; map each mark to the km column by its x position. Reading from the page image is the second reading, not the first.
+- One model can have three editions of the sheet (Yaris Hybrid: 2020, 2021, 2023). The 2023 layout changes real intervals (air-conditioning filter at every service, fuel filter months, coolant repeat). Record every edition in the notes and say which one the file's value follows.
+- A file listed under one model can be another model's sheet (the "Yaris" entry for 2021-2023 opens the Yaris Cross sheet). Read the title line of every sheet before using it.
+- An inspection-only row gets an inspection entry with no parts, so no part price can look like a service price.
+- The importer's parts finder answers a search for the word 'מקורי' with almost the whole catalogue. Pull it once, filter by the importer's own model label ('COROLLA 2019 SED G' is the petrol sedan, 'SED H' the hybrid), and use the targeted search as the second reading.
+- Check the registry's model names per engine code before closing a file: the hybrid Corolla is registered under nine names, and one name ('COROLLA') carries three engines. The registry's `degem_nm` field holds the model code (ZWE211 / ZWE219), which settles which importer sheet applies.
+- Lessons from the independent check of this run (2027-01-01): four checkers re-read every sheet and price and found no wrong interval or price, but they caught one misread row note (a "2020 sheet differs" remark that was not true), one wrong "listed for these years" claim, registry samples with a make that does not exist for that model, and values carried over from sister files with no source (displacement, number of spark plugs). Never write that a row "differs" without quoting it; list the importer's sheet for EVERY model year before saying which years it covers; take each registry sample from a real record.
+- When the importer changes the sheet in the middle of a file's years (Corolla Hybrid ZWE211 to ZWE219 in 2023, Yaris Hybrid and RAV4 in 2023), one file cannot be right for both; the file should be split at that year.

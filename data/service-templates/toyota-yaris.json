@@ -7,7 +7,11 @@
     ],
     "models": [
       "YARIS"
-    ]
+    ],
+    "engineCodes": [
+      "1NR"
+    ],
+    "note": "Engine code added 2026-12-31: every 'YARIS' of 2011-2016 in the registry has engine 1NR; in 2017 the name also carries the 1.5 (2NR, 1,838 cars), which now goes to toyota-yaris-2018-2019.json."
   },
   "vehicleType": "CAR",
   "yearFrom": 2011,
@@ -17,7 +21,7 @@
     "displacementCc": 1329,
     "engineCode": "1NR-FE",
     "transmission": "CVT automatic (Multidrive); a manual existed on the Sol trim in small numbers",
-    "note": "3rd generation (XP130), 1.3 petrol 99 hp. Chosen because carzone deliveries show the 3rd generation sold in far higher yearly volumes than the 4th (2013: 4,161; 2014: 3,217; 2015: 4,926; 2016: 4,652; 2017: 5,205 versus 2024: 2,221; 2025: 3,772; 2026: 2,821), and the 1.3 petrol trims were about 71-85% of deliveries in 2013-2016. Other versions NOT covered here: 1.5 hybrid (3rd gen, about 14-22% of deliveries 2013-2017; top single trim in 2017), 1.5 petrol 1,496 cc 112 hp that replaced the 1.3 from the 2017 facelift (2019 line-up is 1.5 petrol and 1.5 hybrid only), and the 4th generation (2020 onward) which is 1.5 hybrid only. Exact first/last Israeli sale year of the 1.3 was not confirmed: 1.3 trims appear in carzone data 2013-2017."
+    "note": "3rd generation (XP130), 1.3 petrol 99 hp. Chosen because carzone deliveries show the 3rd generation sold in far higher yearly volumes than the 4th (2013: 4,161; 2014: 3,217; 2015: 4,926; 2016: 4,652; 2017: 5,205 versus 2024: 2,221; 2025: 3,772; 2026: 2,821), and the 1.3 petrol trims were about 71-85% of deliveries in 2013-2016. Other versions NOT covered here: 1.5 hybrid (3rd gen, about 14-22% of deliveries 2013-2017; top single trim in 2017), 1.5 petrol 1,496 cc 112 hp that replaced the 1.3 from the 2017 facelift (2019 line-up is 1.5 petrol and 1.5 hybrid only), and the 4th generation (2020 onward) which was first thought to be 1.5 hybrid only; the registry shows a 1.5 petrol (MXPA11L) from 2020. Exact first/last Israeli sale year of the 1.3 was not confirmed: 1.3 trims appear in carzone data 2013-2017."
   },
   "israelInterval": {
     "firstAtKm": 15000,
@@ -259,7 +263,7 @@
       "type": "importer maintenance schedule (Hebrew, Union Motors)",
       "title": "Union Motors (Toyota importer) one-page maintenance schedule 'לוח אחזקה - יאריס 2011-2017' (engine 1NR-FE), dated 3/20/2016. Found through the importer's manuals finder (toyota.co.il > ספרי רכב ואחזקה, app books.union-motors.co.il).",
       "url": "https://books.union-motors.co.il/app/api/files/301/download",
-      "access": "opened in the browser's PDF viewer by the lead and read from the page image (text layer could not be extracted on this site); each half read once",
+      "access": "opened in the browser's PDF viewer by the lead and read from the page image (text layer could not be extracted on this site); each half read once; read again in full on 2026-12-31: PDF bytes fetched on the importer's site; text layer read with pdf.js by coordinates (marks mapped to the km columns by position) by the lead on 2026-12-31; the rows that changed data were read a second time from the rendered image",
       "date": "2026-12-25"
     },
     {
@@ -296,7 +300,7 @@
           "priceSource": "s13, s12",
           "totalMin": 180,
           "totalMax": 278,
-          "totalNote": "one pack covers the 3.4 L fill (quantity from third-party sites, not the manual)"
+          "totalNote": "one pack covers the 3.4 L fill (quantity from third-party sites, not the manual) (2027-01-01: the importer sheet [s29] prints 3.4 L)"
         },
         {
           "name": "מסנן שמן",
@@ -326,7 +330,7 @@
         "s23",
         "s8"
       ],
-      "notes": "IMPORTER DOCUMENT [s29]: Engine oil and oil filter: R in every column, months note '12 : R'. Severe use: every 7,500 km / 6 months. | Earlier notes: s1 and s2 (importer) give 15,000 km or 1 year. s3 footnote: replace oil and filter after 12 months or 15,000 km even if the maintenance reminder has not appeared; severe use every 6 months. s5 gives 12 months / 15,000 km. The Dutch hybrid sheet (s4) also runs on 15,000 km steps but is the hybrid variant and is not counted.",
+      "notes": "IMPORTER DOCUMENT [s29], fluids table read 2026-12-31: engine oil 3.4 L, API SL/SM/SN. | IMPORTER DOCUMENT [s29]: Engine oil and oil filter: R in every column, months note '12 : R'. Severe use: every 7,500 km / 6 months. | Earlier notes: s1 and s2 (importer) give 15,000 km or 1 year. s3 footnote: replace oil and filter after 12 months or 15,000 km even if the maintenance reminder has not appeared; severe use every 6 months. s5 gives 12 months / 15,000 km. The Dutch hybrid sheet (s4) also runs on 15,000 km steps but is the hybrid variant and is not counted.",
       "cost": {
         "type": "estimated",
         "partsMin": 230,
@@ -600,26 +604,12 @@
       "id": "transmission-fluid",
       "name": "נוזל תיבת הילוכים רציפה (CVT) - בדיקה",
       "intervalKm": 30000,
-      "intervalMonths": null,
+      "intervalMonths": 24,
       "firstAtKm": null,
       "actions": [
         "בדיקת נוזל תיבת הילוכים"
       ],
-      "parts": [
-        {
-          "name": "נוזל CVT (Toyota Genuine CVT Fluid FE)",
-          "quantity": 6.4,
-          "unit": "ליטר",
-          "spec": "6.4 L is the system capacity printed in the owner's manual for the Multidrive (s6), not a service fill quantity.",
-          "priceMin": 442,
-          "priceMax": 705,
-          "priceBasis": "Price by fluid grade, not a listing for this car (estimate). Per pack (4 L at the low end, 5 L at the high end); two packs for the 6.4 L capacity. Prices read December 2026: Ambil: 442, VAT not stated, original (4 L, sale price, 552 regular, out of stock) [s27]; Just Motor: 705, VAT not stated, original or aftermarket not stated (5 L) [s28].",
-          "priceSource": "s27, s28",
-          "totalMin": 884,
-          "totalMax": 1410,
-          "totalNote": "price per unit multiplied by 2"
-        }
-      ],
+      "parts": [],
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
@@ -629,12 +619,63 @@
         "s27",
         "s28"
       ],
-      "notes": "IMPORTER DOCUMENT [s29]: CVT fluid (and front differential): regular use I (inspect) at 30,000, 60,000, 90,000, 120,000, 150,000 km; no replacement in regular use. Severe use: inspect every 30,000 km, replace every 60,000 km. The months note of this row was not read. Changed from None km / None months, (no interval was recorded before). | Earlier notes: No confirmed replacement interval. s3 contains inspection lines for transmission fluid (normal use every 48 months; severe use shorter, with a 72-month replacement), but the rows were scrambled and could not be tied to the Yaris CVT. Left null.",
+      "notes": "Changed 2027-01-01 after the independent check: this entry is an inspection, so the priced parts list (6.4 L of CVT fluid, totals 884-1410) was removed. The importer sheet [s29] prints Toyota Genuine CVT Fluid FE, 2.6 L (08886-81390). Shop prices recorded earlier, for information: Price by fluid grade, not a listing for this car (estimate). Per pack (4 L at the low end, 5 L at the high end); two packs for the 6.4 L capacity. Prices read December 2026: Ambil: 442, VAT not stated, original (4 L, sale price, 552 regular, out of stock) [s27]; Just Motor: 705, VAT not stated, original or aftermarket not stated (5 L) [s28]. | IMPORTER DOCUMENT [s29]: CVT fluid (and front differential): regular use I (inspect) at 30,000, 60,000, 90,000, 120,000, 150,000 km; no replacement in regular use. Severe use: inspect every 30,000 km, replace every 60,000 km. Months note read on 2026-12-31: '24 : I' (regular), '24 : I, 48 : R' (severe). Changed from None km / None months, (no interval was recorded before). | Earlier notes: No confirmed replacement interval. s3 contains inspection lines for transmission fluid (normal use every 48 months; severe use shorter, with a 72-month replacement), but the rows were scrambled and could not be tied to the Yaris CVT. Left null.",
       "cost": null,
       "costMin": null,
       "costMax": null,
       "costNote": "Inspection done as part of the periodic visit; no separate price.",
       "noteHe": "לפי לוח האחזקה של היבואן: בדיקה בלבד כל 30,000 ק\"מ. בתנאים קשים: החלפה כל 60,000 ק\"מ."
+    },
+    {
+      "id": "fuel-filter",
+      "name": "החלפת מסנן דלק",
+      "intervalKm": 120000,
+      "intervalMonths": 144,
+      "firstAtKm": null,
+      "actions": [
+        "החלפת מסנן דלק"
+      ],
+      "parts": [
+        {
+          "name": "מסנן דלק",
+          "quantity": 1,
+          "unit": "יחידה",
+          "spec": null,
+          "priceMin": null,
+          "priceMax": null
+        }
+      ],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s29"
+      ],
+      "notes": "IMPORTER DOCUMENT [s29]: Fuel filter: R at 120,000 km, '144 : R'. Read twice on 2026-12-31 (text layer and page image). No part price and no labour time sourced.",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "noteHe": "לפי לוח האחזקה של היבואן: החלפה כל 120,000 ק\"מ או 12 שנים. עדיין אין מחיר."
+    },
+    {
+      "id": "drive-belt",
+      "name": "בדיקת רצועת הינע",
+      "intervalKm": 15000,
+      "intervalMonths": 12,
+      "firstAtKm": 105000,
+      "actions": [
+        "בדיקת רצועת הינע"
+      ],
+      "parts": [],
+      "labourHours": null,
+      "sourcesCount": 1,
+      "sourceIds": [
+        "s29"
+      ],
+      "notes": "IMPORTER DOCUMENT [s29]: Drive belt: first inspection after 105,000 km (or 72 months), then every 15,000 km (or 12 months). Inspection only. Read twice on 2026-12-31 (text layer and page image).",
+      "cost": null,
+      "costMin": null,
+      "costMax": null,
+      "costNote": "Inspection done as part of the periodic visit; no separate price."
     }
   ],
   "realServicePrices": [
@@ -730,9 +771,10 @@
     }
   ],
   "missing": [
-    "Oil grade and capacity from the owner's manual",
     "Coolant and gearbox fluid prices",
-    "Months for the CVT fluid inspection (row note not read)"
+    "Fuel filter: part price and labour time",
+    "Oil viscosity grade (the importer sheet gives 3.4 L and API SL/SM/SN, no viscosity)",
+    "A 2017 'YARIS' saved without an engine code matches this file and the 1.5 file; the API keeps this one"
   ],
   "status": "DRAFT - interval and per-item schedule from the importer's maintenance schedule (Yaris 2011-2017, 1NR-FE)",
   "checkedAgainstSources": "2026-12-02",

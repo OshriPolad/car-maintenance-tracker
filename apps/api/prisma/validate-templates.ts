@@ -88,6 +88,10 @@ export interface RawTemplateFile {
     engineCodes?: string[];
     /** true: match only a vehicle whose engine code is listed. */
     engineCodeRequired?: boolean;
+    /** Registry model-code prefixes (degem_nm) the file covers. Missing or empty: any. */
+    modelCodes?: string[];
+    /** Registry names that match this file only for a vehicle whose model code is listed. */
+    strictModels?: string[];
   };
   vehicleType: (typeof VALID_VEHICLE_TYPES)[number];
   yearFrom: number;
@@ -173,8 +177,15 @@ export function validateTemplateObject(fileName: string, raw: unknown): Validati
     if (!isNonEmptyStringArray(registry.makes)) {
       errors.push(`[${fileName}] 'registry.makes' must be a non-empty array of strings`);
     }
-    if (!isNonEmptyStringArray(registry.models)) {
-      errors.push(`[${fileName}] 'registry.models' must be a non-empty array of strings`);
+    // A file may list only strict names (matched by model code); then 'models' is an empty array.
+    const onlyStrictNames =
+      Array.isArray(registry.models) &&
+      registry.models.length === 0 &&
+      isNonEmptyStringArray(registry.strictModels);
+    if (!isNonEmptyStringArray(registry.models) && !onlyStrictNames) {
+      errors.push(
+        `[${fileName}] 'registry.models' must be a non-empty array of strings (or empty when 'registry.strictModels' is given)`,
+      );
     }
     if (registry.engineCodes !== undefined && !isNonEmptyStringArray(registry.engineCodes)) {
       errors.push(`[${fileName}] 'registry.engineCodes' must be a non-empty array of strings`);
@@ -187,6 +198,18 @@ export function validateTemplateObject(fileName: string, raw: unknown): Validati
     }
     if (registry.engineCodeRequired === true && !isNonEmptyStringArray(registry.engineCodes)) {
       errors.push(`[${fileName}] 'registry.engineCodeRequired' needs 'registry.engineCodes'`);
+    }
+    if (registry.modelCodes !== undefined && !isNonEmptyStringArray(registry.modelCodes)) {
+      errors.push(`[${fileName}] 'registry.modelCodes' must be a non-empty array of strings`);
+    }
+    if (registry.strictModels !== undefined && !isNonEmptyStringArray(registry.strictModels)) {
+      errors.push(`[${fileName}] 'registry.strictModels' must be a non-empty array of strings`);
+    }
+    if (
+      isNonEmptyStringArray(registry.strictModels) &&
+      !isNonEmptyStringArray(registry.modelCodes)
+    ) {
+      errors.push(`[${fileName}] 'registry.strictModels' needs 'registry.modelCodes'`);
     }
   }
   if (

@@ -416,4 +416,39 @@ describe("validate-templates", () => {
     const res = validateTemplateObject("test.json", file);
     expect(res.errors).toContain("'verified' is true but no service has an interval");
   });
+
+  it("V28: model codes and strict names pass; strict names may stand alone", () => {
+    const withBoth = baseFile({
+      registry: {
+        makes: ["TEST"],
+        models: ["MODEL X"],
+        modelCodes: ["ABC12"],
+        strictModels: ["MODEL"],
+      },
+    });
+    expect(validateTemplateObject("test.json", withBoth).errors).toEqual([]);
+
+    const strictOnly = baseFile({
+      registry: { makes: ["TEST"], models: [], modelCodes: ["ABC12"], strictModels: ["MODEL"] },
+    });
+    expect(validateTemplateObject("test.json", strictOnly).errors).toEqual([]);
+  });
+
+  it("V29: strict names without model codes fail", () => {
+    const res = validateTemplateObject(
+      "test.json",
+      baseFile({ registry: { makes: ["TEST"], models: ["MODEL X"], strictModels: ["MODEL"] } }),
+    );
+    expect(res.errors).toContain("[test.json] 'registry.strictModels' needs 'registry.modelCodes'");
+  });
+
+  it("V30: an empty models list without strict names fails", () => {
+    const res = validateTemplateObject(
+      "test.json",
+      baseFile({ registry: { makes: ["TEST"], models: [] } }),
+    );
+    expect(res.errors.some((e) => e.includes("'registry.models' must be a non-empty array"))).toBe(
+      true,
+    );
+  });
 });

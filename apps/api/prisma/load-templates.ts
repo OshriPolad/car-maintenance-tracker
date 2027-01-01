@@ -35,6 +35,8 @@ type TemplateData = Pick<
   | "registryModels"
   | "registryEngineCodes"
   | "engineCodeRequired"
+  | "registryModelCodes"
+  | "registryStrictModels"
   | "vehicleType"
   | "name"
   | "intervalKm"
@@ -58,6 +60,8 @@ const DATA_FIELDS = [
   "registryModels",
   "registryEngineCodes",
   "engineCodeRequired",
+  "registryModelCodes",
+  "registryStrictModels",
   "vehicleType",
   "name",
   "intervalKm",
@@ -121,6 +125,8 @@ function dataIsEqual(
       field === "registryMakes" ||
       field === "registryModels" ||
       field === "registryEngineCodes" ||
+      field === "registryModelCodes" ||
+      field === "registryStrictModels" ||
       field === "actions"
     ) {
       return equalStringArrays(left as string[], right as string[]);
@@ -138,6 +144,8 @@ function templateData(row: DesiredTemplate): TemplateData {
     registryModels: row.registryModels,
     registryEngineCodes: row.registryEngineCodes,
     engineCodeRequired: row.engineCodeRequired,
+    registryModelCodes: row.registryModelCodes,
+    registryStrictModels: row.registryStrictModels,
     vehicleType: row.vehicleType,
     name: row.name,
     intervalKm: row.intervalKm,
@@ -191,6 +199,8 @@ export async function loadTemplates(
         registryModels: file.registry.models.map((m) => m.trim()),
         registryEngineCodes: (file.registry.engineCodes ?? []).map((c) => c.trim().toUpperCase()),
         engineCodeRequired: file.registry.engineCodeRequired === true,
+        registryModelCodes: (file.registry.modelCodes ?? []).map((c) => c.trim().toUpperCase()),
+        registryStrictModels: (file.registry.strictModels ?? []).map((m) => m.trim()),
         vehicleType,
         name: svc.name,
         intervalKm: svc.intervalKm ?? null,

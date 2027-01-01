@@ -19,6 +19,8 @@ interface TemplateFile {
     models: string[];
     engineCodes?: string[];
     engineCodeRequired?: boolean;
+    modelCodes?: string[];
+    strictModels?: string[];
   };
   yearFrom: number;
   yearTo: number;
@@ -32,6 +34,8 @@ interface Sample {
   registryFuel: string;
   /** Registry engine code (degem_manoa); samples without one behave like an older vehicle. */
   engineCode?: string;
+  /** Registry model code (degem_nm); samples without one behave like an older vehicle. */
+  modelCode?: string;
   expectedFile: string | null;
 }
 
@@ -58,6 +62,8 @@ const templates = readdirSync(DATA_DIR)
       registryModels: data.registry.models,
       registryEngineCodes: data.registry.engineCodes,
       engineCodeRequired: data.registry.engineCodeRequired,
+      registryModelCodes: data.registry.modelCodes ?? [],
+      registryStrictModels: data.registry.strictModels ?? [],
       yearFrom: data.yearFrom,
       yearTo: data.yearTo,
       fuelType: data.engine.fuelType,
@@ -76,7 +82,7 @@ describe("findTemplatesForVehicle against real registry samples", () => {
     samples.map(
       (s) =>
         [
-          `${s.make} / ${s.model} / ${s.year}${s.engineCode ? ` / ${s.engineCode}` : ""}`,
+          `${s.make} / ${s.model} / ${s.year}${s.engineCode ? ` / ${s.engineCode}` : ""}${s.modelCode ? ` / ${s.modelCode}` : ""}`,
           s,
         ] as const,
     ),
@@ -91,6 +97,7 @@ describe("findTemplatesForVehicle against real registry samples", () => {
         year: sample.year,
         fuelType,
         engineCode: sample.engineCode,
+        modelCode: sample.modelCode,
       },
       templates,
     ).map((t) => t.file);

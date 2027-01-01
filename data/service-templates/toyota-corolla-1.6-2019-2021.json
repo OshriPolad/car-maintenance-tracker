@@ -11,8 +11,14 @@
     "engineCodes": [
       "1ZR"
     ],
-    "note": "Registry (data.gov.il, read 2026-12-31, re-checked 2027-01-01): 'COROLLA SDN' of model years 2019-2021 is always engine 1ZR, model code ZRE210L: 2,820 cars [s14]; no other engine uses the name. engineCodeRequired stays on: without it a car typed in by hand as Toyota Corolla with no engine code would get this file AND the hybrid file together; the cost is that a 'COROLLA SDN' saved without an engine code matches no file. Plain 'COROLLA' with 1ZR (35 cars) is not matched: 34 of them (2019) are the previous generation (ZRE181L), only the single 2020 car is ZRE210L, and that name also carries the hybrid.",
-    "engineCodeRequired": true
+    "note": "Registry (data.gov.il, read 2026-12-31, re-checked 2027-01-01): 'COROLLA SDN' of model years 2019-2021 is always engine 1ZR, model code ZRE210L: 2,820 cars [s14]; no other engine uses the name. engineCodeRequired stays on: without it a car typed in by hand as Toyota Corolla with no engine code would get this file AND the hybrid file together; the cost is that a 'COROLLA SDN' saved without an engine code matches no file. Plain 'COROLLA' with 1ZR (35 cars) is not matched: 34 of them (2019) are the previous generation (ZRE181L), only the single 2020 car is ZRE210L, and that name also carries the hybrid. | Model codes added 2027-01-01 (registry field degem_nm, counted per name, year and engine): plain 'COROLLA' with model code ZRE210 (one car of 2020) now matches this file; the 34 cars of 2019 with ZRE181 (previous generation) do not.",
+    "engineCodeRequired": true,
+    "modelCodes": [
+      "ZRE210"
+    ],
+    "strictModels": [
+      "COROLLA"
+    ]
   },
   "vehicleType": "CAR",
   "yearFrom": 2019,
@@ -619,8 +625,7 @@
     "Hebrew owner's manual",
     "A service booklet or invoice",
     "Copied shop prices (oil, oil filter 39, brake fluid, coolant) could not be re-opened by the checker",
-    "Exact engine displacement and the number of spark plugs from a source for this car",
-    "The single 2020 car registered as plain 'COROLLA' with engine 1ZR is not matched"
+    "Exact engine displacement and the number of spark plugs from a source for this car"
   ],
   "status": "Schedule from the importer's own maintenance sheets (2019 and 2020 editions; both read twice and re-read by an independent checker); part prices from the importer's list; oil filter and spark plug prices are labelled estimates; not verified by a booklet or invoice.",
   "checkedAgainstSources": "2027-01-01: independent checker re-read sheets 1157 and 629, the importer parts rows and the registry (all intervals, prices, counts and cost blocks confirmed; 1 matching note wrong and corrected; 9 copied shop pages could not be opened).",

@@ -12,7 +12,10 @@
       "M15A"
     ],
     "engineCodeRequired": true,
-    "note": "Registry (data.gov.il, read 2026-12-31, re-checked 2027-01-01): plain 'YARIS' with engine M15A, by model code: 2020: 266 petrol (MXPA11) / 0 hybrid (MXPH11); 2021: 2,010 / 0; 2022: 696 / 1; 2023: 93 / 2; 2024: 3 / 7; 2025: 0 / 225; 2026: 0 / 171 [s10]. The file stops at 2022: from 2023 the same name and engine code increasingly carry the hybrid, the matcher cannot tell them apart, and the importer attaches a different sheet (July 2023) to those years. One 2022 hybrid is caught by this file."
+    "note": "Registry (data.gov.il, read 2026-12-31, re-checked 2027-01-01): plain 'YARIS' with engine M15A, by model code: 2020: 266 petrol (MXPA11) / 0 hybrid (MXPH11); 2021: 2,010 / 0; 2022: 696 / 1; 2023: 93 / 2; 2024: 3 / 7; 2025: 0 / 225; 2026: 0 / 171 [s10]. The file stops at 2022: from 2023 the same name and engine code increasingly carry the hybrid, the matcher cannot tell them apart, and the importer attaches a different sheet (July 2023) to those years. One 2022 hybrid is caught by this file. | Model codes added 2027-01-01 (registry field degem_nm, counted per name, year and engine): the file now lists model code MXPA11, so the one 2022 hybrid (MXPH11) registered as plain 'YARIS' goes to the hybrid file. Model years 2023-2024 of this car are in toyota-yaris-1.5-2023-2024.json.",
+    "modelCodes": [
+      "MXPA11"
+    ]
   },
   "vehicleType": "CAR",
   "yearFrom": 2020,
@@ -601,7 +604,6 @@
     "Cabin filter price",
     "Aftermarket prices for air filter, spark plugs, fuel filter",
     "Cabin filter, spark plug and coolant months (the 2020 sheet prints none)",
-    "Model years 2023-2026 under the plain name 'YARIS' with engine M15A match no file: 96 petrol cars (93 of them 2023) and 405 hybrids",
     "Real service prices for the petrol car specifically (Galgalim ranges do not separate petrol from hybrid)",
     "Vacuum pump (200,000 km): part and price",
     "Labour hours: no source states them",

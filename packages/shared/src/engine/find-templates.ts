@@ -1,7 +1,7 @@
 import type { ServiceTemplate, Vehicle } from "../types";
 
 export type VehicleMatchInput = Pick<Vehicle, "make" | "model" | "year" | "fuelType"> &
-  Partial<Pick<Vehicle, "engineCode">>;
+  Partial<Pick<Vehicle, "engineCode" | "modelCode">>;
 
 /**
  * Normalizes registry/template text: trims, uppercases, and collapses
@@ -50,13 +50,55 @@ export function isEngineCompatible(
   return codes.includes(vehicleCode);
 }
 
+/** Upper-cases a registry model code and drops everything that is not a letter or a digit. */
+function normalizeModelCode(value: string | null | undefined): string {
+  return (value ?? "").toUpperCase().replace(/[^A-Z0-9]/g, "");
+}
+
+/**
+ * true when the vehicle's registry model code (degem_nm) starts with one of the file's
+ * model-code prefixes. The registry prints long codes ("ZWE211L-DEXNBW", sometimes "ZWE-211");
+ * a file lists the part that identifies the car ("ZWE211"). Dashes and spaces are ignored.
+ */
+export function hasListedModelCode(
+  template: Pick<ServiceTemplate, "registryModelCodes">,
+  vehicleModelCode: string | null | undefined,
+): boolean {
+  const vehicleCode = normalizeModelCode(vehicleModelCode);
+  if (vehicleCode.length === 0) return false;
+  return (template.registryModelCodes ?? []).some((code) => {
+    const prefix = normalizeModelCode(code);
+    return prefix.length > 0 && vehicleCode.startsWith(prefix);
+  });
+}
+
+/**
+ * Model-code rule. The registry also gives one model name to cars that share an engine code
+ * (a 2024 "YARIS" with engine M15A is the petrol car or the hybrid), so a vehicle file may
+ * list the registry model codes it covers:
+ * - file lists no codes: any vehicle passes.
+ * - vehicle has a code: it must start with one of the file's codes.
+ * - vehicle has no code (added before the lookup stored it): it passes. Names that must never
+ *   match without a code go in registryStrictModels instead of registryModels.
+ */
+export function isModelCodeCompatible(
+  template: Pick<ServiceTemplate, "registryModelCodes">,
+  vehicleModelCode: string | null | undefined,
+): boolean {
+  if ((template.registryModelCodes ?? []).length === 0) return true;
+  if (normalizeModelCode(vehicleModelCode).length === 0) return true;
+  return hasListedModelCode(template, vehicleModelCode);
+}
+
 /**
  * Finds all service template rows matching a vehicle by:
  * 1. Year within [yearFrom, yearTo] and a compatible fuelType (see isFuelCompatible).
  * 2. Registry match: normalized vehicle.make starts with one of registryMakes,
- *    and normalized vehicle.model equals one of registryModels.
+ *    and normalized vehicle.model equals one of registryModels, or equals one of
+ *    registryStrictModels while the vehicle's model code is one of registryModelCodes.
  *    Falls back to exact normalized make/model match so existing seed data still works.
  * 3. Engine code, when the file lists codes (see isEngineCompatible).
+ * 4. Model code, when the file lists codes (see isModelCodeCompatible).
  */
 export function findTemplatesForVehicle<
   T extends Pick<
@@ -67,6 +109,8 @@ export function findTemplatesForVehicle<
     | "registryModels"
     | "registryEngineCodes"
     | "engineCodeRequired"
+    | "registryModelCodes"
+    | "registryStrictModels"
     | "yearFrom"
     | "yearTo"
     | "fuelType"
@@ -85,15 +129,22 @@ export function findTemplatesForVehicle<
     if (!isEngineCompatible(t, vehicle.engineCode)) {
       return false;
     }
+    if (!isModelCodeCompatible(t, vehicle.modelCode)) {
+      return false;
+    }
 
     const regMakes = t.registryMakes ?? [];
     const regModels = t.registryModels ?? [];
+    const strictModels = t.registryStrictModels ?? [];
 
     const matchesRegistry =
       regMakes.some((rm) => {
         const normRm = normalizeRegistryText(rm);
         return normRm.length > 0 && (targetMake === normRm || targetMake.startsWith(`${normRm} `));
-      }) && regModels.some((rm) => normalizeRegistryText(rm) === targetModel);
+      }) &&
+      (regModels.some((rm) => normalizeRegistryText(rm) === targetModel) ||
+        (strictModels.some((rm) => normalizeRegistryText(rm) === targetModel) &&
+          hasListedModelCode(t, vehicle.modelCode)));
 
     if (matchesRegistry) {
       return true;

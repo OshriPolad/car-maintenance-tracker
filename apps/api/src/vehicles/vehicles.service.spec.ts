@@ -18,6 +18,7 @@ const lookupResult: VehicleLookupResult = {
   fuelType: "HYBRID",
   testValidUntil: null,
   engineCode: "2ZR",
+  modelCode: "ZWE211L-DEXNBW",
 };
 
 const vehicle: Vehicle = {
@@ -30,6 +31,7 @@ const vehicle: Vehicle = {
   vehicleType: lookupResult.vehicleType,
   fuelType: lookupResult.fuelType,
   engineCode: "2ZR",
+  modelCode: "ZWE211L-DEXNBW",
   currentKm: 85000,
   kmUpdatedAt: new Date("2026-01-02T00:00:00Z"),
   lastServiceKm: null,
@@ -83,6 +85,7 @@ describe("VehiclesService", () => {
         vehicleType: "CAR",
         fuelType: "HYBRID",
         engineCode: "2ZR",
+        modelCode: "ZWE211L-DEXNBW",
         currentKm: 85000,
         kmUpdatedAt: expect.any(Date),
         lastServiceKm: null,

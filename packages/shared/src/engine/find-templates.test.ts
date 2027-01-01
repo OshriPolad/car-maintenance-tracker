@@ -1,8 +1,10 @@
 import { describe, expect, it } from "vitest";
 import {
   findTemplatesForVehicle,
+  hasListedModelCode,
   isEngineCompatible,
   isFuelCompatible,
+  isModelCodeCompatible,
   normalizeRegistryText,
 } from "./find-templates";
 import type { ServiceTemplate } from "../types";
@@ -331,6 +333,93 @@ describe("findTemplatesForVehicle", () => {
         isEngineCompatible({ registryEngineCodes: ["G4FP"], engineCodeRequired: true }, null),
       ).toBe(false);
       expect(isEngineCompatible({ registryEngineCodes: ["G4FP"] }, "G4NL")).toBe(false);
+    });
+  });
+  describe("model code rule (shared registry name and engine code)", () => {
+    const base = {
+      make: "Toyota",
+      model: "Yaris",
+      registryMakes: ["טויוטה"],
+      vehicleType: "CAR" as const,
+      serviceKey: "oil-change",
+      name: "Oil change",
+      intervalKm: 15000,
+      intervalMonths: 12,
+      firstAtKm: null,
+      actions: [],
+      parts: [],
+      costMin: null,
+      costMax: null,
+      source: "test",
+    };
+    // Petrol car: owns the plain name. Hybrid car: owns "YARIS HYBRID" and takes the plain
+    // name only with its own model code.
+    const petrol: ServiceTemplate = {
+      ...base,
+      id: "petrol",
+      registryModels: ["YARIS"],
+      registryEngineCodes: ["M15A"],
+      engineCodeRequired: true,
+      registryModelCodes: ["MXPA11"],
+      yearFrom: 2020,
+      yearTo: 2024,
+      fuelType: "PETROL",
+    };
+    const hybrid: ServiceTemplate = {
+      ...base,
+      id: "hybrid",
+      registryModels: ["YARIS HYBRID"],
+      registryStrictModels: ["YARIS"],
+      registryEngineCodes: ["M15A"],
+      registryModelCodes: ["MXPH11"],
+      yearFrom: 2020,
+      yearTo: 2026,
+      fuelType: "HYBRID",
+    };
+    const ids = (model: string, modelCode?: string) =>
+      findTemplatesForVehicle(
+        {
+          make: "טויוטה צרפת",
+          model,
+          year: 2024,
+          fuelType: "PETROL",
+          engineCode: "M15A",
+          modelCode,
+        },
+        [petrol, hybrid],
+      ).map((t) => t.id);
+
+    it("M1: the plain name with the petrol model code gets the petrol file only", () => {
+      expect(ids("YARIS", "MXPA11L-BHXNBW")).toEqual(["petrol"]);
+    });
+
+    it("M2: the plain name with the hybrid model code gets the hybrid file only", () => {
+      expect(ids("YARIS", "MXPH11L-BHXNBW")).toEqual(["hybrid"]);
+    });
+
+    it("M3: the plain name without a model code never gets the strict file", () => {
+      expect(ids("YARIS")).toEqual(["petrol"]);
+    });
+
+    it("M4: the file's own name still matches a vehicle without a model code", () => {
+      expect(ids("YARIS HYBRID")).toEqual(["hybrid"]);
+    });
+
+    it("M5: the file's own name with a model code of another car gets nothing", () => {
+      expect(ids("YARIS HYBRID", "NHP130L-CHXNBW")).toEqual([]);
+    });
+
+    it("M6: the model code is compared by prefix, ignoring case, spaces and dashes", () => {
+      expect(ids("YARIS", " mxph-11l bhxnbw ")).toEqual(["hybrid"]);
+    });
+
+    it("M7: isModelCodeCompatible and hasListedModelCode cover their cases", () => {
+      expect(isModelCodeCompatible({}, "MXPA11L")).toBe(true);
+      expect(isModelCodeCompatible({ registryModelCodes: ["MXPA11"] }, null)).toBe(true);
+      expect(isModelCodeCompatible({ registryModelCodes: ["MXPA11"] }, "MXPH11L")).toBe(false);
+      expect(hasListedModelCode({ registryModelCodes: ["MXPA11"] }, null)).toBe(false);
+      expect(hasListedModelCode({}, "MXPA11L")).toBe(false);
+      expect(hasListedModelCode({ registryModelCodes: ["MXPA11"] }, "MXPA11L-X")).toBe(true);
     });
   });
 });

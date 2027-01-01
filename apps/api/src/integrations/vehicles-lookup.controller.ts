@@ -51,6 +51,7 @@ export class VehiclesLookupController {
           year: result.year,
           fuelType: result.fuelType,
           engineCode: result.engineCode,
+          modelCode: result.modelCode,
         },
         candidates,
       ).length > 0;

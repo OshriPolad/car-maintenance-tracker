@@ -11,7 +11,14 @@
     "engineCodes": [
       "M15A",
       "M15AFXE"
-    ]
+    ],
+    "modelCodes": [
+      "MXPH11"
+    ],
+    "strictModels": [
+      "YARIS"
+    ],
+    "note": " | Model codes added 2027-01-01 (registry field degem_nm, counted per name, year and engine): plain 'YARIS' now matches this file only for a car whose model code starts with MXPH11 (registry: 1 car of 2022, 2 of 2023, 7 of 2024, 225 of 2025, 171 of 2026)."
   },
   "vehicleType": "CAR",
   "yearFrom": 2020,
@@ -791,7 +798,6 @@
     "Prices for oil filter, air filter, cabin filter, spark plugs",
     "Real service prices for this car (the one on file is a general Yaris package)",
     "The 1.5 petrol version sold alongside is not covered",
-    "Hybrids registered as plain 'YARIS' with engine M15A from 2023 (model code MXPH11) are not matched to this file: the name and engine code are shared with the petrol car",
     "Cabin filter months (the 2020 and 2021 sheets print none)",
     "Model year 2022: no sheet is attached to it in the importer's books app"
   ],

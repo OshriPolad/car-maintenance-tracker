@@ -21,8 +21,8 @@
     "fuelType": "PETROL",
     "displacementCc": 1368,
     "engineCode": "G4LC",
-    "transmission": "not read from a source",
-    "note": "'1.4 MPI (petrol)' in the importer's book [s11]; registry code G4LC with 1,368 cc in the Ministry model-spec dataset (read by the independent checker of the 1.0 file). The book is the 2021 facelift edition; applying it to 2018-2020 cars with the same engine code is an assumption."
+    "transmission": "6-speed automatic (the book lists a 6-speed manual and a 6 A/T; the Ministry data marks 10,023 of the 10,024 cars automatic)",
+    "note": "'1.4 MPI (petrol)' in the importer's book [s11]: 1,368 cc, 4 cylinders in line (p580). Registry code G4LC, 1,368 cc and 100 hp in the Ministry model-spec dataset. The importer labels the book 2021-2025; applying it to the 2,352 cars of 2018-2020 is an assumption (the importer's Rio 2018 book prints the same oil and plug intervals for the same 1.4 engine, which is indirect support only)."
   },
   "israelInterval": {
     "firstAtKm": null,
@@ -119,10 +119,10 @@
     {
       "id": "s11",
       "type": "importer document",
-      "title": "Talcar (Kia importer) Hebrew car book 'Stonic Facelift 2021' (604 pages), regular maintenance schedule on PDF pages 485-486 (one table, columns every 15,000 km; engines Smartstream G1.0 T-GDi, G1.0 T-GDi 48V, Smartstream G1.2 and 1.4 MPI), severe-use table p487",
+      "title": "Talcar (Kia importer) Hebrew car book for the Stonic, file 'Stonic_Facelift_2021.pdf' (604 pages; copyright 2020, print code 03-2022; the importer's page labels it 'שנת 2021 - 2025'; the book prints no model name or year): one regular maintenance table on PDF pages 485-486, columns every 15,000 km / 12 months, no region and no miles row; engines Smartstream G1.0 T-GDi, G1.0 T-GDi 48V, Smartstream G1.2 and 1.4 MPI; severe-use table p487; capacities p586-589; engine table p580",
       "url": "https://cdnmedia.kia-israel.co.il/www/cars-book/Stonic_Facelift_2021.pdf",
-      "access": "PDF fetched from the importer's site in a browser by the lead on 2027-01-01; text layer read with pdf.js by position (marks mapped to the km columns of the header row) and the key rows read a second time as raw text lines; no second reader",
-      "date": "2021 facelift edition"
+      "access": "read by the lead on 2027-01-01 (text layer by position, key rows a second time as raw lines) and re-read by an independent checker on 2027-01-02",
+      "date": "labelled 2021-2025 on the importer's page"
     }
   ],
   "services": [
@@ -139,13 +139,13 @@
       "parts": [
         {
           "name": "שמן מנוע",
-          "quantity": null,
+          "quantity": 3.5,
           "unit": "ליטר",
-          "spec": "Quantity and grade for the 1.4 MPI were not read.",
+          "spec": "Importer's book (p586, p589): 3.5 L; SAE 0W-20 (latest API or ACEA C5) and SAE 5W-30 (latest API or ACEA A5/B5) in the grade cell; the viscosity chart shows 0W-20 only.",
           "priceMin": 185,
           "priceMax": 230,
           "priceSource": "s6",
-          "priceBasis": "ESTIMATE, price by fluid grade, not a listing for this car: 185 per 5 L pack of 5W-30 A5/B5 to 230 per 5 L pack of 0W-20, as recorded in other Kia files; the grade and the fill for this engine were not read, one pack is assumed to cover it."
+          "priceBasis": "ESTIMATE, price by fluid grade, not a listing for this car: 185 per 5 L pack of 5W-30 A5/B5 to 230 per 5 L pack of 0W-20, as recorded in other Kia files; one pack covers the 3.5 L fill."
         },
         {
           "name": "מסנן שמן",
@@ -167,9 +167,6 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s11",
-        "s1",
-        "s2",
-        "s3",
         "s4",
         "s6"
       ],
@@ -219,8 +216,6 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s11",
-        "s1",
-        "s2",
         "s4"
       ],
       "notes": "IMPORTER'S BOOK [s11]: climate-control air filter: -,R,-,R (replace every 30,000 km). | Copied from the 1.0 T-GDi file and adapted; rows that differ for the 1.4 MPI: spark plugs 150,000 km.",
@@ -269,8 +264,6 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s11",
-        "s1",
-        "s2",
         "s4"
       ],
       "notes": "IMPORTER'S BOOK [s11]: air filter: -,I,-,R (replace every 60,000 km). | Copied from the 1.0 T-GDi file and adapted; rows that differ for the 1.4 MPI: spark plugs 150,000 km.",
@@ -303,7 +296,7 @@
           "name": "נוזל בלמים",
           "quantity": null,
           "unit": "בקבוק 500 מ\"ל",
-          "spec": "DOT-4 LV (SAE J1704), 0.7-0.8 L [s3]",
+          "spec": "DOT-4 LV (SAE J1704), 0.7-0.8 L (importer's book p586)",
           "priceMin": 38,
           "priceMax": 49,
           "priceSource": "s7",
@@ -319,8 +312,6 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s11",
-        "s1",
-        "s2",
         "s7"
       ],
       "notes": "IMPORTER'S BOOK [s11]: brake / clutch fluid: I,R,I,R,I,R,I,R (replace every 30,000 km); the I marks are printed as '|'. | Copied from the 1.0 T-GDi file and adapted; rows that differ for the 1.4 MPI: spark plugs 150,000 km.",
@@ -353,14 +344,14 @@
           "name": "מצת",
           "quantity": 4,
           "unit": "יחידה",
-          "spec": "No importer row names a plug for the 1.4. Quantity 4 is not read from a source for this engine; labelled estimate.",
+          "spec": "4 plugs: the importer's book prints 4 cylinders in line (p580). No importer row names a Stonic 1.4 plug; a lead, not a confirmed fit: 18844-10060 ('מצת,ריו12,פיק1.0F,ריוMמ'1.4,ריו18'), 207.63 before VAT (245.00 with VAT), in stock.",
           "priceMin": 194.0,
           "priceMax": 296.99,
           "priceSource": "s4",
           "priceBasis": "ESTIMATE: range of the importer's two in-stock Stonic plug rows (164.41 and 251.69 before VAT, 194.00 and 297.00 with VAT), neither of which names the 1.4; read as per plug.",
           "totalMin": 776.0,
           "totalMax": 1187.96,
-          "totalNote": "price multiplied by 4 plugs (quantity is an estimate)"
+          "totalNote": "price multiplied by 4 plugs"
         }
       ],
       "labourHours": {
@@ -372,7 +363,6 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s11",
-        "s1",
         "s4"
       ],
       "notes": "IMPORTER'S BOOK [s11]: spark plugs: Smartstream G1.0 T-GDi (and 48V) every 75,000 km; Smartstream G1.2 and 1.4 MPI every 150,000 km. | Copied from the 1.0 T-GDi file and adapted; rows that differ for the 1.4 MPI: spark plugs 150,000 km.",
@@ -403,9 +393,9 @@
       "parts": [
         {
           "name": "נוזל קירור",
-          "quantity": null,
+          "quantity": 5.1,
           "unit": "ליטר",
-          "spec": "Capacity for the 1.4 MPI not read.",
+          "spec": "5.1 L with the 6-speed automatic, 4.9 L with the manual (importer's book p586)",
           "priceMin": 70.88,
           "priceMax": 70.88,
           "priceSource": "s8",
@@ -421,11 +411,7 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s11",
-        "s1",
-        "s2",
-        "s3",
-        "s8",
-        "s10"
+        "s8"
       ],
       "notes": "IMPORTER'S BOOK [s11]: engine coolant: first replacement after 210,000 km or 120 months, then every 30,000 km or 24 months. | Copied from the 1.0 T-GDi file and adapted; rows that differ for the 1.4 MPI: spark plugs 150,000 km.",
       "cost": {
@@ -457,7 +443,6 @@
       "sourcesCount": 1,
       "sourceIds": [
         "s11",
-        "s1",
         "s4"
       ],
       "notes": "IMPORTER'S BOOK [s11]: drive belts: first inspection after 90,000 km or 72 months, then every 30,000 km or 24 months (the 48V belt has its own row: I to 90,000, R at 105,000). | Copied from the 1.0 T-GDi file and adapted; rows that differ for the 1.4 MPI: spark plugs 150,000 km.",
@@ -469,7 +454,7 @@
     },
     {
       "id": "gearbox-fluid",
-      "name": "נוזל תיבת הילוכים",
+      "name": "נוזל תיבת הילוכים אוטומטית",
       "intervalKm": null,
       "intervalMonths": null,
       "firstAtKm": null,
@@ -480,16 +465,14 @@
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
-        "s11",
-        "s1",
-        "s3"
+        "s11"
       ],
-      "notes": "IMPORTER'S BOOK [s11]: gearbox rows of the regular table were not captured; severe-use table prints 100,000 / 120,000 km lines. | Copied from the 1.0 T-GDi file and adapted; rows that differ for the 1.4 MPI: spark plugs 150,000 km.",
+      "notes": "IMPORTER'S BOOK [s11]: 6-speed automatic: 'no inspection or service' in regular use (p485); severe use: replace every 100,000 km (7.2 L ATF SP-IV). The manual gearbox has its own rows.",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "No periodic work in normal use per the manual; no price.",
-      "noteHe": "לפי ספר הרכב בעברית של היבואן."
+      "costNote": "No periodic work in normal use per the importer's book; no price.",
+      "noteHe": "לפי ספר הרכב בעברית של היבואן אין צורך בבדיקה או בהחלפה בתנאי שימוש רגילים."
     }
   ],
   "realServicePrices": [
@@ -549,13 +532,11 @@
     }
   ],
   "missing": [
-    "Oil quantity and grade, coolant capacity, gearbox type and number of spark plugs for the 1.4",
-    "A spark plug part number for the 1.4",
-    "Whether the 2021 facelift book applies to 2018-2020 cars",
-    "A second reader and an independent checker",
+    "A spark plug and an oil filter confirmed for the 1.4 (leads: 18844-10060 and 26300-02503)",
+    "Whether the book labelled 2021-2025 applies to 2018-2020 cars (2,352 cars; no Stonic book exists for those years)",
     "A service booklet or an authorized-garage invoice"
   ],
-  "status": "DRAFT - schedule from the importer's Hebrew car book (facelift 2021; 1.4 MPI rows); oil quantity, plug and gearbox details not read; prices partly estimates; not verified.",
-  "notes": "2027-01-01: new file. The 1.4 is the most common Stonic engine in the registry (10,024 cars). Built from the importer's book rows for '1.4 MPI'; structure and shared prices copied from kia-stonic-1.0-tgdi-2020-2026.json.",
-  "checkedAgainstSources": "2027-01-01: read by the lead only; no independent checker yet."
+  "status": "DRAFT - schedule, capacities and cylinder count from the importer's Hebrew car book (1.4 MPI rows; read by the lead and an independent checker); no part is confirmed by the importer for this engine (prices partly estimates); not verified.",
+  "notes": "2027-01-01: new file. The 1.4 is the second most common Stonic engine in the registry (G4LC 10,024 cars; G3LE 10,529). Built from the importer's book rows for '1.4 MPI'; structure and shared prices copied from kia-stonic-1.0-tgdi-2020-2026.json.",
+  "checkedAgainstSources": "2027-01-02: independent checker (32 confirmed, 2 wrong, 2 not supported; corrected here): every interval matches the book's 1.4 MPI rows; oil quantity, coolant capacity, cylinders and gearbox filled from the book; registry counts and cost arithmetic confirmed. Copied shop prices not reopened."
 }

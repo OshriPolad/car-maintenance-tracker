@@ -31,11 +31,11 @@ Collected 2026-12-02. A file is `"verified": true` only after every interval in 
 | `kia-picanto-2011-2016.json` | Kia Picanto 2011-2016, 1.0 / 1.25 | 2011-2016 | 15,000 km (importer's Hebrew car book, read by the checker) | 7/7 | 516-780 | 636-1000 | 380-870 (5) | DRAFT |
 | `kia-picanto-2017-2020.json` | Kia Picanto | 2017-2021 | 15,000 km | 7/7 | 343-825 | 463-1045 | 230-2790 (19) | DRAFT |
 | `kia-picanto-2021-2024.json` | Kia Picanto | 2021-2026 | 15,000 km | 7/7 | 498-825 | 618-1045 | 280-1150 (16) | DRAFT |
-| `kia-seltos-2020-2026.json` | Kia Seltos 2.0 | 2020-2026 | 10,000 km (importer's Hebrew car book) | 7/8 | 453-836 | 573-1056 | 333-949 (5) | DRAFT |
+| `kia-seltos-2020-2026.json` | Kia Seltos 2.0 | 2020-2026 | oil 10,000 km, other items on 15,000 km columns (importer's Hebrew car book) | 7/8 | 453-836 | 573-1056 | 333-949 (5) | DRAFT |
 | `kia-sportage-2.0-2022-2024.json` | Kia Sportage (NQ5) 2.0 | 2022-2024 | 15,000 km (both tables of Kia's Hebrew manual; matched by engine code G4NL) | 7/7 (1 inspections) | 636-836 | 756-1056 | 349-1350 (6) | DRAFT |
 | `kia-sportage-2022-2026.json` | Kia Sportage (NQ5) 1.6 T-GDi | 2022-2026 | 15,000 km as an estimate (Europe table; non-Europe tables say 10,000 km) | 6/6 (0 inspections) | 481-827 | 601-1047 | 349-1350 (6) | DRAFT |
 | `kia-sportage.json` | Kia Sportage | 2016-2022 | 15,000 km | 7/7 | 442-725 | 562-945 | 249-2790 (8) | DRAFT |
-| `kia-stonic-1.0-tgdi-2020-2026.json` | Kia Stonic 1.0 T-GDi (engine G3LE) | 2020-2026 | 15,000 km (importer's Hebrew car book) | 7/8 | 580-825 | 700-1045 | 289-950 (5) | DRAFT |
+| `kia-stonic-1.0-tgdi-2020-2026.json` | Kia Stonic 1.0 T-GDi (engine G3LE) | 2020-2026 | 15,000 km (importer's Hebrew car book) | 8/8 | 580-825 | 700-1045 | 289-950 (5) | DRAFT |
 | `kia-stonic-1.4-2018-2025.json` | Kia Stonic 1.4 (engine G4LC) | 2018-2025 | 15,000 km (importer's Hebrew car book) | 7/8 | 580-825 | 700-1045 | 260-1200 (6) | DRAFT |
 | `kymco-movie-125.json` | Kymco Movie S 125i (מובי S 125) | 2019-2025 | 1,000 then every 4,000 km (importer price list) | 7/9 | - | 374-1753 (21) | USABLE WITH GAPS, importer service prices 2026 |
 | `mazda-2.json` | Mazda 2 | 2015-2025 | 15,000 km | 8/8 | 405-704 | 525-864 | 240-1120 (10) | DRAFT |

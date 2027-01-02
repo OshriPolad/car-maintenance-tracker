@@ -28,8 +28,8 @@
     "firstAtKm": null,
     "km": 15000,
     "months": 12,
-    "source": "s1",
-    "note": "PROVISIONAL. Europe table of Kia's Hebrew manual; the except-Europe table prints 10,000 km / 12 months in its Middle East rows. No Talcar statement for the Stonic was found."
+    "source": "s11",
+    "note": "The importer's Hebrew car book (labelled 2021-2025) prints one schedule in 15,000 km / 12 month columns with no regional split; oil and filter R in every column."
   },
   "collectedBy": "project lead (browser reading)",
   "collectedAt": "2027-01-01",
@@ -115,6 +115,14 @@
       "url": "https://ownersmanual.kia.com/full_webhelp/YBC/2027/he_IL/index.html",
       "access": "opened in a browser by an independent checker on 2027-01-01 (DOM table cells); not read by the lead",
       "date": "2027 edition"
+    },
+    {
+      "id": "s11",
+      "type": "importer document",
+      "title": "Talcar (Kia importer) Hebrew car book for the Stonic, file 'Stonic_Facelift_2021.pdf' (604 pages; copyright 2020, print code 03-2022; the importer's page labels it 'שנת 2021 - 2025'; the book prints no model name or year): one regular maintenance table on PDF pages 485-486, columns every 15,000 km / 12 months, no region and no miles row; engines Smartstream G1.0 T-GDi, G1.0 T-GDi 48V, Smartstream G1.2 and 1.4 MPI; severe-use table p487; capacities p586-589; engine table p580",
+      "url": "https://cdnmedia.kia-israel.co.il/www/cars-book/Stonic_Facelift_2021.pdf",
+      "access": "read by the lead on 2027-01-01 (text layer by position, key rows a second time as raw lines) and re-read by an independent checker on 2027-01-02",
+      "date": "labelled 2021-2025 on the importer's page"
     }
   ],
   "services": [
@@ -133,11 +141,11 @@
           "name": "שמן מנוע",
           "quantity": 3.6,
           "unit": "ליטר",
-          "spec": "Manual: 3.6 L in all regions; SAE 0W-20, API SN PLUS/SP or ILSAC GF-6 outside the Middle East list; SAE 5W-30 ACEA A5/B5 inside it. Israel is not named; the grade moves with the interval (15,000 km with 0W-20, or 10,000 km with 5W-30).",
+          "spec": "Importer's book (p586): 3.6 L; one cell prints both SAE 0W-20 (API SN PLUS/SP or ILSAC GF-6) and SAE 5W-30 (ACEA A5/B5), with no region labels.",
           "priceMin": 185,
           "priceMax": 230,
           "priceSource": "s6",
-          "priceBasis": "ESTIMATE, price by fluid grade, not a listing for this car: 185 per 5 L pack of 5W-30 A5/B5 (as recorded in kia-sportage-2022-2026.json, not reopened) to 230 per 5 L pack of 0W-20 (as recorded in kia-picanto-2021-2024.json); one pack covers the 3.6 L fill. The range spans the two regional grades."
+          "priceBasis": "ESTIMATE, price by fluid grade, not a listing for this car: 185 per 5 L pack of 5W-30 A5/B5 (as recorded in kia-sportage-2022-2026.json, not reopened) to 230 per 5 L pack of 0W-20 (as recorded in kia-picanto-2021-2024.json); one pack covers the 3.6 L fill. The range spans the two grades the importer's book allows."
         },
         {
           "name": "מסנן שמן",
@@ -158,13 +166,14 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
+        "s11",
         "s1",
         "s2",
         "s3",
         "s4",
         "s6"
       ],
-      "notes": "ESTIMATE: Europe table of the Kia manual [s1]; Smartstream G1.0 T-GDi: R in every column (15,000 km / 12 months). The except-Europe table has its own G1.0 T-GDi rows: 15,000 km / 12 months outside the Middle East list and 10,000 km / 12 months inside it. That table [s2] prints 10,000 km / 12 months for the Middle East rows. Israel is not named in either table.",
+      "notes": "IMPORTER'S BOOK [s11]: engine oil and oil filter, all engines: R in every 15,000 km column. The importer's book has one table; its replacement intervals equal the Europe table of Kia's online manual (the gearbox rows and the cabin-filter inspection marks differ). | Europe table of the Kia manual [s1]; Smartstream G1.0 T-GDi: R in every column (15,000 km / 12 months). The except-Europe table has its own G1.0 T-GDi rows: 15,000 km / 12 months outside the Middle East list and 10,000 km / 12 months inside it. That table [s2] prints 10,000 km / 12 months for the Middle East rows. Israel is not named in either table.",
       "cost": {
         "type": "estimated",
         "partsMin": 340,
@@ -178,7 +187,7 @@
       "costMin": 580,
       "costMax": 1045,
       "costNote": "Full visit: parts + labour. Labour time is an estimate, not sourced for this model.",
-      "noteHe": "הערכה: לפי ספר הרכב של היצרן בעברית. בספר יש שורות נפרדות לאזורים שונים, ולא נמצא מסמך של היבואן שקובע איזו שורה חלה בישראל."
+      "noteHe": "לפי ספר הרכב בעברית של היבואן."
     },
     {
       "id": "cabin-filter",
@@ -209,11 +218,12 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
+        "s11",
         "s1",
         "s2",
         "s4"
       ],
-      "notes": "ESTIMATE: Europe table of the Kia manual [s1]; climate-control air filter I,R,I,R (replace every 30,000 km / 24 months). Except-Europe table: R every 15,000 km.",
+      "notes": "IMPORTER'S BOOK [s11]: climate-control air filter: -,R,-,R (replace every 30,000 km). The importer's book has one table; its replacement intervals equal the Europe table of Kia's online manual (the gearbox rows and the cabin-filter inspection marks differ). | Europe table of the Kia manual [s1]; climate-control air filter I,R,I,R (replace every 30,000 km / 24 months). Except-Europe table: R every 15,000 km.",
       "cost": {
         "type": "estimated",
         "partsMin": 86,
@@ -227,7 +237,7 @@
       "costMin": 146,
       "costMax": 495,
       "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
-      "noteHe": "הערכה: לפי ספר הרכב של היצרן בעברית. בספר יש שורות נפרדות לאזורים שונים, ולא נמצא מסמך של היבואן שקובע איזו שורה חלה בישראל."
+      "noteHe": "לפי ספר הרכב בעברית של היבואן."
     },
     {
       "id": "air-filter",
@@ -258,11 +268,12 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
+        "s11",
         "s1",
         "s2",
         "s4"
       ],
-      "notes": "ESTIMATE: Europe table of the Kia manual [s1]; air filter -,I,-,R (replace every 60,000 km / 48 months). Except-Europe table: I,I,R (45,000 km), with an exception for China, India and the Middle East.",
+      "notes": "IMPORTER'S BOOK [s11]: air filter: -,I,-,R (replace every 60,000 km). The importer's book has one table; its replacement intervals equal the Europe table of Kia's online manual (the gearbox rows and the cabin-filter inspection marks differ). | Europe table of the Kia manual [s1]; air filter -,I,-,R (replace every 60,000 km / 48 months). Except-Europe table: I,I,R (45,000 km), with an exception for China, India and the Middle East.",
       "cost": {
         "type": "estimated",
         "partsMin": 178,
@@ -276,7 +287,7 @@
       "costMin": 238,
       "costMax": 415,
       "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
-      "noteHe": "הערכה: לפי ספר הרכב של היצרן בעברית. בספר יש שורות נפרדות לאזורים שונים, ולא נמצא מסמך של היבואן שקובע איזו שורה חלה בישראל."
+      "noteHe": "לפי ספר הרכב בעברית של היבואן."
     },
     {
       "id": "brake-fluid",
@@ -307,11 +318,12 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
+        "s11",
         "s1",
         "s2",
         "s7"
       ],
-      "notes": "ESTIMATE: Europe table of the Kia manual [s1]; brake / clutch fluid I,R,I,R (replace every 30,000 km / 24 months). Except-Europe table: I,I,R (45,000 km / 36 months). | CHECKER 2027-01-01: the 15/45/75 cells hold a '|' character, read as a misprint of I.",
+      "notes": "IMPORTER'S BOOK [s11]: brake / clutch fluid: I,R,I,R,I,R,I,R (replace every 30,000 km); the I marks are printed as '|'. The importer's book has one table; its replacement intervals equal the Europe table of Kia's online manual (the gearbox rows and the cabin-filter inspection marks differ). | Europe table of the Kia manual [s1]; brake / clutch fluid I,R,I,R (replace every 30,000 km / 24 months). Except-Europe table: I,I,R (45,000 km / 36 months). | CHECKER 2027-01-01: the 15/45/75 cells hold a '|' character, read as a misprint of I.",
       "cost": {
         "type": "estimated",
         "partsMin": 38,
@@ -325,7 +337,7 @@
       "costMin": 158,
       "costMax": 409,
       "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
-      "noteHe": "הערכה: לפי ספר הרכב של היצרן בעברית. בספר יש שורות נפרדות לאזורים שונים, ולא נמצא מסמך של היבואן שקובע איזו שורה חלה בישראל."
+      "noteHe": "לפי ספר הרכב בעברית של היבואן."
     },
     {
       "id": "spark-plugs",
@@ -359,10 +371,11 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
+        "s11",
         "s1",
         "s4"
       ],
-      "notes": "MANUAL [s1]: spark plugs, Smartstream G1.0 T-GDi: replace every 75,000 km. | CHECKER 2027-01-01: except-Europe table: 75,000 km plus an unlabelled 70,000 km line.",
+      "notes": "IMPORTER'S BOOK [s11]: spark plugs: Smartstream G1.0 T-GDi (and 48V) every 75,000 km; Smartstream G1.2 and 1.4 MPI every 150,000 km. The importer's book has one table; its replacement intervals equal the Europe table of Kia's online manual (the gearbox rows and the cabin-filter inspection marks differ). | MANUAL [s1]: spark plugs, Smartstream G1.0 T-GDi: replace every 75,000 km. | CHECKER 2027-01-01: except-Europe table: 75,000 km plus an unlabelled 70,000 km line.",
       "cost": {
         "type": "estimated",
         "partsMin": 891,
@@ -376,7 +389,7 @@
       "costMin": 981,
       "costMax": 1371,
       "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
-      "noteHe": "לפי ספר הרכב של היצרן בעברית."
+      "noteHe": "לפי ספר הרכב בעברית של היבואן."
     },
     {
       "id": "coolant",
@@ -407,13 +420,14 @@
       },
       "sourcesCount": 1,
       "sourceIds": [
+        "s11",
         "s1",
         "s2",
         "s3",
         "s8",
         "s10"
       ],
-      "notes": "MANUAL [s1] and [s2]: engine coolant: first replacement at 210,000 km or 120 months, then every 30,000 km or 24 months (same in both tables). | CHECKER 2027-01-01: the 2027 edition prints the first replacement at 180,000 km / 120 months [s10].",
+      "notes": "IMPORTER'S BOOK [s11]: engine coolant: first replacement after 210,000 km or 120 months, then every 30,000 km or 24 months. The importer's book has one table; its replacement intervals equal the Europe table of Kia's online manual (the gearbox rows and the cabin-filter inspection marks differ). | MANUAL [s1] and [s2]: engine coolant: first replacement at 210,000 km or 120 months, then every 30,000 km or 24 months (same in both tables). | CHECKER 2027-01-01: the 2027 edition prints the first replacement at 180,000 km / 120 months [s10].",
       "cost": {
         "type": "estimated",
         "partsMin": 71,
@@ -427,7 +441,7 @@
       "costMin": 221,
       "costMax": 431,
       "costNote": "Added to a periodic visit: parts + extra labour only. Labour time is an estimate, not sourced for this model.",
-      "noteHe": "לפי ספר הרכב של היצרן בעברית."
+      "noteHe": "לפי ספר הרכב בעברית של היבואן."
     },
     {
       "id": "drive-belt",
@@ -442,36 +456,40 @@
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
+        "s11",
         "s1",
         "s4"
       ],
-      "notes": "MANUAL [s1]: drive belts (row labelled 'Smartstream G1.0 GDi'): first inspection at 90,000 km / 72 months, then every 30,000 km / 24 months. The MHEV's MHSG belt row (inspect 15,000, replace 105,000 km / 48 months) applies to the mild hybrid only. Importer belt price: 188.98 before VAT (25212-04630) [s4]. | CHECKER 2027-01-01: except-Europe table: I every 30,000 km from 30,000 km.",
+      "notes": "IMPORTER'S BOOK [s11]: drive belts: first inspection after 90,000 km or 72 months, then every 30,000 km or 24 months (the 48V belt has its own row: I to 90,000, R at 105,000). The importer's book has one table; its replacement intervals equal the Europe table of Kia's online manual (the gearbox rows and the cabin-filter inspection marks differ). | MANUAL [s1]: drive belts (row labelled 'Smartstream G1.0 GDi'): first inspection at 90,000 km / 72 months, then every 30,000 km / 24 months. The MHEV's MHSG belt row (inspect 15,000, replace 105,000 km / 48 months) applies to the mild hybrid only. Importer belt price: 188.98 before VAT (25212-04630) [s4]. | CHECKER 2027-01-01: except-Europe table: I every 30,000 km from 30,000 km.",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "Inspection done as part of the periodic visit; no separate price."
+      "costNote": "Inspection done as part of the periodic visit; no separate price.",
+      "noteHe": "לפי ספר הרכב בעברית של היבואן."
     },
     {
       "id": "gearbox-fluid",
-      "name": "נוזל תיבת הילוכים כפולת מצמדים (DCT)",
-      "intervalKm": null,
-      "intervalMonths": null,
+      "name": "בדיקת נוזל תיבת הילוכים כפולת מצמדים (DCT)",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
       "firstAtKm": null,
       "actions": [
-        "אין צורך בבדיקה או בהחלפה בתנאי שימוש רגילים"
+        "בדיקת נוזל תיבת ההילוכים"
       ],
       "parts": [],
       "labourHours": null,
       "sourcesCount": 1,
       "sourceIds": [
+        "s11",
         "s1",
         "s3"
       ],
-      "notes": "MANUAL [s1]: manual and dual-clutch gearbox fluid: 'no check or service needed' (one cell for both rows). | CHECKER 2027-01-01: severe-use table: manual and DCT fluid replaced every 120,000 km.",
+      "notes": "IMPORTER'S BOOK [s11]: dual-clutch gearbox fluid inspected at 60,000 and 120,000 km (p485); 'no inspection or service' is printed only for the 6-speed automatic. Severe-use table: replace every 120,000 km. Kia's online manual prints 'no check or service needed' for the DCT. CHECKER 2027-01-02: corrected from 'no check'.",
       "cost": null,
       "costMin": null,
       "costMax": null,
-      "costNote": "No periodic work in normal use per the manual; no price."
+      "costNote": "Inspection done as part of the periodic visit; no separate price.",
+      "noteHe": "לפי ספר הרכב בעברית של היבואן: בדיקה ב-60,000 וב-120,000 ק\"מ."
     }
   ],
   "realServicePrices": [
@@ -522,13 +540,13 @@
     }
   ],
   "missing": [
-    "An authorized-garage invoice or importer statement settling 15,000 km with 0W-20 against 10,000 km with 5W-30",
     "Which spark plug number fits (three importer rows, none names the engine)",
-    "The 1.4 (G4LC, 10,024 cars), the 2018-2021 1.0 (G3LC) and the 2026 engine (G3LH) have no file",
     "Whether the 2025 edition's values hold for 2020-2024 cars: English PDF editions for 2020 and 2021 exist (ownersmanual.kia.com/full_pdf/YBC/2021/en_GB) but their text layer could not be read",
-    "A second bottle of brake fluid may be needed (0.7-0.8 L system)"
+    "A second bottle of brake fluid may be needed (0.7-0.8 L system)",
+    "The 2018-2021 1.0 (G3LC) and the 2026 engine (G3LH; the importer has a 'Stonic PE 2026' book, not read) have no file",
+    "2026 cars (339) and 2020 cars (41) sit outside the importer's 2021-2025 label; the importer's 'Stonic PE 2026' book has two tables (15,000 km, and 10,000 km 'except Europe') and does not name Israel"
   ],
-  "status": "Schedule from the Europe table of Kia's Hebrew online manual (2025 edition), labelled as estimates; prices from the importer's list; not verified.",
+  "status": "DRAFT - schedule from the importer's Hebrew car book (labelled 2021-2025; read by the lead and an independent checker); prices from the importer's list; not verified by a booklet or invoice.",
   "notes": "REGISTRY (2027-01-01): see registry note. | The manual's except-Europe table differs: oil 10,000 km (Middle East rows), cabin filter 15,000, air filter 45,000, brake fluid 45,000 / 36.",
-  "checkedAgainstSources": "2027-01-01: independent checker (49 confirmed, 2 wrong, 3 not supported; corrected here). Every Europe-table interval, the importer rows and the cost arithmetic were confirmed; cylinders (3) and the 7DCT coolant capacity were settled from the manual; registry counts replaced by the checker's; the 2027 edition was read by the checker only. Copied shop prices were not reopened."
+  "checkedAgainstSources": "2027-01-01: independent checker (49 confirmed, 2 wrong, 3 not supported; corrected here). Every Europe-table interval, the importer rows and the cost arithmetic were confirmed; cylinders (3) and the 7DCT coolant capacity were settled from the manual; registry counts replaced by the checker's; the 2027 edition was read by the checker only. Copied shop prices were not reopened. | 2027-01-01 (later): the importer's car book read by the lead; it settles 15,000 km for Israel. | 2027-01-02: independent checker re-read the importer's book: every interval confirmed for the G1.0 T-GDi rows; the DCT fluid row corrected to an inspection at 60,000 / 120,000 km."
 }

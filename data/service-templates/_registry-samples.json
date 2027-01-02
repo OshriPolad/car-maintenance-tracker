@@ -1498,8 +1498,8 @@
       "registryFuel": "בנזין",
       "engineCode": "G4LC",
       "modelCode": "D6814",
-      "expectedFile": null,
-      "why": "1.4 petrol, no file"
+      "expectedFile": "kia-stonic-1.4-2018-2025.json",
+      "why": "1.4 petrol"
     },
     {
       "make": "קיה ד. קוריאה",
@@ -1556,6 +1556,16 @@
       "modelCode": "LN4",
       "expectedFile": "hyundai-elantra.json",
       "why": "9 cars stored with the short code LN4"
+    },
+    {
+      "make": "קיה ד. קוריאה",
+      "model": "STONIC",
+      "year": 2019,
+      "registryFuel": "בנזין",
+      "engineCode": "G4LC",
+      "modelCode": "D6814",
+      "expectedFile": "kia-stonic-1.4-2018-2025.json",
+      "why": "1.4 petrol, 1,401 cars of 2019"
     }
   ]
 }
